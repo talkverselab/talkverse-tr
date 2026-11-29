@@ -6,6 +6,8 @@
 - **돌던 작업**: 없음. 음성·그림·빌드·Grok 루프 없음, PC tr 크롬(9252) 0개, 작업 `Grok-Chrome-tr-9252` 는 예약 실행 없음. 11-23 테스트 잔여 `flutter_tester` 7개는 닫으며 끔.
 - **보류(사용자가 풀어야 시작)**: ① 음성 재생성 = `~/tts_work/tr/wav/qa.json` 의 ok=false 110조각 + `r0_love_a1/01_0_c.wav`(소리는 이미 맞음) — 음성은 새벽 01~07시만 ② 단어 작업(베트남어만 허용 중) — R 편 레마 `tools/add_lemmas.py --all`, 없는 레마 317개 ③ 공개 65편 밖 장면 그림 ④ Grok 전부(11-26 「그록 작업 중지」) ⑤ Gemini(베트남어 세션만) ⑥ 단독 iOS 빌드.
 - **다음 할 일(막힘 없음)**: 리뷰 페이지 갱신 `python3 tools/review_html.py data/review/REVIEW_tr.html <편…>` → uk(또는 CHANGES.md)에 「REVIEW_tr 갱신」.
+- **임시 파일 정리(11-29, uk 전달 사용자 지시)**: `android/.gradle`(15MB)·`ios/Pods`·`.wrangler/`·`__pycache__`·scratchpad 지움 → 약 16MB 늘어남(build/·.dart_tool/ 은 이미 없었음). `~/tts_work/tr`(141MB, 음성 원본·재생성본)은 지우지 말 것. 남은 지울 후보 = 아래 ③.
+- **11-29 공지 반영**: 음성 미달 조각은 가장 나은 판을 그대로 쓰고 재생성 묶음은 닫힘(사용자) → 보류 ① 의 110조각은 할 일 아님. 다시 열리면 `~/talkverse/VI_STANDARD.md`(L 표기·언어감각 S1~S10·열람 기록·결제 문구) 확인부터.
 - **커밋 안 한 변경(일부러 둠)**: ① Flutter/CocoaPods 가 만든 플랫폼 파일 13개(analysis_options.yaml·android/gradle.properties·ios·macos·linux·windows 의 xcconfig·scheme·plugin registrant, `ios/Podfile`·`Podfile.lock`·`macos/Podfile`·swiftpm 폴더) — 빌드할 때 다시 생기므로 커밋 여부는 빌드 세션이 판단 ② `data/review/write/missing_lemmas.csv` 317줄 = 위 ② 의 목록(작업 산출물, 레마 작업 때 씀) ③ `data/review/grok/out_light/`·`run.log`·`data/review/scene/`·`data/review/art/ref/`·`words_conv_tr_dropped.txt`·`.wrangler/` — 작업 부산물, **지울 후보**(out_light 는 위 「거의 그대로인 답 25편」).
 - **사용자에게 물을 것**: 보류 ①~⑥ 을 언제 풀지 · 「매칭되자마자」 표현을 심사용으로 바꿀지 · 깔린 앱의 문장 카드(DB turns)는 회화 번호를 올리지 않으면 철자 고침이 안 들어감(올리면 진도 삭제) — 그대로 둘지.
 
