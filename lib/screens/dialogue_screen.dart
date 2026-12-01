@@ -4,11 +4,13 @@ import '../services/ko_reading.dart';
 import '../widgets/lemma_text.dart';
 
 import '../core/l10n.dart';
+import '../core/level_labels.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
 import '../data/entitlement.dart';
 import '../services/dialogue_service.dart';
+import '../services/usage.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
 import '../widgets/episode_play_pane.dart';
@@ -100,7 +102,7 @@ class _TodayCut extends StatelessWidget {
       const SizedBox(height: 4),
       Text('${d.emoji} ${d.title}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.sumi)),
       const SizedBox(height: 2),
-      Text('${d.region} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+      Text('${levelLabel(d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
       const SizedBox(height: 6),
       Text(d.scene, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
       const SizedBox(height: 10),
@@ -132,7 +134,7 @@ class _LevelHeader extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(4, 10, 4, 6),
         child: Row(children: [
-          GradText(lv, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
+          GradText(levelLabel(lv), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
           const SizedBox(width: 8),
           Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           const SizedBox(width: 8),
@@ -176,7 +178,7 @@ class DialogueListScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · $region',
+        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · ${levelLabel(region)}',
             style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
       ),
       body: ListView.separated(
@@ -225,6 +227,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    if (DialogueService.instance.all.any((x) => x.id == d.id)) Usage.dialogue(d.id); // 열람 기록 — 맞춤 회화는 화면 목록에 없다
   }
 
   @override
@@ -244,7 +247,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
-          Text('${d.region} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${d.turns.length}${tr('턴')}',
+          Text('${levelLabel(d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${d.turns.length}${tr('턴')}',
               style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: [

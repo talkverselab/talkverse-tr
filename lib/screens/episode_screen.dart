@@ -14,6 +14,7 @@ import '../widgets/spanish_decor.dart';
 import 'sentence_flashcard_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
+import '../services/usage.dart';
 
 /// 에피소드/다이얼로그 메타 (Learn 탭·회화 허브·홈 공용).
 class EpisodeMeta {
@@ -106,6 +107,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
   @override
   void initState() {
     super.initState();
+    Usage.dialogue('${widget.meta.level}_${widget.meta.id}'); // 옛 이야기 — 회화 편 id 와 같은 글자
     _load();
   }
 

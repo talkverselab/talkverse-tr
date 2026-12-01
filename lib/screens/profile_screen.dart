@@ -12,6 +12,7 @@ import '../embed.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../widgets/learner_section.dart';
+import '../widgets/usage_rate_tile.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -27,6 +28,7 @@ class ProfileScreen extends StatelessWidget {
           _SectionTitle(tr('계정')),
           const SizedBox(height: 8),
           const _AccountSection(),
+          const UsageRateTile(),
           const SizedBox(height: 8),
           const _PassTiles(), // 이용권 입구 — 2단계·문법 3스텝 등을 연다(PAYWALL_SPEC, 11-23 A 취소)
           const SizedBox(height: 18),

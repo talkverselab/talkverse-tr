@@ -12,6 +12,7 @@ import '../widgets/spanish_decor.dart';
 import 'grammar_test_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
+import '../services/usage.dart';
 
 /// 문법 강의 자산 — `assets/data/grammar/lessonN.json`
 /// `{lesson, title, subtitle, stages:[{stage,title}],
@@ -114,16 +115,17 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               ? IconButton(
                                   tooltip: tr('테스트'),
                                   icon: const Icon(Icons.quiz, color: AppColors.rojo),
-                                  onPressed: () => Navigator.push(
-                                    context,
-                                    MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
-                                  ),
+                                  onPressed: () {
+                                    Usage.grammar(l.number);
+                                    Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)));
+                                  },
                                 )
                               : const Icon(Icons.lock_outline, color: AppColors.tintaLight),
                           // 문법 freeSteps(기본 2) 스텝까지 무료, 그 뒤는 이용권(PAYWALL_SPEC §2)
                           onTap: () async {
                             if (!await Entitlement.allow(context, i < CurriculumContent.freeSteps) || !context.mounted) return;
                             setState(() {});
+                            Usage.grammar(l.number);
                             Navigator.push(
                               context,
                               MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)),

@@ -407,7 +407,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const ChunkSearchScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: tr('R1~R5 · 빈도 2,000'), badge: 'F', color: AppColors.mar,
+        _MenuItem(label: tr('절벽 단어'), sub: tr('L0A~L3 · 빈도 2,000'), badge: 'F', color: AppColors.mar,
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어'), sub: 'Kelime', badge: 'W', color: AppColors.oliva,
           builder: (_) => const TopicVocabScreen()),

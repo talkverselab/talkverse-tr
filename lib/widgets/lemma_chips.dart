@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/level_labels.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -76,7 +77,7 @@ class LemmaChips extends StatelessWidget {
               Text(w.meaningKo!, style: const TextStyle(fontSize: 17, color: AppColors.sumiLight, height: 1.4)),
             const SizedBox(height: 10),
             Wrap(spacing: 8, children: [
-              if ((w.region ?? '').isNotEmpty && w.region != 'conv') _tag(w.region!),
+              if ((w.region ?? '').isNotEmpty && w.region != 'conv') _tag(cliffLabel(w.region!)),
               if ((w.pos ?? '').isNotEmpty) _tag(w.pos!),
               if (w.region != 'conv') _tag(trf('빈도 {0}위', [w.rank])), // 회화 레마 단어는 절벽 목록 밖 — 순위를 보이지 않는다
             ]),

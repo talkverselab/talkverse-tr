@@ -5,7 +5,7 @@ import 'purchase.dart';
 import '../screens/paywall_screen.dart';
 
 /// 이용권 — Talkverse 계정 이용권(lang 'tr', auth.talkverse.uk) OR 이 기기에서 산·복원한 스토어 구매(lang_tr_*·all_*).
-/// 무료/유료 범위 = ~/talkverse/PAYWALL_SPEC.md §2(2026-11-23): 회화 R0·R1(+옛 이야기 L1)·커리큘럼 1단계·문법 1~2스텝·언어감각 1급은 무료.
+/// 무료/유료 범위 = ~/talkverse/PAYWALL_SPEC.md §2(2026-11-23): 회화 R0·R1(+옛 이야기 L1)·커리큘럼 1단계·문법 1~2스텝·언어감각 S1~S5 는 무료(11-29 전 언어 통일).
 class Entitlement {
   Entitlement._();
   static const lang = 'tr';

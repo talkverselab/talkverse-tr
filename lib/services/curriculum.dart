@@ -372,11 +372,11 @@ class CurriculumContent {
 
   static int _rev(Map? j) => (j?['rev'] as num?)?.toInt() ?? 0;
 
-  /// 무료 한도(서버 JSON 최상위 freeSteps·freeSenseLevels, 없으면 2·1) — 마지막으로 읽은 판의 값.
-  static int freeSteps = 2, freeSenseLevels = 1;
+  /// 무료 한도(서버 JSON 최상위 freeSteps·freeSenseLevels, 없으면 2·5) — 마지막으로 읽은 판의 값.
+  static int freeSteps = 2, freeSenseLevels = 5;
   static void _limits(Map? j) {
     freeSteps = (j?['freeSteps'] as num?)?.toInt() ?? 2;
-    freeSenseLevels = (j?['freeSenseLevels'] as num?)?.toInt() ?? 1;
+    freeSenseLevels = (j?['freeSenseLevels'] as num?)?.toInt() ?? 5;
   }
 
   /// 네트워크 없이 묶음·받아 둔 판에서 무료 한도만(문법·언어감각 화면용).

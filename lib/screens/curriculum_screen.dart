@@ -10,6 +10,7 @@ import '../services/curriculum.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../services/usage.dart';
 
 /// 토크버스 커리큘럼 — 레벨 고르기 → 코스(고른 다이얼로그) → 편마다 연습·확인 문제 → 복습 → 코스 시험(80%).
 /// 기준 ~/talkverse/CURRICULUM_SPEC.md(2026-11-22). 기존 화면은 건드리지 않는 새 메뉴.
@@ -260,6 +261,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   Future<void> _practice(CurriculumState st, Dialogue d) async {
+    Usage.dialogue(d.id);
     final wrong = await Navigator.push<Set<int>>(context, MaterialPageRoute(builder: (_) => _PracticeScreen(d: d, pool: levelPool)));
     if (wrong == null) return;
     final c = st.course;

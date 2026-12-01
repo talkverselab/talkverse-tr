@@ -4,6 +4,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../data/account.dart';
 import '../data/purchase.dart';
+import '../services/usage.dart';
 import '../core/theme.dart';
 import '../widgets/legal_links.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive;
@@ -74,7 +75,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                     _row(Icons.check_circle, tr('회화 2단계 이상(중급·고급) 편')),
                     _row(Icons.check_circle, tr('문법 3스텝부터')),
-                    _row(Icons.check_circle, tr('언어감각 익히기 2급부터')),
+                    _row(Icons.check_circle, tr('언어감각 익히기 S6부터')),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 여러 기기에서 어디서나')),
                     const SizedBox(height: 10),
@@ -143,7 +144,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           : Text(tr('로그인됨 — 구매는 Talkverse 계정에 기록되어 다른 기기에서도 열립니다.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 12.5, color: AppColors.tintaLight)),
                     ),
                     Text(
-                      isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.'),
+                      '${isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.')} ${Usage.storeRefundLine}',
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
                     ),

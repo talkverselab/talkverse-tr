@@ -35,19 +35,20 @@ void main() {
     expect(Entitlement.premium, isTrue);
   });
 
-  test('언어감각 — freeSenseLevels(기본 1)급까지 무료', () {
+  test('언어감각 — freeSenseLevels(기본 5)급까지 무료', () {
     final d = {
       'levels': [
         {'id': 'L1', 'lessons': [{'id': 'a'}, {'id': 'b'}]},
         {'id': 'L2', 'lessons': [{'id': 'c'}]},
       ],
     };
+    expect(CurriculumContent.freeSenseLevels, 5);
     CurriculumContent.freeSenseLevels = 1;
     expect(SenseCourse.freeAt(d, 0), isTrue);
     expect(SenseCourse.freeAt(d, 1), isTrue);
     expect(SenseCourse.freeAt(d, 2), isFalse);
     CurriculumContent.freeSenseLevels = 2;
     expect(SenseCourse.freeAt(d, 2), isTrue);
-    CurriculumContent.freeSenseLevels = 1;
+    CurriculumContent.freeSenseLevels = 5;
   });
 }

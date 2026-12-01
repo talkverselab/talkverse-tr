@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
 
 import '../core/l10n.dart';
+import '../core/level_labels.dart';
 import '../core/theme.dart';
 import '../services/achievement_service.dart';
 import '../services/dialogue_service.dart';
@@ -233,7 +234,7 @@ class _EpisodeDoneOverlayState extends State<EpisodeDoneOverlay> with SingleTick
                   Text('${d.emoji} ${d.title}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   const SizedBox(height: 4),
                   Text(
-                    widget.firstTime ? trf('{0} {1} 첫 완주 · 핵심 표현 {2}개', [tr(DialogueService.islandKo[d.island] ?? d.island), d.region, d.expressions.length]) : tr('다시 들었어요 — 핵심 표현이 더 또렷해져요'),
+                    widget.firstTime ? trf('{0} {1} 첫 완주 · 핵심 표현 {2}개', [tr(DialogueService.islandKo[d.island] ?? d.island), levelLabel(d.region), d.expressions.length]) : tr('다시 들었어요 — 핵심 표현이 더 또렷해져요'),
                     style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4),
                   ),
                   if (cards != null) Padding(padding: const EdgeInsets.only(top: 4), child: Text(trf('그림 카드 {0}/{1} 기억', [cards[0], cards[1]]), style: const TextStyle(fontSize: 12, color: AppColors.ai, fontWeight: FontWeight.w700))),

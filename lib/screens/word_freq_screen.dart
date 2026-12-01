@@ -2,6 +2,7 @@ import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../core/level_labels.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -38,11 +39,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static Map<String, _Region> get _regions => {
         'ALL': _Region(tr('전체'), AppColors.tinta),
-        'R1': const _Region('R1 · 1-119', AppColors.beni),
-        'R2': const _Region('R2 · 120-157', AppColors.beniLight),
-        'R3': const _Region('R3 · 158-282', AppColors.mar),
-        'R4': const _Region('R4 · 283-568', AppColors.matcha),
-        'R5': const _Region('R5 · 569-2000', AppColors.muted),
+        'R1': const _Region('L0A · 1-119', AppColors.beni),
+        'R2': const _Region('L0B · 120-157', AppColors.beniLight),
+        'R3': const _Region('L1 · 158-282', AppColors.mar),
+        'R4': const _Region('L2 · 283-568', AppColors.matcha),
+        'R5': const _Region('L3 · 569-2000', AppColors.muted),
         'conv': _Region(tr('회화'), AppColors.ai),
       };
 
@@ -212,7 +213,7 @@ class _UnitBlock extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(color: region.color, borderRadius: BorderRadius.circular(2)),
-                child: Text(conv ? tr('회화') : '${first.region}', style: const TextStyle(color: AppColors.cal, fontSize: 10, fontWeight: FontWeight.w800)),
+                child: Text(conv ? tr('회화') : cliffLabel(first.region ?? ''), style: const TextStyle(color: AppColors.cal, fontSize: 10, fontWeight: FontWeight.w800)),
               ),
           ]),
         ),
