@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+## 2026-12-02 — 아티팩트를 베트남어 형식으로(uk 전달 사용자 지시 「베트남어와 똑같은 형식으로」)
+- 「튀르키예어 절벽구간과 진행률」 https://claude.ai/artifact/5BW4fsJiKkCd1No2KgcgBD 를 vi 본보기(`~/talkverse/_shared/cliff_progress_sample_vi.html`)와 같은 틀로 다시 만듦: ①레벨 뜻·회화 목표 ②낱말 목표(회화 지금·예정) ③구간 표 + 구간별 특징 ④그래프 3개(가로 3,000위까지) ⑤낱말 목록. 회화별·단계별 표 없음. 정적 HTML(스크립트 없음).
+- 만들기: 비공개 `~/talkverse/_update_kit/cliff/levels_20261201/` 에서 `python3 progress_tr.py && python3 gen_page.py <출력.html>` → 같은 주소(url)로 올림. 제외 낱말은 `exc.json`.
+- **제외 66개**(순위는 그대로 두고 「○○로 제외」): 비속어 9 · 분석 찌꺼기 8 · 사람 이름 45 · 땅 이름 4 — 2,308위 안에 사전에 실린 영어 이름(john·mary …)이 남아 있던 것을 찾아 표시. 학습 낱말 L0 128 · L1 329 · L2 846 · L3 353 · L4 586 = 2,242. 이름이 더 남아 있을 수 있음(손으로 고른 목록).
+- vi 와 다른 점(터키어 사정): 독음 칸 없음 · 맨 끝에 「셈에서 뺀 말」 세 묶음(사용자 「지우지 말고」 지시) · 「북부」 칸 대신 「공개·음성」.
+
 ## 2026-12-02 — L0 자주 쓰는 문장 게시(uk 전달 사용자 지시 「L0를 지금 바로 생성」·「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)
 - 문장 220개(Claude 작성, 스스로 한 번 훑음 — Gemini·사용자 검수 전). 원고 `data/l0/l0_tr.tsv`(터키어<TAB>한국어) → `python3 tools/build_l0_tr.py` → `assets/data/sentences/tr_l0_sentences.json`(독음 rd_tr). 서버 원고 **rev 8**(187개)에도 올림 — 문장을 고치면 build → `tools/script_publish.py --publish` 로 새 빌드 없이 반영.
 - L0 학습 낱말 128개(기본형 + 접미사) 중 **128개**가 문장에 나옴(목표 95% = 122). 재는 도구 비공개 `_update_kit/cliff/levels_20261201/l0_cover.py`(zeyrek venv), 결과 `data/l0/l0_tr.tsv.cover.json`.
