@@ -130,7 +130,7 @@
 ## 2026-11-07 개편 메모
 
 - 단어표 2,000위(R5 569-2000) + 회화 단어 9개, db 8. 2,000위 누적 약 90%는 추정 포함(14어 빈도 추정). R5 에 외국 이름 약 24개(jack 등)가 빈도 그대로 남아 있다.
-- 탭 = 홈·진행·프로필(학습 탭 삭제). 프로필에서 앱 업데이트 타일을 뺐다 — CLAUDE.md §2·§6 설명이 낡았다(사용자 결정 대기, CLAUDE.md 는 안 고침).
+- 탭 = 홈·진행·프로필(학습 탭 삭제). 프로필에서 앱 업데이트 타일을 뺐다(옛 CLAUDE.md 의 「앱 업데이트」 타일 설명은 낡아서 옮기지 않음).
 - 검증: `flutter test` 13개 통과(폭 300·390·900, 글자 1.2배), analyze 0, 호스트 렌더링으로 화면 확인. 시뮬레이터 실행은 못 함 — Xcode 27.2 로 오른 뒤 `simctl` 이 `xcodebuild -runFirstLaunch` 에서 멈춘다. `integration_test` 수정분은 미실행.
 
 ## 2026-11-07 회화 초안·음성 메모
@@ -190,4 +190,32 @@
 - iOS: `bash tools/ios_release.sh`(백그라운드, 약 5분) — 빌드 번호 KST yymmddHHMM.
 - 빌드 뒤 잡음 되돌리기: `analysis_options.yaml`·`android/gradle.properties`·`xcschemes`. 커밋은 경로 지정, CRLF 잡음 금지.
 - ⚠ `ios/Flutter/Debug.xcconfig`·`Release.xcconfig` 의 `#include? "Pods/…"` 줄과 `ios/Runner.xcworkspace/contents.xcworkspacedata` 의 Pods 연결은 커밋하지 않되 **되돌리지 말 것** — 지우면 iOS 아카이브가 `Module 'flutter_tts' not found` 로 실패(2026-11-03). 지웠으면 `cd ios && pod install` 후 두 줄을 맨 위에 다시 넣는다.
-- 서명 키는 새로 만들지 않는다(CLAUDE.md §1·§8). 아이콘은 talkverse.uk 세션 담당.
+- 서명 키는 새로 만들지 않는다(아래 「운영 규칙」). 아이콘은 talkverse.uk 세션 담당.
+
+## 운영 규칙 — 저장소 CLAUDE.md 에서 옮김(2026-12-02, 사용자 tr 창 「지워」로 CLAUDE.md 삭제)
+
+지금도 맞는 것만 옮겼다. 옛 화면 구성·콘텐츠 초안 설명·「앱 업데이트」 타일 설명은 낡아서 버림(필요하면 git 기록 `git show f2a6d91:CLAUDE.md`).
+
+**서명 — 새 키를 만들지 않는다**
+- 폰에 깔린 앱과 같은 키로만 덮어 설치된다. 키가 바뀌면 앱을 지우고 다시 깔아야 하고 **학습 기록이 사라진다.**
+- SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B`. 확인: `apksigner verify --print-certs <apk> | grep SHA-1`.
+- 로컬: `android/key.properties` + `android/app/signing-key.jks` 가 이미 있다(둘 다 `.gitignore`, 커밋 금지). **M6·M4 의 `~/.android/debug.keystore` 는 다른 키** — 그것을 복사해 덮어쓰지 말 것. 잃어버리면 Doppler `keys/prd` `SIGNKEY_TALKVERSE_TR_ANDROID_APP_SIGNING_KEY_JKS`(base64)에서 되살린다.
+- CI: 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64` 를 `Restore signing key` 단계가 되살려 서명한다. 이 단계를 지우거나 release 서명을 `signingConfigs.getByName("debug")` 로 되돌리지 말 것(러너는 debug 키를 매번 새로 만든다 — 2026-09-10 사고).
+- 설치가 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 로 실패하면 앱을 지우지 말고 서명부터 확인.
+
+**폰 설치(케이블)**: 듀얼 메신저(user 95)·보안 폴더(user 150)가 있어 프로필을 안 주면 아이콘이 둘 생긴다 → `adb -s R3CY20HDN2K install --user 0 -r <apk>`.
+
+**배포 흐름**
+- `master` 푸시 → `.github/workflows/release.yml` 이 서명 APK 와 `latest.json` 을 `latest` 릴리스에 올린다. **빌드 번호 = 워크플로 실행 번호** — 로컬 빌드는 같은 커밋의 CI 번호를 `--build-number` 로 준다.
+- `**.md`·`ios/**`·`docs/**`·`tools/**` 만 바뀐 푸시는 Android 빌드를 건너뛴다.
+- Zealot 앱이름 **터키어유니버스**(바꾸면 다른 앱이 새로 생김). 올리기 `bash tools/zealot_push.sh ["한 줄"]`(빌드는 안 함, 서명이 다르면 올리지 않음). APK 백업 PC `D:\OneDrive\app project\talkverse-tr\talkverse-tr-latest.apk`.
+- iOS: `ios-build.yml`(서명 없는 IPA, 확인용) · `ios-testflight.yml`(Variables `IOS_TESTFLIGHT_ENABLED=true` 일 때만). 절차 `docs/ios-build-and-testflight.md`. `Info.plist` 의 마이크·음성 인식 권한 문구를 지우면 크래시.
+
+**공개 저장소**
+- 이름 `talkverselab/talkverse-tr`, 공개(앱이 토큰 없이 APK 를 받으려면 공개여야 함).
+- **출처를 드러내지 않는다**: 자막·말뭉치 제공처, 책 이름·쪽수, 드라마·영화 제목을 코드·에셋·문서·파일명·화면 문구 어디에도 남기지 않는다. 저작권 있는 원문도 넣지 않는다(단어·빈도 통계만, 문장은 자체 제작). 한 번 커밋되면 기록에 남는다.
+
+**코드 규칙**
+- 화면 문구는 `tr('한국어')` / `trf('{0}개', [n])` 로 감싸고 `lib/core/l10n_dict.dart` 의 `kDictEn`·`kDictJa`·`kDictZh` 에 한 줄씩 넣는다. `tr()` 은 const 가 아니다. 회화·단어·문법 내용은 번역 대상이 아니다.
+- 플랫폼 판단은 `lib/core/platform.dart` 의 `isIOS`/`isAndroid` 만(`dart:io` Platform 직접 호출 금지). 화면 아래 고정 버튼·목록 바닥은 `bottomInset(context)` 를 더한다. 글자 확대 상한 1.2배. iOS 재생 카테고리(playback) 설정은 지우지 말 것.
+- 대화 턴의 대상어 칸 이름은 `es`(옛 틀의 흔적), 한글 독음은 `rd`(`KoReadingText` 로 독음 토글 연동). 회화를 쓸 때 `docs/DIALOGUE_tr.md`.
