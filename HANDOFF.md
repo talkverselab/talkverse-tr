@@ -1,5 +1,7 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **음성 시간창 없음(사용자 12-02 「이 원칙 없애」, uk 전달)**: 음성(TTS)은 시각에 묶이지 않는다. 남는 규칙 = 3090 순서 짐프리 → 문법 영상 → 음성(앞 순서가 쓰는 중이면 기다림).
+
 ## 2026-12-02 저녁 — 학습자 이름 Alex·Stella, 리뷰 진행 구역(uk 전달 사용자 지시, 전 언어)
 - **L4 「L3 끝 + 1,200」 다시 산정(uk 12-02 밤)**: tr 은 **해당 없음** — L4 끝 2,308 은 L0·L1 을 뺀 나머지의 80% 직전으로 낸 값(+1,200 을 쓰지 않음). 사용자 tr 창 확정(12-01) 그대로.
 - **학습자 이름**: 전 언어 Alex(남)·Stella(여). 한국 이름·「Kore'den geldim」 같은 출신 문장 금지. 고침: L0 「Benim adım Alex.」(원고 tsv 셋째 칸 = 손 독음, build_l0_tr 가 읽음) · 문법 lesson1 「Ben Alex'im.」「İstanbulluyum.」 · 언어감각 S1 「Okuldan geldim.」 · 학습자 이름 입력 예시 「Alex, Stella」 · 회화 프롬프트 2개(dialogue_tr.md·rewrite_grok_tr.md). 서버 원고 **rev 9**. 옛 회화 대사는 그대로(지시).
@@ -50,7 +52,7 @@
 다시 열면 `~/talkverse/CHANGES.md`(전 앱 변경 기록·공지)를 먼저 읽을 것 — uk 공지는 이제 그 문서에 적힌다.
 - **하던 일**: 없음(마지막 = 11-25 데이팅앱 → 언어교류앱 `2be1498`, 서버 원고 rev 7, 186개 sha 일치).
 - **돌던 작업**: 없음. 음성·그림·빌드·Grok 루프 없음, PC tr 크롬(9252) 0개, 작업 `Grok-Chrome-tr-9252` 는 예약 실행 없음. 11-23 테스트 잔여 `flutter_tester` 7개는 닫으며 끔.
-- **보류(사용자가 풀어야 시작)**: ① 음성 재생성 = `~/tts_work/tr/wav/qa.json` 의 ok=false 110조각 + `r0_love_a1/01_0_c.wav`(소리는 이미 맞음) — 음성은 새벽 01~07시만 ② 단어 작업(베트남어만 허용 중) — R 편 레마 `tools/add_lemmas.py --all`, 없는 레마 317개 ③ 공개 65편 밖 장면 그림 ④ Grok 전부(11-26 「그록 작업 중지」) ⑤ Gemini(베트남어 세션만) ⑥ 단독 iOS 빌드.
+- **보류(사용자가 풀어야 시작)**: ① 음성 재생성 = `~/tts_work/tr/wav/qa.json` 의 ok=false 110조각 + `r0_love_a1/01_0_c.wav`(소리는 이미 맞음) ② 단어 작업(베트남어만 허용 중) — R 편 레마 `tools/add_lemmas.py --all`, 없는 레마 317개 ③ 공개 65편 밖 장면 그림 ④ Grok 전부(11-26 「그록 작업 중지」) ⑤ Gemini(베트남어 세션만) ⑥ 단독 iOS 빌드.
 - **다음 할 일(막힘 없음)**: 리뷰 페이지 갱신 `python3 tools/review_html.py data/review/REVIEW_tr.html <편…>` → uk(또는 CHANGES.md)에 「REVIEW_tr 갱신」.
 - **임시 파일 정리(11-29, uk 전달 사용자 지시)**: `android/.gradle`(15MB)·`ios/Pods`·`.wrangler/`·`__pycache__`·scratchpad 지움 → 약 16MB 늘어남(build/·.dart_tool/ 은 이미 없었음). `~/tts_work/tr`(141MB, 음성 원본·재생성본)은 지우지 말 것. 남은 지울 후보 = 아래 ③.
 - **11-29 공지 반영**: 음성 미달 조각은 가장 나은 판을 그대로 쓰고 재생성 묶음은 닫힘(사용자) → 보류 ① 의 110조각은 할 일 아님. 다시 열리면 `~/talkverse/VI_STANDARD.md`(L 표기·언어감각 S1~S10·열람 기록·결제 문구) 확인부터.
@@ -60,8 +62,8 @@
 ## 2026-11-18 — 통합 앱 iOS 심사 준비(일본어앱 전달 `~/talkverse/ja/docs/RELAY_2026-11-18_ja_parity.md`)
 - **됨 `5380cba`**: 회화 원고 서버 받기(`lib/services/script_sync.dart`, 켤 때마다 확인·15초 상한) + R0~R3 65편 앱 연결(`assets/data/dialogues/_release.json`, `tools/pick_release.py` — R0 14·R1 21·R2 17·R3 13), L1 은 R 급 뒤. 도구 `tools/script_publish.py`·`turn_lock.py`(기준표 `data/review/turn_lock_tr.json` 181편). 기준표 `assets/data/script_rev.json` rev 1.
 - **막힘**: 서버 첫 업로드(R2 `talkverse-art/script/tr/index.json`)가 세션 권한 정책에 막힘 → 사용자 허용 또는 직접: `python3 -c "import sys,json;sys.path.insert(0,'tools');import script_publish as s;b=json.load(open(s.BASE));s.put_index(b['rev'],b['files'])"`. 그전까지 앱은 앱 안 원고로 돈다.
-- **회화 원칙(uk 11-18)**: Claude 는 초안까지, 대사는 Grok(빠른 모드)이 전부 새로 쓰고 그대로 붙여 넣기. Grok 답 3편(r0_love_a1·r0_culture_a1·r2_culture_b1) 그대로 반영 `b39fd55` → 앱의 Claude 문장 67편(R0~R3 62 + L1 5) — uk 에 보고함, 다시 쓸지는 사용자 결정. **Grok 순서 5번(62편)** — uk 의 「tr 시작」을 받은 뒤에만, PC 크롬 9252·빠른 모드. r0_love_a1 시험 음성은 새 대사와 안 맞음(음성 다시 만들 때 새벽에).
-- **Grok 62편 끝(11-19 02:00) `134fded`**: 앱 R0~R3 65편 전부 Grok 대사(빠른 모드, 뼈대만 보냄, 길이 초과 6편은 Grok 재작성). 검사 오류 0·경고 21, 음성 계획 65편 갱신 → 음성은 새벽에 새로 만들어야 함. 남은 Claude 문장 = L1 5편. uk 에 「Grok 끝」 보고함. 나머지 116편은 uk 에 순서 받고.
+- **회화 원칙(uk 11-18)**: Claude 는 초안까지, 대사는 Grok(빠른 모드)이 전부 새로 쓰고 그대로 붙여 넣기. Grok 답 3편(r0_love_a1·r0_culture_a1·r2_culture_b1) 그대로 반영 `b39fd55` → 앱의 Claude 문장 67편(R0~R3 62 + L1 5) — uk 에 보고함, 다시 쓸지는 사용자 결정. **Grok 순서 5번(62편)** — uk 의 「tr 시작」을 받은 뒤에만, PC 크롬 9252·빠른 모드. r0_love_a1 시험 음성은 새 대사와 안 맞음(음성을 다시 만들어야 함).
+- **Grok 62편 끝(11-19 02:00) `134fded`**: 앱 R0~R3 65편 전부 Grok 대사(빠른 모드, 뼈대만 보냄, 길이 초과 6편은 Grok 재작성). 검사 오류 0·경고 21, 음성 계획 65편 갱신 → 음성은 새로 만들어야 함. 남은 Claude 문장 = L1 5편. uk 에 「Grok 끝」 보고함. 나머지 116편은 uk 에 순서 받고.
 - **메모 칸 정리(uk 11-19 알림)**: 구성 표시 13줄 지움(「반전:」 3 + 「— 반전…」 10, 낱말 풀이는 남김) `478f3a3`·`730da50`·`309211e`, 가져오기 도구가 표시를 거르고 칸 수 틀린 편은 건너뜀 `7c2df16`·`13fb652`.
 - **11-19 됨**: 회화 `{name}` → 이름 없으면 음성과 같은 기본 이름(남 Aleks·여 Emma, 뜻 칸 조사 맞춤, 기기 음성도 읽음) `6154c92` · 단어 퀴즈 복습(철자 = ı/i·ş/s·ç/c·ğ/g·ö/o·ü/u 바꾼 오답 + 뜻, 주제별 단어 화면 위 버튼) `1ecade7` · 언어감각 익히기 L1~L10(외울 대화 10줄 + 참고, 화면 = hu 판, 원고 `tools/sense_course_tr.py`, 영상 칸 비움, `video_player` 추가, 서버 받기 대상) `2be9bab` · CI Flutter 3.47.7 고정(11-18부터 APK 빌드 실패하던 것) `51002e2`.
 - **언어감각 대화 100줄은 Claude 문장**(hu 와 같은 처지) — Grok 으로 다시 쓸지는 사용자 결정, uk 에 보고.
@@ -82,7 +84,7 @@
 - **음성 65편 끝(11-24 18:55)**: 14:46 재개 → 65편 전부 mp4·R2·D1 올림(실패 0), fr 에 「GPU 끝」. 조각 1,146 중 받아쓰기 불합격 127(세 번 재생성 뒤 가장 나은 판 사용, qa.json ok=false): 앞뒤 낱말 불일치 99·길이 6·비슷함 0.5~0.9 22. 앞뒤 낱말은 받아쓰기 쪽 오류(이름·짧은 말)일 수 있음 → 귀로 확인할 후보(`~/tts_work/tr/wav/qa.json` ok=false). 리뷰 페이지 `tools/review_html.py` 갱신은 아직.
 - **음성 진행 상태(11-24 14:1x)**: 12:43 첫 실행은 PC 에 참고 음성이 없어 65편 전부 실패(업로드 0) → `run_all.py` 에 참고 음성 단계 추가 `2733c7c`, 실패 qa 는 `~/tts_work/tr/wav/qa.json.fail_20261124`. 13:57 재시작 → 14:0x 짐프리 시험으로 진행기 멈춤(2060 참고 음성 179개 job 은 그대로 끝냄). **사용자 「튀르키예 좀 있다가 하자 짐프리부터 돌려」 — 문법 세션 「재개하세요」로는 재개하지 말고 uk 「tr 지금 시작」 뒤에만** `$TMPDIR/tts_venv/bin/python tools/tts/run_all.py ~/tts_work/tr`(venv = python3.12 + mlx-whisper, 11-24 다시 만듦). 이미 만든 참고 음성은 PC 가 건너뜀.
 - **음성 시간 규칙 바뀜(uk 11-23 19:1x, 사용자 「지금돌려 가능하면」)**: 새벽 고정 아님 — 앞 차례 「GPU 끝」(또는 uk 「tr 지금 시작」) + PC job.log·moss_jobs.json 5분 넘게 그대로면 시간 상관없이 바로 시작. 순서 pt → ar → it → en → **tr** → fr …, 문법 세션이 「비워 주세요」 하면 묶음 경계에서 멈춤. 끝나면 「GPU 끝」을 uk 와 fr 에. 이 세션은 새벽 실행기를 둔 적 없음(확인함).
-- **(옛 배정) 음성 65편 = 11-28 새벽(uk 배정)**: 영어앱 「GPU 끝」 + 빈 3090 을 보고 00:01 뒤 시작, 06:30 뒤 새 묶음 없음. 분량 턴 681·조각 801(남·여 학습자판 약 1,200 클립)·약 31분, 예상 4~5시간 — 못 끝내면 이어받기(나머지 11-29). 끝나면 「GPU 끝」을 uk 와 프랑스어앱에 같이. - **11-22 Grok 116편 끝 `943e512`**(uk 순서 4번, PC 9252 빠른, 크롬 끔): 초안 181편 전부 Grok 대사. 앱 공개 65편(`_release.json`)은 안 바뀜 — 116편은 미공개 초안. 풀이 칸만 빠진 4칸 줄도 받게 `grok_apply.py` 고침(19편). 검사 오류 17(전부 미공개): 풀이 빈 턴 8, 길이 초과 9턴(r1_friends_b1·r1_life_b1·r1_life_b4·r1_travel_b3·r3_love_b6·r3_study_b5) — 공개하려면 그 6편 Grok 재작성.
+- **(옛 배정, 끝남) 음성 65편**: 분량 턴 681·조각 801(남·여 학습자판 약 1,200 클립)·약 31분, 예상 4~5시간 — 못 끝내면 이어받기(나머지 11-29). 끝나면 「GPU 끝」을 uk 와 프랑스어앱에 같이. - **11-22 Grok 116편 끝 `943e512`**(uk 순서 4번, PC 9252 빠른, 크롬 끔): 초안 181편 전부 Grok 대사. 앱 공개 65편(`_release.json`)은 안 바뀜 — 116편은 미공개 초안. 풀이 칸만 빠진 4칸 줄도 받게 `grok_apply.py` 고침(19편). 검사 오류 17(전부 미공개): 풀이 빈 턴 8, 길이 초과 9턴(r1_friends_b1·r1_life_b1·r1_life_b4·r1_travel_b3·r3_love_b6·r3_study_b5) — 공개하려면 그 6편 Grok 재작성.
 - **스스로 고른 것(11-22 사용자 「막힌거 각자 판단대로 일단 완료」, uk 전달)**: 언어감각 대화 100줄은 Claude 문장 그대로(zh·ko·ja·en·es 와 같게). 공개 편 수는 65편 유지(30% 기준 충족·새 편은 음성이 없어서). L1 5편은 Claude 문장 그대로 두고, 길이 초과 6편 고칠 때 Grok 자리를 받으면 같이.
 - **장면 컷 12장 끝(11-19, uk 「tr 그림 시작」)**: r0_culture_a1·r0_love_a1·r0_travel_a1 각 4컷(남 학습자판), 그림 저장소 `b6e198d58`(`~/talkverse/tr-art` sparse, `talkverse_art/scene/tr/`). 도구 `tools/grok/grok_scene_tr.py`(PC 9252 「빠른」, 요청마다 새 방, 요청당 1컷, 시트 PC `D:\grok_att\tr\chars_tr_v1.jpg`), `tools/grok/grok_send.py`(PC 경로 첨부). 빈 답 1번은 자동 재시도로 받음. 한도 경고 없음. R2·D1 게시(`art/tr/scene/manifest`)는 사용자 허용 대기 — uk 는 대신 안 올림. r0_travel_a1 조연(승무원)은 컷마다 얼굴이 조금 다름.
 - **남은 것**: 장면 컷 10장(위) · 단어 3단계는 외래어 목록이 없어 안 함(퀴즈만) · 장면 설명 「A」→이름은 tr 원고에 A 가 없어 안 함 · uk 에 커밋·패키지(`turkish_universe`)·새 의존성(`video_player`)·새 에셋(`script_rev.json`)·rev 보고.
@@ -90,7 +92,7 @@
 ## 2026-11-10 새벽 — 정리 후 대기(사용자 지시 "m6 꽉찼네 … 세션 닫아줘")
 - **Grok 재작성 진행 3/181** (r0_love_a1·r2_culture_b1·r0_culture_a1, `data/review/grok/out/`, 아직 JSON 에 반영 안 함). PC 크롬 9252(작업 스케줄러 `Grok-Chrome-tr-9252`, 프로필 `D:\chrome-grok-tr`), 모델 전문가. Grok 주간 한도 → **11/16 초기화 뒤** 이어서 `zsh tools/grok/grok_rewrite_all.sh`(10편씩 방, 3분 넘으면 생성 중지). 터널: M4 `ssh -fN -L 9252:127.0.0.1:9252 Administrator@100.127.143.37` + `grok_cookie_sync.py 9231 9252`, M6 `ssh -fN -L 9252:127.0.0.1:9252 pc`.
 - **방식**: 원고(`tools/grok/grok_src.py --blind`)는 터키어 칸을 `?` 로 비우고 한국어 뜻·감정만 보낸다 — 터키어를 보여 주면 Grok 이 문장을 거의 그대로 둔다(규칙을 세게 써도 같음, 11-10 확인). 사용자 지시 "좀더 일상대화처럼". 첫 시도의 거의 그대로인 답 25편은 `data/review/grok/out_light/`(커밋 안 함, 지울 후보).
-- 재개 전 확인(허브 공지 `~/logs/rc/RELAY_grok_20261109.md`): 전문가 모델·3분 중지는 반영됨. **프롬프트 최소화**(규칙은 방 첫 메시지에 한 번, 그 뒤엔 파일 이름 한 줄)는 `grok_rewrite_all.sh` 가 따르는지 확인할 것. 음성은 01:00~07:00 에만.
+- 재개 전 확인(허브 공지 `~/logs/rc/RELAY_grok_20261109.md`): 전문가 모델·3분 중지는 반영됨. **프롬프트 최소화**(규칙은 방 첫 메시지에 한 번, 그 뒤엔 파일 이름 한 줄)는 `grok_rewrite_all.sh` 가 따르는지 확인할 것.
 - 다 받으면: `python3 tools/grok/grok_apply.py`(검사) → `--write` → `tools/check_dialogues.py` → `tools/tts/plan_from_dialogue.py` → 리뷰 페이지 → uk 알림. 계획의 m/f 손글 본문은 새 대사와 안 맞을 수 있음 — 음성 전에 확인.
 - **D1 업로드 못 함**: 사용자 지시 "모든 자산 db 에 올려줘" — 이 세션 자산 중 DB 표가 있는 것은 시험 음성 r0_love_a1 16줄(R2 에는 이미 있음)뿐. D1 `audio_lines` 넣기(`wrangler d1 execute talkverse-db`)가 세션 권한 정책([Modify Shared Resources])에 막혔다 → 사용자가 허용하거나 직접 실행. SQL 은 `audio_tr.json` + `ttslib.turns()` 로 만든다(pack.py 의 D1 단계와 같은 문장). 회화·문장·단어표는 D1 표가 없다. 장면 컷 없음.
 - 정리: build/·.dart_tool/·android/.gradle·ios/Pods·whisper venv(`$TMPDIR/tts_venv`, 다시 만들어야 함) 삭제 ≈ 6.9GB.
