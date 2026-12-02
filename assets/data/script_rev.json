@@ -185,7 +185,8 @@
 "dialogues/_release.json": "e906f8300add",
 "grammar/lesson1.json": "3f7f37e92d10",
 "grammar/sense_course.json": "05877830f47c",
-"grammar/steps.json": "dd3414feaedf"
+"grammar/steps.json": "dd3414feaedf",
+"sentences/tr_l0_sentences.json": "d500a2c46cd2"
 },
-"rev": 7
+"rev": 8
 }

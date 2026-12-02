@@ -92,6 +92,7 @@ flutter:
     - assets/curriculum_tr.json
     - assets/data/freq/
     - assets/data/grammar/
+    - assets/data/sentences/
     - assets/data/vocab/
     - assets/images/ipa/
 

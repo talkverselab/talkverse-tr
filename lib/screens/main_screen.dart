@@ -11,6 +11,7 @@ import 'sense_course_screen.dart';
 import 'about_screen.dart';
 import 'conversation_screen.dart';
 import 'curriculum_screen.dart';
+import 'l0_course_screen.dart';
 import 'custom_script_screen.dart';
 import 'dialogue_screen.dart';
 import 'episode_screen.dart';
@@ -376,6 +377,8 @@ class _MenuGrid extends StatelessWidget {
       (tr('토크버스 커리큘럼'), [
         _MenuItem(label: tr('토크버스 커리큘럼'), sub: tr('레벨에서 다이얼로그를 골라 연습 · 80% 넘으면 다음 코스'), badge: 'TV', color: AppColors.rojoDeep, // 전 언어 공통(CURRICULUM_SPEC 2026-11-22)
           builder: (_) => const CurriculumScreen()),
+        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('하루 20문장 · 누적 복습'), badge: 'L0', color: AppColors.ai, // 2026-12-02 전 언어 공통(베트남어앱 과정이 본보기)
+          builder: (_) => const L0CourseScreen()),
       ]),
       (tr('정규과정'), [
         _MenuItem(label: tr('언어감각 익히기'), sub: 'Dil duygusu', badge: 'L', color: AppColors.ai, // 일본어앱 정규과정(빌드 96~112, 2026-11-18 전달)

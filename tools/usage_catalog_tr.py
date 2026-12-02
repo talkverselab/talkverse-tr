@@ -21,6 +21,9 @@ for e in J(f'{A}/dialogues/L1.json')['episodes']:
 for i, lv in enumerate(J(f'{A}/grammar/sense_course.json')['levels']):
     for ls in lv['lessons']:
         add(f"sense/{ls['id']}", 'free' if i < cur['freeSenseLevels'] else 'pro', f"S{lv['id'][1:]} {ls.get('title', '')}".strip())
+l0 = J(f'{A}/sentences/tr_l0_sentences.json')['sets'][0]['sentences']
+for d in range(1, -(-len(l0) // 20) + 1):
+    add(f'l0/day{d}', 'free', f'L0 자주 쓰는 문장 {d}일차')
 n = 0
 for k, st in enumerate(J(f'{A}/grammar/steps.json')['steps'], 1):
     p = f"{A}/{st.get('file') or 'grammar/lesson%d.json' % st.get('step', k)}"
