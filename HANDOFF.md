@@ -1,5 +1,9 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+## 2026-12-02 저녁 — 학습자 이름 Alex·Stella, 리뷰 진행 구역(uk 전달 사용자 지시, 전 언어)
+- **학습자 이름**: 전 언어 Alex(남)·Stella(여). 한국 이름·「Kore'den geldim」 같은 출신 문장 금지. 고침: L0 「Benim adım Alex.」(원고 tsv 셋째 칸 = 손 독음, build_l0_tr 가 읽음) · 문법 lesson1 「Ben Alex'im.」「İstanbulluyum.」 · 언어감각 S1 「Okuldan geldim.」 · 학습자 이름 입력 예시 「Alex, Stella」 · 회화 프롬프트 2개(dialogue_tr.md·rewrite_grok_tr.md). 서버 원고 **rev 9**. 옛 회화 대사는 그대로(지시).
+- **아티팩트 주소 바뀜**: 이 세션 계정이 바뀌어 옛 주소(5BW4fsJi…, lab 계정)를 고칠 수 없음 → **새 주소 https://claude.ai/artifact/ReMBK1rHJUJbisb6RJVup1**(slug c7924846-3b64-43a8-bdbf-e2925be937a6). 옛 주소에는 옮김 안내를 못 넣었음. 「새 회화 리뷰 진행」 구역 추가: L0 220문장 리뷰 없이 게시 · L1~L3 쓴 편 0 · 리뷰 페이지 없음 — 초안 0편.
+
 ## 2026-12-02 — 아티팩트를 베트남어 형식으로(uk 전달 사용자 지시 「베트남어와 똑같은 형식으로」)
 - 「튀르키예어 절벽구간과 진행률」 https://claude.ai/artifact/5BW4fsJiKkCd1No2KgcgBD 를 vi 본보기(`~/talkverse/_shared/cliff_progress_sample_vi.html`)와 같은 틀로 다시 만듦: ①레벨 뜻·회화 목표 ②낱말 목표(회화 지금·예정) ③구간 표 + 구간별 특징 ④그래프 3개(가로 3,000위까지) ⑤낱말 목록. 회화별·단계별 표 없음. 정적 HTML(스크립트 없음).
 - 만들기: 비공개 `~/talkverse/_update_kit/cliff/levels_20261201/` 에서 `python3 progress_tr.py && python3 gen_page.py <출력.html>` → 같은 주소(url)로 올림. 제외 낱말은 `exc.json`.

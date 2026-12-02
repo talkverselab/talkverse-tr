@@ -183,10 +183,10 @@
 "dialogues/R3/work/r3_work_b5.json": "dc404892bfb2",
 "dialogues/R3/work/r3_work_b6.json": "b2dfc9e310a3",
 "dialogues/_release.json": "e906f8300add",
-"grammar/lesson1.json": "3f7f37e92d10",
-"grammar/sense_course.json": "05877830f47c",
+"grammar/lesson1.json": "4264b17bada2",
+"grammar/sense_course.json": "022a77067515",
 "grammar/steps.json": "dd3414feaedf",
-"sentences/tr_l0_sentences.json": "d500a2c46cd2"
+"sentences/tr_l0_sentences.json": "2eba9ea312cc"
 },
-"rev": 8
+"rev": 9
 }

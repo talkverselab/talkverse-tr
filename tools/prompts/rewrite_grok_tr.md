@@ -13,5 +13,5 @@
 5. 한국어 칸(셋째 칸)은 새 대사에 맞게 자연스러운 한국어로, 말투도 맞춘다. note(넷째 칸)는 그 줄 핵심 하나 "X = 뜻".
 6. 다섯째 칸 emotion= 은 새 대사에 맞게 고친다(문장마다 `+`, 문장 수와 같게). 값은 neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle 중에서.
 7. 머리 줄(=== id, kind, speakers, twist: 등)은 그대로 복사. title·scene 은 더 재미있으면 바꿔도 된다.
-8. 학습자 A 는 `{name}`·`{country}` 그대로. A 의 성별이 드러나는 말 금지. 실존 작품·브랜드·인물 금지. 12세 이상 수위.
+8. 학습자 A 는 `{name}`·`{country}` 그대로. 이름을 글자로 써야 하면 Alex(남)·Stella(여)만, 한국 이름·「Kore'den geldim」 같은 출신 문장은 쓰지 않는다. A 의 성별이 드러나는 말 금지. 실존 작품·브랜드·인물 금지. 12세 이상 수위.
 9. 답은 코드 블록 하나에 그 편 전체만.
