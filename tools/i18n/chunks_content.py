@@ -21,8 +21,9 @@ if __name__ == '__main__':
         rows = [x for x in rows if x[2]['ko'] not in have]
         out = ROOT / f'data/i18n/content_chunks_missing/{code}'
     out.mkdir(parents=True, exist_ok=True)
-    for f in out.glob('c*.json'): f.unlink()
+    pre = 'm' if '--missing' in sys.argv else 'c'  # 빠진 것만 낸 조각은 m — 전체 조각(c)과 이름이 안 겹치게
+    for f in out.glob('[cm]*.json'): f.unlink()
     N = 300
     for n in range(0, len(rows), N):
-        (out / f'c{n // N + 1:02d}.json').write_text(json.dumps({i: r for i, _, r in rows[n:n + N]}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+        (out / f'{pre}{n // N + 1:02d}.json').write_text(json.dumps({i: r for i, _, r in rows[n:n + N]}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     print('항목', len(rows), '조각', (len(rows) + N - 1) // N, '→', out.relative_to(ROOT))

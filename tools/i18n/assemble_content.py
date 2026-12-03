@@ -11,11 +11,11 @@ HAN, PH = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]'), re.compile(r'\{[^{}]*\}')
 phk = lambda x: '|' + x.rsplit('|', 1)[1] if '|' in x else x  # {낱말|번호} 색칠 표시는 안의 낱말이 번역되므로 번호만 견준다
 src = {i: (a, r['ko']) for i, a, r in items()}
 bad, tr = [], {}
-for p in sorted((ROOT / f'data/i18n/content_work/{code}').glob('c*.json')):
+for p in sorted((ROOT / f'data/i18n/content_work/{code}').glob('[cm]*.json')):
     if only and p.stem not in only: continue
     try: got = json.loads(p.read_text(encoding='utf-8'))
     except Exception as e: bad.append(f'{p.name}: JSON 이 안 열림 — {e}'); continue
-    cf = ROOT / f'data/i18n/content_chunks/{p.name}'
+    cf = ROOT / (f'data/i18n/content_chunks_missing/{code}/{p.name}' if p.stem[0] == 'm' else f'data/i18n/content_chunks/{p.name}')
     if cf.exists():
         want = set(json.loads(cf.read_text(encoding='utf-8')))
         if want - set(got): bad.append(f'{p.name}: 빠진 번호 {len(want - set(got))}개 {sorted(want - set(got))[:8]}')
