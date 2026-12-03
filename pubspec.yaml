@@ -93,6 +93,7 @@ flutter:
     - assets/data/freq/
     - assets/data/cliff/
     - assets/data/i18n/
+    - assets/images/sagittal/
     - assets/data/grammar/
     - assets/data/sentences/
     - assets/data/vocab/

@@ -20,6 +20,7 @@ class AlphabetScreen extends StatefulWidget {
 class _AlphabetScreenState extends State<AlphabetScreen> {
   int _set = 0; // 0 전체 · 1 모음 · 2 터키어 고유 글자 · 3 한국어 화자 주의 · 4 모음조화
   bool _showHint = true;
+  TrLetter _sel = trLetters.first; // 글자 띠에서 고른 글자 — 아래 설명이 바뀐다
 
   static Color colorOf(TrLetter l) => l.vowel ? (l.front ? AppColors.beni : AppColors.rojo) : (l.special ? AppColors.sakuraDeep : AppColors.tinta);
 
@@ -46,7 +47,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(tr('알파벳과 발음'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
           const SizedBox(height: 2),
-          Text(tr('탭하면 발음·IPA 상세'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
+          Text(tr('글자를 고르면 아래에 발음 설명'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
         ]),
         actions: [
           IconButton(
@@ -69,7 +70,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
                 Padding(
                   padding: const EdgeInsets.only(right: 8),
                   child: GestureDetector(
-                    onTap: () => setState(() => _set = i),
+                    onTap: () => setState(() {
+                      _set = i;
+                      if (i != 4 && !_letters.contains(_sel)) _sel = _letters.first;
+                    }),
                     child: Container(
                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                       decoration: BoxDecoration(
@@ -85,44 +89,61 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
             ],
           ),
         ),
-        Expanded(child: _set == 4 ? _harmony() : _grid()),
+        Expanded(child: _set == 4 ? _harmony() : _strip()),
       ]),
     );
   }
 
-  Widget _grid() {
+  /// 위 = 글자 띠(고르면 소리가 나고 아래가 바뀐다) · 아래 = 그 글자의 발음 설명(입 단면 그림·예시 낱말).
+  /// 베트남어앱 「글자와 발음」 구조(2026-12-03).
+  Widget _strip() {
     final ls = _letters;
-    return LayoutBuilder(builder: (context, c) {
-      final cols = (c.maxWidth / 96).floor().clamp(4, 8);
-      return GridView.builder(
-        padding: EdgeInsets.fromLTRB(12, 12, 12, 24 + bottomInset(context)),
-        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: cols, mainAxisSpacing: 8, crossAxisSpacing: 8, mainAxisExtent: 96),
-        itemCount: ls.length,
-        itemBuilder: (context, i) {
-          final l = ls[i], color = colorOf(l);
-          return InkWell(
-            onTap: () => showTrSoundSheet(context, l, color),
-            borderRadius: BorderRadius.circular(10),
-            child: Container(
-              decoration: BoxDecoration(
-                color: AppColors.washi,
-                border: Border.all(color: color.withValues(alpha: 0.6), width: l.special ? 1.6 : 1),
+    final sel = ls.contains(_sel) ? _sel : ls.first;
+    return Column(children: [
+      SizedBox(
+        height: _showHint ? 84 : 66,
+        child: ListView.builder(
+          key: const ValueKey('letter-strip'),
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.fromLTRB(12, 10, 12, 6),
+          itemCount: ls.length,
+          itemBuilder: (context, i) {
+            final l = ls[i], color = colorOf(l), on = l == sel;
+            return Padding(
+              padding: const EdgeInsets.only(right: 6),
+              child: InkWell(
+                key: ValueKey('letter-${l.lower}'),
+                onTap: () {
+                  setState(() => _sel = l);
+                  speakLetter(l);
+                },
                 borderRadius: BorderRadius.circular(10),
-              ),
-              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                FittedBox(
-                  child: Text('${l.upper} ${l.lower}', style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: color)),
+                child: Container(
+                  width: 58,
+                  decoration: BoxDecoration(
+                    color: on ? color : AppColors.washi,
+                    border: Border.all(color: color.withValues(alpha: on ? 1 : 0.6), width: l.special || on ? 1.6 : 1),
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                    FittedBox(child: Text('${l.upper} ${l.lower}', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900, color: on ? AppColors.washi : color))),
+                    if (_showHint) Text(l.hint, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 11, color: on ? AppColors.washi : AppColors.sumiLight)),
+                  ]),
                 ),
-                if (_showHint) ...[
-                  const SizedBox(height: 2),
-                  Text(l.hint, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
-                ],
-              ]),
-            ),
-          );
-        },
-      );
-    });
+              ),
+            );
+          },
+        ),
+      ),
+      Expanded(
+        child: SingleChildScrollView(
+          padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
+          child: Center(
+            child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 640), child: TrSoundBody(key: ValueKey('sound-${sel.lower}'), l: sel, color: colorOf(sel))),
+          ),
+        ),
+      ),
+    ]);
   }
 
   /// 모음조화 — 낱말 마지막 모음이 접미사 모음을 고른다. 칸을 누르면 발음.
