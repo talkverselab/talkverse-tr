@@ -76,7 +76,7 @@ void main() {
 
     testWidgets('앱 소개 ${size.width.toInt()}폭 — 구간표, 넘침 없음', (t) async {
       await pumpAt(t, const AboutScreen(), size);
-      expect(find.text('1-119'), findsOneWidget);
+      expect(find.text('1-157'), findsOneWidget); // L0 는 하나(옛 L0A·L0B 합침)
       expect(find.text('283-568'), findsOneWidget);
       expect(find.text('569-2000'), findsOneWidget);
     });

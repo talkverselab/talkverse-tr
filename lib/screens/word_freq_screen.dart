@@ -39,8 +39,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static Map<String, _Region> get _regions => {
         'ALL': _Region(tr('전체'), AppColors.tinta),
-        'R1': const _Region('L0A · 1-119', AppColors.beni),
-        'R2': const _Region('L0B · 120-157', AppColors.beniLight),
+        'R1': const _Region('L0 · 1-157', AppColors.beni), // 옛 R1·R2 를 한 구간으로(사용자 12-03)
         'R3': const _Region('L1 · 158-282', AppColors.mar),
         'R4': const _Region('L2 · 283-568', AppColors.matcha),
         'R5': const _Region('L3 · 569-2000', AppColors.muted),
@@ -87,7 +86,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final q = _query.trim().toLowerCase();
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final shown = pool
-        .where((w) => _filter == 'ALL' || w.region == _filter)
+        .where((w) => _filter == 'ALL' || w.region == _filter || (_filter == 'R1' && w.region == 'R2'))
         .where((w) => q.isEmpty || w.word.toLowerCase().contains(q) || (w.meaningKo ?? '').contains(q))
         .toList();
     final units = [
@@ -198,7 +197,7 @@ class _UnitBlock extends StatelessWidget {
   Widget build(BuildContext context) {
     final first = words.first;
     final conv = first.region == 'conv';
-    final region = regions[first.region];
+    final region = regions[first.region == 'R2' ? 'R1' : first.region];
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -228,7 +227,7 @@ class _UnitBlock extends StatelessWidget {
             physics: const NeverScrollableScrollPhysics(),
             gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: cols, mainAxisSpacing: 6, crossAxisSpacing: 6, mainAxisExtent: tileH),
             itemCount: words.length,
-            itemBuilder: (context, i) => _WordTile(w: words[i], color: regions[words[i].region]?.color ?? AppColors.tinta),
+            itemBuilder: (context, i) => _WordTile(w: words[i], color: regions[words[i].region == 'R2' ? 'R1' : words[i].region]?.color ?? AppColors.tinta),
           );
         }),
       ]),
