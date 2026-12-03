@@ -58,10 +58,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Aynen. Zeynep seni çok anlatıyor.",
-   "rd": "아이넨. 제이넵 세니 촉 안라트요르.",
+   "tl": "Aynen. Zeynep senden çok bahsediyor.",
+   "rd": "아이넨. 제이넵 센덴 촉 바흐세디요르.",
    "ko": "맞아. 제이넵이 네 얘기 많이 해.",
-   "note": "aynen = 맞아, 그거야",
+   "note": "bahsetmek = ~ 얘기를 하다",
    "tags": [
     "expr:aynen"
    ],

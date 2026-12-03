@@ -63,10 +63,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Sana da. Yarın konuşuruz.",
-   "rd": "사나 다. 야른 코누슈루즈.",
-   "ko": "너도. 내일 얘기하자.",
-   "note": "sana da = 너도",
+   "tl": "Sana da. Artık uyumalıyım.",
+   "rd": "사나 다. 아르특 우유말르이음.",
+   "ko": "너도. 나 이제 자야 해.",
+   "note": "uyumalıyım = 자야 해",
    "tags": [
     "dictation"
    ],
@@ -121,10 +121,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Olmaz! Şimdi uyuyamam.",
-   "rd": "올마즈! 심디 우유야맘.",
-   "ko": "안 돼! 이제 잠 못 자.",
-   "note": "uyuyamam = 잠 못 자",
+   "tl": "Olmaz! Merak edip uyuyamam şimdi.",
+   "rd": "올마즈! 메락 에딥 우유야맘 심디.",
+   "ko": "안 돼! 궁금해서 이제 잠 못 자.",
+   "note": "merak edip = 궁금해서",
    "tags": [
     "expr:olmaz"
    ],

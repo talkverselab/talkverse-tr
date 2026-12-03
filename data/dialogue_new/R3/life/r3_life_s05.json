@@ -81,10 +81,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yeni listede var. Geçen ay değişti.",
-   "rd": "예니 리스테데 바르. 게첸 아이 데이시티.",
-   "ko": "새 목록에는 있어요. 지난달에 바뀌었어요.",
-   "note": "geçen ay = 지난달",
+   "tl": "Yeni listede var. Yasa geçen ay değişti.",
+   "rd": "예니 리스테데 바르. 야사 게첸 아이 데이시티.",
+   "ko": "새 목록에는 있어요. 법이 지난달에 바뀌었어요.",
+   "note": "yasa = 법",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -164,10 +164,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "Hemen dönüyorum! Lütfen çaya çıkmayın!",
-   "rd": "헤멘 되뉘요룸! 뤼트펜 차야 측마이은!",
-   "ko": "금방 올게요! 제발 차이 마시러 나가지 마세요!",
-   "note": "çaya çıkmak = 차이 마시러 자리를 뜨다",
+   "tl": "Hemen dönüyorum! Lütfen çaya çıkmayın, gecikmem!",
+   "rd": "헤멘 되뉘요룸! 뤼트펜 차야 측마이은, 게직멤!",
+   "ko": "금방 올게요! 제발 차이 마시러 나가지 마세요, 안 늦을게요!",
+   "note": "gecikmek = 늦다",
    "tags": [],
    "new": [],
    "emotion": "shout"

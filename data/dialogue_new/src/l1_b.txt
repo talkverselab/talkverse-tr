@@ -5,7 +5,7 @@ A|Hoş bulduk! Yavaş yazıyorum, kusura bakma.|반가워! 내가 느리게 써,
 B|Sorun yok ya. Ben de {lang} öğreniyorum.|괜찮아. 나도 {lang} 배워.|sorun yok = 괜찮아|gentle|d
 A|Gerçekten mi? Neden?|진짜? 왜?|neden = 왜|surprised
 B|Dizi izliyorum. Çok izliyorum.|드라마 봐. 엄청 많이 봐.|dizi = 드라마|shy
-A|O zaman ben Türkçe, sen {lang}!|그럼 나는 터키어, 너는 {lang}!|o zaman = 그럼|excited
+A|O zaman birlikte çalışalım!|그럼 같이 공부하자!|birlikte = 같이|excited
 B|Anlaştık! Yarın da yaz, tamam mı?|좋아! 내일도 써, 알았지?|anlaştık = 약속한 거다|cheerful
 === r1_friends_s02 | short | casual | 5 | emotion | 🤝
 B|{name}? Sen misin?|{name}? 너 맞아?|sen misin = 너야?|surprised
@@ -21,7 +21,7 @@ A|Naber Can? Ne yapıyorsun?|뭐 해 잔? 지금 뭐 하고 있어?|naber = 뭐 
 B|İyidir. Yatıyorum. Sen?|잘 지내. 누워 있어. 너는?|iyidir = naber 에 하는 대답|neutral|e=iyidir
 A|Ben de. Çok sıkıldım.|나도. 너무 심심해.|sıkıldım = 심심해|sad|d
 B|Hadi dışarı çıkalım.|나가자.|hadi = 자(권할 때)|cheerful
-A|Şimdi mi? Yağmur yağıyor.|지금? 비 오는데.|yağmur yağıyor = 비가 와|surprised
+A|Şimdi mi? Yağmur yağıyor. Aklın var mı?|지금? 비 오는데. 너 제정신이야?|aklın var mı = 제정신이야?|surprised
 B|Boş ver. Dondurma yeriz.|상관없어. 아이스크림 먹자.|boş ver = 신경 쓰지 마|teasing|e=boş ver
 A|Yağmurda dondurma mı? Tamam, geliyorum!|비 오는데 아이스크림? 좋아, 갈게!|geliyorum = 갈게|amused
 === r1_friends_s04 | short | casual | 7 | slip | 🕔
@@ -37,27 +37,27 @@ B|Ne alaka! Bir kere… Tamam, üç kere.|무슨 소리야! 한 번… 알았어
 A|Emre, neredesin?|에므레, 어디야?|neredesin = 어디야?|annoyed|d
 B|Yoldayım. Az kaldı.|가는 중. 거의 다 왔어.|yoldayım = 가는 중이야 · az kaldı = 거의 다 왔어|neutral|e=yoldayım;e=az kaldı
 A|On dakika önce de öyle dedin.|10분 전에도 그랬잖아.|öyle dedin = 그렇게 말했잖아|tsukkomi
-B|Bu sefer gerçekten az kaldı.|이번엔 진짜 거의 다 왔어.|bu sefer = 이번엔|flustered
-A|Peki. Çay söylüyorum sana.|알았어. 네 차이 시켜 놓을게.|söylüyorum = (가게에서) 시킬게|gentle
+B|Şu an gerçekten az kaldı.|지금은 진짜 거의 다 왔어.|şu an = 지금|flustered
+A|Peki, çay söylüyorum. Ama artık gelmelisin!|알았어, 차이 시켜 놓을게. 근데 이제 와야 해!|gelmelisin = 와야 해|gentle
 B|Sağ ol. Şey… iki tane söyle.|고마워. 저기… 두 잔 시켜.|şey = 저기…|shy|e=şey
 A|Neden iki?|왜 두 잔?|neden = 왜|surprised
 B|Daha evdeyim. Kusura bakma!|아직 집이야. 미안!|daha evdeyim = 아직 집이야|flustered
 === r1_friends_s06 | short | casual | 5 | slip | 👋 | Deniz
 B|Merhaba! Sen {name} misin?|안녕! 네가 {name}이야?|sen … misin = 네가 …야?|cheerful
 A|Evet, merhaba. Sen Deniz'sin, değil mi?|응, 안녕. 넌 데니즈지, 맞지?|değil mi = 맞지?|cheerful|d
-B|Aynen. Zeynep seni çok anlatıyor.|맞아. 제이넵이 네 얘기 많이 해.|aynen = 맞아, 그거야|cheerful|e=aynen
+B|Aynen. Zeynep senden çok bahsediyor.|맞아. 제이넵이 네 얘기 많이 해.|bahsetmek = ~ 얘기를 하다|cheerful|e=aynen
 A|Öyle mi? İyi şeyler mi?|그래? 좋은 얘기야?|öyle mi = 그래?|worried
 B|İyi şeyler. Bir de çok yemek yiyormuşsun.|좋은 얘기. 그리고 엄청 많이 먹는다며.|bir de = 그리고 또|teasing
 A|Yok artık! Zeynep!|말도 안 돼! 제이넵!|yok artık = 말도 안 돼|shout|e=yok artık
 B|Şaka şaka. Memnun oldum!|농담이야. 만나서 반가워!|memnun oldum = 만나서 반가워|amused|e=şaka şaka
 A|Ben de. Hadi yemek yiyelim!|나도. 자, 밥 먹으러 가자!|hadi = 자|cheerful
 === r1_friends_s07 | short | casual | 5 | chaos | 🤳
-A|Elif, fotoğraf çekelim mi?|엘리프, 사진 찍을까?|fotoğraf çekelim mi = 사진 찍을까?|cheerful|d
+A|Elif, seninle fotoğraf çekmek istiyorum.|엘리프, 너랑 사진 찍고 싶어.|fotoğraf çekmek = 사진 찍다|cheerful|d
 B|Olur! Dur, saçım kötü.|좋아! 잠깐, 나 머리 이상해.|dur = 잠깐|flustered|e=dur
 A|Yok, çok güzel. Hadi!|아니야, 예뻐. 자!|çok güzel = 예뻐|gentle|e=çok güzel
 B|Tamam. Bir, iki, üç!|알았어. 하나, 둘, 셋!|bir, iki, üç = 하나, 둘, 셋|excited
-A|Aa, gözlerim kapalı çıktı.|어, 나 눈 감고 나왔어.|kapalı çıktı = 감은 채 나왔어|sad
-B|Öldüm! Bunu herkese atıyorum.|웃겨 죽겠다! 이거 다 보낼 거야.|öldüm = 웃겨 죽겠다|amused|e=öldüm
+A|Tanrım, gözlerim kapalı çıktı!|맙소사, 나 눈 감고 나왔어!|Tanrım = 맙소사|sad
+B|Öldüm! Bunu kardeşime atıyorum.|웃겨 죽겠다! 이거 내 동생한테 보낼 거야.|kardeş = 동생, 형제|amused|e=öldüm
 A|Hayır! Bir daha çekelim, lütfen!|안 돼! 다시 찍자, 제발!|bir daha = 다시 한 번|shout
 B|Olmaz. Bu çok komik!|안 돼. 이거 너무 웃겨!|çok komik = 너무 웃겨|teasing
 === r1_friends_s08 | short | casual | 5 | reveal | 🗣️
@@ -66,7 +66,7 @@ A|Yok ya, daha çok az biliyorum.|아니야, 아직 조금밖에 몰라.|yok ya 
 B|Ciddi misin? Aksanın bile yok.|진심이야? 억양도 없는데.|ciddi misin = 진심이야?|surprised|e=ciddi misin
 A|Estağfurullah. Sadece çay siparişi biliyorum.|별말씀을. 차이 주문만 할 줄 알아.|estağfurullah = 칭찬받고 손사래 칠 때|shy
 B|Bak, "estağfurullah" dedin! Kaç ay oldu?|봐, '에스타푸룰라'라고 했잖아! 몇 달 됐어?|kaç ay oldu = 몇 달 됐어|amused
-A|Üç ay. Her gün buraya geliyorum.|석 달. 매일 여기 오잖아.|her gün = 매일|cheerful
+A|Üç ay. Yaptığın çayı her gün içiyorum.|석 달. 네가 끓인 차이를 매일 마시잖아.|yaptığın = 네가 만든|cheerful
 B|Demek öğretmenin benim. Helal olsun bana!|그럼 네 선생님은 나네. 나 대단하다!|helal olsun = 대단하다|amused
 === r1_study_s01 | short | casual | 2 | slip | 🏫
 A|Merhaba. Burası A1 sınıfı mı?|안녕. 여기 A1 반이야?|burası = 여기|polite|d
@@ -80,19 +80,19 @@ B|Ben de. Koş, dersin başlıyor!|나도. 뛰어, 수업 시작해!|koş = 뛰�
 === r1_study_s02 | chat | chat | 4 | slip | 📝
 A|Zeynep, ödev neydi?|제이넵, 숙제 뭐였지?|ödev = 숙제 · neydi = 뭐였지|worried|d
 B|Hangi ödev?|무슨 숙제?|hangi = 어느|surprised
-A|Türkçe dersi. Yarın için.|터키어 수업. 내일까지.|yarın için = 내일 것|neutral
+A|Türkçe dersiyle ilgili. Yarın için.|터키어 수업 관련이야. 내일까지.|…yle ilgili = ~에 관한|neutral
 B|Ben tasarım okuyorum, unuttun mu?|나 디자인 전공이야, 잊었어?|unuttun mu = 잊었어?|tsukkomi
 A|Eyvah, yanlış kişiye yazdım!|헉, 다른 사람한테 보냈네!|eyvah = 헉 · yanlış = 잘못|flustered|e=eyvah
-B|Ama yardım ederim. Gönder bakayım.|근데 도와줄게. 보내 봐.|bakayım = 어디 보자|gentle
+B|Ama yardım ederim. Konu ne hakkında?|근데 도와줄게. 뭐에 대한 건데?|ne hakkında = 무엇에 대해|gentle
 A|Canımsın! Şimdi atıyorum, bekle.|넌 최고야! 지금 보낼게, 기다려.|canımsın = 넌 최고야 · bekle = 기다려|excited|e=bekle
 === r1_study_s03 | survival | polite | 4 | emotion | 🧑‍🏫
 B|Evet, sıra sizde. Okuyun lütfen.|자, 이제 차례예요. 읽어 보세요.|sıra sizde = 당신 차례예요|polite
 A|Hocam, anlamadım. Tekrar eder misiniz?|선생님, 못 알아들었어요. 다시 말씀해 주시겠어요?|hocam = 선생님 · tekrar eder misiniz = 다시 말씀해 주시겠어요|flustered|e=hocam;e=tekrar eder misiniz;d
 B|Tabii. Sayfa on, ikinci cümle.|그럼요. 10쪽, 둘째 문장이요.|sayfa = 쪽|gentle
 A|Yavaş lütfen. Sayfa kaç?|천천히요. 몇 쪽이요?|yavaş lütfen = 천천히요|shy|e=yavaş lütfen
-B|On. Bir, sıfır.|10이요. 1, 0.|sıfır = 0|gentle
+B|On. Bir, sıfır diye yazılır.|10이요. 1, 0이라고 써요.|yazılır = 쓰인다, 그렇게 쓴다|gentle
 A|Tamam, buldum! Okuyorum.|네, 찾았어요! 읽을게요.|buldum = 찾았어요|cheerful
-B|Aferin! Soru sormak çok güzel.|잘했어요! 질문하는 건 참 좋은 거예요.|aferin = 잘했어요|cheerful
+B|Aferin! Gördüğün gibi çok kolay.|잘했어요! 보다시피 아주 쉽죠.|gördüğün gibi = 보다시피|cheerful
 === r1_study_s04 | short | casual | 8 | chaos | 📚
 A|Zeynep, burası boş mu?|제이넵, 여기 비었어?|boş mu = 비었어?|neutral
 B|Boş. Gel, otur.|비었어. 와서 앉아.|gel, otur = 와서 앉아|gentle|e=gel
@@ -101,7 +101,7 @@ B|Olur. Ama çabuk gel.|그래. 근데 빨리 와.|çabuk = 빨리|neutral|e=olu
 A|Beş dakika. Sana da alayım mı?|5분. 네 것도 사 올까?|alayım mı = 사 올까?|gentle
 B|Kahve olsun. Şekersiz.|커피로. 설탕 없이.|olsun = ~로 해 줘|neutral
 A|Tamam. Bekle, hemen geliyorum!|알았어. 기다려, 금방 올게!|hemen = 금방|excited|e=bekle
-B|Şşt! Burası kütüphane!|쉿! 여기 도서관이야!|kütüphane = 도서관|tsukkomi
+B|Hey! Burası kütüphane, sessiz ol!|야! 여기 도서관이야, 조용히 해!|hey = 야 · sessiz ol = 조용히 해|tsukkomi
 === r1_work_s01 | short | mixed | 7 | reveal | 🖥️
 B|Günaydın! Yeni gelen sen misin?|좋은 아침! 새로 온 사람이 너야?|yeni gelen = 새로 온 사람|cheerful|e=günaydın
 A|Günaydın. Evet, ben {name}.|좋은 아침이에요. 네, {name}이에요.|ben … = 저는 …|polite
@@ -110,7 +110,7 @@ A|Hoş bulduk. Masam hangisi?|반갑습니다. 제 자리가 어디예요?|hangi
 B|Şu, pencerenin yanı. En güzel yer.|저기, 창가. 제일 좋은 자리야.|en güzel = 제일 좋은|neutral
 A|Gerçekten mi? Çok şanslıyım!|정말요? 저 운 좋네요!|şanslıyım = 운이 좋아요|excited
 B|Kahve makinesi de yanında. Yani herkes gelir.|커피 머신도 옆에 있어. 그래서 다들 와.|yani = 그러니까|teasing
-A|Olsun. Herkesle tanışırım!|괜찮아요. 다들 만나겠네요!|olsun = 괜찮아요, 뭐|cheerful
+A|Olsun. Oturup herkesle tanışırım!|괜찮아요. 앉아서 다들 만나죠 뭐!|oturup = 앉아서|cheerful
 === r1_work_s02 | short | mixed | 7 | emotion | 🍽️
 B|{name}, yemeğe gidiyoruz. Geliyor musun?|{name}, 우리 밥 먹으러 가. 올래?|geliyor musun = 올래?|cheerful|d
 A|Olur! Nereye gidiyoruz?|좋아요! 어디로 가요?|nereye = 어디로|cheerful|e=olur
@@ -119,7 +119,7 @@ A|Harika. Acı var mı? Acı yiyemem.|좋네요. 매운 거 있어요? 저 매�
 B|Merak etme, ben söylerim.|걱정 마, 내가 말해 줄게.|merak etme = 걱정 마|gentle
 A|Sağ ol. Bugün ben ısmarlıyorum!|고마워요. 오늘은 제가 살게요!|ısmarlıyorum = 내가 살게|cheerful|e=sağ ol
 B|Olmaz! İlk gün misafirsin.|안 돼! 첫날엔 손님이야.|olmaz = 안 돼 · misafir = 손님|gentle|e=olmaz
-A|O zaman tatlılar benden!|그럼 디저트는 제가 낼게요!|benden = 내가 내는 것|cheerful
+A|Pekâlâ, o zaman tatlılar benden!|좋아요, 그럼 디저트는 제가 낼게요!|pekâlâ = 좋아요, 알겠어요|cheerful
 === r1_love_s01 | chat | chat | 3 | emotion | 📱
 B|{name}, ne yapıyorsun?|{name}, 뭐 해?|ne yapıyorsun = 뭐 해?|gentle
 A|Türkçe çalışıyorum. Sen?|터키어 공부해. 너는?|çalışıyorum = 공부해|neutral
@@ -134,7 +134,7 @@ B|Pardon, bu kitap senin mi?|저기, 이 책 네 거야?|senin mi = 네 거야?|
 A|Evet, benim. Sağ ol!|응, 내 거야. 고마워!|sağ ol = 고마워|cheerful|e=sağ ol
 B|Türkçe öğreniyorsun demek.|터키어 배우는구나.|demek = ~구나(알아챘을 때)|neutral
 A|Evet ama çok zor.|응, 근데 너무 어려워.|çok zor = 너무 어려워|sad|d
-B|İstersen yardım ederim.|원하면 도와줄게.|istersen = 원하면|gentle
+B|Eğer istersen yardım ederim.|원한다면 도와줄게.|eğer istersen = 원한다면|gentle
 A|Gerçekten mi? Nasıl?|진짜? 어떻게?|nasıl = 어떻게|surprised|e=gerçekten mi
 B|Numaranı ver. Her gün bir kelime yazarım.|번호 줘. 매일 단어 하나씩 보낼게.|numaranı ver = 번호 줘|teasing|s
 A|Bir kelime mi? Tamam… yaz bakalım.|단어 하나? 좋아… 어디 보내 봐.|bakalım = 어디 보자|shy
@@ -149,7 +149,7 @@ B|Tamam, anladım. Yüzün kıpkırmızı!|됐어, 알았어. 너 얼굴 새빨�
 A|Utanıyorum! Bakma öyle!|부끄러워! 그렇게 보지 마!|utanıyorum = 부끄러워|shy|e=utanıyorum
 === r1_love_s04 | short | casual | 4 | emotion | 🚶
 A|Evim burası. Geldik.|여기가 우리 집이야. 다 왔어.|geldik = 다 왔어|sad
-B|Çok çabuk geldik.|너무 빨리 왔네.|çok çabuk = 너무 빨리|sad|d
+B|Çok çabuk geldik. Güzel zaman geçirdik.|너무 빨리 왔네. 좋은 시간이었어.|zaman geçirmek = 시간을 보내다|sad|d
 A|Evet… Yol kısaydı.|응… 길이 짧았어.|kısa = 짧은|shy
 B|Bir tur daha atalım mı?|한 바퀴 더 돌까?|bir tur daha = 한 바퀴 더|shy
 A|Olur. Ama bu sefer yavaş yürüyelim.|좋아. 근데 이번엔 천천히 걷자.|olur = 좋아|cheerful|e=olur
@@ -159,18 +159,18 @@ B|Bugün koşmak istemiyorum.|오늘은 뛰고 싶지 않아.|istemiyorum = 하�
 === r1_love_s05 | chat | chat | 4 | emotion | 🌙
 A|Geç oldu. İyi geceler, Elif.|늦었다. 잘 자, 엘리프.|iyi geceler = 잘 자|gentle|e=iyi geceler
 B|İyi geceler! Tatlı rüyalar.|잘 자! 좋은 꿈 꿔.|tatlı rüyalar = 좋은 꿈 꿔|gentle
-A|Sana da. Yarın konuşuruz.|너도. 내일 얘기하자.|sana da = 너도|gentle|d
+A|Sana da. Artık uyumalıyım.|너도. 나 이제 자야 해.|uyumalıyım = 자야 해|gentle|d
 B|Tamam. Dur, bir şey soracağım.|알았어. 잠깐, 뭐 하나 물어볼게.|dur = 잠깐|shy|e=dur
 A|Buyur?|응, 말해.|buyur = 응, 말해|neutral|e=buyur
 B|Yok, yarın sorarım. İyi geceler.|아냐, 내일 물어볼게. 잘 자.|yok = 아냐|shy
-A|Olmaz! Şimdi uyuyamam.|안 돼! 이제 잠 못 자.|uyuyamam = 잠 못 자|tsukkomi|e=olmaz
+A|Olmaz! Merak edip uyuyamam şimdi.|안 돼! 궁금해서 이제 잠 못 자.|merak edip = 궁금해서|tsukkomi|e=olmaz
 B|Ben de uyuyamıyorum zaten.|나도 어차피 못 자고 있어.|zaten = 어차피|shy|s
 === r1_love_s06 | short | casual | 5 | emotion | ☔
 B|Şemsiyen yok mu?|우산 없어?|şemsiye = 우산|gentle
 A|Yok. Evde unuttum.|없어. 집에 두고 왔어.|unuttum = 잊었어, 두고 왔어|sad|d
-B|Gel, benimkine gir.|와, 내 우산 같이 써.|benimki = 내 것 · gel = 와|gentle|e=gel
+B|Gel, şemsiyem ikimizi korur.|와, 내 우산이 우리 둘 다 가려 줘.|korumak = 지키다, 가리다|gentle|e=gel
 A|Küçük ama. İkimiz sığmayız.|근데 작잖아. 둘이 못 들어가.|sığmayız = (우리) 못 들어가|shy
 B|Sığarız. Biraz yaklaş.|들어가. 조금만 가까이 와.|yaklaş = 가까이 와|gentle|s
 A|Böyle mi?|이렇게?|böyle mi = 이렇게?|shy
 B|Biraz daha. Omzun ıslanıyor.|조금 더. 네 어깨 젖잖아.|biraz daha = 조금 더|gentle
-A|Senin omzun da ıslak. Boş ver, yürüyelim.|네 어깨도 젖었어. 됐어, 걷자.|boş ver = 됐어, 신경 쓰지 마|amused|e=boş ver
+A|Senin omzun da ıslak. Bırak, yürüyelim.|네 어깨도 젖었어. 됐어, 그냥 걷자.|bırak = 됐어, 그냥 둬|amused

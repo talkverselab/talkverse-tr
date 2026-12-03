@@ -100,10 +100,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Devlete ödenen para. Numarayı internetten alabilirsiniz.",
-   "rd": "데블레테 외데넨 파라. 누마라이으 인테르네텐 알라빌리르시니즈.",
-   "ko": "나라에 내는 돈이요. 번호는 인터넷으로 받을 수 있어요.",
-   "note": "alabilirsiniz = 받을 수 있어요",
+   "tl": "Devlete ödenen para. Bilgileri internetten alabilirsiniz.",
+   "rd": "데블레테 외데넨 파라. 빌길레리 인테르네텐 알라빌리르시니즈.",
+   "ko": "나라에 내는 돈이요. 정보는 인터넷에서 받을 수 있어요.",
+   "note": "bilgi = 정보",
    "tags": [],
    "new": [],
    "emotion": "gentle"

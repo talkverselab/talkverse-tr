@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mesai bitti sonunda. Çok yoruldum.",
-   "rd": "메사이 비티 소눈다. 촉 요룰둠.",
-   "ko": "드디어 근무 끝났다. 너무 피곤해.",
-   "note": "mesai = 근무 시간 · yoruldum = 피곤해",
+   "tl": "Mesai bitti sonunda. Bugün çok meşguldük.",
+   "rd": "메사이 비티 소눈다. 부귄 촉 메시굴뒥.",
+   "ko": "드디어 근무 끝났다. 오늘 진짜 바빴어.",
+   "note": "meşgul = 바쁜",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -93,10 +93,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Yok, sadece erken yatacağım.",
-   "rd": "욕, 사데제 에르켄 야타자음.",
-   "ko": "아니, 그냥 일찍 자려고.",
-   "note": "erken yatmak = 일찍 자다",
+   "tl": "Yok, sadece erken yatıp dinleneceğim.",
+   "rd": "욕, 사데제 에르켄 야틉 딘레네제임.",
+   "ko": "아니, 그냥 일찍 누워서 쉬려고.",
+   "note": "dinlenmek = 쉬다",
    "tags": [
     "expr:yok"
    ],

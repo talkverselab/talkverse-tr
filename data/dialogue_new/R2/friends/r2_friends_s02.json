@@ -90,10 +90,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Beş yüz lira yeter. Yarın hemen veririm.",
-   "rd": "베시 위즈 리라 예테르. 야른 헤멘 베리림.",
-   "ko": "500리라면 돼. 내일 바로 갚을게.",
-   "note": "yeter = 충분해 · veririm = 갚을게",
+   "tl": "Beş yüz lira yeter. Yarın kesin veririm.",
+   "rd": "베시 위즈 리라 예테르. 야른 케신 베리림.",
+   "ko": "500리라면 돼. 내일 꼭 갚을게.",
+   "note": "kesin = 꼭, 틀림없이",
    "tags": [],
    "new": [],
    "emotion": "shy"

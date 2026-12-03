@@ -46,10 +46,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Yok, sokak kedisi. Ama benim gibi.",
-   "rd": "욕, 소칵 케디시. 아마 베님 기비.",
-   "ko": "아니, 길고양이야. 그래도 내 새끼 같지.",
-   "note": "sokak kedisi = 길고양이",
+   "tl": "Yok, sokak kedisi. Ama dostum gibi.",
+   "rd": "욕, 소칵 케디시. 아마 도스툼 기비.",
+   "ko": "아니, 길고양이야. 그래도 내 친구 같지.",
+   "note": "dost = 친구, 벗",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -70,10 +70,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Pamuk. Her sabah buraya gelir.",
-   "rd": "파묵. 헤르 사바흐 부라야 겔리르.",
-   "ko": "파묵이야. 매일 아침 여기 와.",
-   "note": "her sabah = 매일 아침",
+   "tl": "Pamuk. Her sabah kapıda bekleyen o.",
+   "rd": "파묵. 헤르 사바흐 카프다 베클레옌 오.",
+   "ko": "파묵이야. 매일 아침 문 앞에서 기다리는 애가 얘야.",
+   "note": "bekleyen = 기다리는",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -119,10 +119,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Maşallah. Artık iki arkadaşı var.",
-   "rd": "마샬라흐. 아르특 이키 아르카다시 바르.",
-   "ko": "아이고 예뻐라. 이제 친구가 둘이네.",
-   "note": "maşallah = 예쁜 것을 보고 하는 말",
+   "tl": "Maşallah. Artık bir dostu daha var.",
+   "rd": "마샬라흐. 아르특 비르 도스투 다하 바르.",
+   "ko": "아이고 예뻐라. 이제 친구가 하나 더 생겼네.",
+   "note": "bir dostu daha = 친구가 하나 더",
    "tags": [],
    "new": [],
    "emotion": "gentle"

@@ -60,10 +60,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Pasta bende. Sen balonları al.",
-   "rd": "파스타 벤데. 센 발론라르 알.",
-   "ko": "케이크는 내가. 넌 풍선 사.",
-   "note": "bende = 나한테",
+   "tl": "Pasta bende. Sen balonları ve müziği ayarla.",
+   "rd": "파스타 벤데. 센 발론라르 베 뮈지이 아야를라.",
+   "ko": "케이크는 내가. 넌 풍선이랑 음악 맡아.",
+   "note": "ayarlamak = 맡아서 준비하다",
    "tags": [
     "dictation"
    ],

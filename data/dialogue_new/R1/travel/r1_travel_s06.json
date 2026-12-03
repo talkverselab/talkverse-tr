@@ -21,11 +21,10 @@
  "twist": 6,
  "twist_type": "chaos",
  "flags": [],
- "goal": "페리에서 옆자리 사람과 한마디 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "페리에서 옆자리 사람과 한마디 — 핵심 표현 2개를 소리와 함께 따라 말한다",
  "expressions": [
   "pardon",
-  "buyurun",
-  "çok güzel"
+  "buyurun"
  ],
  "review": {
   "draft": "claude 2026-12-03"
@@ -61,13 +60,11 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Sağ olun. Manzara çok güzel!",
-   "rd": "사 올룬. 만자라 촉 귀젤!",
-   "ko": "감사해요. 경치가 정말 좋네요!",
-   "note": "manzara = 경치",
-   "tags": [
-    "expr:çok güzel"
-   ],
+   "tl": "Sağ olun. Dünyanın en güzel manzarası!",
+   "rd": "사 올룬. 뒨야는 엔 귀젤 만자라스!",
+   "ko": "감사해요. 세상에서 제일 멋진 경치네요!",
+   "note": "dünya = 세상",
+   "tags": [],
    "new": [],
    "emotion": "cheerful"
   },
@@ -96,10 +93,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Dikkat edin, simidinizi alırlar!",
-   "rd": "디캇 에딘, 시미디니지 알르를라르!",
-   "ko": "조심하세요, 시미트 뺏어 가요!",
-   "note": "dikkat edin = 조심하세요",
+   "tl": "Dikkat edin, gelip simidinizi alırlar!",
+   "rd": "디캇 에딘, 겔립 시미디니지 알르를라르!",
+   "ko": "조심하세요, 와서 시미트 뺏어 가요!",
+   "note": "gelip = 와서",
    "tags": [],
    "new": [],
    "emotion": "teasing"
@@ -107,10 +104,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Eyvah, aldı bile!",
-   "rd": "에이바흐, 알드 빌레!",
-   "ko": "헉, 벌써 가져갔어요!",
-   "note": "bile = 벌써 · eyvah = 헉",
+   "tl": "Eyvah, aldı bile! Polis yok mu?",
+   "rd": "에이바흐, 알드 빌레! 폴리스 욕 무?",
+   "ko": "헉, 벌써 가져갔어요! 경찰 없어요?",
+   "note": "polis = 경찰 · bile = 벌써",
    "tags": [],
    "new": [],
    "emotion": "shout"

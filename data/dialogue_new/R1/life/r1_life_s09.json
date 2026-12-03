@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Öyle mi? Bir dakika, bakayım.",
-   "rd": "외일레 미? 비르 다키카, 바카이음.",
+   "tl": "Öyle mi? Bir dakika, kontrol edeyim.",
+   "rd": "외일레 미? 비르 다키카, 콘트롤 에데임.",
    "ko": "그래요? 잠깐만요, 확인해 볼게요.",
-   "note": "bakayım = 볼게요",
+   "note": "kontrol edeyim = 확인해 볼게요",
    "tags": [],
    "new": [],
    "emotion": "surprised"

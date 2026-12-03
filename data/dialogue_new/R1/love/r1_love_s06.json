@@ -21,10 +21,9 @@
  "twist": 5,
  "twist_type": "emotion",
  "flags": [],
- "goal": "우산 하나로 걷기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "goal": "우산 하나로 걷기 — 핵심 표현 1개를 소리와 함께 따라 말한다",
  "expressions": [
-  "gel",
-  "boş ver"
+  "gel"
  ],
  "review": {
   "draft": "claude 2026-12-03"
@@ -57,10 +56,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Gel, benimkine gir.",
-   "rd": "겔, 베님키네 기르.",
-   "ko": "와, 내 우산 같이 써.",
-   "note": "benimki = 내 것 · gel = 와",
+   "tl": "Gel, şemsiyem ikimizi korur.",
+   "rd": "겔, 솀시옘 이키미지 코루르.",
+   "ko": "와, 내 우산이 우리 둘 다 가려 줘.",
+   "note": "korumak = 지키다, 가리다",
    "tags": [
     "expr:gel"
    ],
@@ -116,13 +115,11 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Senin omzun da ıslak. Boş ver, yürüyelim.",
-   "rd": "세닌 옴준 다 으슬락. 보시 베르, 위뤼옐림.",
-   "ko": "네 어깨도 젖었어. 됐어, 걷자.",
-   "note": "boş ver = 됐어, 신경 쓰지 마",
-   "tags": [
-    "expr:boş ver"
-   ],
+   "tl": "Senin omzun da ıslak. Bırak, yürüyelim.",
+   "rd": "세닌 옴준 다 으슬락. 브락, 위뤼옐림.",
+   "ko": "네 어깨도 젖었어. 됐어, 그냥 걷자.",
+   "note": "bırak = 됐어, 그냥 둬",
+   "tags": [],
    "new": [],
    "emotion": "amused"
   }

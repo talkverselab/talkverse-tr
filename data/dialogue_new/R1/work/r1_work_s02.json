@@ -122,10 +122,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "O zaman tatlılar benden!",
-   "rd": "오 자만 타틀를라르 벤덴!",
-   "ko": "그럼 디저트는 제가 낼게요!",
-   "note": "benden = 내가 내는 것",
+   "tl": "Pekâlâ, o zaman tatlılar benden!",
+   "rd": "페칼라, 오 자만 타틀를라르 벤덴!",
+   "ko": "좋아요, 그럼 디저트는 제가 낼게요!",
+   "note": "pekâlâ = 좋아요, 알겠어요",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

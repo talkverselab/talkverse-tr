@@ -83,10 +83,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Geceleri biraz ses geliyor. Uyuyamıyorum.",
-   "rd": "게젤레리 비라즈 세스 겔리요르. 우유야므요룸.",
-   "ko": "밤에 소리가 좀 나요. 잠을 못 자요.",
-   "note": "ses geliyor = 소리가 나요 · uyuyamıyorum = 잠을 못 자요",
+   "tl": "Geceleri ses geliyor. Ses yüzünden uyuyamıyorum.",
+   "rd": "게젤레리 세스 겔리요르. 세스 위쥔덴 우유야므요룸.",
+   "ko": "밤에 소리가 나요. 소리 때문에 잠을 못 자요.",
+   "note": "… yüzünden = ~ 때문에",
    "tags": [
     "dictation"
    ],
@@ -131,10 +131,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Çok sevinirim. Aslında iyi çalıyor ama!",
-   "rd": "촉 세비니림. 아슬른다 이이 찰르요르 아마!",
-   "ko": "그럼 정말 좋죠. 사실 잘 치긴 해요!",
-   "note": "sevinirim = 기쁠 거예요",
+   "tl": "Çok sevinirim. Aslında oldukça iyi çalıyor!",
+   "rd": "촉 세비니림. 아슬른다 올둑차 이이 찰르요르!",
+   "ko": "그럼 정말 좋죠. 사실 꽤 잘 치긴 해요!",
+   "note": "oldukça = 꽤",
    "tags": [],
    "new": [],
    "emotion": "amused"

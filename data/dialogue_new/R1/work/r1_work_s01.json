@@ -118,10 +118,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Olsun. Herkesle tanışırım!",
-   "rd": "올순. 헤르케슬레 타느시름!",
-   "ko": "괜찮아요. 다들 만나겠네요!",
-   "note": "olsun = 괜찮아요, 뭐",
+   "tl": "Olsun. Oturup herkesle tanışırım!",
+   "rd": "올순. 오투룹 헤르케슬레 타느시름!",
+   "ko": "괜찮아요. 앉아서 다들 만나죠 뭐!",
+   "note": "oturup = 앉아서",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

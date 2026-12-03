@@ -83,10 +83,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Size özel fiyat! Yarı yarıya.",
-   "rd": "시제 외젤 피얏! 야르 야르야.",
-   "ko": "손님한테만 특별가! 반값이에요.",
-   "note": "size özel = 당신에게만",
+   "tl": "Size özel fiyat! Diğer müşterilere söylemeyin.",
+   "rd": "시제 외젤 피얏! 디에르 뮈시테릴레레 쇠일레메인.",
+   "ko": "손님한테만 특별가! 다른 손님들한텐 말하지 마세요.",
+   "note": "diğer = 다른",
    "tags": [],
    "new": [],
    "emotion": "excited"

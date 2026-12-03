@@ -21,12 +21,11 @@
  "twist": 8,
  "twist_type": "reveal",
  "flags": [],
- "goal": "축구 내기, 진 사람이 저녁 사기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "goal": "축구 내기, 진 사람이 저녁 사기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
  "expressions": [
   "bilmem ki",
   "olsun",
   "dur",
-  "kolay gelsin",
   "yok artık"
  ],
  "review": {
@@ -47,10 +46,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Bilmem ki. Ben futboldan pek anlamam.",
-   "rd": "빌멤 키. 벤 푸트볼단 펙 안라맘.",
-   "ko": "글쎄. 난 축구 잘 몰라.",
-   "note": "pek anlamam = 잘 몰라",
+   "tl": "Bilmem ki. Futbola pek ilgim yok.",
+   "rd": "빌멤 키. 푸트볼라 펙 일김 욕.",
+   "ko": "글쎄. 난 축구에 별로 관심 없어.",
+   "note": "ilgim yok = 관심 없어",
    "tags": [
     "expr:bilmem ki"
    ],
@@ -132,13 +131,11 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "On maçtır kazanamıyorlar. Kolay gelsin sana!",
-   "rd": "온 마치트르 카자나므요를라르. 콜라이 겔신 사나!",
-   "ko": "열 경기째 못 이기고 있어. 수고해라!",
-   "note": "on maçtır = 열 경기째",
-   "tags": [
-    "expr:kolay gelsin"
-   ],
+   "tl": "On maçtır kazanamıyorlar. Başarılar sana!",
+   "rd": "온 마치트르 카자나므요를라르. 바샤를라르 사나!",
+   "ko": "열 경기째 못 이기고 있어. 건투를 빈다!",
+   "note": "başarılar = 건투를 빌어",
+   "tags": [],
    "new": [],
    "emotion": "amused"
   },

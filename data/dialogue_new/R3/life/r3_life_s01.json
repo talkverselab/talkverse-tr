@@ -85,10 +85,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Hiçbir şey yok. Her şey ilk günkü gibi.",
-   "rd": "히치비르 셰이 욕. 헤르 셰이 일크 귄퀴 기비.",
-   "ko": "아무것도 없어요. 전부 첫날 그대로예요.",
-   "note": "ilk günkü gibi = 첫날 그대로",
+   "tl": "Hiçbir şey yok. Banyo, mutfak, her şey ilk günkü gibi.",
+   "rd": "히치비르 셰이 욕. 반요, 무트팍, 헤르 셰이 일크 귄퀴 기비.",
+   "ko": "아무것도 없어요. 욕실, 부엌, 전부 첫날 그대로예요.",
+   "note": "banyo = 욕실",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -107,10 +107,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Duvarlar temiz. İsterseniz fotoğraf göndereyim.",
-   "rd": "두바를라르 테미즈. 이스테르세니즈 포토라프 괸데레임.",
-   "ko": "벽은 깨끗해요. 원하시면 사진 보내 드릴게요.",
-   "note": "isterseniz = 원하시면",
+   "tl": "Duvarlar temiz. İsterseniz önceden fotoğraf göndereyim.",
+   "rd": "두바를라르 테미즈. 이스테르세니즈 왼제덴 포토라프 괸데레임.",
+   "ko": "벽은 깨끗해요. 원하시면 미리 사진 보내 드릴게요.",
+   "note": "önceden = 미리",
    "tags": [],
    "new": [],
    "emotion": "polite"

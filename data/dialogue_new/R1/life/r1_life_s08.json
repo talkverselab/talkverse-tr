@@ -36,10 +36,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Hoş geldiniz. Nasıl keselim?",
-   "rd": "호시 겔디니즈. 나슬 케셀림?",
-   "ko": "어서 오세요. 어떻게 잘라 드릴까요?",
-   "note": "nasıl keselim = 어떻게 자를까요",
+   "tl": "Hoş geldiniz. Ne şekilde keselim?",
+   "rd": "호시 겔디니즈. 네 셰킬데 케셀림?",
+   "ko": "어서 오세요. 어떤 모양으로 잘라 드릴까요?",
+   "note": "ne şekilde = 어떤 모양으로",
    "tags": [],
    "new": [],
    "emotion": "polite"

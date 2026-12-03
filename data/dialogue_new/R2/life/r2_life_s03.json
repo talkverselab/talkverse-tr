@@ -22,11 +22,10 @@
  "twist": 6,
  "twist_type": "reveal",
  "flags": [],
- "goal": "옷 사이즈 바꾸러 가기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "옷 사이즈 바꾸러 가기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
  "expressions": [
   "buyurun",
-  "bilmem ki",
-  "bence"
+  "bilmem ki"
  ],
  "review": {
   "draft": "claude 2026-12-03"
@@ -46,10 +45,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Buyurun, bir sorun mu var?",
-   "rd": "부유룬, 비르 소룬 무 바르?",
+   "tl": "Buyurun, bir problem mi var?",
+   "rd": "부유룬, 비르 프로블렘 미 바르?",
    "ko": "네, 무슨 문제 있으세요?",
-   "note": "bir sorun mu var = 문제 있어요?",
+   "note": "problem = 문제",
    "tags": [
     "expr:buyurun"
    ],
@@ -105,10 +104,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Pembe mi? Bilmem ki… Hiç giymedim.",
-   "rd": "펨베 미? 빌멤 키… 히치 기이메딤.",
-   "ko": "분홍이요? 글쎄요… 한 번도 안 입어 봤는데.",
-   "note": "bilmem ki = 글쎄요",
+   "tl": "Pembe mi? Bilmem ki… Hiç pembe kıyafet giymedim.",
+   "rd": "펨베 미? 빌멤 키… 히치 펨베 크야펫 기이메딤.",
+   "ko": "분홍이요? 글쎄요… 분홍 옷은 한 번도 안 입어 봤는데.",
+   "note": "kıyafet = 옷",
    "tags": [
     "expr:bilmem ki"
    ],
@@ -118,13 +117,11 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Bir deneyin. Size çok yakışır bence.",
-   "rd": "비르 데네인. 시제 촉 야크시르 벤제.",
-   "ko": "한번 입어 보세요. 잘 어울리실 것 같아요.",
-   "note": "bence = 제 생각엔 · yakışır = 어울려요",
-   "tags": [
-    "expr:bence"
-   ],
+   "tl": "Bir deneyin. Kesinlikle çok yakışır size.",
+   "rd": "비르 데네인. 케신리클레 촉 야크시르 시제.",
+   "ko": "한번 입어 보세요. 분명 잘 어울리실 거예요.",
+   "note": "kesinlikle = 분명히",
+   "tags": [],
    "new": [],
    "emotion": "cheerful"
   },

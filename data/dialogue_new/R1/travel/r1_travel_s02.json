@@ -70,10 +70,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Tamam. Trafik var ama.",
-   "rd": "타맘. 트라픽 바르 아마.",
-   "ko": "네. 근데 차가 막혀요.",
-   "note": "trafik var = 차가 막혀요",
+   "tl": "Tamam. Ama yolumuz uzun, trafik var.",
+   "rd": "타맘. 아마 욜루무즈 우준, 트라픽 바르.",
+   "ko": "네. 근데 갈 길이 멀고 차가 막혀요.",
+   "note": "yolumuz = 우리 길",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -116,10 +116,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Daha gelmedik! Sabır, sabır.",
-   "rd": "다하 겔메딕! 사브르, 사브르.",
-   "ko": "아직 안 왔어요! 참으세요, 참아.",
-   "note": "daha gelmedik = 아직 안 왔어요",
+   "tl": "Daha gelmedik! Birkaç dakika daha.",
+   "rd": "다하 겔메딕! 비르카치 다키카 다하.",
+   "ko": "아직 안 왔어요! 몇 분만 더요.",
+   "note": "birkaç = 몇",
    "tags": [],
    "new": [],
    "emotion": "amused"

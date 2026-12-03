@@ -87,10 +87,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Elli yıldır hazırlıyorum. Bal bizim arılardan.",
-   "rd": "엘리 이을드르 하즈를르요룸. 발 비짐 아를라르단.",
-   "ko": "50년째 차리고 있지. 꿀은 우리 벌한테서 난 거야.",
-   "note": "bal = 꿀 · arı = 벌",
+   "tl": "Elli yıldır hazırlıyorum. Yumurta bizim tavuklardan, bal bizim arılardan.",
+   "rd": "엘리 이을드르 하즈를르요룸. 유무르타 비짐 타부클라르단, 발 비짐 아를라르단.",
+   "ko": "50년째 차리고 있지. 달걀은 우리 닭, 꿀은 우리 벌한테서 난 거야.",
+   "note": "yumurta = 달걀 · bal = 꿀",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

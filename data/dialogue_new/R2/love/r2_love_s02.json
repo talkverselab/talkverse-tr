@@ -130,10 +130,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Sen bunu hatırladın mı? Ben unutmuşum.",
-   "rd": "센 부누 하트를라든 므? 벤 우누트무슘.",
-   "ko": "이걸 기억했어? 난 잊고 있었네.",
-   "note": "hatırladın mı = 기억했어?",
+   "tl": "Sen bunu hatırladın mı? Ben unutmuşum, çok üzüldüm.",
+   "rd": "센 부누 하트를라든 므? 벤 우누트무슘, 촉 위쥘뒴.",
+   "ko": "이걸 기억했어? 난 잊고 있었네, 미안해서 어쩌지.",
+   "note": "üzüldüm = 속상해, 미안해",
    "tags": [],
    "new": [],
    "emotion": "shy"

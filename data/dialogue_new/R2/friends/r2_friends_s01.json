@@ -95,10 +95,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Biliyorum. Çok şey oldu, hiç sorma.",
-   "rd": "빌리요룸. 촉 셰이 올두, 히치 소르마.",
-   "ko": "알아. 일이 많았어, 말도 마.",
-   "note": "hiç sorma = 말도 마",
+   "tl": "Biliyorum. Uzun hikâye, hiç sorma.",
+   "rd": "빌리요룸. 우준 히카예, 히치 소르마.",
+   "ko": "알아. 얘기가 길어, 말도 마.",
+   "note": "uzun hikâye = 얘기가 길어",
    "tags": [
     "expr:hiç sorma"
    ],

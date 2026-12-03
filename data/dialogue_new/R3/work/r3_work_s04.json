@@ -133,10 +133,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Küçük bir kafe açmak. Yıllardır hayalim.",
-   "rd": "퀴췩 비르 카페 아치막. 이을라르드르 하얄림.",
-   "ko": "작은 카페를 여는 거. 몇 년째 꿈이야.",
-   "note": "hayal = 꿈",
+   "tl": "Küçük bir kafe açmak. Yıllardır hayalim, kariyer falan istemiyorum.",
+   "rd": "퀴췩 비르 카페 아치막. 이을라르드르 하얄림, 카리예르 팔란 이스테미요룸.",
+   "ko": "작은 카페를 여는 거. 몇 년째 꿈이야, 출세 같은 건 바라지 않아.",
+   "note": "kariyer = 경력, 출세",
    "tags": [],
    "new": [],
    "emotion": "shy"

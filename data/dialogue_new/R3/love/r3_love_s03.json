@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Sakin ol. Seni çok sevecekler.",
-   "rd": "사킨 올. 세니 촉 세베제클레르.",
-   "ko": "진정해. 널 엄청 좋아하실 거야.",
-   "note": "sakin ol = 진정해",
+   "tl": "Sakin ol. Seni çok sevecekler, hele büyükannem.",
+   "rd": "사킨 올. 세니 촉 세베제클레르, 헬레 뷔위칸넴.",
+   "ko": "진정해. 널 엄청 좋아하실 거야, 특히 우리 할머니가.",
+   "note": "büyükanne = 할머니 · hele = 특히",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -83,10 +83,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yanlış dersen gülerler, o kadar.",
-   "rd": "얀르시 데르센 귈레를레르, 오 카다르.",
-   "ko": "말실수하면 웃으시겠지, 그게 다야.",
-   "note": "o kadar = 그게 다야",
+   "tl": "Yanlış dersen gülerler, o kadar. Kaba insanlar değiller.",
+   "rd": "얀르시 데르센 귈레를레르, 오 카다르. 카바 인산라르 데일레르.",
+   "ko": "말실수하면 웃으시겠지, 그게 다야. 무례한 분들 아니야.",
+   "note": "kaba = 무례한",
    "tags": [],
    "new": [],
    "emotion": "amused"

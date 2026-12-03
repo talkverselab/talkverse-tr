@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Olsun, öğrenirsin. Otur, zarları al.",
-   "rd": "올순, 외레니르신. 오투르, 자를라르 알.",
-   "ko": "괜찮아, 배우면 돼. 앉아, 주사위 잡아.",
-   "note": "zar = 주사위",
+   "tl": "Olsun, öğrenirsin. Otur şu sandalyeye, zarları al.",
+   "rd": "올순, 외레니르신. 오투르 슈 산달예예, 자를라르 알.",
+   "ko": "괜찮아, 배우면 돼. 저 의자에 앉아, 주사위 잡아.",
+   "note": "sandalye = 의자",
    "tags": [
     "expr:olsun"
    ],
@@ -144,10 +144,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Şey… Aslında dedem bana çocukken öğretmişti.",
-   "rd": "셰이… 아슬른다 데뎀 바나 초주켄 외레트미시티.",
+   "tl": "Şey… Aslında büyükbabam bana çocukken öğretmişti.",
+   "rd": "셰이… 아슬른다 뷔윅바밤 바나 초주켄 외레트미시티.",
    "ko": "저기… 사실 어릴 때 할아버지가 가르쳐 주셨어요.",
-   "note": "dede = 할아버지 · çocukken = 어릴 때",
+   "note": "büyükbaba = 할아버지",
    "tags": [
     "expr:şey"
    ],
@@ -179,10 +179,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "tl": "Vay be! O zaman bu oyun dedeler için.",
-   "rd": "바이 베! 오 자만 부 오윤 데델레르 이친.",
-   "ko": "이야! 그럼 이 판은 할아버지들을 위한 거다.",
-   "note": "vay be = 이야, 대박",
+   "tl": "Vay be! Müthiş! O zaman bu oyun dedeler için.",
+   "rd": "바이 베! 뮈트히시! 오 자만 부 오윤 데델레르 이친.",
+   "ko": "이야! 굉장하네! 그럼 이 판은 할아버지들을 위한 거다.",
+   "note": "müthiş = 굉장한",
    "tags": [
     "expr:vay be"
    ],

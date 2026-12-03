@@ -46,10 +46,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Merhaba {name}. Hayırdır?",
-   "rd": "메르하바 {name}. 하이으르드르?",
-   "ko": "안녕하세요 {name}. 무슨 일이에요?",
-   "note": "hayırdır = 무슨 일이에요?(좋은 일이길 바라며)",
+   "tl": "Efendim {name}? Hayırdır?",
+   "rd": "에펜딤 {name}? 하이으르드르?",
+   "ko": "네, {name}? 무슨 일이에요?",
+   "note": "efendim = (전화를 받으며) 네 · hayırdır = 무슨 일이에요?",
    "tags": [
     "expr:hayırdır"
    ],
@@ -98,10 +98,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Mutfaktaki beyaz kutu. Düğmeye basın.",
-   "rd": "무트팍타키 베야즈 쿠투. 뒤메예 바슨.",
-   "ko": "부엌에 있는 흰 상자요. 버튼을 누르세요.",
-   "note": "düğmeye basın = 버튼을 누르세요",
+   "tl": "Mutfaktaki beyaz kutu. Düğmeye basmalısınız.",
+   "rd": "무트팍타키 베야즈 쿠투. 뒤메예 바스말르스느즈.",
+   "ko": "부엌에 있는 흰 상자요. 버튼을 눌러야 해요.",
+   "note": "basmalısınız = 눌러야 해요",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -120,10 +120,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Gördünüz mü? Geçmiş olsun!",
-   "rd": "괴르뒤뉘즈 뮈? 게치미시 올순!",
-   "ko": "보셨죠? 고생하셨어요!",
-   "note": "geçmiş olsun = 고생 끝났네요",
+   "tl": "Gördünüz mü? Bazen sadece basmak gerek.",
+   "rd": "괴르뒤뉘즈 뮈? 바젠 사데제 바스막 게렉.",
+   "ko": "보셨죠? 가끔은 누르기만 하면 돼요.",
+   "note": "gerek = 필요하다",
    "tags": [],
    "new": [],
    "emotion": "amused"

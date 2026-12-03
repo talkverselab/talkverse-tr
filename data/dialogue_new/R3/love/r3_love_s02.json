@@ -97,10 +97,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Haklısın. İşler çok yoğundu bu ay.",
-   "rd": "하클르슨. 이실레르 촉 요운두 부 아이.",
-   "ko": "맞아. 이번 달에 일이 너무 바빴어.",
-   "note": "yoğun = 바쁜",
+   "tl": "Haklısın. İşler çok yoğundu, epey yoruldum bu ay.",
+   "rd": "하클르슨. 이실레르 촉 요운두, 에페이 요룰둠 부 아이.",
+   "ko": "맞아. 일이 너무 바빴어, 이번 달에 꽤 지쳤어.",
+   "note": "epey = 꽤",
    "tags": [],
    "new": [],
    "emotion": "neutral"

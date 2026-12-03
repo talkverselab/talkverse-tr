@@ -98,10 +98,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bu ilaç iyi gelir. Günde iki tane.",
-   "rd": "부 일라치 이이 겔리르. 귄데 이키 타네.",
-   "ko": "이 약이 잘 들어요. 하루에 두 알이요.",
-   "note": "iyi gelir = 잘 듣는다",
+   "tl": "Bu ilaç iyi gelir. Bununla su için.",
+   "rd": "부 일라치 이이 겔리르. 부눈라 수 이친.",
+   "ko": "이 약이 잘 들어요. 약이랑 같이 물 드세요.",
+   "note": "bununla = 이것과 함께",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -120,10 +120,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Seksen lira. Bol su için!",
-   "rd": "섹센 리라. 볼 수 이친!",
-   "ko": "80리라예요. 물 많이 드세요!",
-   "note": "bol su = 물 많이",
+   "tl": "Seksen lira. Umarım çabuk iyileşirsiniz!",
+   "rd": "섹센 리라. 우마름 차북 이일레시르시니즈!",
+   "ko": "80리라예요. 빨리 나으시길 바라요!",
+   "note": "umarım = ~하길 바라요",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

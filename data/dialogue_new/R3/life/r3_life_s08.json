@@ -83,10 +83,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Çok sağ olun! İşte anahtar. Günde iki kere mama.",
-   "rd": "촉 사 올룬! 이시테 아나흐타르. 귄데 이키 케레 마마.",
-   "ko": "정말 고마워요! 여기 열쇠요. 밥은 하루에 두 번이에요.",
-   "note": "anahtar = 열쇠 · mama = (동물) 밥",
+   "tl": "Çok sağ olun! İşte anahtar. Günde iki kere mama, bir kere süt.",
+   "rd": "촉 사 올룬! 이시테 아나흐타르. 귄데 이키 케레 마마, 비르 케레 쉿.",
+   "ko": "정말 고마워요! 여기 열쇠요. 밥은 하루 두 번, 우유는 한 번이에요.",
+   "note": "süt = 우유 · mama = (동물) 밥",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -105,10 +105,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Kapıyı açık bırakmayın, hemen kaçar.",
-   "rd": "카프이으 아측 브락마이은, 헤멘 카차르.",
-   "ko": "문 열어 두지 마세요, 바로 도망가요.",
-   "note": "açık bırakmak = 열어 두다",
+   "tl": "Kapıyı kilitlemeyi unutmayın, hemen kaçar.",
+   "rd": "카프이으 킬리틀레메이 우누트마이은, 헤멘 카차르.",
+   "ko": "문 잠그는 거 잊지 마세요, 바로 도망가요.",
+   "note": "kilitlemek = 잠그다",
    "tags": [],
    "new": [],
    "emotion": "worried"

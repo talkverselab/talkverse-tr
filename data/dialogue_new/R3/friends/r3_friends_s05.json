@@ -119,10 +119,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ben sessiz insanları severim. Az ama doğru konuşan.",
-   "rd": "벤 세시즈 인산라르 세베림. 아즈 아마 도루 코누샨.",
-   "ko": "난 조용한 사람이 좋아. 말은 적어도 맞는 말만 하는.",
-   "note": "sessiz = 조용한",
+   "tl": "Ben sessiz, düzgün insanları severim. Az ama doğru konuşan.",
+   "rd": "벤 세시즈, 뒤즈귄 인산라르 세베림. 아즈 아마 도루 코누샨.",
+   "ko": "난 조용하고 반듯한 사람이 좋아. 말은 적어도 맞는 말만 하는.",
+   "note": "düzgün = 반듯한",
    "tags": [],
    "new": [],
    "emotion": "shy"

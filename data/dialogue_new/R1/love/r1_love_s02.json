@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "İstersen yardım ederim.",
-   "rd": "이스테르센 야르듬 에데림.",
-   "ko": "원하면 도와줄게.",
-   "note": "istersen = 원하면",
+   "tl": "Eğer istersen yardım ederim.",
+   "rd": "에에르 이스테르센 야르듬 에데림.",
+   "ko": "원한다면 도와줄게.",
+   "note": "eğer istersen = 원한다면",
    "tags": [],
    "new": [],
    "emotion": "gentle"

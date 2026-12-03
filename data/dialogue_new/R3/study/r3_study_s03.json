@@ -151,10 +151,10 @@
   {
    "num": 11,
    "speaker": "A",
-   "tl": "Yarım saat boşuna kavga ettik yani.",
-   "rd": "야름 사앗 보슈나 카브가 에틱 야니.",
-   "ko": "그러니까 30분을 괜히 싸운 거네.",
-   "note": "boşuna = 괜히 · kavga etmek = 싸우다",
+   "tl": "Yarım saat boşuna kavga ettik yani. Sırf bir soru için.",
+   "rd": "야름 사앗 보슈나 카브가 에틱 야니. 스르프 비르 소루 이친.",
+   "ko": "그러니까 30분을 괜히 싸운 거네. 고작 한 문제 때문에.",
+   "note": "sırf = 고작, 오로지",
    "tags": [
     "expr:yani"
    ],

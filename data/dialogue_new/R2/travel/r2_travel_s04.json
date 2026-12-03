@@ -21,12 +21,11 @@
  "twist": 8,
  "twist_type": "reveal",
  "flags": [],
- "goal": "바닷가 식당에서 추천받기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "goal": "바닷가 식당에서 추천받기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
  "expressions": [
   "iyi akşamlar",
   "bence",
-  "ne demek",
-  "galiba"
+  "ne demek"
  ],
  "review": {
   "draft": "claude 2026-12-03"
@@ -72,10 +71,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Bence levrek. Izgarada çok güzel olur.",
-   "rd": "벤제 레브렉. 으즈가라다 촉 귀젤 올루르.",
-   "ko": "저는 농어요. 구우면 정말 맛있어요.",
-   "note": "ızgarada = 그릴에 구워서",
+   "tl": "Bence levrek. Izgarada muhteşem olur.",
+   "rd": "벤제 레브렉. 으즈가라다 무흐테솀 올루르.",
+   "ko": "저는 농어요. 구우면 끝내줘요.",
+   "note": "muhteşem = 끝내주는",
    "tags": [
     "expr:bence"
    ],
@@ -131,13 +130,11 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Vay! Hepsinden istiyorum galiba.",
-   "rd": "바이! 헵신덴 이스티요룸 갈리바.",
-   "ko": "와! 다 먹고 싶은 것 같아요.",
-   "note": "hepsinden = 전부 다",
-   "tags": [
-    "expr:galiba"
-   ],
+   "tl": "Vay! Hepsi inanılmaz görünüyor.",
+   "rd": "바이! 헵시 이나늘마즈 괴뤼뉘요르.",
+   "ko": "와! 전부 엄청나 보여요.",
+   "note": "inanılmaz = 믿기 힘들 만큼 좋은",
+   "tags": [],
    "new": [],
    "emotion": "excited"
   },

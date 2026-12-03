@@ -68,10 +68,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Şey… İyi birine benziyor. Çok konuşkan.",
-   "rd": "셰이… 이이 비리네 벤지요르. 촉 코누시칸.",
-   "ko": "그게… 좋은 사람 같아. 말이 많더라.",
-   "note": "…e benziyor = ~ 같아 · konuşkan = 말이 많은",
+   "tl": "Şey… İyi birine benziyor. Bayağı konuşkan.",
+   "rd": "셰이… 이이 비리네 벤지요르. 바야으 코누시칸.",
+   "ko": "그게… 좋은 사람 같아. 꽤 말이 많더라.",
+   "note": "bayağı = 꽤",
    "tags": [
     "expr:şey"
    ],
@@ -81,8 +81,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Çok konuşkan mı? İki saat sadece kendini anlattı!",
-   "rd": "촉 코누시칸 므? 이키 사앗 사데제 켄디니 안라트!",
+   "tl": "Konuşkan mı? İki saat sadece kendini anlattı!",
+   "rd": "코누시칸 므? 이키 사앗 사데제 켄디니 안라트!",
    "ko": "말이 많다고? 두 시간 동안 자기 얘기만 했잖아!",
    "note": "kendini anlatmak = 자기 얘기를 하다",
    "tags": [],
@@ -140,10 +140,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Bence karışmayalım. Belki zamanla değişir.",
-   "rd": "벤제 카르시마얄름. 벨키 자만라 데이시르.",
-   "ko": "난 끼어들지 말자는 쪽이야. 시간이 지나면 달라질 수도 있고.",
-   "note": "karışmak = 끼어들다 · zamanla = 시간이 지나면",
+   "tl": "Bence karışmayalım. Elif'i üzmek istemem.",
+   "rd": "벤제 카르시마얄름. 엘리피 위즈멕 이스테멤.",
+   "ko": "난 끼어들지 말자는 쪽이야. 엘리프 속상하게 하고 싶지 않아.",
+   "note": "üzmek = 속상하게 하다",
    "tags": [
     "expr:bence"
    ],

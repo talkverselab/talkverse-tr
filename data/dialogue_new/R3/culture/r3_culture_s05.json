@@ -83,10 +83,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dört bardak çay mı olur? Bir tane daha.",
-   "rd": "되르트 바르닥 차이 므 올루르? 비르 타네 다하.",
-   "ko": "네 잔이 무슨 차이야? 한 잔만 더.",
-   "note": "bir tane daha = 하나 더",
+   "tl": "Dört bardak çay mı olur? Hani çayı severdin?",
+   "rd": "되르트 바르닥 차이 므 올루르? 하니 차이으 세베르딘?",
+   "ko": "네 잔이 무슨 차이야? 차이 좋아한다며?",
+   "note": "hani = ~라며?(따질 때)",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

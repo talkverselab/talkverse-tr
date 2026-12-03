@@ -3,7 +3,7 @@ B|Selam {name}. Naber?|안녕 {name}. 뭐 해?|naber = 뭐 해?|shy|e=selam;e=na
 A|Can?! Sen yaşıyor musun?|잔?! 너 살아 있었어?|yaşıyor musun = 살아 있어?|surprised
 B|Yaşıyorum ya. Kusura bakma, yazamadım.|살아 있지. 미안, 연락 못 했어.|yazamadım = (문자) 못 보냈어|flustered|e=kusura bakma
 A|İki ay oldu! İki ay!|두 달이야! 두 달!|iki ay oldu = 두 달 됐어|annoyed|d
-B|Biliyorum. Çok şey oldu, hiç sorma.|알아. 일이 많았어, 말도 마.|hiç sorma = 말도 마|sad|e=hiç sorma
+B|Biliyorum. Uzun hikâye, hiç sorma.|알아. 얘기가 길어, 말도 마.|uzun hikâye = 얘기가 길어|sad|e=hiç sorma
 A|Ne oldu? İyi misin?|무슨 일이야? 괜찮아?|iyi misin = 괜찮아?|worried|e=ne oldu
 B|İyiyim. Telefonum denize düştü.|괜찮아. 휴대폰이 바다에 빠졌어.|denize düştü = 바다에 빠졌어|flustered
 A|Denize mi? İki ay telefonsuz mu kaldın?|바다에? 두 달을 휴대폰 없이 지냈어?|telefonsuz = 휴대폰 없이|surprised
@@ -14,7 +14,7 @@ B|{name}, bir şey isteyeceğim ama utanıyorum.|{name}, 부탁이 있는데 민
 A|Söyle ya, ne oldu?|말해 봐, 무슨 일인데?|söyle = 말해|gentle|e=ne oldu
 B|Biraz borç verebilir misin? Maaş yarın yatıyor.|돈 좀 빌려줄 수 있어? 월급이 내일 들어와.|borç vermek = 돈을 빌려주다 · maaş = 월급|flustered|d
 A|Tabii ki. Ne kadar lazım?|당연하지. 얼마 필요해?|tabii ki = 당연하지|gentle|e=tabii ki;e=ne kadar
-B|Beş yüz lira yeter. Yarın hemen veririm.|500리라면 돼. 내일 바로 갚을게.|yeter = 충분해 · veririm = 갚을게|shy
+B|Beş yüz lira yeter. Yarın kesin veririm.|500리라면 돼. 내일 꼭 갚을게.|kesin = 꼭, 틀림없이|shy
 A|Acelesi yok. Ne için lazım ki?|급할 거 없어. 근데 뭐에 쓰려고?|acelesi yok = 급할 거 없어|neutral
 B|Şey… Sana doğum günü hediyesi alacağım.|그게… 네 생일 선물 사려고.|doğum günü hediyesi = 생일 선물|shy|e=şey
 A|Benim paramla bana hediye mi alıyorsun?|내 돈으로 내 선물을 산다고?|benim paramla = 내 돈으로|tsukkomi
@@ -22,19 +22,19 @@ B|Yarın geri veriyorum ama! Sürpriz bozuldu.|내일 갚는다니까! 깜짝 �
 A|Öldüm ya! Al, bin lira olsun.|웃겨 죽겠다! 자, 1000리라 가져가.|öldüm = 웃겨 죽겠다|amused|e=öldüm
 === r2_friends_s03 | long | casual | 8 | reveal | ⚽
 B|Bu akşam maç var. Kim kazanır sence?|오늘 저녁에 경기 있어. 누가 이길 것 같아?|maç = 경기 · sence = 네 생각엔|excited
-A|Bilmem ki. Ben futboldan pek anlamam.|글쎄. 난 축구 잘 몰라.|pek anlamam = 잘 몰라|neutral|e=bilmem ki
+A|Bilmem ki. Futbola pek ilgim yok.|글쎄. 난 축구에 별로 관심 없어.|ilgim yok = 관심 없어|neutral|e=bilmem ki
 B|Olsun, bir takım seç. Sarı mı, kırmızı mı?|괜찮아, 한 팀 골라. 노랑이야, 빨강이야?|takım = 팀 · seç = 골라|teasing|e=olsun
 A|Kırmızı olsun. Rengi güzel.|빨강으로 할게. 색이 예뻐.|rengi güzel = 색이 예뻐|cheerful
 B|Tamam, ben sarıyım. İddiaya var mısın?|좋아, 난 노랑. 내기할래?|iddiaya var mısın = 내기할래?|excited|d
 A|Varım! Kaybeden yemek ısmarlar.|할게! 진 사람이 밥 사기.|kaybeden = 진 사람 · ısmarlar = 산다|excited
 B|Anlaştık. Hazırlan, cüzdanını getir.|약속했다. 준비해, 지갑 챙겨 와.|cüzdan = 지갑|teasing
 A|Dur, bir şey sorayım. Kırmızılar iyi mi?|잠깐, 하나만 물어볼게. 빨강 팀 잘해?|sorayım = 물어볼게|worried|e=dur
-B|On maçtır kazanamıyorlar. Kolay gelsin sana!|열 경기째 못 이기고 있어. 수고해라!|on maçtır = 열 경기째|amused|e=kolay gelsin
+B|On maçtır kazanamıyorlar. Başarılar sana!|열 경기째 못 이기고 있어. 건투를 빈다!|başarılar = 건투를 빌어|amused
 A|Yok artık! Bana neden söylemedin?|말도 안 돼! 왜 말 안 했어?|neden söylemedin = 왜 말 안 했어|shout|e=yok artık
 === r2_friends_s04 | chat | chat | 8 | chaos | 🎂
 B|{name}, yarın Elif'in doğum günü. Unutma!|{name}, 내일 엘리프 생일이야. 잊지 마!|unutma = 잊지 마|excited
 A|Unutmadım. Pasta kimde?|안 잊었어. 케이크는 누가 맡았어?|kimde = 누구한테 있어|neutral
-B|Pasta bende. Sen balonları al.|케이크는 내가. 넌 풍선 사.|bende = 나한테|neutral|d
+B|Pasta bende. Sen balonları ve müziği ayarla.|케이크는 내가. 넌 풍선이랑 음악 맡아.|ayarlamak = 맡아서 준비하다|neutral|d
 A|Tamam. Saat kaçta buluşuyoruz?|알았어. 몇 시에 만나?|buluşuyoruz = 만나|neutral
 B|Yedide kafede. Elif sekizde gelecek.|7시에 카페에서. 엘리프는 8시에 올 거야.|gelecek = 올 거야|neutral
 A|Süper. Ona ne diyeceğiz?|좋아. 엘리프한텐 뭐라고 해?|ne diyeceğiz = 뭐라고 할까|cheerful|e=süper
@@ -45,9 +45,9 @@ A|Elif, hiçbir şey görmedin. Tamam mı?|엘리프, 넌 아무것도 못 본 �
 === r2_friends_s05 | long | casual | 7 | reveal | 🏖️
 B|Hafta sonu ne yapalım? Çok sıkıldım.|주말에 뭐 할까? 너무 심심해.|hafta sonu = 주말 · sıkıldım = 심심해|sad
 A|Denize gidelim mi? Hava çok sıcak.|바다 갈까? 날씨 엄청 더워.|gidelim mi = 갈까?|excited|d
-B|Deniz mi? Bence dağa gidelim. Serin olur.|바다? 난 산에 가자. 시원하잖아.|serin = 시원한 · bence = 내 생각엔|neutral|e=bence
+B|Deniz mi? Bence dağa gidelim. Orman serin olur.|바다? 난 산에 가자. 숲은 시원하잖아.|orman = 숲|neutral|e=bence
 A|Dağda ne yapacağız ki?|산에서 뭘 하게?|ne yapacağız ki = 뭘 하겠어|tsukkomi
-B|Yürürüz, piknik yaparız. Çok güzel olur.|걷고, 소풍 하고. 진짜 좋을 거야.|piknik yapmak = 소풍 하다|cheerful|e=çok güzel
+B|Yürürüz, piknik yaparız. Hem de eğleniriz.|걷고, 소풍 하고. 재미도 있고.|hem de = 게다가 · eğlenmek = 즐기다|cheerful
 A|Ben yürümeyi sevmem. Yüzmek istiyorum.|난 걷는 거 싫어. 수영하고 싶어.|yüzmek = 수영하다|annoyed
 B|Sen yüzme bilmiyorsun ki!|너 수영 못 하잖아!|yüzme bilmiyorsun = 수영 못 하잖아|tsukkomi
 A|Şey… Kumda yatmayı biliyorum ama.|그게… 모래에 눕는 건 할 줄 알아.|kumda yatmak = 모래에 눕다|shy|e=şey
@@ -56,17 +56,17 @@ A|Anlaştık. Ama dağda beni sen taşırsın!|약속. 근데 산에선 네가 �
 === r2_friends_s06 | long | casual | 6 | slip | 📺
 B|Sana söylediğim diziyi izledin mi?|내가 말한 드라마 봤어?|dizi = 드라마|excited
 A|İzledim tabii. Çok güzeldi.|봤지 그럼. 정말 좋더라.|izledim = 봤어|stiff|e=tabii
-B|Değil mi? Son sahne nasıldı ama!|그렇지? 근데 마지막 장면 어땠어!|son sahne = 마지막 장면|excited
-A|Evet, son sahne… Çok etkileyiciydi.|응, 마지막 장면… 되게 인상적이었어.|etkileyici = 인상적인|flustered
-B|Kadın gidince ağladın mı sen de?|여자가 떠날 때 너도 울었어?|gidince = 떠날 때 · ağladın mı = 울었어?|sad
-A|Kadın mı gitti? Yani… evet, çok ağladım.|여자가 떠났어? 그러니까… 응, 엄청 울었어.|yani = 그러니까|flustered|e=yani
+B|Değil mi? Son bölüm nasıldı ama!|그렇지? 근데 마지막 회 어땠어!|bölüm = (드라마) 회|excited
+A|Evet, son bölüm… Çok etkileyiciydi.|응, 마지막 회… 되게 인상적이었어.|etkileyici = 인상적인|flustered
+B|Kadın terk edince ağladın mı sen de?|여자가 떠날 때 너도 울었어?|terk etmek = 떠나다, 버리다|sad
+A|Kadın mı terk etti? Yani… evet, çok ağladım.|여자가 떠났어? 그러니까… 응, 엄청 울었어.|yani = 그러니까|flustered|e=yani
 B|Bir dakika. Sen bunu izlemedin, değil mi?|잠깐. 너 이거 안 봤지, 맞지?|izlemedin = 안 봤지|tsukkomi|e=bir dakika
 A|İzledim! İlk on dakikayı. Sonra uyumuşum.|봤어! 처음 10분. 그러고 잠들었나 봐.|uyumuşum = 잠들었나 봐|shy|d
 B|On dakika mı? Ben sana güvendim!|10분? 난 널 믿었는데!|güvendim = 믿었어|tsukkomi
 A|Kusura bakma. Bu akşam beraber izleyelim mi?|미안. 오늘 저녁에 같이 볼까?|beraber = 같이|gentle|e=kusura bakma
 === r2_study_s01 | long | casual | 8 | reveal | 📖
 A|Zeynep, yarın sınav var. Hiç çalışmadım.|제이넵, 내일 시험이야. 하나도 안 했어.|sınav = 시험 · hiç çalışmadım = 하나도 안 했어|worried|d
-B|Ben de. Bu gece beraber çalışalım mı?|나도. 오늘 밤 같이 공부할까?|beraber çalışalım = 같이 공부하자|neutral
+B|Ben de. Bu gece okulun kütüphanesinde çalışalım mı?|나도. 오늘 밤 학교 도서관에서 공부할까?|okul = 학교|neutral
 A|Olur. Kaç konu var toplam?|좋아. 전부 몇 단원이야?|konu = 단원, 주제 · toplam = 전부|neutral|e=olur
 B|On iki. Ama ilk altısı kolay.|열두 개. 근데 앞의 여섯 개는 쉬워.|ilk altısı = 앞의 여섯 개|neutral
 A|On iki mi? Bir gecede bitmez ki!|열두 개? 하룻밤에 못 끝내지!|bitmez ki = 못 끝내지|shout
@@ -78,11 +78,11 @@ B|Haftaya. Tarihi yanlış okumuşuz.|다음 주. 날짜를 잘못 봤네.|hafta
 A|Çok şükür! O zaman bu gece film izleyelim.|다행이다! 그럼 오늘 밤은 영화 보자.|çok şükür = 다행이다|excited|e=çok şükür
 === r2_study_s02 | long | casual | 8 | reveal | 👥
 B|Sunum için görev dağıtalım. Kim ne yapıyor?|발표 역할 나누자. 누가 뭐 할래?|görev dağıtmak = 역할을 나누다 · sunum = 발표|neutral
-A|Ben slaytları hazırlayabilirim.|내가 슬라이드 만들 수 있어.|hazırlayabilirim = 준비할 수 있어|cheerful|d
+A|Ben slaytları ve resimleri hazırlayabilirim.|내가 슬라이드랑 그림을 준비할 수 있어.|resim = 그림|cheerful|d
 B|Güzel. Peki kim konuşacak?|좋아. 그럼 말은 누가 해?|kim konuşacak = 누가 말할 거야|neutral
 A|Sen konuş. Türkçem yetmez benim.|네가 해. 난 터키어가 모자라.|yetmez = 모자라|shy
 B|Yok ya, yeter. Çok güzel konuşuyorsun.|아니야, 충분해. 너 말 잘해.|yeter = 충분해|gentle|e=yok ya
-A|Herkesin önünde heyecanlanıyorum ama.|근데 사람들 앞에선 떨려.|heyecanlanıyorum = 떨려|worried
+A|Herkesin önünde heyecan yapıyorum ama.|근데 사람들 앞에선 떨려.|heyecan yapmak = 떨다|worried
 B|Ben de heyecanlanıyorum. Yarı yarıya yapalım mı?|나도 떨려. 반반 할까?|yarı yarıya = 반반|gentle
 A|Olur. Ben ilk iki dakikayı alayım.|좋아. 내가 처음 2분 맡을게.|alayım = 내가 맡을게|neutral|e=olur
 B|Anlaştık. Bu arada hoca seni seçti zaten.|약속. 그런데 선생님이 이미 널 골랐어.|bu arada = 그런데 말이야 · zaten = 이미|teasing
@@ -91,7 +91,7 @@ B|Kaçmayasın diye. Hadi, çalışalım!|도망 못 가게. 자, 연습하자!|
 === r2_work_s01 | long | polite | 8 | reveal | 📋
 A|Merhaba. İş ilanı için geldim.|안녕하세요. 구인 공고 보고 왔어요.|iş ilanı = 구인 공고|polite|d
 B|Hoş geldiniz. Daha önce kafede çalıştınız mı?|어서 오세요. 전에 카페에서 일해 보셨어요?|daha önce = 전에|polite|e=hoş geldiniz
-A|Hayır ama çabuk öğrenirim.|아뇨, 근데 빨리 배워요.|çabuk öğrenirim = 빨리 배워요|cheerful
+A|Henüz hayır. Ama çabuk öğrenirim.|아직은 아니에요. 근데 빨리 배워요.|henüz = 아직|cheerful
 B|Güzel. Hafta sonları çalışabilir misiniz?|좋아요. 주말에 일할 수 있어요?|çalışabilir misiniz = 일할 수 있어요?|neutral
 A|Tabii. Cumartesi, pazar boşum.|그럼요. 토요일, 일요일 비어요.|boşum = 한가해요, 비어요|polite|e=tabii
 B|Türkçeniz iyi. Müşterilerle konuşabilirsiniz.|터키어 잘하시네요. 손님하고 말할 수 있겠어요.|müşteri = 손님|cheerful
@@ -101,9 +101,9 @@ A|Şey… Poşet çay yapabilirim.|그게… 티백은 할 수 있어요.|poşet
 B|Poşet çay mı? Burası Türkiye!|티백이요? 여긴 튀르키예예요!|burası = 여기는|tsukkomi
 A|Öğrenirim! Yarın başlayabilir miyim?|배울게요! 내일부터 해도 돼요?|başlayabilir miyim = 시작해도 돼요?|excited
 === r2_work_s02 | long | casual | 7 | reveal | 🤫
-A|Emre, müdür raporu sordu mu?|에므레, 팀장님이 보고서 물어봤어?|müdür = 팀장, 상사 · rapor = 보고서|worried
+A|Emre, patron raporu sordu mu?|에므레, 사장님이 보고서 물어봤어?|patron = 사장, 상사|worried
 B|Sordu. Ben "hazır" dedim.|물어봤어. 내가 '다 됐다'고 했어.|hazır = 준비된|neutral
-A|Ama hazır değil ki! Yarısı eksik.|근데 안 됐잖아! 절반이 비었어.|eksik = 빠진, 모자란|flustered|d
+A|Ama hazır değil ki! Sonuç kısmı eksik.|근데 안 됐잖아! 결론 부분이 비었어.|sonuç = 결론, 결과|flustered|d
 B|Biliyorum. Dün gece ben bitirdim.|알아. 어젯밤에 내가 끝냈어.|bitirdim = 끝냈어|gentle
 A|Sen mi bitirdin? Neden?|네가 끝냈다고? 왜?|neden = 왜|surprised
 B|Çok yorgundun. Uyandırmak istemedim.|너 너무 피곤해 보였어. 깨우기 싫었어.|uyandırmak = 깨우다|gentle
@@ -113,12 +113,12 @@ A|Neden? Yanlış bir şey mi var?|왜? 뭐 틀린 거 있어?|yanlış = 틀린
 B|Yok. Adını ben yazdım, soyadını bilemedim.|아니. 네 이름은 내가 썼는데, 성을 몰랐어.|soyadı = 성|amused|e=yok
 A|Üç aydır beraberiz! Yok artık!|우리 석 달을 같이 일했는데! 말도 안 돼!|üç aydır = 석 달째|tsukkomi|e=yok artık
 === r2_work_s03 | long | casual | 7 | reveal | 🫖
-B|Mesai bitti sonunda. Çok yoruldum.|드디어 근무 끝났다. 너무 피곤해.|mesai = 근무 시간 · yoruldum = 피곤해|sad
+B|Mesai bitti sonunda. Bugün çok meşguldük.|드디어 근무 끝났다. 오늘 진짜 바빴어.|meşgul = 바쁜|sad
 A|Ben de. Bugün hiç oturmadım.|나도. 오늘 한 번도 못 앉았어.|hiç oturmadım = 한 번도 못 앉았어|sad
 B|Bir çay içelim mi? Köşede güzel bir yer var.|차이 한잔할까? 모퉁이에 좋은 데 있어.|içelim mi = 마실까?|gentle|d
 A|Olur ama uzun kalamam.|좋아, 근데 오래는 못 있어.|uzun kalamam = 오래 못 있어|neutral|e=olur
 B|Neden? Bir planın mı var?|왜? 약속 있어?|plan = 약속, 계획|neutral
-A|Yok, sadece erken yatacağım.|아니, 그냥 일찍 자려고.|erken yatmak = 일찍 자다|neutral|e=yok
+A|Yok, sadece erken yatıp dinleneceğim.|아니, 그냥 일찍 누워서 쉬려고.|dinlenmek = 쉬다|neutral|e=yok
 B|Yarım saat, söz. Çay benden.|30분만, 약속. 차이는 내가 살게.|söz = 약속 · benden = 내가 낼게|cheerful
 A|Senden mi? Hayırdır, bir şey mi oldu?|네가 산다고? 무슨 일이야, 뭔 일 있었어?|hayırdır = 무슨 일이야|teasing|e=hayırdır
 B|Yarın izin alacağım. Yerime sen bakar mısın?|내일 휴가 낼 거야. 내 일 좀 봐 줄래?|izin almak = 휴가를 내다|shy
@@ -129,7 +129,7 @@ A|Hoş bulduk teyze. Elinize sağlık, çok güzel kokuyor.|반갑습니다 아�
 B|Afiyet olsun. Hadi, tabağını ver.|맛있게 먹어라. 자, 접시 줘.|afiyet olsun = 맛있게 드세요|cheerful|e=afiyet olsun
 A|Az olsun lütfen. Çok yiyemem.|조금만 주세요. 많이 못 먹어요.|az olsun = 조금만요|polite|d
 B|Az mı? Çok zayıfsın, ye biraz!|조금? 너 너무 말랐어, 좀 먹어!|zayıf = 마른|tsukkomi
-A|Tamam teyze. Mmm, çok lezzetli!|네 아주머니. 음, 정말 맛있어요!|lezzetli = 맛있는|excited
+A|Tamam teyze. Mmm, tadı harika!|네 아주머니. 음, 맛이 끝내줘요!|tadı = 맛이|excited
 B|Beğendin mi? Dur, biraz daha koyayım.|맛있어? 잠깐, 조금 더 줄게.|koyayım = 담아 줄게|cheerful|e=dur
 A|Yok, doydum, çok sağ olun!|아니에요, 배불러요, 정말 감사해요!|doydum = 배불러요|flustered
 B|Doymadın, doymadın. Bak, dolma da var.|안 불렀어, 안 불렀어. 봐, 돌마도 있어.|dolma = 속을 채운 채소 요리|teasing
@@ -138,7 +138,7 @@ B|Bir tane olmaz! Beş tane koydum.|하나는 안 되지! 다섯 개 담았다.|
 === r2_culture_s02 | long | casual | 7 | slip | 🙏
 B|Yarın bayram. Bizim eve geliyorsun, değil mi?|내일 명절이야. 우리 집 오는 거지?|bayram = 명절|excited
 A|Geliyorum. Ama ne yapacağımı bilmiyorum.|갈게. 근데 뭘 해야 할지 모르겠어.|ne yapacağımı bilmiyorum = 뭘 할지 모르겠어|worried|e=bilmiyorum
-B|Kolay. Önce büyüklerin elini öpersin.|쉬워. 먼저 어른들 손에 입을 맞춰.|büyükler = 어른들 · el öpmek = 손에 입 맞추다|neutral
+B|Kolay. Önce büyüklerin elini öpersin. Saygı için.|쉬워. 먼저 어른들 손에 입을 맞춰. 공경의 뜻으로.|saygı = 공경, 존중|neutral
 A|Elini mi? Nasıl yani?|손에? 어떻게?|nasıl yani = 그게 어떻게 하는 건데|surprised|e=yani
 B|Öpüp alnına koyarsın. Bak, böyle.|입 맞추고 이마에 대. 봐, 이렇게.|alın = 이마 · böyle = 이렇게|gentle|e=bak
 A|Tamam. Sonra ne diyorum?|알았어. 그다음엔 뭐라고 해?|ne diyorum = 뭐라고 해|neutral
@@ -146,7 +146,7 @@ B|"İyi bayramlar" dersin. Bu kadar.|'이이 바이람라르'라고 하면 돼. 
 A|Şimdi deneyeyim. Elini ver.|지금 해 볼게. 손 줘 봐.|deneyeyim = 해 볼게|cheerful
 B|Bana mı? Ben senden gencim ya!|나한테? 내가 너보다 어린데!|genç = 젊은, 어린|tsukkomi|e=ya
 A|Olsun, pratik yapıyorum. İyi bayramlar!|괜찮아, 연습하는 거야. 이이 바이람라르!|pratik yapmak = 연습하다|amused|e=olsun
-B|Dedem seni çok sevecek. Belki harçlık bile verir!|우리 할아버지가 널 엄청 좋아하시겠다. 용돈도 주실걸!|harçlık = 용돈|amused
+B|Dedem seni çok sevecek. Hatta harçlık bile verir!|우리 할아버지가 널 엄청 좋아하시겠다. 심지어 용돈도 주실걸!|hatta = 심지어|amused
 === r2_culture_s03 | long | casual | 8 | emotion | ☕
 B|Kahven bitti mi? Fincanı ters çevir.|커피 다 마셨어? 잔 뒤집어.|fincan = 잔 · ters çevir = 뒤집어|excited
 A|Neden? Ne yapacaksın?|왜? 뭐 하려고?|ne yapacaksın = 뭐 할 건데|surprised
@@ -156,12 +156,12 @@ B|İnanmam ama çok eğlenceli. Aç bakalım.|안 믿는데 재밌잖아. 열어
 A|Tamam, açtım. Ne görüyorsun?|응, 열었어. 뭐가 보여?|ne görüyorsun = 뭐가 보여|cheerful|d
 B|Bir yol var. Uzun bir yolculuk.|길이 하나 있어. 긴 여행.|yolculuk = 여행길|neutral
 A|Doğru! Başka ne var?|맞아! 또 뭐 있어?|başka = 또, 다른|excited
-B|Bir de kalp var. Sana yakın biri.|그리고 하트가 있어. 네 가까이 있는 누군가.|kalp = 하트, 마음 · yakın biri = 가까운 누군가|shy
+B|Bir de kalp var. Yani aşk var.|그리고 하트가 있어. 그러니까 사랑이 있다는 거야.|aşk = 사랑|shy
 A|Kim acaba? Adı yazıyor mu?|누굴까? 이름도 써 있어?|acaba = ~일까|teasing
 B|Şey… Burası biraz karışık. Neyse!|그게… 여긴 좀 복잡하네. 아무튼!|karışık = 복잡한 · neyse = 아무튼|flustered|e=şey;e=neyse
 === r2_love_s01 | long | casual | 8 | emotion | 🎟️
 A|Elif, cumartesi boş musun?|엘리프, 토요일에 시간 있어?|boş musun = 시간 있어?|shy|d
-B|Boşum. Neden sordun?|있어. 왜 물어봐?|neden sordun = 왜 물어봤어|neutral
+B|Boşum. Niye sordun?|있어. 왜 물어봐?|niye = 왜(편한 말)|neutral
 A|Şey… İki tane konser bileti var.|그게… 콘서트 표가 두 장 있어.|bilet = 표|flustered|e=şey
 B|Güzelmiş. Kiminle gidiyorsun?|좋겠다. 누구랑 가?|kiminle = 누구랑|teasing
 A|Bir arkadaş gelemedi. Bilet boşa gitmesin.|친구 하나가 못 오게 됐어. 표가 아깝잖아.|boşa gitmesin = 헛되지 않게|stiff
@@ -179,7 +179,7 @@ A|Ne oldu? Dinliyorum.|무슨 일인데? 듣고 있어.|dinliyorum = 듣고 있�
 B|Çiçekçide bekledim. Sıra çok uzundu.|꽃집에서 기다렸어. 줄이 엄청 길었어.|çiçekçi = 꽃집 · sıra = 줄|shy
 A|Çiçekçi mi? Neden çiçekçi?|꽃집? 왜 꽃집이야?|neden = 왜|surprised
 B|Bunlar senin için. Bugün tanışalı altı ay oldu.|이거 네 거야. 오늘이 우리 만난 지 여섯 달이야.|tanışalı = 만난 지|gentle|s
-A|Sen bunu hatırladın mı? Ben unutmuşum.|이걸 기억했어? 난 잊고 있었네.|hatırladın mı = 기억했어?|shy
+A|Sen bunu hatırladın mı? Ben unutmuşum, çok üzüldüm.|이걸 기억했어? 난 잊고 있었네, 미안해서 어쩌지.|üzüldüm = 속상해, 미안해|shy
 B|Olsun. O zaman bir dahaki sefere sen geç kal.|괜찮아. 그럼 다음엔 네가 늦어.|bir dahaki sefere = 다음번엔|teasing|e=olsun
 === r2_love_s03 | chat | chat | 7 | emotion | 😒
 B|Bugün kiminle yemek yedin?|오늘 누구랑 밥 먹었어?|kiminle = 누구랑|stiff
@@ -196,7 +196,7 @@ A|Yarın seninle yiyelim. Sen de gül ama!|내일은 너랑 먹자. 너도 웃�
 A|Zeynep, sana bir şey soracağım.|제이넵, 뭐 하나 물어볼게.|soracağım = 물어볼게|shy
 B|Sor bakalım. Ne oldu?|물어봐. 무슨 일인데?|sor bakalım = 어디 물어봐|neutral|e=ne oldu
 A|Emre nasıl biri sence?|에므레 어떤 사람 같아?|nasıl biri = 어떤 사람 · sence = 네 생각엔|shy|d
-B|İyi biri. Az konuşur ama dürüsttür.|좋은 사람이야. 말은 적은데 솔직해.|dürüst = 솔직한, 정직한|neutral
+B|İyi biri. Az konuşur ama asla yalan söylemez.|좋은 사람이야. 말은 적은데 절대 거짓말은 안 해.|yalan söylemek = 거짓말하다|neutral
 A|Peki sevgilisi var mı, biliyor musun?|그럼 애인 있는지 알아?|sevgili = 애인|flustered
 B|Bilmem. Neden sordun ki?|몰라. 근데 왜 물어?|neden sordun ki = 왜 묻는데|teasing|e=bilmem
 A|Hiç! Bir arkadaşım merak ediyor.|아니야! 내 친구가 궁금해해서.|merak ediyor = 궁금해해|flustered|s

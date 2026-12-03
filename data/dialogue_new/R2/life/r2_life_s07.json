@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Yürüyor musunuz? Bu yağmurda mı?",
-   "rd": "위뤼요르 무수누즈? 부 야무르다 므?",
-   "ko": "걷고 계신다고요? 이 빗속에요?",
-   "note": "bu yağmurda = 이 빗속에",
+   "tl": "Yürüyor musunuz? Bu soğukta, bu yağmurda mı?",
+   "rd": "위뤼요르 무수누즈? 부 소욱타, 부 야무르다 므?",
+   "ko": "걷고 계신다고요? 이 추위에, 이 빗속에요?",
+   "note": "soğuk = 추위",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -106,10 +106,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Boş verin pideyi! Siz iyi misiniz?",
-   "rd": "보시 베린 피데이! 시즈 이이 미시니즈?",
-   "ko": "피데는 됐어요! 괜찮으세요?",
-   "note": "boş verin = 그건 됐어요",
+   "tl": "Boş verin pideyi! Siz iyi misiniz? Endişelendim.",
+   "rd": "보시 베린 피데이! 시즈 이이 미시니즈? 엔디셸렌딤.",
+   "ko": "피데는 됐어요! 괜찮으세요? 걱정했어요.",
+   "note": "endişelenmek = 걱정하다",
    "tags": [],
    "new": [],
    "emotion": "worried"

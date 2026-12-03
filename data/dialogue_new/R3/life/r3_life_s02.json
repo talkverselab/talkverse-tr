@@ -145,10 +145,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Kaldıramıyorum! Eyvah, komşu da çıkmak istiyor.",
-   "rd": "칼드라므요룸! 에이바흐, 콤슈 다 측막 이스티요르.",
-   "ko": "못 들겠어요! 큰일이다, 이웃도 나가려고 해요.",
-   "note": "kaldıramıyorum = 못 들겠어요",
+   "tl": "Kaldıramıyorum! Sıkıştı! Eyvah, komşu da çıkmak istiyor.",
+   "rd": "칼드라므요룸! 스크시트! 에이바흐, 콤슈 다 측막 이스티요르.",
+   "ko": "못 들겠어요! 끼었어요! 큰일이다, 이웃도 나가려고 해요.",
+   "note": "sıkıştı = 끼었어요",
    "tags": [
     "expr:eyvah"
    ],
@@ -184,10 +184,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "tl": "Dedim size. Şimdi sırada buzdolabı var.",
-   "rd": "데딤 시제. 심디 스라다 부즈돌라브 바르.",
-   "ko": "제가 그랬잖아요. 이제 다음은 냉장고예요.",
-   "note": "sırada = 다음 차례에",
+   "tl": "Dedim size. Şimdilik bu kadar, sırada buzdolabı var.",
+   "rd": "데딤 시제. 심딜릭 부 카다르, 스라다 부즈돌라브 바르.",
+   "ko": "제가 그랬잖아요. 일단 여기까지, 다음은 냉장고예요.",
+   "note": "şimdilik = 일단은",
    "tags": [],
    "new": [],
    "emotion": "amused"

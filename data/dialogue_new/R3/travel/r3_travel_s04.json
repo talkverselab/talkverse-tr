@@ -177,10 +177,10 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "İnanamıyorum! Parası bile duruyor. O teyzeyi bulmam lazım!",
-   "rd": "이나나므요룸! 파라스 빌레 두루요르. 오 테이제이 불맘 라즘!",
-   "ko": "믿을 수가 없어요! 돈도 그대로예요. 그 아주머니를 찾아야겠어요!",
-   "note": "inanamıyorum = 믿을 수가 없어요",
+   "tl": "İnanamıyorum! Parası bile duruyor. Minnettarım, o teyzeyi bulmam lazım!",
+   "rd": "이나나므요룸! 파라스 빌레 두루요르. 민네타름, 오 테이제이 불맘 라즘!",
+   "ko": "믿을 수가 없어요! 돈도 그대로예요. 정말 감사해요, 그 아주머니를 찾아야겠어요!",
+   "note": "minnettarım = 정말 감사해요",
    "tags": [],
    "new": [],
    "emotion": "excited"

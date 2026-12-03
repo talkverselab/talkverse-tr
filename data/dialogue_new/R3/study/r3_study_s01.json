@@ -86,10 +86,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Haklısınız. Ama kaynakların hepsi Türkçe, çok yavaş okuyorum.",
-   "rd": "하클르스느즈. 아마 카이나클라른 헵시 튀르크체, 촉 야바시 오쿠요룸.",
-   "ko": "맞는 말씀이에요. 근데 자료가 전부 터키어라 읽는 게 너무 느려요.",
-   "note": "kaynak = 자료",
+   "tl": "Haklısınız. Ama kaynakların hepsi Türkçe, genelde çok yavaş okuyorum.",
+   "rd": "하클르스느즈. 아마 카이나클라른 헵시 튀르크체, 게넬데 촉 야바시 오쿠요룸.",
+   "ko": "맞는 말씀이에요. 근데 자료가 전부 터키어라 대체로 읽는 게 너무 느려요.",
+   "note": "genelde = 대체로",
    "tags": [],
    "new": [],
    "emotion": "shy"

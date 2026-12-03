@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Kolay. Önce büyüklerin elini öpersin.",
-   "rd": "콜라이. 왼제 뷔위클레린 엘리니 외페르신.",
-   "ko": "쉬워. 먼저 어른들 손에 입을 맞춰.",
-   "note": "büyükler = 어른들 · el öpmek = 손에 입 맞추다",
+   "tl": "Kolay. Önce büyüklerin elini öpersin. Saygı için.",
+   "rd": "콜라이. 왼제 뷔위클레린 엘리니 외페르신. 사이그 이친.",
+   "ko": "쉬워. 먼저 어른들 손에 입을 맞춰. 공경의 뜻으로.",
+   "note": "saygı = 공경, 존중",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -159,10 +159,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Dedem seni çok sevecek. Belki harçlık bile verir!",
-   "rd": "데뎀 세니 촉 세베젝. 벨키 하르칠륵 빌레 베리르!",
-   "ko": "우리 할아버지가 널 엄청 좋아하시겠다. 용돈도 주실걸!",
-   "note": "harçlık = 용돈",
+   "tl": "Dedem seni çok sevecek. Hatta harçlık bile verir!",
+   "rd": "데뎀 세니 촉 세베젝. 하타 하르칠륵 빌레 베리르!",
+   "ko": "우리 할아버지가 널 엄청 좋아하시겠다. 심지어 용돈도 주실걸!",
+   "note": "hatta = 심지어",
    "tags": [],
    "new": [],
    "emotion": "amused"

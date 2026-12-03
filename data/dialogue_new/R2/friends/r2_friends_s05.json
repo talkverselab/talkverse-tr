@@ -21,10 +21,9 @@
  "twist": 7,
  "twist_type": "reveal",
  "flags": [],
- "goal": "주말에 산이냐 바다냐 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "주말에 산이냐 바다냐 — 핵심 표현 2개를 소리와 함께 따라 말한다",
  "expressions": [
   "bence",
-  "çok güzel",
   "şey"
  ],
  "review": {
@@ -58,10 +57,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Deniz mi? Bence dağa gidelim. Serin olur.",
-   "rd": "데니즈 미? 벤제 다아 기델림. 세린 올루르.",
-   "ko": "바다? 난 산에 가자. 시원하잖아.",
-   "note": "serin = 시원한 · bence = 내 생각엔",
+   "tl": "Deniz mi? Bence dağa gidelim. Orman serin olur.",
+   "rd": "데니즈 미? 벤제 다아 기델림. 오르만 세린 올루르.",
+   "ko": "바다? 난 산에 가자. 숲은 시원하잖아.",
+   "note": "orman = 숲",
    "tags": [
     "expr:bence"
    ],
@@ -82,13 +81,11 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yürürüz, piknik yaparız. Çok güzel olur.",
-   "rd": "위뤼뤼즈, 픽닉 야파르즈. 촉 귀젤 올루르.",
-   "ko": "걷고, 소풍 하고. 진짜 좋을 거야.",
-   "note": "piknik yapmak = 소풍 하다",
-   "tags": [
-    "expr:çok güzel"
-   ],
+   "tl": "Yürürüz, piknik yaparız. Hem de eğleniriz.",
+   "rd": "위뤼뤼즈, 픽닉 야파르즈. 헴 데 엘레니리즈.",
+   "ko": "걷고, 소풍 하고. 재미도 있고.",
+   "note": "hem de = 게다가 · eğlenmek = 즐기다",
+   "tags": [],
    "new": [],
    "emotion": "cheerful"
   },

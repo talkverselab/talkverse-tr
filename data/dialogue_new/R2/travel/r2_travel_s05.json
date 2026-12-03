@@ -95,10 +95,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bir dakika, kat görevlisine soruyorum.",
-   "rd": "비르 다키카, 캇 괴레블리시네 소루요룸.",
-   "ko": "잠깐만요, 층 담당자한테 물어볼게요.",
-   "note": "soruyorum = 물어볼게요",
+   "tl": "Bir dakika, kat görevlisini çağırıyorum.",
+   "rd": "비르 다키카, 캇 괴레블리시니 차으르요룸.",
+   "ko": "잠깐만요, 층 담당자를 부를게요.",
+   "note": "çağırmak = 부르다",
    "tags": [
     "expr:bir dakika"
    ],
@@ -119,10 +119,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Şarj aleti yok. Ama bir pasaport bulmuşlar.",
-   "rd": "샤르즈 알레티 욕. 아마 비르 파사포르트 불무실라르.",
-   "ko": "충전기는 없대요. 근데 여권을 하나 찾았대요.",
-   "note": "bulmuşlar = 찾았대요",
+   "tl": "Şarj aleti yok. Ama bir çanta bulmuşlar.",
+   "rd": "샤르즈 알레티 욕. 아마 비르 찬타 불무실라르.",
+   "ko": "충전기는 없대요. 근데 가방을 하나 찾았대요.",
+   "note": "çanta = 가방",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -130,10 +130,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Pasaport mu? Eyvah, benim olabilir!",
-   "rd": "파사포르트 무? 에이바흐, 베님 올라빌리르!",
-   "ko": "여권이요? 헉, 제 것일 수도 있어요!",
-   "note": "olabilir = ~일 수도 있어요",
+   "tl": "Çanta mı? Eyvah, pasaportum onun içinde!",
+   "rd": "찬타 므? 에이바흐, 파사포르툼 오눈 이친데!",
+   "ko": "가방이요? 헉, 제 여권이 그 안에 있어요!",
+   "note": "onun içinde = 그 안에",
    "tags": [
     "expr:eyvah"
    ],
@@ -143,10 +143,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Evet, sizin. Şarj aleti de içindeymiş!",
-   "rd": "에벳, 시진. 샤르즈 알레티 데 이친데이미시!",
-   "ko": "네, 손님 거예요. 충전기도 그 안에 있었대요!",
-   "note": "içindeymiş = 안에 있었대요",
+   "tl": "Evet, sizin. Şarj aleti de çantadaymış!",
+   "rd": "에벳, 시진. 샤르즈 알레티 데 찬타다이므시!",
+   "ko": "네, 손님 거예요. 충전기도 가방에 있었대요!",
+   "note": "çantadaymış = 가방에 있었대요",
    "tags": [],
    "new": [],
    "emotion": "amused"

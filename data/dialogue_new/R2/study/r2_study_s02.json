@@ -45,10 +45,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ben slaytları hazırlayabilirim.",
-   "rd": "벤 스라이틀라르 하즈를라야빌리림.",
-   "ko": "내가 슬라이드 만들 수 있어.",
-   "note": "hazırlayabilirim = 준비할 수 있어",
+   "tl": "Ben slaytları ve resimleri hazırlayabilirim.",
+   "rd": "벤 스라이틀라르 베 레심레리 하즈를라야빌리림.",
+   "ko": "내가 슬라이드랑 그림을 준비할 수 있어.",
+   "note": "resim = 그림",
    "tags": [
     "dictation"
    ],
@@ -93,10 +93,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Herkesin önünde heyecanlanıyorum ama.",
-   "rd": "헤르케신 외뉜데 헤예잔라느요룸 아마.",
+   "tl": "Herkesin önünde heyecan yapıyorum ama.",
+   "rd": "헤르케신 외뉜데 헤예잔 야프요룸 아마.",
    "ko": "근데 사람들 앞에선 떨려.",
-   "note": "heyecanlanıyorum = 떨려",
+   "note": "heyecan yapmak = 떨다",
    "tags": [],
    "new": [],
    "emotion": "worried"

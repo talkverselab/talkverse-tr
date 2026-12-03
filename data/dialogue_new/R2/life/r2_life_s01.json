@@ -22,13 +22,12 @@
  "twist": 9,
  "twist_type": "reveal",
  "flags": [],
- "goal": "집 보러 가서 월세 흥정하기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "goal": "집 보러 가서 월세 흥정하기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
  "expressions": [
   "hoş geldiniz",
   "ne kadar",
   "olur",
-  "bir dakika",
-  "tabii"
+  "bir dakika"
  ],
  "review": {
   "draft": "claude 2026-12-03"
@@ -61,10 +60,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Maalesef yok. Ama manzara çok güzel!",
-   "rd": "마알레세프 욕. 아마 만자라 촉 귀젤!",
-   "ko": "아쉽게도 없어요. 대신 전망이 아주 좋아요!",
-   "note": "maalesef = 아쉽게도",
+   "tl": "Maalesef yok. Ama manzara mükemmel!",
+   "rd": "마알레세프 욕. 아마 만자라 뮈켐멜!",
+   "ko": "아쉽게도 없어요. 대신 전망이 끝내줘요!",
+   "note": "mükemmel = 완벽한, 끝내주는",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -123,13 +122,11 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Tabii, bekliyorum. Hiç acelem yok.",
-   "rd": "타비이, 베클리요룸. 히치 아젤렘 욕.",
-   "ko": "그럼요, 기다릴게요. 전혀 급하지 않아요.",
-   "note": "acelem yok = 급하지 않아요",
-   "tags": [
-    "expr:tabii"
-   ],
+   "tl": "Elbette, bekliyorum. Vaktim var.",
+   "rd": "엘베테, 베클리요룸. 박팀 바르.",
+   "ko": "물론이죠, 기다릴게요. 시간 있어요.",
+   "note": "elbette = 물론이죠 · vakit = 시간",
+   "tags": [],
    "new": [],
    "emotion": "gentle"
   },
@@ -147,10 +144,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Tamam ama mutfağa bir daha bakayım.",
-   "rd": "타맘 아마 무트파아 비르 다하 바카이음.",
-   "ko": "좋아요, 근데 부엌 한 번 더 볼게요.",
-   "note": "bir daha bakayım = 한 번 더 볼게요",
+   "tl": "Tamam ama mutfağa yeniden bakayım.",
+   "rd": "타맘 아마 무트파아 예니덴 바카이음.",
+   "ko": "좋아요, 근데 부엌 다시 한번 볼게요.",
+   "note": "yeniden = 다시",
    "tags": [],
    "new": [],
    "emotion": "amused"

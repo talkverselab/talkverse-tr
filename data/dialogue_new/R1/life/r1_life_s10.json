@@ -22,10 +22,9 @@
  "twist": 6,
  "twist_type": "reveal",
  "flags": [],
- "goal": "휴대폰 충전할 곳 묻기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "휴대폰 충전할 곳 묻기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
  "expressions": [
   "süper",
-  "kusura bakma",
   "şaka şaka"
  ],
  "review": {
@@ -35,10 +34,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Can, şarjım bitiyor. Priz var mı?",
-   "rd": "잔, 샤르즘 비티요르. 프리즈 바르 므?",
-   "ko": "잔, 나 배터리 다 돼 가. 콘센트 있어?",
-   "note": "şarjım bitiyor = 배터리가 다 돼 가",
+   "tl": "Can, şarjım bitiyor. Prizi kullanabilir miyim?",
+   "rd": "잔, 샤르즘 비티요르. 프리지 쿨라나빌리르 미임?",
+   "ko": "잔, 나 배터리 다 돼 가. 콘센트 써도 돼?",
+   "note": "kullanabilir miyim = 써도 돼?",
    "tags": [
     "dictation"
    ],
@@ -48,10 +47,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Var. Şu masanın altında.",
-   "rd": "바르. 슈 마사는 알튼다.",
-   "ko": "있어. 저 테이블 밑에.",
-   "note": "var = 있어",
+   "tl": "Tabii. Şu masanın altında.",
+   "rd": "타비이. 슈 마사는 알튼다.",
+   "ko": "그럼. 저 테이블 밑에.",
+   "note": "tabii = 그럼",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -83,13 +82,11 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Evde kaldı. Kusura bakma.",
-   "rd": "에브데 칼드. 쿠수라 박마.",
-   "ko": "집에 두고 왔어. 미안.",
-   "note": "kusura bakma = 미안(친구에게)",
-   "tags": [
-    "expr:kusura bakma"
-   ],
+   "tl": "Evde kaldı. Kurtar beni, lütfen!",
+   "rd": "에브데 칼드. 쿠르타르 베니, 뤼트펜!",
+   "ko": "집에 두고 왔어. 나 좀 살려 줘, 제발!",
+   "note": "kurtar beni = 나 좀 살려 줘",
+   "tags": [],
    "new": [],
    "emotion": "flustered"
   },

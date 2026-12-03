@@ -134,10 +134,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Yok artık! Altı saat böyle mi gideceğim?",
-   "rd": "욕 아르특! 알트 사앗 뵈일레 미 기데제임?",
-   "ko": "말도 안 돼요! 여섯 시간을 그렇게 가요?",
-   "note": "yok artık = 말도 안 돼",
+   "tl": "Yok artık! Altı saat boyunca böyle mi?",
+   "rd": "욕 아르특! 알트 사앗 보윤자 뵈일레 미?",
+   "ko": "말도 안 돼요! 여섯 시간 내내 그렇게요?",
+   "note": "… boyunca = ~ 내내",
    "tags": [
     "expr:yok artık"
    ],
@@ -147,10 +147,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Kulaklık da satıyoruz. Yüz lira!",
-   "rd": "쿨라클륵 다 사트요루즈. 위즈 리라!",
-   "ko": "이어폰도 팔아요. 100리라!",
-   "note": "kulaklık = 이어폰",
+   "tl": "Kulaklık da satıyoruz. Muhtemelen lazım olacak!",
+   "rd": "쿨라클륵 다 사트요루즈. 무흐테멜렌 라즘 올라작!",
+   "ko": "이어폰도 팔아요. 아마 필요하실 거예요!",
+   "note": "muhtemelen = 아마",
    "tags": [],
    "new": [],
    "emotion": "teasing"

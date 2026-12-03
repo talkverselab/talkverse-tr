@@ -93,10 +93,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Beşte. Yani yarım saat sonra.",
-   "rd": "베시테. 야니 야름 사앗 손라.",
-   "ko": "5시요. 그러니까 30분 뒤예요.",
-   "note": "yani = 그러니까",
+   "tl": "Beşte. Yani yarım saatlik zamanınız var.",
+   "rd": "베시테. 야니 야름 사아틀릭 자마느느즈 바르.",
+   "ko": "5시요. 그러니까 30분어치 시간이 있어요.",
+   "note": "yarım saatlik = 30분짜리",
    "tags": [
     "expr:yani"
    ],
@@ -106,10 +106,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Yarım saat mi? Yarın geleyim o zaman!",
-   "rd": "야름 사앗 미? 야른 겔레임 오 자만!",
-   "ko": "30분이요? 그럼 내일 올게요!",
-   "note": "o zaman = 그럼",
+   "tl": "Yarım saat mi? Öyleyse yarın geleyim!",
+   "rd": "야름 사앗 미? 외일레이세 야른 겔레임!",
+   "ko": "30분이요? 그렇다면 내일 올게요!",
+   "note": "öyleyse = 그렇다면",
    "tags": [],
    "new": [],
    "emotion": "surprised"

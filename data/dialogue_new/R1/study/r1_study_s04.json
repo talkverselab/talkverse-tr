@@ -119,10 +119,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Şşt! Burası kütüphane!",
-   "rd": "스트! 부라스 퀴튑하네!",
-   "ko": "쉿! 여기 도서관이야!",
-   "note": "kütüphane = 도서관",
+   "tl": "Hey! Burası kütüphane, sessiz ol!",
+   "rd": "헤이! 부라스 퀴튑하네, 세시즈 올!",
+   "ko": "야! 여기 도서관이야, 조용히 해!",
+   "note": "hey = 야 · sessiz ol = 조용히 해",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

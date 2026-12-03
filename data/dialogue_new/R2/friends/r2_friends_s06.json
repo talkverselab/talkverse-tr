@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Değil mi? Son sahne nasıldı ama!",
-   "rd": "데일 미? 손 사흐네 나슬드 아마!",
-   "ko": "그렇지? 근데 마지막 장면 어땠어!",
-   "note": "son sahne = 마지막 장면",
+   "tl": "Değil mi? Son bölüm nasıldı ama!",
+   "rd": "데일 미? 손 뵐륌 나슬드 아마!",
+   "ko": "그렇지? 근데 마지막 회 어땠어!",
+   "note": "bölüm = (드라마) 회",
    "tags": [],
    "new": [],
    "emotion": "excited"
@@ -70,9 +70,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Evet, son sahne… Çok etkileyiciydi.",
-   "rd": "에벳, 손 사흐네… 촉 에트킬레이지이디.",
-   "ko": "응, 마지막 장면… 되게 인상적이었어.",
+   "tl": "Evet, son bölüm… Çok etkileyiciydi.",
+   "rd": "에벳, 손 뵐륌… 촉 에트킬레이지이디.",
+   "ko": "응, 마지막 회… 되게 인상적이었어.",
    "note": "etkileyici = 인상적인",
    "tags": [],
    "new": [],
@@ -81,10 +81,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Kadın gidince ağladın mı sen de?",
-   "rd": "카든 기딘제 알라든 므 센 데?",
+   "tl": "Kadın terk edince ağladın mı sen de?",
+   "rd": "카든 테르크 에딘제 알라든 므 센 데?",
    "ko": "여자가 떠날 때 너도 울었어?",
-   "note": "gidince = 떠날 때 · ağladın mı = 울었어?",
+   "note": "terk etmek = 떠나다, 버리다",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -92,8 +92,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Kadın mı gitti? Yani… evet, çok ağladım.",
-   "rd": "카든 므 기티? 야니… 에벳, 촉 알라듬.",
+   "tl": "Kadın mı terk etti? Yani… evet, çok ağladım.",
+   "rd": "카든 므 테르크 에티? 야니… 에벳, 촉 알라듬.",
    "ko": "여자가 떠났어? 그러니까… 응, 엄청 울었어.",
    "note": "yani = 그러니까",
    "tags": [

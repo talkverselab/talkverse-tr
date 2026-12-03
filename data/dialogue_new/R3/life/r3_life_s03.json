@@ -182,10 +182,10 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Tamam. Bir de o paketi tamamen kapatın lütfen!",
-   "rd": "타맘. 비르 데 오 파케티 타마멘 카파튼 뤼트펜!",
-   "ko": "네. 그리고 그 패키지는 완전히 해지해 주세요!",
-   "note": "kapatın = 해지해 주세요",
+   "tl": "Tamam. Bir de o paketi derhal kapatın lütfen!",
+   "rd": "타맘. 비르 데 오 파케티 데르할 카파튼 뤼트펜!",
+   "ko": "네. 그리고 그 패키지는 당장 해지해 주세요!",
+   "note": "derhal = 당장",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

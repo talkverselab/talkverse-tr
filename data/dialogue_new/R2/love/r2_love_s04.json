@@ -71,10 +71,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "İyi biri. Az konuşur ama dürüsttür.",
-   "rd": "이이 비리. 아즈 코누슈르 아마 뒤뤼스튀르.",
-   "ko": "좋은 사람이야. 말은 적은데 솔직해.",
-   "note": "dürüst = 솔직한, 정직한",
+   "tl": "İyi biri. Az konuşur ama asla yalan söylemez.",
+   "rd": "이이 비리. 아즈 코누슈르 아마 아슬라 얄란 쇠일레메즈.",
+   "ko": "좋은 사람이야. 말은 적은데 절대 거짓말은 안 해.",
+   "note": "yalan söylemek = 거짓말하다",
    "tags": [],
    "new": [],
    "emotion": "neutral"

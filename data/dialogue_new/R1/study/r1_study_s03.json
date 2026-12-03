@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "On. Bir, sıfır.",
-   "rd": "온. 비르, 스프르.",
-   "ko": "10이요. 1, 0.",
-   "note": "sıfır = 0",
+   "tl": "On. Bir, sıfır diye yazılır.",
+   "rd": "온. 비르, 스프르 디예 야즐르르.",
+   "ko": "10이요. 1, 0이라고 써요.",
+   "note": "yazılır = 쓰인다, 그렇게 쓴다",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -106,10 +106,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Aferin! Soru sormak çok güzel.",
-   "rd": "아페린! 소루 소르막 촉 귀젤.",
-   "ko": "잘했어요! 질문하는 건 참 좋은 거예요.",
-   "note": "aferin = 잘했어요",
+   "tl": "Aferin! Gördüğün gibi çok kolay.",
+   "rd": "아페린! 괴르뒤윈 기비 촉 콜라이.",
+   "ko": "잘했어요! 보다시피 아주 쉽죠.",
+   "note": "gördüğün gibi = 보다시피",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

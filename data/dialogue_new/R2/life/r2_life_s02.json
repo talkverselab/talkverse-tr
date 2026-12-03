@@ -74,10 +74,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ses var mı? Garip bir ses?",
-   "rd": "세스 바르 므? 가립 비르 세스?",
+   "tl": "Ses var mı? Tuhaf bir ses?",
+   "rd": "세스 바르 므? 투하프 비르 세스?",
    "ko": "소리 나요? 이상한 소리요?",
-   "note": "garip = 이상한",
+   "note": "tuhaf = 이상한",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -131,10 +131,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Eyvah! Ben az önce açtım.",
-   "rd": "에이바흐! 벤 아즈 왼제 아치틈.",
-   "ko": "헉! 저 방금 열었는데요.",
-   "note": "eyvah = 헉 · az önce = 방금",
+   "tl": "Eyvah! Ben az önce açtım. Her yer su dolu!",
+   "rd": "에이바흐! 벤 아즈 왼제 아치틈. 헤르 예르 수 돌루!",
+   "ko": "헉! 저 방금 열었는데요. 온통 물바다예요!",
+   "note": "dolu = 가득한",
    "tags": [
     "expr:eyvah"
    ],
@@ -144,10 +144,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Tamam, bir saate oradayım. Havlu hazırlayın!",
-   "rd": "타맘, 비르 사아테 오라다이음. 하블루 하즈를라이은!",
-   "ko": "알았어요, 한 시간 안에 갈게요. 수건 준비하세요!",
-   "note": "bir saate = 한 시간 안에",
+   "tl": "Tamam, bir saate oradayım. Sakın dokunmayın!",
+   "rd": "타맘, 비르 사아테 오라다이음. 사큰 도쿤마이은!",
+   "ko": "알았어요, 한 시간 안에 갈게요. 절대 건드리지 마세요!",
+   "note": "sakın = 절대 (하지 마) · dokunmak = 건드리다",
    "tags": [],
    "new": [],
    "emotion": "amused"

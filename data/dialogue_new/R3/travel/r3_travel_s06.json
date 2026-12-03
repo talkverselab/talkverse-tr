@@ -58,10 +58,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Aynen. Arkadaşım son dakika iptal etti.",
-   "rd": "아이넨. 아르카다심 손 다키카 입탈 에티.",
-   "ko": "맞아. 친구가 막판에 취소했어.",
-   "note": "son dakika = 막판에 · iptal etmek = 취소하다",
+   "tl": "Aynen. Arkadaşım son dakika iptal etti, sinir oldum.",
+   "rd": "아이넨. 아르카다심 손 다키카 입탈 에티, 시니르 올둠.",
+   "ko": "맞아. 친구가 막판에 취소해서 열받았어.",
+   "note": "sinir olmak = 열받다",
    "tags": [
     "expr:aynen"
    ],

@@ -60,10 +60,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Burası şehir içi! Sınır elli.",
-   "rd": "부라스 셰히르 이치! 스느르 엘리.",
-   "ko": "여긴 시내야! 제한이 50이야.",
-   "note": "sınır = 제한",
+   "tl": "Burası şehir içi! Hız sınırı elli.",
+   "rd": "부라스 셰히르 이치! 흐즈 스느르 엘리.",
+   "ko": "여긴 시내야! 제한 속도가 50이야.",
+   "note": "hız sınırı = 제한 속도",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"
@@ -128,10 +128,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Kalbim duracaktı. Elim hâlâ titriyor.",
-   "rd": "칼빔 두라작트. 엘림 할라 티트리요르.",
-   "ko": "심장 멎는 줄 알았어. 손이 아직도 떨려.",
-   "note": "titriyor = 떨려",
+   "tl": "Kalbim duracaktı. Elim hâlâ titriyor, çok gerginim.",
+   "rd": "칼빔 두라작트. 엘림 할라 티트리요르, 촉 게르기님.",
+   "ko": "심장 멎는 줄 알았어. 손이 아직도 떨려, 너무 긴장돼.",
+   "note": "gergin = 긴장한",
    "tags": [],
    "new": [],
    "emotion": "worried"

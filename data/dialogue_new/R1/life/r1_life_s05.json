@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Aa, ben de üçteyim!",
-   "rd": "아아, 벤 데 위치테임!",
-   "ko": "어머, 저도 3층이에요!",
-   "note": "ben de = 저도",
+   "tl": "Aa, biz de üçteyiz! Evimiz yan yana.",
+   "rd": "아아, 비즈 데 위치테이즈! 에비미즈 얀 야나.",
+   "ko": "어머, 저희도 3층이에요! 집이 바로 옆이네요.",
+   "note": "evimiz = 우리 집",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -108,10 +108,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bir şey lazım olursa kapımı çalın.",
-   "rd": "비르 셰이 라즘 올루르사 카프므 찰른.",
-   "ko": "필요한 거 있으면 문 두드리세요.",
-   "note": "lazım olursa = 필요하면",
+   "tl": "Kapımız hep açık. Çekinmeyin!",
+   "rd": "카프므즈 헵 아측. 체킨메인!",
+   "ko": "저희 문은 늘 열려 있어요. 어려워 마세요!",
+   "note": "kapımız = 우리 문 · çekinmeyin = 어려워 마세요",
    "tags": [],
    "new": [],
    "emotion": "gentle"

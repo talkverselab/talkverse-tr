@@ -95,10 +95,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Mavi bir ceket. Ama doğru maviyi bulamadım.",
-   "rd": "마비 비르 제켓. 아마 도루 마비이 불라마듬.",
-   "ko": "파란 재킷. 근데 딱 맞는 파랑을 못 찾았어.",
-   "note": "ceket = 재킷",
+   "tl": "Mavi bir ceket, belki bir de pantolon. Ama doğru maviyi bulamadım.",
+   "rd": "마비 비르 제켓, 벨키 비르 데 판톨론. 아마 도루 마비이 불라마듬.",
+   "ko": "파란 재킷, 어쩌면 바지도. 근데 딱 맞는 파랑을 못 찾았어.",
+   "note": "pantolon = 바지 · ceket = 재킷",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -117,10 +117,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "O çok koyuydu. Biraz daha açık olmalı.",
-   "rd": "오 촉 코유이두. 비라즈 다하 아측 올말르.",
-   "ko": "그건 너무 짙었어. 조금 더 밝아야 해.",
-   "note": "koyu = 짙은 · açık = 밝은",
+   "tl": "O çok koyuydu. Biraz daha açık, hafif bir mavi olmalı.",
+   "rd": "오 촉 코유이두. 비라즈 다하 아측, 하피프 비르 마비 올말르.",
+   "ko": "그건 너무 짙었어. 조금 더 밝고 연한 파랑이어야 해.",
+   "note": "hafif = 연한, 가벼운",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -128,10 +128,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Tamam, pes ediyorum. Ben şu bankta bekliyorum.",
-   "rd": "타맘, 페스 에디요룸. 벤 슈 반크타 베클리요룸.",
-   "ko": "됐어, 포기. 난 저 벤치에서 기다릴게.",
-   "note": "pes etmek = 포기하다 · bank = 벤치",
+   "tl": "Tamam, pes ediyorum. Alışveriş bitene kadar şu bankta bekliyorum.",
+   "rd": "타맘, 페스 에디요룸. 알르시베리시 비테네 카다르 슈 반크타 베클리요룸.",
+   "ko": "됐어, 포기. 쇼핑 끝날 때까지 저 벤치에서 기다릴게.",
+   "note": "alışveriş = 쇼핑 · pes etmek = 포기하다",
    "tags": [],
    "new": [],
    "emotion": "sad"

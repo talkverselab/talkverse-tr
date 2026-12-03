@@ -21,11 +21,10 @@
  "twist": 4,
  "twist_type": "chaos",
  "flags": [],
- "goal": "공항에서 시내 가는 버스 묻기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "공항에서 시내 가는 버스 묻기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
  "expressions": [
   "affedersiniz",
-  "eyvah",
-  "hadi"
+  "eyvah"
  ],
  "review": {
   "draft": "claude 2026-12-03"
@@ -94,23 +93,21 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Otobüste kartla ödeyin. Hadi, hadi!",
-   "rd": "오토뷔스테 카르틀라 외데인. 하디, 하디!",
-   "ko": "버스에서 카드로 내세요. 어서요, 어서!",
-   "note": "hadi = 어서",
-   "tags": [
-    "expr:hadi"
-   ],
+   "tl": "Otobüste kart ile ödeyin. Haydi, koşun!",
+   "rd": "오토뷔스테 카르트 일레 외데인. 하이디, 코슌!",
+   "ko": "버스에서 카드로 내세요. 자, 뛰세요!",
+   "note": "ile = ~로 · haydi = 자, 어서",
+   "tags": [],
    "new": [],
    "emotion": "excited"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Koşuyorum! İyi günler!",
-   "rd": "코슈요룸! 이이 귄레르!",
-   "ko": "뛸게요! 좋은 하루 되세요!",
-   "note": "iyi günler = 좋은 하루 되세요",
+   "tl": "Koşuyorum! Otobüsü yakalamam lazım!",
+   "rd": "코슈요룸! 오토뷔쉬 야칼라맘 라즘!",
+   "ko": "뛸게요! 버스를 잡아야 해요!",
+   "note": "yakalamak = 잡다",
    "tags": [],
    "new": [],
    "emotion": "excited"

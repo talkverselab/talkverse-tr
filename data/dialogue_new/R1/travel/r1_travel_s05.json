@@ -72,10 +72,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Tamam, buldum. Odanız üçüncü katta.",
-   "rd": "타맘, 불둠. 오다느즈 위췬쥐 카타.",
-   "ko": "네, 찾았어요. 방은 3층입니다.",
-   "note": "buldum = 찾았어요",
+   "tl": "Tamam, buldum. Odanız üçüncü katta bulunuyor.",
+   "rd": "타맘, 불둠. 오다느즈 위췬쥐 카타 불루누요르.",
+   "ko": "네, 찾았어요. 방은 3층에 있습니다.",
+   "note": "bulunuyor = (격식) 있습니다",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -96,10 +96,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Şifre: çayseverim. Hepsi küçük harf.",
-   "rd": "시프레 차이세베림. 헵시 퀴췩 하르프.",
-   "ko": "비밀번호는 'çayseverim'이에요. 전부 소문자요.",
-   "note": "çay severim = 차이를 좋아해요",
+   "tl": "Şifre: çayseverim. Odanın içinde de yazıyor.",
+   "rd": "시프레 차이세베림. 오다는 이친데 데 야즈요르.",
+   "ko": "비밀번호는 'çayseverim'이에요. 방 안에도 써 있어요.",
+   "note": "içinde = 안에",
    "tags": [],
    "new": [],
    "emotion": "neutral"

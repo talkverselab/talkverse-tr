@@ -22,9 +22,8 @@
  "twist": 8,
  "twist_type": "chaos",
  "flags": [],
- "goal": "미용실에서 원한 머리와 나온 머리 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "미용실에서 원한 머리와 나온 머리 — 핵심 표현 2개를 소리와 함께 따라 말한다",
  "expressions": [
-  "bence",
   "yok artık",
   "neyse"
  ],
@@ -81,13 +80,11 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yüzünüze böylesi daha çok yakışıyor bence.",
-   "rd": "위쥐뉘제 뵈일레시 다하 촉 야크시요르 벤제.",
-   "ko": "얼굴엔 이게 훨씬 잘 어울리는 것 같아요.",
-   "note": "yakışıyor = 어울려요",
-   "tags": [
-    "expr:bence"
-   ],
+   "tl": "Yüzünüze böylesi daha çok yakışıyor, daha çekici.",
+   "rd": "위쥐뉘제 뵈일레시 다하 촉 야크시요르, 다하 체키지.",
+   "ko": "얼굴엔 이게 훨씬 잘 어울려요, 더 매력 있고요.",
+   "note": "çekici = 매력 있는",
+   "tags": [],
    "new": [],
    "emotion": "stiff"
   },
@@ -162,10 +159,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "Neyse, olan oldu. Ama para vermeden önce biraz ağlayacağım.",
-   "rd": "네이세, 올란 올두. 아마 파라 베르메덴 왼제 비라즈 알라야자음.",
-   "ko": "됐어요, 이미 벌어진 일이죠. 근데 돈 내기 전에 좀 울게요.",
-   "note": "olan oldu = 이미 벌어진 일이야 · neyse = 됐어요",
+   "tl": "Neyse, olan oldu. Alışırım ama önce biraz ağlayacağım.",
+   "rd": "네이세, 올란 올두. 알르시름 아마 왼제 비라즈 알라야자음.",
+   "ko": "됐어요, 이미 벌어진 일이죠. 익숙해지겠지만 먼저 좀 울게요.",
+   "note": "alışmak = 익숙해지다 · neyse = 됐어요",
    "tags": [
     "expr:neyse"
    ],

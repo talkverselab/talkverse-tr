@@ -144,10 +144,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Çok hızlılar diyelim. Sigorta iyi bir fikir.",
-   "rd": "촉 흐즐를라르 디옐림. 시고르타 이이 비르 피키르.",
-   "ko": "아주 빠르다고만 해 두죠. 보험은 좋은 생각이에요.",
-   "note": "diyelim = ~라고 해 두죠",
+   "tl": "Çok hızlılar diyelim. Kaza riski yüksek.",
+   "rd": "촉 흐즐를라르 디옐림. 카자 리스키 윅섹.",
+   "ko": "아주 빠르다고만 해 두죠. 사고 위험이 높아요.",
+   "note": "kaza = 사고 · risk = 위험 · yüksek = 높은",
    "tags": [],
    "new": [],
    "emotion": "amused"

@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Evet. Rüzgâr çok kuvvetli. Bugün uçuş yok.",
-   "rd": "에벳. 뤼즈가르 촉 쿠베틀리. 부귄 우추시 욕.",
-   "ko": "네. 바람이 너무 세요. 오늘은 비행이 없어요.",
-   "note": "rüzgâr = 바람 · uçuş = 비행",
+   "tl": "Evet. Rüzgâr çok güçlü. Bugün uçmak tehlikeli.",
+   "rd": "에벳. 뤼즈가르 촉 귀칠뤼. 부귄 우치막 테흘리켈리.",
+   "ko": "네. 바람이 너무 세요. 오늘은 뜨는 게 위험해요.",
+   "note": "güçlü = 센 · uçmak = 날다",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -109,10 +109,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "İnşallah. Hava durumu iyi görünüyor.",
-   "rd": "인샬라흐. 하바 두루무 이이 괴뤼뉘요르.",
-   "ko": "되길 바라요. 일기예보는 좋아 보여요.",
-   "note": "inşallah = 그러길 바라요 · hava durumu = 일기예보",
+   "tl": "İnşallah. Hava durumu normal görünüyor.",
+   "rd": "인샬라흐. 하바 두루무 노르말 괴뤼뉘요르.",
+   "ko": "되길 바라요. 일기예보는 괜찮아 보여요.",
+   "note": "normal = 정상인, 괜찮은",
    "tags": [
     "expr:inşallah"
    ],

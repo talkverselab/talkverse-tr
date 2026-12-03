@@ -87,10 +87,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dün ne yediniz, hatırlıyor musunuz?",
-   "rd": "뒨 네 예디니즈, 하트를르요르 무수누즈?",
-   "ko": "어제 뭐 드셨는지 기억나세요?",
-   "note": "hatırlıyor musunuz = 기억나세요?",
+   "tl": "Dün ne yediniz? Sebep o olabilir.",
+   "rd": "뒨 네 예디니즈? 세벱 오 올라빌리르.",
+   "ko": "어제 뭐 드셨어요? 그게 원인일 수 있어요.",
+   "note": "sebep = 원인",
    "tags": [],
    "new": [],
    "emotion": "neutral"

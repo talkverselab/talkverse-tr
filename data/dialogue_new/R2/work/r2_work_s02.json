@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Emre, müdür raporu sordu mu?",
-   "rd": "엠레, 뮈뒤르 라포루 소르두 무?",
-   "ko": "에므레, 팀장님이 보고서 물어봤어?",
-   "note": "müdür = 팀장, 상사 · rapor = 보고서",
+   "tl": "Emre, patron raporu sordu mu?",
+   "rd": "엠레, 파트론 라포루 소르두 무?",
+   "ko": "에므레, 사장님이 보고서 물어봤어?",
+   "note": "patron = 사장, 상사",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -56,10 +56,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ama hazır değil ki! Yarısı eksik.",
-   "rd": "아마 하즈르 데일 키! 야르스 엑식.",
-   "ko": "근데 안 됐잖아! 절반이 비었어.",
-   "note": "eksik = 빠진, 모자란",
+   "tl": "Ama hazır değil ki! Sonuç kısmı eksik.",
+   "rd": "아마 하즈르 데일 키! 소누치 크스므 엑식.",
+   "ko": "근데 안 됐잖아! 결론 부분이 비었어.",
+   "note": "sonuç = 결론, 결과",
    "tags": [
     "dictation"
    ],

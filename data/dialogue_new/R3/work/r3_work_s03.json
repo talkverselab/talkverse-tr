@@ -86,10 +86,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Bir yıldır buradayım ve işim iki katına çıktı.",
-   "rd": "비르 이을드르 부라다이음 베 이심 이키 카트나 측트.",
-   "ko": "여기 온 지 1년이고 일은 두 배로 늘었어요.",
-   "note": "iki katına çıktı = 두 배가 됐어요",
+   "tl": "Bir yıldır buradayım, sorumluluğum iki katına çıktı.",
+   "rd": "비르 이을드르 부라다이음, 소룸룰루움 이키 카트나 측트.",
+   "ko": "여기 온 지 1년이고, 맡은 일은 두 배로 늘었어요.",
+   "note": "sorumluluk = 맡은 일, 책임",
    "tags": [],
    "new": [],
    "emotion": "polite"

@@ -126,10 +126,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Hiçbir şey yapmadın. Bazen böyle olur işte.",
-   "rd": "히치비르 셰이 얍마든. 바젠 뵈일레 올루르 이시테.",
-   "ko": "넌 아무 잘못 없어. 가끔 그냥 이렇게 돼.",
-   "note": "bazen böyle olur = 가끔 이렇게 돼",
+   "tl": "Hiçbir şey yapmadın. Sen onu hiç incitmedin ki.",
+   "rd": "히치비르 셰이 얍마든. 센 오누 히치 인지트메딘 키.",
+   "ko": "넌 아무 잘못 없어. 넌 그 사람한테 상처 준 적 없잖아.",
+   "note": "incitmek = 상처 주다",
    "tags": [],
    "new": [],
    "emotion": "gentle"

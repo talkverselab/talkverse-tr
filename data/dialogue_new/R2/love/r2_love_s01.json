@@ -47,10 +47,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Boşum. Neden sordun?",
-   "rd": "보슘. 네덴 소르둔?",
+   "tl": "Boşum. Niye sordun?",
+   "rd": "보슘. 니예 소르둔?",
    "ko": "있어. 왜 물어봐?",
-   "note": "neden sordun = 왜 물어봤어",
+   "note": "niye = 왜(편한 말)",
    "tags": [],
    "new": [],
    "emotion": "neutral"

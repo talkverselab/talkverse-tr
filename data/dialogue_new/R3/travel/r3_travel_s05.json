@@ -47,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ama internette herkes meydandaki yeri öneriyor.",
-   "rd": "아마 인테르네테 헤르케스 메이단다키 예리 외네리요르.",
-   "ko": "근데 인터넷에선 다들 광장에 있는 집을 추천하던데.",
-   "note": "önermek = 추천하다 · meydan = 광장",
+   "tl": "Ama internette herkes caddedeki yeri öneriyor.",
+   "rd": "아마 인테르네테 헤르케스 자데데키 예리 외네리요르.",
+   "ko": "근데 인터넷에선 다들 큰길에 있는 집을 추천하던데.",
+   "note": "cadde = 큰길 · önermek = 추천하다",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -128,9 +128,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Meydanın yarısı. Üstelik ayran bedava.",
-   "rd": "메이다는 야르스. 위스텔릭 아이란 베다바.",
-   "ko": "광장 집의 절반. 게다가 아이란이 공짜야.",
+   "tl": "Caddedekinin yarısı. Üstelik ayran bedava.",
+   "rd": "자데데키닌 야르스. 위스텔릭 아이란 베다바.",
+   "ko": "큰길 집의 절반. 게다가 아이란이 공짜야.",
    "note": "üstelik = 게다가 · bedava = 공짜",
    "tags": [],
    "new": [],

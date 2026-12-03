@@ -105,10 +105,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Sakin olun, hemen bakıyoruz. Bugün ne yaptınız?",
-   "rd": "사킨 올룬, 헤멘 바크요루즈. 부귄 네 얍트느즈?",
-   "ko": "진정하세요, 바로 볼게요. 오늘 뭐 하셨어요?",
-   "note": "sakin olun = 진정하세요",
+   "tl": "Sakin olun, birazdan bakıyoruz. Bugün ne yaptınız?",
+   "rd": "사킨 올룬, 비라즈단 바크요루즈. 부귄 네 얍트느즈?",
+   "ko": "진정하세요, 금방 볼게요. 오늘 뭐 하셨어요?",
+   "note": "birazdan = 금방, 조금 뒤에",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -151,10 +151,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Tek başınıza mı? Kalbiniz değil, kasınız ağrıyor.",
-   "rd": "텍 바시느자 므? 칼비니즈 데일, 카스느즈 아르요르.",
-   "ko": "혼자서요? 심장이 아니라 근육이 아픈 거예요.",
-   "note": "kas = 근육 · kalp = 심장",
+   "tl": "Tek başınıza mı? Kalbiniz sağlam, kasınız ağrıyor.",
+   "rd": "텍 바시느자 므? 칼비니즈 살람, 카스느즈 아르요르.",
+   "ko": "혼자서요? 심장은 튼튼해요, 근육이 아픈 거예요.",
+   "note": "sağlam = 튼튼한",
    "tags": [],
    "new": [],
    "emotion": "amused"

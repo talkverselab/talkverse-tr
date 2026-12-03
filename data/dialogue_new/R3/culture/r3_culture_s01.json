@@ -85,10 +85,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Şık bir şey giy. Hediye olarak altın takılır.",
-   "rd": "식 비르 셰이 기이. 헤디예 올라락 알튼 타클르르.",
-   "ko": "좀 차려입어. 선물로는 금을 달아 줘.",
-   "note": "şık = 차려입은 · altın takmak = 금을 달아 주다",
+   "tl": "Şık giyin. Hediye olarak altın ya da para takılır.",
+   "rd": "식 기인. 헤디예 올라락 알튼 야 다 파라 타클르르.",
+   "ko": "차려입어. 선물로는 금이나 돈을 달아 줘.",
+   "note": "giyinmek = 차려입다 · ya da = 또는",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -131,10 +131,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Tabii. Sıraya girersin, tebrik edersin, takarsın.",
-   "rd": "타비이. 스라야 기레르신, 테브릭 에데르신, 타카르슨.",
-   "ko": "그럼. 줄 서서, 축하하고, 달아 주면 돼.",
-   "note": "tebrik etmek = 축하하다 · sıraya girmek = 줄 서다",
+   "tl": "Tabii. Törenden sonra sıraya girersin, tebrik edersin, takarsın.",
+   "rd": "타비이. 퇴렌덴 손라 스라야 기레르신, 테브릭 에데르신, 타카르슨.",
+   "ko": "그럼. 식이 끝나면 줄 서서, 축하하고, 달아 주면 돼.",
+   "note": "tören = 식, 예식",
    "tags": [
     "expr:tabii"
    ],

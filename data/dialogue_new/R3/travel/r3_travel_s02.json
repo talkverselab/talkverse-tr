@@ -57,10 +57,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ben de. Nereye gidiyorsun böyle gece gece?",
-   "rd": "벤 데. 네레예 기디요르순 뵈일레 게제 게제?",
-   "ko": "나도 그래. 이 밤중에 어디 가니?",
-   "note": "gece gece = 이 밤중에",
+   "tl": "Ben de. Nereye seyahat ediyorsun böyle gece gece?",
+   "rd": "벤 데. 네레예 세야핫 에디요르순 뵈일레 게제 게제?",
+   "ko": "나도 그래. 이 밤중에 어디로 여행 가니?",
+   "note": "seyahat etmek = 여행하다",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -103,10 +103,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Maşallah, hiç göstermiyorsun. Aç mısın? Börek var.",
-   "rd": "마샬라흐, 히치 괴스테르미요르순. 아치 므슨? 뵈렉 바르.",
-   "ko": "어머, 전혀 그렇게 안 보여. 배고프니? 뵈렉 있어.",
-   "note": "göstermiyorsun = 그렇게 안 보여 · börek = 파이 같은 음식",
+   "tl": "Maşallah, hiç göstermiyorsun. Aç mısın? Börek var, ekmek var.",
+   "rd": "마샬라흐, 히치 괴스테르미요르순. 아치 므슨? 뵈렉 바르, 엑멕 바르.",
+   "ko": "어머, 전혀 그렇게 안 보여. 배고프니? 뵈렉 있고, 빵도 있어.",
+   "note": "ekmek = 빵 · börek = 파이 같은 음식",
    "tags": [
     "expr:maşallah"
    ],
@@ -175,10 +175,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "tl": "Otuz iki, bekâr. Numaranı versene bana!",
-   "rd": "오투즈 이키, 베카르. 누마라느 베르세네 바나!",
-   "ko": "서른둘, 미혼이야. 네 번호 좀 줘 봐!",
-   "note": "bekâr = 미혼",
+   "tl": "Otuz iki, bekâr, yakışıklı. Numaranı versene bana!",
+   "rd": "오투즈 이키, 베카르, 야크시클르. 누마라느 베르세네 바나!",
+   "ko": "서른둘, 미혼, 잘생겼어. 네 번호 좀 줘 봐!",
+   "note": "yakışıklı = 잘생긴 · bekâr = 미혼",
    "tags": [],
    "new": [],
    "emotion": "teasing"

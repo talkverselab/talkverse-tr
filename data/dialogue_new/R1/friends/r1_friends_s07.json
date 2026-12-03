@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Elif, fotoğraf çekelim mi?",
-   "rd": "엘리프, 포토라프 체켈림 미?",
-   "ko": "엘리프, 사진 찍을까?",
-   "note": "fotoğraf çekelim mi = 사진 찍을까?",
+   "tl": "Elif, seninle fotoğraf çekmek istiyorum.",
+   "rd": "엘리프, 세닌레 포토라프 첵멕 이스티요룸.",
+   "ko": "엘리프, 너랑 사진 찍고 싶어.",
+   "note": "fotoğraf çekmek = 사진 찍다",
    "tags": [
     "dictation"
    ],
@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Aa, gözlerim kapalı çıktı.",
-   "rd": "아아, 괴즐레림 카팔르 측트.",
-   "ko": "어, 나 눈 감고 나왔어.",
-   "note": "kapalı çıktı = 감은 채 나왔어",
+   "tl": "Tanrım, gözlerim kapalı çıktı!",
+   "rd": "탄름, 괴즐레림 카팔르 측트!",
+   "ko": "맙소사, 나 눈 감고 나왔어!",
+   "note": "Tanrım = 맙소사",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -95,10 +95,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Öldüm! Bunu herkese atıyorum.",
-   "rd": "욀뒴! 부누 헤르케세 아트요룸.",
-   "ko": "웃겨 죽겠다! 이거 다 보낼 거야.",
-   "note": "öldüm = 웃겨 죽겠다",
+   "tl": "Öldüm! Bunu kardeşime atıyorum.",
+   "rd": "욀뒴! 부누 카르데시메 아트요룸.",
+   "ko": "웃겨 죽겠다! 이거 내 동생한테 보낼 거야.",
+   "note": "kardeş = 동생, 형제",
    "tags": [
     "expr:öldüm"
    ],
