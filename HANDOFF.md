@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **모자란 회화 110편 채우기 — 진행 중(12-03, uk 전달 사용자 지시 「모자란 회화는 클로드가 작성하고 GB10 젬마 31B에 패러프레이징 요청해서 받아서 검토하고 일단 저장」「그록작성 무시하고 진행」「문장은 젬마모델에서 나온걸 쓸걸(조금 수정 괜찮아)」)**. 「Grok 대기」는 이 일에서는 풀림.
+  - ① 밑글: Claude 가 L1 40 · L2 30 · L3 40 = 110편 씀(`a86e336`). 원문 `data/dialogue_new/src/l*.txt`(줄 형식) → `python3 tools/build_new_dialogues.py` → `data/dialogue_new/R<n>/<주제>/<id>.json` → `python3 tools/check_dialogues.py --fix-rd data/dialogue_new/R*/*/*.json`(오류 0).
+  - ② 젬마: `GEMMA_URL=<GB10 주소>/api/chat python3 tools/paraphrase_gemma.py`(한 편씩, 받은 편은 건너뜀) → `data/dialogue_new/para_raw/<id>.json`. 다른 세션과 한 줄로 서서 한 편 2~4분. 주소는 저장소에 적지 않음(NOTICES 12-03).
+  - ③ 검토: `python3 tools/apply_paraphrase.py --list` 로 읽고, 버릴 것은 `data/dialogue_new/para_reject.tsv`, 조금 고칠 것은 `para_fix.tsv` → `python3 tools/apply_paraphrase.py` 가 본문 tl 을 통과한 젬마 문장으로 바꿈(`base` = 밑글, `alt` = 둘째 변형, 통과한 것이 없는 줄은 밑글 + `"gemma": false`) → 검사기 `--fix-rd`.
+  - ④ 저장만: 앱 자료(assets)·서버 원고·리뷰 페이지·음성에는 안 넣음. 낱말 범위(L1 ~457위 …)는 재지 않았음(zeyrek 환경을 다시 만들어야 함).
+
 - **회화 프롬프트를 섀도잉 기준으로 처음부터 새로 씀(12-03, 전자책 세션이 전달한 사용자 지시 — tr 창에서 직접 들은 말은 아님)**: 옛 `tools/prompts/dialogue_tr.md`·`rewrite_grok_tr.md` 는 지우고 같은 이름으로 새로 씀 + 편별 장면 `tools/prompts/episodes_tr.md`(L1 40 · L2 30 · L3 40 = 110줄, 장면은 전부 새로 지음). 뼈대: 한 편 = 일상 한 장면·두 사람, 다섯 번 만남(듣기 → 읽기 → 보며 따라 말하기 → 안 보고 따라 말하기 → 녹음) + 묶음 끝 받아쓰기, 한 줄 = 한 숨, 핵심 표현 3~5개(덩어리 먼저), 받아쓰기 줄 tags `dictation`. 칸 이름·검사기는 그대로. 기준으로 삼은 책은 소장본이라 이름·본문을 저장소에 적지 않음(구성만 참고). **안 한 것**: 회화는 한 편도 안 씀(Grok 대기 그대로) · 앱에 다섯 단계 섀도잉 화면·받아쓰기 화면 없음(지시 없음) · 검사기 낱말 한도는 옛 순위표 그대로 · 옛 프롬프트에 있던 「chaos 30% 이상」「연애 편 심쿵 필수」 비율은 새 프롬프트에 안 옮김(꺾임 한 번·심쿵은 장면으로만) — 되살릴지는 사용자 리뷰 때.
 
 - **출시국 43개국 — `~/talkverse/LAUNCH_COUNTRIES.md`**(사용자 12-02 확정, uk 12-03 전달). 첫 출시는 한국 1개국, 중국 본토 제외, 스토어 등록 때 이 43개국만, 인도는 현지 가격. **tr 에 걸리는 점: 튀르키예는 출시국에 없다**(가르치는 언어와 출시국은 별개) — 스토어 설명문·등록 문서에 튀르키예를 판매국으로 적지 않고, 튀르키예 현지 가격·튀르키예어 스토어 문구도 만들지 않는다. 나라 이름은 이 목록대로.
