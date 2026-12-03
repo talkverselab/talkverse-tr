@@ -216,7 +216,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   Widget _course(CurriculumState st, CourseState c) {
-    final ds = [for (final id in c.dialogueIds) if (svc.byId(id) != null) svc.byId(id)!];
+    // 연습·시험은 지금 열 수 있는 편만으로 센다 — 잠긴 편이 섞인 옛 코스도 막히지 않고, 이용권을 사면 전편이 들어온다(uk 12-03).
+    final ds = [for (final id in c.dialogueIds) if (svc.byId(id) case final d? when Entitlement.premium || Entitlement.freeEpisode(d)) d];
     final next = ds.where((d) => !c.practiced.contains(d.id)).firstOrNull;
     return Card(
       child: Padding(
@@ -244,7 +245,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           const SizedBox(height: 6),
           if (next != null)
             FilledButton(key: const ValueKey('cur-next'), onPressed: () => _practice(st, next), child: Text(trf('다음 연습: {0}', [next.title])))
-          else
+          else if (ds.isNotEmpty)
             FilledButton.icon(
                 key: const ValueKey('cur-exam'), onPressed: () => _exam(st, ds), icon: const Icon(Icons.flag), label: Text(trf('코스 시험 보기 ({0}% 이상 통과)', [curStage?.pass ?? kPassPercent]))),
         ]),
