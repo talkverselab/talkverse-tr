@@ -33,6 +33,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -133,10 +134,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Bana mı? Ben senden gencim ya!",
-   "rd": "바나 므? 벤 센덴 겐짐 야!",
+   "tl": "Bana mı? Ben senden küçüğüm ya!",
+   "rd": "바나 므? 벤 센덴 퀴취윔 야!",
    "ko": "나한테? 내가 너보다 어린데!",
-   "note": "genç = 젊은, 어린",
+   "note": "küçük = 작은, (나이가) 어린",
    "tags": [
     "expr:ya"
    ],

@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -106,10 +107,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Aferin! Gördüğün gibi çok kolay.",
-   "rd": "아페린! 괴르뒤윈 기비 촉 콜라이.",
+   "tl": "Aferin! Gördüğünüz gibi çok kolay.",
+   "rd": "아페린! 괴르뒤위뉘즈 기비 촉 콜라이.",
    "ko": "잘했어요! 보다시피 아주 쉽죠.",
-   "note": "gördüğün gibi = 보다시피",
+   "note": "gördüğünüz gibi = 보다시피",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

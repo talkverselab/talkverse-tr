@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -81,10 +82,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Kadın terk edince ağladın mı sen de?",
-   "rd": "카든 테르크 에딘제 알라든 므 센 데?",
+   "tl": "Kadın gidince ağladın mı sen de?",
+   "rd": "카든 기딘제 알라든 므 센 데?",
    "ko": "여자가 떠날 때 너도 울었어?",
-   "note": "terk etmek = 떠나다, 버리다",
+   "note": "gidince = 가니까, 떠날 때",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -131,10 +132,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "On dakika mı? Ben sana güvendim!",
-   "rd": "온 다키카 므? 벤 사나 귀벤딤!",
+   "tl": "On dakika mı? Ben sana güvenmiştim!",
+   "rd": "온 다키카 므? 벤 사나 귀벤미시팀!",
    "ko": "10분? 난 널 믿었는데!",
-   "note": "güvendim = 믿었어",
+   "note": "güvenmiştim = 믿었는데(güvenmek = 믿다)",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

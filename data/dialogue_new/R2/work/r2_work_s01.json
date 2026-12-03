@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -60,9 +61,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Henüz hayır. Ama çabuk öğrenirim.",
-   "rd": "헤뉘즈 하이으르. 아마 차북 외레니림.",
-   "ko": "아직은 아니에요. 근데 빨리 배워요.",
+   "tl": "Henüz çalışmadım. Ama çabuk öğrenirim.",
+   "rd": "헤뉘즈 찰르시마듬. 아마 차북 외레니림.",
+   "ko": "아직 안 해 봤어요. 근데 빨리 배워요.",
    "note": "henüz = 아직",
    "tags": [],
    "new": [],

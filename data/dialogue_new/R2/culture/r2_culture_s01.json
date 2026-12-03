@@ -34,6 +34,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -91,10 +92,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Az mı? Çok zayıfsın, ye biraz, güç olsun!",
-   "rd": "아즈 므? 촉 자이으프슨, 예 비라즈, 귀치 올순!",
-   "ko": "조금? 너 너무 말랐어, 좀 먹어, 힘 나게!",
-   "note": "güç = 힘",
+   "tl": "Az mı? Çok zayıfsın, ye biraz, güçlen!",
+   "rd": "아즈 므? 촉 자이으프슨, 예 비라즈, 귀칠렌!",
+   "ko": "조금? 너 너무 말랐어, 좀 먹어, 힘 좀 내게!",
+   "note": "güçlenmek = 힘이 나다, 튼튼해지다(güç = 힘)",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

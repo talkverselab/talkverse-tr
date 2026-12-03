@@ -29,6 +29,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -81,9 +82,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yürürüz, piknik yaparız. Hem de eğleniriz.",
-   "rd": "위뤼뤼즈, 픽닉 야파르즈. 헴 데 엘레니리즈.",
-   "ko": "걷고, 소풍 하고. 재미도 있고.",
+   "tl": "Yürürüz, piknik yaparız. Hem de çok eğleniriz.",
+   "rd": "위뤼뤼즈, 픽닉 야파르즈. 헴 데 촉 엘레니리즈.",
+   "ko": "걷고, 소풍 하고. 게다가 엄청 재밌을걸.",
    "note": "hem de = 게다가 · eğlenmek = 즐기다",
    "tags": [],
    "new": [],

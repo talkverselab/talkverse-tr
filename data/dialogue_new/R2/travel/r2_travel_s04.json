@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -95,9 +96,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Salata ve patates. Meze de ister misiniz?",
-   "rd": "살라타 베 파타테스. 메제 데 이스테르 미시니즈?",
-   "ko": "샐러드랑 감자요. 메제도 드시겠어요?",
+   "tl": "Yeşil salata, bir de patates. Meze de ister misiniz?",
+   "rd": "예실 살라타, 비르 데 파타테스. 메제 데 이스테르 미시니즈?",
+   "ko": "그린 샐러드요, 감자도 있고요. 메제도 드시겠어요?",
    "note": "meze = 곁들이 음식",
    "tags": [],
    "new": [],

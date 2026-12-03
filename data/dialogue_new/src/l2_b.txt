@@ -1,5 +1,5 @@
 === r2_friends_s01 | chat | chat | 6 | reveal | 👻
-B|Selam {name}. Naber?|안녕 {name}. 뭐 해?|naber = 뭐 해?|shy|e=selam;e=naber
+B|Selam {name}. Naber?|안녕 {name}. 잘 지내?|naber = 잘 지내?, 별일 없어?|shy|e=selam;e=naber
 A|Can?! Sen kayıp değil miydin?|잔?! 너 실종된 거 아니었어?|kayıp = 실종된, 잃어버린|surprised
 B|Yaşıyorum ya. Kusura bakma, yazamadım.|살아 있지. 미안, 연락 못 했어.|yazamadım = (문자) 못 보냈어|flustered|e=kusura bakma
 A|İki ay oldu! İki ay!|두 달이야! 두 달!|iki ay oldu = 두 달 됐어|annoyed|d
@@ -47,7 +47,7 @@ B|Hafta sonu ne yapalım? Tatil gibi olsun.|주말에 뭐 할까? 휴가처럼 �
 A|Denize gidelim mi? Hava çok sıcak.|바다 갈까? 날씨 엄청 더워.|gidelim mi = 갈까?|excited|d
 B|Deniz mi? Bence dağa gidelim. Orman serin olur.|바다? 난 산에 가자. 숲은 시원하잖아.|orman = 숲|neutral|e=bence
 A|Dağda ne yapacağız ki?|산에서 뭘 하게?|ne yapacağız ki = 뭘 하겠어|tsukkomi
-B|Yürürüz, piknik yaparız. Hem de eğleniriz.|걷고, 소풍 하고. 재미도 있고.|hem de = 게다가 · eğlenmek = 즐기다|cheerful
+B|Yürürüz, piknik yaparız. Hem de çok eğleniriz.|걷고, 소풍 하고. 게다가 엄청 재밌을걸.|hem de = 게다가 · eğlenmek = 즐기다|cheerful
 A|Ben yürümeyi sevmem. Yüzmek istiyorum.|난 걷는 거 싫어. 수영하고 싶어.|yüzmek = 수영하다|annoyed
 B|Sen yüzme bilmiyorsun ki!|너 수영 못 하잖아!|yüzme bilmiyorsun = 수영 못 하잖아|tsukkomi
 A|Şey… Kumda yatmayı biliyorum ama.|그게… 모래에 눕는 건 할 줄 알아.|kumda yatmak = 모래에 눕다|shy|e=şey
@@ -58,11 +58,11 @@ B|Sana söylediğim diziyi izledin mi? Özellikle sonunu?|내가 말한 드라�
 A|İzledim tabii. Çok güzeldi.|봤지 그럼. 정말 좋더라.|izledim = 봤어|stiff|e=tabii
 B|Değil mi? Son bölüm nasıldı ama!|그렇지? 근데 마지막 회 어땠어!|bölüm = (드라마) 회|excited
 A|Evet, son bölüm… Çok etkileyiciydi.|응, 마지막 회… 되게 인상적이었어.|etkileyici = 인상적인|flustered
-B|Kadın terk edince ağladın mı sen de?|여자가 떠날 때 너도 울었어?|terk etmek = 떠나다, 버리다|sad
+B|Kadın gidince ağladın mı sen de?|여자가 떠날 때 너도 울었어?|gidince = 가니까, 떠날 때|sad
 A|Kadın mı terk etti? Yani… evet, çok ağladım.|여자가 떠났어? 그러니까… 응, 엄청 울었어.|yani = 그러니까|flustered|e=yani
 B|Bir dakika. Sen bunu izlemedin, değil mi?|잠깐. 너 이거 안 봤지, 맞지?|izlemedin = 안 봤지|tsukkomi|e=bir dakika
 A|İzledim! İlk on dakikayı. Sonra uyumuşum.|봤어! 처음 10분. 그러고 잠들었나 봐.|uyumuşum = 잠들었나 봐|shy|d
-B|On dakika mı? Ben sana güvendim!|10분? 난 널 믿었는데!|güvendim = 믿었어|tsukkomi
+B|On dakika mı? Ben sana güvenmiştim!|10분? 난 널 믿었는데!|güvenmiştim = 믿었는데(güvenmek = 믿다)|tsukkomi
 A|Kusura bakma. Bu akşam beraber izleyelim, vazgeçmek yok.|미안. 오늘 저녁에 같이 보자, 중간에 포기 없기.|vazgeçmek = 포기하다|gentle|e=kusura bakma
 === r2_study_s01 | long | casual | 8 | reveal | 📖
 A|Zeynep, yarın sınav var. Hiç çalışmadım.|제이넵, 내일 시험이야. 하나도 안 했어.|sınav = 시험 · hiç çalışmadım = 하나도 안 했어|worried|d
@@ -91,7 +91,7 @@ B|Kaçmayasın diye. Hadi, çalışalım!|도망 못 가게. 자, 연습하자!|
 === r2_work_s01 | long | polite | 8 | reveal | 📋
 A|Merhaba. İş ilanı için geldim.|안녕하세요. 구인 공고 보고 왔어요.|iş ilanı = 구인 공고|polite|d
 B|Hoş geldiniz. Daha önce kafede çalıştınız mı?|어서 오세요. 전에 카페에서 일해 보셨어요?|daha önce = 전에|polite|e=hoş geldiniz
-A|Henüz hayır. Ama çabuk öğrenirim.|아직은 아니에요. 근데 빨리 배워요.|henüz = 아직|cheerful
+A|Henüz çalışmadım. Ama çabuk öğrenirim.|아직 안 해 봤어요. 근데 빨리 배워요.|henüz = 아직|cheerful
 B|Güzel. Hafta sonları çalışabilir misiniz?|좋아요. 주말에 일할 수 있어요?|çalışabilir misiniz = 일할 수 있어요?|neutral
 A|Tabii. Cumartesi, pazar boşum, üniversite yok.|그럼요. 토요일, 일요일은 비어요, 대학 수업이 없어서요.|üniversite = 대학|polite|e=tabii
 B|Türkçeniz iyi. Müşterilerle konuşabilirsiniz.|터키어 잘하시네요. 손님하고 말할 수 있겠어요.|müşteri = 손님|cheerful
@@ -111,9 +111,9 @@ A|Emre… Ne diyeceğimi bilmiyorum.|에므레… 뭐라고 해야 할지 모르
 B|Bir şey deme. Ama üçüncü sayfaya bak.|아무 말 마. 근데 3쪽 한번 봐.|bir şey deme = 아무 말 마|teasing
 A|Neden? Yanlış bir şey mi var?|왜? 뭐 틀린 거 있어?|yanlış = 틀린|worried
 B|Yok. Adını ben yazdım, soyadını bilemedim.|아니. 네 이름은 내가 썼는데, 성을 몰랐어.|soyadı = 성|amused|e=yok
-A|Üç aydır beraberiz! Yok artık!|우리 석 달을 같이 일했는데! 말도 안 돼!|üç aydır = 석 달째|tsukkomi|e=yok artık
+A|Üç aydır beraber çalışıyoruz! Yok artık!|우리 석 달을 같이 일했는데! 말도 안 돼!|üç aydır = 석 달째|tsukkomi|e=yok artık
 === r2_work_s03 | long | casual | 7 | reveal | 🫖
-B|Mesai bitti sonunda. Bugün çok meşguldük.|드디어 근무 끝났다. 오늘 진짜 바빴어.|meşgul = 바쁜|sad
+B|Mesai bitti sonunda. Bugün çok yoğunduk.|드디어 근무 끝났다. 오늘 진짜 바빴어.|yoğun = 바쁜, 빡빡한|sad
 A|Ben de. Bugün hiç oturmadım, bacaklarım ağrıyor.|나도. 오늘 한 번도 못 앉았어, 다리가 아파.|bacak = 다리|sad
 B|Bir çay içelim mi? Köşede güzel bir yer var.|차이 한잔할까? 모퉁이에 좋은 데 있어.|içelim mi = 마실까?|gentle|d
 A|Olur ama uzun kalamam.|좋아, 근데 오래는 못 있어.|uzun kalamam = 오래 못 있어|neutral|e=olur
@@ -128,7 +128,7 @@ B|Hoş geldin evladım! Geç, otur şöyle.|어서 와라 얘야! 들어와, 여
 A|Hoş bulduk teyze. Elinize sağlık, çok güzel kokuyor.|반갑습니다 아주머니. 수고하셨어요, 냄새가 정말 좋아요.|elinize sağlık = 음식 해 준 사람에게 하는 인사|polite|e=hoş bulduk;e=elinize sağlık
 B|Afiyet olsun. Hadi, tabağını ver.|맛있게 먹어라. 자, 접시 줘.|afiyet olsun = 맛있게 드세요|cheerful|e=afiyet olsun
 A|Az olsun lütfen. Çok yiyemem.|조금만 주세요. 많이 못 먹어요.|az olsun = 조금만요|polite|d
-B|Az mı? Çok zayıfsın, ye biraz, güç olsun!|조금? 너 너무 말랐어, 좀 먹어, 힘 나게!|güç = 힘|tsukkomi
+B|Az mı? Çok zayıfsın, ye biraz, güçlen!|조금? 너 너무 말랐어, 좀 먹어, 힘 좀 내게!|güçlenmek = 힘이 나다, 튼튼해지다(güç = 힘)|tsukkomi
 A|Tamam teyze. Mmm, tadı harika!|네 아주머니. 음, 맛이 끝내줘요!|tadı = 맛이|excited
 B|Beğendin mi? Dur, bir parça daha koyayım.|맛있어? 잠깐, 한 조각 더 줄게.|parça = 조각|cheerful|e=dur
 A|Yok, doydum, çok sağ olun!|아니에요, 배불러요, 정말 감사해요!|doydum = 배불러요|flustered
@@ -144,7 +144,7 @@ B|Öpüp alnına koyarsın. Bak, böyle.|입 맞추고 이마에 대. 봐, 이�
 A|Tamam. Sonra ne diyorum? Bir örnek ver.|알았어. 그다음엔 뭐라고 해? 예를 하나 들어 줘.|örnek = 예|neutral
 B|"İyi bayramlar" dersin. Bu kadar.|'이이 바이람라르'라고 하면 돼. 끝.|iyi bayramlar = 명절 인사 · bu kadar = 이게 다야|cheerful|d
 A|Şimdi deneyeyim. Elini ver.|지금 해 볼게. 손 줘 봐.|deneyeyim = 해 볼게|cheerful
-B|Bana mı? Ben senden gencim ya!|나한테? 내가 너보다 어린데!|genç = 젊은, 어린|tsukkomi|e=ya
+B|Bana mı? Ben senden küçüğüm ya!|나한테? 내가 너보다 어린데!|küçük = 작은, (나이가) 어린|tsukkomi|e=ya
 A|Olsun, pratik yapıyorum. İyi bayramlar!|괜찮아, 연습하는 거야. 이이 바이람라르!|pratik yapmak = 연습하다|amused|e=olsun
 B|Dedem seni çok sevecek. Hatta harçlık bile verir!|우리 할아버지가 널 엄청 좋아하시겠다. 심지어 용돈도 주실걸!|hatta = 심지어|amused
 === r2_culture_s03 | long | casual | 8 | emotion | ☕
@@ -164,7 +164,7 @@ A|Elif, cumartesi boş musun?|엘리프, 토요일에 시간 있어?|boş musun 
 B|Boşum. Niye sordun?|있어. 왜 물어봐?|niye = 왜(편한 말)|neutral
 A|Şey… İki tane konser bileti var.|그게… 콘서트 표가 두 장 있어.|bilet = 표|flustered|e=şey
 B|Güzelmiş. Kiminle gidiyorsun?|좋겠다. 누구랑 가?|kiminle = 누구랑|teasing
-A|Bir arkadaş gelemedi. Bilet boşa gitmesin.|친구 하나가 못 오게 됐어. 표가 아깝잖아.|boşa gitmesin = 헛되지 않게|stiff
+A|Bir arkadaş gelemiyor. Bilet boşa gitmesin.|친구 하나가 못 오게 됐어. 표가 아깝잖아.|boşa gitmesin = 헛되지 않게|stiff
 B|Hangi arkadaş? İsmi ne, ben tanıyor muyum?|어떤 친구? 이름이 뭔데, 내가 아는 사람이야?|isim = 이름|teasing
 A|Tanımıyorsun. Yani… Uzakta oturuyor.|모르는 사람이야. 그러니까… 멀리 살아.|uzakta = 멀리|flustered|e=yani
 B|{name}, sen iki bileti benim için mi aldın?|{name}, 너 표 두 장 나 때문에 산 거지?|benim için = 나를 위해|gentle|s

@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -61,8 +62,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Uyuyamıyorum. Bugün için düşünüyorum.",
-   "rd": "우유야므요룸. 부귄 이친 뒤쉬뉘요룸.",
+   "tl": "Uyuyamıyorum. Bugünü düşünüyorum.",
+   "rd": "우유야므요룸. 부귀뉘 뒤쉬뉘요룸.",
    "ko": "잠이 안 와. 오늘 일 생각하고 있어.",
    "note": "uyuyamıyorum = 잠이 안 와",
    "tags": [],

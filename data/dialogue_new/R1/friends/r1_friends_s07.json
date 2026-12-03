@@ -30,14 +30,15 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Elif, seninle fotoğraf çekmek istiyorum.",
-   "rd": "엘리프, 세닌레 포토라프 첵멕 이스티요룸.",
+   "tl": "Elif, seninle fotoğraf çekilmek istiyorum.",
+   "rd": "엘리프, 세닌레 포토라프 체킬멕 이스티요룸.",
    "ko": "엘리프, 너랑 사진 찍고 싶어.",
-   "note": "fotoğraf çekmek = 사진 찍다",
+   "note": "fotoğraf çekilmek = (같이) 사진 찍다",
    "tags": [
     "dictation"
    ],
@@ -84,10 +85,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Tanrım, gözlerim kapalı çıktı!",
-   "rd": "탄름, 괴즐레림 카팔르 측트!",
+   "tl": "Allah'ım, gözlerim kapalı çıktı!",
+   "rd": "알라흠, 괴즐레림 카팔르 측트!",
    "ko": "맙소사, 나 눈 감고 나왔어!",
-   "note": "Tanrım = 맙소사",
+   "note": "Allah'ım = 맙소사",
    "tags": [],
    "new": [],
    "emotion": "sad"

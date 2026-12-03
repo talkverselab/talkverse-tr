@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -82,8 +83,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Akşam yedi mi? Daha erken bir şey yok mu?",
-   "rd": "악샴 예디 미? 다하 에르켄 비르 셰이 욕 무?",
+   "tl": "Akşam yedide mi? Daha erken bir şey yok mu?",
+   "rd": "악샴 예디데 미? 다하 에르켄 비르 셰이 욕 무?",
    "ko": "저녁 7시요? 더 이른 건 없어요?",
    "note": "daha erken = 더 이른",
    "tags": [],
@@ -93,10 +94,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Maalesef yok. Değişim ücreti de var ayrıca.",
-   "rd": "마알레세프 욕. 데이심 위지레티 데 바르 아이르자.",
+   "tl": "Maalesef yok. Değişiklik ücreti de var ayrıca.",
+   "rd": "마알레세프 욕. 데이시클릭 위지레티 데 바르 아이르자.",
    "ko": "아쉽게도 없어요. 그리고 변경 수수료도 있어요.",
-   "note": "değişim ücreti = 변경 수수료",
+   "note": "değişiklik ücreti = 변경 수수료",
    "tags": [],
    "new": [],
    "emotion": "stiff"
@@ -165,10 +166,10 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Evet, yirmi dakika sonra kalkıyor. Koşarsanız ulaşırsınız!",
-   "rd": "에벳, 이르미 다키카 손라 칼크요르. 코샤르사느즈 울라시르스느즈!",
-   "ko": "네, 20분 뒤에 떠요. 뛰면 닿을 수 있어요!",
-   "note": "ulaşmak = 닿다",
+   "tl": "Evet, yirmi dakika sonra kalkıyor. Koşarsanız yetişirsiniz!",
+   "rd": "에벳, 이르미 다키카 손라 칼크요르. 코샤르사느즈 예티시르시니즈!",
+   "ko": "네, 20분 뒤에 떠요. 뛰면 탈 수 있어요!",
+   "note": "yetişmek = 시간 안에 닿다",
    "tags": [],
    "new": [],
    "emotion": "excited"

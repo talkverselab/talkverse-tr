@@ -32,6 +32,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -131,10 +132,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Eyvah! Ben az önce açtım. Her yer su dolu!",
-   "rd": "에이바흐! 벤 아즈 왼제 아치틈. 헤르 예르 수 돌루!",
+   "tl": "Eyvah! Ben az önce açtım. Her yer su içinde!",
+   "rd": "에이바흐! 벤 아즈 왼제 아치틈. 헤르 예르 수 이친데!",
    "ko": "헉! 저 방금 열었는데요. 온통 물바다예요!",
-   "note": "dolu = 가득한",
+   "note": "su içinde = 물바다(물 안에)",
    "tags": [
     "expr:eyvah"
    ],

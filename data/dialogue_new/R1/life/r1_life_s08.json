@@ -32,14 +32,15 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Hoş geldiniz. Ne şekilde keselim?",
-   "rd": "호시 겔디니즈. 네 셰킬데 케셀림?",
-   "ko": "어서 오세요. 어떤 모양으로 잘라 드릴까요?",
-   "note": "ne şekilde = 어떤 모양으로",
+   "tl": "Hoş geldiniz. Nasıl keselim?",
+   "rd": "호시 겔디니즈. 나슬 케셀림?",
+   "ko": "어서 오세요. 어떻게 잘라 드릴까요?",
+   "note": "nasıl keselim = 어떻게 자를까요",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -97,9 +98,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Bir dakika! O çok oldu!",
-   "rd": "비르 다키카! 오 촉 올두!",
-   "ko": "잠깐만요! 그건 너무 많아요!",
+   "tl": "Bir dakika! Çok oldu!",
+   "rd": "비르 다키카! 촉 올두!",
+   "ko": "잠깐만요! 너무 많아요!",
    "note": "çok oldu = 너무 많이 됐어요",
    "tags": [
     "expr:bir dakika"

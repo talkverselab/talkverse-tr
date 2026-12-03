@@ -34,6 +34,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -74,8 +75,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Bakıyorum hemen. Kayıtlarda ek paket almışsınız görünüyor.",
-   "rd": "바크요룸 헤멘. 카이으틀라르다 엑 파켓 알므시스느즈 괴뤼뉘요르.",
+   "tl": "Bakıyorum hemen. Kayıtlarda ek paket almış görünüyorsunuz.",
+   "rd": "바크요룸 헤멘. 카이으틀라르다 엑 파켓 알므시 괴뤼뉘요르수누즈.",
    "ko": "바로 확인할게요. 기록에는 추가 패키지를 사신 걸로 나오네요.",
    "note": "kayıt = 기록",
    "tags": [],
@@ -182,8 +183,8 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Tamam. Bir de o paketi derhal kapatın lütfen!",
-   "rd": "타맘. 비르 데 오 파케티 데르할 카파튼 뤼트펜!",
+   "tl": "Tamam. Bir de o paketi derhal iptal edin lütfen!",
+   "rd": "타맘. 비르 데 오 파케티 데르할 입탈 에딘 뤼트펜!",
    "ko": "네. 그리고 그 패키지는 당장 해지해 주세요!",
    "note": "derhal = 당장",
    "tags": [],

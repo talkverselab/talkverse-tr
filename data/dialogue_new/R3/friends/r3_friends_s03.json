@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -158,8 +159,8 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Yok artık! Ben bir gündür herkese küstüm, resmen!",
-   "rd": "욕 아르특! 벤 비르 귄뒤르 헤르케세 퀴스튐, 레스멘!",
+   "tl": "Yok artık! Ben bir gündür herkese küsüm, resmen!",
+   "rd": "욕 아르특! 벤 비르 귄뒤르 헤르케세 퀴쉼, 레스멘!",
    "ko": "말도 안 돼! 나 하루 동안 다들한테 삐져 있었어, 진짜로!",
    "note": "resmen = 그야말로, 진짜로",
    "tags": [

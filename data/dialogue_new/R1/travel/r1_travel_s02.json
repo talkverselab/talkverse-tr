@@ -29,6 +29,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -46,10 +47,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Tabii, buyurun. Acele var mı?",
-   "rd": "타비이, 부유룬. 아젤레 바르 므?",
+   "tl": "Tabii, buyurun. Aceleniz var mı?",
+   "rd": "타비이, 부유룬. 아젤레니즈 바르 므?",
    "ko": "그럼요, 타세요. 급하세요?",
-   "note": "acele var mı = 급하세요?",
+   "note": "aceleniz var mı = 급하세요?",
    "tags": [
     "expr:tabii"
    ],

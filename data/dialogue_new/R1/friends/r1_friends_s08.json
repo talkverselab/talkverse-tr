@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -74,8 +75,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Estağfurullah. Sadece çay siparişi biliyorum.",
-   "rd": "에스타푸룰라흐. 사데제 차이 시파리시 빌리요룸.",
+   "tl": "Estağfurullah. Sadece çay söylemeyi biliyorum.",
+   "rd": "에스타푸룰라흐. 사데제 차이 쇠일레메이 빌리요룸.",
    "ko": "별말씀을. 차이 주문만 할 줄 알아.",
    "note": "estağfurullah = 칭찬받고 손사래 칠 때",
    "tags": [],

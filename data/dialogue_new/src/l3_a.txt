@@ -30,7 +30,7 @@ B|Dedim size. Şimdilik bu kadar, sırada buzdolabı var.|제가 그랬잖아요
 A|Merhaba. Faturamda bir yanlışlık var galiba.|안녕하세요. 제 요금 청구서에 잘못된 게 있는 것 같아요.|fatura = 청구서 · yanlışlık = 잘못|polite|e=galiba;d
 B|Merhaba, yardımcı olayım. Adınızı alabilir miyim?|안녕하세요, 도와드릴게요. 성함 알려 주시겠어요?|yardımcı olayım = 도와드릴게요|polite
 A|{name}. Bu ay fatura iki katı gelmiş.|{name}이요. 이번 달 요금이 두 배로 나왔어요.|iki katı = 두 배|annoyed
-B|Bakıyorum hemen. Kayıtlarda ek paket almışsınız görünüyor.|바로 확인할게요. 기록에는 추가 패키지를 사신 걸로 나오네요.|kayıt = 기록|neutral
+B|Bakıyorum hemen. Kayıtlarda ek paket almış görünüyorsunuz.|바로 확인할게요. 기록에는 추가 패키지를 사신 걸로 나오네요.|kayıt = 기록|neutral
 A|Ben hiçbir paket almadım ki!|저는 아무 패키지도 안 샀는데요!|almadım ki = 안 샀는데요|surprised
 B|Sistemde ayın beşinde onay verilmiş.|시스템에는 5일에 승인된 걸로 돼 있어요.|onay = 승인|stiff
 A|Ayın beşinde ben uçaktaydım. Telefonum kapalıydı.|5일에 저는 비행기 안이었어요. 휴대폰이 꺼져 있었어요.|uçaktaydım = 비행기 안이었어요|annoyed
@@ -39,7 +39,7 @@ A|İnceleme ne kadar sürer? Ödeme günü yarın.|조사는 얼마나 걸려요
 B|Bir dakika… Aa, hata bizdeymiş. Özür dilerim.|잠깐만요… 아, 저희 쪽 실수였네요. 죄송합니다.|hata = 실수 · bizdeymiş = 우리 쪽이었네요|flustered|e=bir dakika;e=özür dilerim
 A|Çok şükür! Peki fazla para geri gelecek mi?|다행이네요! 그럼 더 낸 돈은 돌려받아요?|geri gelecek mi = 돌아와요?|cheerful|e=çok şükür
 B|Tabii, üç gün içinde hesabınıza yatar.|그럼요, 사흘 안에 계좌로 들어가요.|hesabınıza yatar = 계좌로 들어가요|polite|e=tabii
-A|Tamam. Bir de o paketi derhal kapatın lütfen!|네. 그리고 그 패키지는 당장 해지해 주세요!|derhal = 당장|tsukkomi
+A|Tamam. Bir de o paketi derhal iptal edin lütfen!|네. 그리고 그 패키지는 당장 해지해 주세요!|derhal = 당장|tsukkomi
 === r3_life_s04 | long | polite | 9 | reveal | 🚑
 B|Geçmiş olsun. Şikâyetinizi anlatır mısınız?|고생 많으세요. 어디가 불편한지 말씀해 주시겠어요?|şikâyet = 불편한 곳, 증상|gentle|e=geçmiş olsun
 A|Bir saattir göğsüm ağrıyor, nefes alamıyorum, bütün vücudum titriyor.|한 시간째 가슴이 아프고 숨을 못 쉬겠어요, 온몸이 떨려요.|vücut = 몸|worried|d
@@ -48,10 +48,10 @@ A|Tam burada, sol tarafta. Koluma da vuruyor.|바로 여기, 왼쪽이요. 팔�
 B|Daha önce böyle bir şey oldu mu?|전에도 이런 적 있었어요?|daha önce = 전에|neutral
 A|Hayır, ilk defa oluyor. Korkunç bir his.|아뇨, 처음이에요. 끔찍한 느낌이에요.|korkunç = 끔찍한 · his = 느낌|worried
 B|Sakin olun, birazdan bakıyoruz. Bugün ne yaptınız?|진정하세요, 금방 볼게요. 오늘 뭐 하셨어요?|birazdan = 금방, 조금 뒤에|gentle
-A|Hiçbir şey. Sadece arkadaşıma taşınmada yardım ettim.|아무것도요. 그냥 친구 이사를 도왔어요.|taşınma = 이사|neutral
+A|Hiçbir şey. Sadece arkadaşımın taşınmasına yardım ettim.|아무것도요. 그냥 친구 이사를 도왔어요.|taşınma = 이사|neutral
 B|Ağır bir şey kaldırdınız mı peki?|그럼 무거운 걸 드셨어요?|kaldırmak = 들다|neutral
 A|Şey… Bir buzdolabını üç kat taşıdım.|그게… 냉장고를 3층까지 옮겼어요.|taşımak = 옮기다|shy|e=şey
-B|Tek başınıza mı? Kalbiniz sağlam, kasınız ağrıyor.|혼자서요? 심장은 튼튼해요, 근육이 아픈 거예요.|sağlam = 튼튼한|amused
+B|Tek başınıza mı? Kalbiniz sağlam, kaslarınız ağrıyor.|혼자서요? 심장은 튼튼해요, 근육이 아픈 거예요.|sağlam = 튼튼한|amused
 A|Gerçekten mi? Yani ölmüyor muyum?|정말요? 그러니까 저 안 죽어요?|ölmüyor muyum = 저 안 죽어요?|surprised|e=gerçekten mi
 B|Ölmüyorsunuz. Ama bir daha buzdolabı taşımayın!|안 죽어요. 그런데 다시는 냉장고 옮기지 마세요!|bir daha = 다시는|tsukkomi
 === r3_life_s05 | long | polite | 8 | reveal | 🗂️
@@ -111,14 +111,14 @@ A|Affedersiniz, İzmir uçağını kaçırdım galiba.|실례합니다, 이즈�
 B|Biletinizi görebilir miyim? Evet, kapı kapanmış.|표 좀 볼 수 있을까요? 네, 탑승구가 닫혔네요.|kapı kapanmış = 문이 닫혔네요|neutral
 A|Güvenlikte sıra çok uzundu. Ne yapabilirim şimdi?|보안 검색 줄이 너무 길었어요. 이제 어떻게 해요?|güvenlik = 보안 검색|worried
 B|Bir sonraki uçuş akşam yedide. Yer var.|다음 비행기는 저녁 7시예요. 자리 있어요.|uçuş = 비행 편|neutral
-A|Akşam yedi mi? Daha erken bir şey yok mu?|저녁 7시요? 더 이른 건 없어요?|daha erken = 더 이른|sad
-B|Maalesef yok. Değişim ücreti de var ayrıca.|아쉽게도 없어요. 그리고 변경 수수료도 있어요.|değişim ücreti = 변경 수수료|stiff
+A|Akşam yedide mi? Daha erken bir şey yok mu?|저녁 7시요? 더 이른 건 없어요?|daha erken = 더 이른|sad
+B|Maalesef yok. Değişiklik ücreti de var ayrıca.|아쉽게도 없어요. 그리고 변경 수수료도 있어요.|değişiklik ücreti = 변경 수수료|stiff
 A|Ne kadar? Biletim zaten pahalıydı.|얼마예요? 표가 원래도 비쌌는데요.|zaten = 원래도|worried|e=ne kadar
 B|Bin iki yüz lira. Kartla ödeyebilirsiniz.|1200리라요. 카드로 내실 수 있어요.|ödeyebilirsiniz = 낼 수 있어요|neutral
 A|Tamam, başka çarem yok. Buyurun kartım.|네, 다른 방법이 없네요. 여기 카드요.|çare = 방법|sad|e=buyurun
 B|Bir saniye… Sizin uçak da rötar yapmış.|잠시만요… 손님 비행기도 지연됐네요.|rötar yapmak = 지연되다|surprised
 A|Nasıl yani? Hâlâ burada mı?|무슨 말씀이에요? 아직 여기 있어요?|hâlâ = 아직|surprised|e=yani
-B|Evet, yirmi dakika sonra kalkıyor. Koşarsanız ulaşırsınız!|네, 20분 뒤에 떠요. 뛰면 닿을 수 있어요!|ulaşmak = 닿다|excited
+B|Evet, yirmi dakika sonra kalkıyor. Koşarsanız yetişirsiniz!|네, 20분 뒤에 떠요. 뛰면 탈 수 있어요!|yetişmek = 시간 안에 닿다|excited
 A|Koşuyorum! Kartımı geri verin lütfen!|뛸게요! 카드 돌려주세요!|geri vermek = 돌려주다|shout
 === r3_travel_s02 | long | mixed | 9 | reveal | 🌙
 B|Evladım, sen uyumuyor musun?|얘야, 넌 안 자니?|evladım = 얘야|gentle
@@ -196,7 +196,7 @@ A|Tamam, sor. Ama korkuttun beni şimdi.|응, 물어봐. 근데 지금 좀 무�
 B|Elif'in yeni sevgilisini nasıl buldun?|엘리프 새 남자친구 어땠어?|nasıl buldun = 어땠어|neutral
 A|Şey… İyi birine benziyor. Bayağı konuşkan.|그게… 좋은 사람 같아. 꽤 말이 많더라.|bayağı = 꽤|flustered|e=şey
 B|Konuşkan mı? İki saat sadece kendini anlattı!|말이 많다고? 두 시간 동안 자기 얘기만 했잖아!|kendini anlatmak = 자기 얘기를 하다|tsukkomi
-A|Evet, biraz fazlaydı. Arabasını da üç kere söyledi.|응, 좀 심하긴 했어. 자기 차 얘기도 세 번 했고.|fazla = 지나친|amused|d
+A|Evet, biraz fazlaydı. Arabasını da üç kere anlattı.|응, 좀 심하긴 했어. 자기 차 얘기도 세 번 했고.|fazla = 지나친|amused|d
 B|Dört kere. Ben saydım.|네 번이야. 내가 셌어.|saymak = 세다|stiff
 A|Peki Elif'e söyleyecek miyiz bunu?|그럼 이거 엘리프한테 말할 거야?|söyleyecek miyiz = 말할 거야?|worried
 B|Bilmiyorum ki. Çok mutlu görünüyor, âşık olmuş.|모르겠어. 엄청 행복해 보여, 사랑에 빠졌어.|âşık olmak = 사랑에 빠지다|sad|e=bilmiyorum ki
@@ -213,10 +213,10 @@ A|Evet. Kusura bakma ama bu ay bana lazım.|응. 미안한데 이번 달엔 내�
 B|Tabii, haklısın. Ben tamamen unutmuşum.|그럼, 네 말이 맞아. 내가 완전히 잊고 있었네.|unutmuşum = 잊고 있었네|flustered|e=tabii
 A|Söylemek çok zordu. Üç gündür düşünüyorum.|말 꺼내기 진짜 어려웠어. 사흘째 고민했어.|üç gündür = 사흘째|shy
 B|Neden zor olsun? Para senin paran.|왜 어려워? 네 돈인데.|senin paran = 네 돈|gentle
-A|Bilmiyorum, ilişkimiz bozulmasın istedim.|모르겠어, 우리 사이 틀어질까 봐.|ilişki = 관계, 사이|shy|e=bilmiyorum
+A|Bilmiyorum, aramız bozulmasın istedim.|모르겠어, 우리 사이 틀어질까 봐.|aramız = 우리 사이|shy|e=bilmiyorum
 B|Bozulmaz ya. Dur, hemen gönderiyorum.|안 틀어져. 잠깐, 지금 바로 보낼게.|gönderiyorum = 보낼게|cheerful|e=dur
 A|Geldi. Ama Can, sen üç bin göndermişsin.|들어왔어. 근데 잔, 너 3천 보냈는데.|göndermişsin = 보냈네|surprised
-B|Bin lirası faiz. Bir de çay ısmarla işte.|천 리라는 이자야. 그걸로 차이나 사.|faiz = 이자|amused
+B|Bin lirası faiz. Onunla çay ısmarlarsın işte.|천 리라는 이자야. 그걸로 차이나 사.|faiz = 이자|amused
 A|Öldüm! Bu parayla sana kahvaltı ısmarlarım!|웃겨 죽겠다! 이 돈으로 내가 아침을 살게!|kahvaltı = 아침 식사|amused|e=öldüm
 === r3_friends_s03 | chat | chat | 8 | reveal | 💬
 A|Elif, grupta neden cevap vermiyorsun?|엘리프, 단체방에서 왜 대답 안 해?|cevap vermek = 대답하다|worried
@@ -228,7 +228,7 @@ B|"Cumartesi pikniğe gidelim mi" diye sordum.|'토요일에 소풍 갈까' 하�
 A|Bir dakika, bakıyorum. Elif, o mesaj gitmemiş.|잠깐, 볼게. 엘리프, 그 메시지 안 갔어.|gitmemiş = 안 갔네|amused|e=bir dakika
 B|Nasıl gitmemiş? Ben yazdım, eminim.|어떻게 안 가? 내가 썼어, 확실해.|eminim = 확실해|surprised
 A|Yanında kırmızı işaret var. İnternetin yokmuş.|옆에 빨간 표시 있어. 인터넷이 안 됐나 봐.|işaret = 표시|amused
-B|Yok artık! Ben bir gündür herkese küstüm, resmen!|말도 안 돼! 나 하루 동안 다들한테 삐져 있었어, 진짜로!|resmen = 그야말로, 진짜로|flustered|e=yok artık
+B|Yok artık! Ben bir gündür herkese küsüm, resmen!|말도 안 돼! 나 하루 동안 다들한테 삐져 있었어, 진짜로!|resmen = 그야말로, 진짜로|flustered|e=yok artık
 A|Kimsenin haberi yok. Hadi şimdi tekrar yaz.|아무도 몰라. 자, 지금 다시 써.|haberi yok = 몰라|amused|e=hadi
 B|Yazdım. Lütfen ilk sen cevap ver, tamam mı?|썼어. 제발 네가 제일 먼저 대답해, 알았지?|ilk sen = 네가 먼저|shy
 === r3_friends_s04 | long | casual | 10 | emotion | 📦
@@ -255,7 +255,7 @@ A|Sadece bu mu? Boy, saç, hiçbir şey?|그게 다야? 키, 머리, 아무것�
 B|Onlar önemli değil. Peki sen?|그런 건 안 중요해. 그럼 너는?|önemli değil = 안 중요해|gentle|e=önemli değil
 A|Ben sessiz, düzgün insanları severim. Az ama doğru konuşan.|난 조용하고 반듯한 사람이 좋아. 말은 적어도 맞는 말만 하는.|düzgün = 반듯한|shy
 B|Yani benim tam tersim. Ben çok konuşurum.|그러니까 나랑 정반대네. 난 말 많잖아.|tam tersi = 정반대|teasing|e=yani
-A|Sen konuşunca ama herkes susuyor, dinliyor.|근데 네가 말하면 다들 조용히 듣잖아.|susmak = 입을 다물다|gentle
+A|Ama sen konuşunca herkes susuyor, dinliyor.|근데 네가 말하면 다들 조용히 듣잖아.|susmak = 입을 다물다|gentle
 B|Bu iltifat mıydı? Gece gece?|방금 칭찬이었어? 이 밤중에?|iltifat = 칭찬|shy
 A|Bilmem, sen karar ver. Ben uyuyorum.|몰라, 네가 정해. 나 잔다.|karar vermek = 정하다|shy|e=bilmem
 B|Olmaz! Şimdi ben uyuyamam işte.|안 돼! 이제 내가 못 자잖아.|uyuyamam = 못 자|flustered|e=olmaz

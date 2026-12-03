@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -116,8 +117,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Hiçbir şey. Sadece arkadaşıma taşınmada yardım ettim.",
-   "rd": "히치비르 셰이. 사데제 아르카다시마 타신마다 야르듬 에팀.",
+   "tl": "Hiçbir şey. Sadece arkadaşımın taşınmasına yardım ettim.",
+   "rd": "히치비르 셰이. 사데제 아르카다시믄 타신마스나 야르듬 에팀.",
    "ko": "아무것도요. 그냥 친구 이사를 도왔어요.",
    "note": "taşınma = 이사",
    "tags": [],
@@ -151,8 +152,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Tek başınıza mı? Kalbiniz sağlam, kasınız ağrıyor.",
-   "rd": "텍 바시느자 므? 칼비니즈 살람, 카스느즈 아르요르.",
+   "tl": "Tek başınıza mı? Kalbiniz sağlam, kaslarınız ağrıyor.",
+   "rd": "텍 바시느자 므? 칼비니즈 살람, 카슬라르느즈 아르요르.",
    "ko": "혼자서요? 심장은 튼튼해요, 근육이 아픈 거예요.",
    "note": "sağlam = 튼튼한",
    "tags": [],

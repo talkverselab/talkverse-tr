@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -150,8 +151,8 @@
   {
    "num": 11,
    "speaker": "A",
-   "tl": "Üç aydır beraberiz! Yok artık!",
-   "rd": "위치 아이드르 베라베리즈! 욕 아르특!",
+   "tl": "Üç aydır beraber çalışıyoruz! Yok artık!",
+   "rd": "위치 아이드르 베라베르 찰르시요루즈! 욕 아르특!",
    "ko": "우리 석 달을 같이 일했는데! 말도 안 돼!",
    "note": "üç aydır = 석 달째",
    "tags": [

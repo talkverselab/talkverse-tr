@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -98,10 +99,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bu ilaç iyi gelir. Bununla su için.",
-   "rd": "부 일라치 이이 겔리르. 부눈라 수 이친.",
-   "ko": "이 약이 잘 들어요. 약이랑 같이 물 드세요.",
-   "note": "bununla = 이것과 함께",
+   "tl": "Bu ilaç iyi gelir. Bunu suyla için.",
+   "rd": "부 일라치 이이 겔리르. 부누 수일라 이친.",
+   "ko": "이 약이 잘 들어요. 물이랑 같이 드세요.",
+   "note": "suyla = 물과 함께",
    "tags": [],
    "new": [],
    "emotion": "gentle"

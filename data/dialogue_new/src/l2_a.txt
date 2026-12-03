@@ -18,7 +18,7 @@ A|Evet, "tak tak" diye bir ses.|네, '탁탁' 하는 소리요.|… diye bir ses
 B|Anladım. Yarın sabah uğrayabilirim.|알겠어요. 내일 아침에 들를 수 있어요.|uğramak = 들르다|neutral|e=anladım
 A|Yarın mı? İçinde ıslak çamaşır var!|내일이요? 안에 젖은 빨래가 있어요!|ıslak çamaşır = 젖은 빨래|surprised
 B|O zaman kapağı açmayın, su akar.|그럼 문 열지 마세요, 물 쏟아져요.|açmayın = 열지 마세요|worried
-A|Eyvah! Ben az önce açtım. Her yer su dolu!|헉! 저 방금 열었는데요. 온통 물바다예요!|dolu = 가득한|flustered|e=eyvah
+A|Eyvah! Ben az önce açtım. Her yer su içinde!|헉! 저 방금 열었는데요. 온통 물바다예요!|su içinde = 물바다(물 안에)|flustered|e=eyvah
 B|Tamam, bir saate oradayım. Sakın dokunmayın!|알았어요, 한 시간 안에 갈게요. 절대 건드리지 마세요!|sakın = 절대 (하지 마) · dokunmak = 건드리다|amused
 === r2_life_s03 | long | polite | 6 | reveal | 👕
 A|Merhaba, bu gömleği dün aldım.|안녕하세요, 이 셔츠 어제 샀는데요.|gömlek = 셔츠|polite
@@ -30,7 +30,7 @@ B|Mavi var, bir de pembe.|파란색 있고, 분홍색도 있어요.|bir de = 그
 A|Pembe mi? Bilmem ki… Hiç pembe kıyafet giymedim.|분홍이요? 글쎄요… 분홍 옷은 한 번도 안 입어 봤는데.|kıyafet = 옷|flustered|e=bilmem ki
 B|Bir deneyin. Kesinlikle çok yakışır size.|한번 입어 보세요. 분명 잘 어울리실 거예요.|kesinlikle = 분명히|cheerful
 A|Tamam, deniyorum. Aa, fena değilmiş!|네, 입어 볼게요. 어, 나쁘지 않네요!|fena değil = 나쁘지 않아요|surprised
-B|Dedim size! Fişi kasaya teslim edin lütfen.|제가 그랬죠! 영수증은 계산대에 내 주세요.|teslim etmek = 내다, 넘기다 · fiş = 영수증|cheerful
+B|Dedim size! Fişi kasaya verin lütfen.|제가 그랬죠! 영수증은 계산대에 내 주세요.|kasaya vermek = 계산대에 내다 · fiş = 영수증|cheerful
 === r2_life_s04 | long | polite | 8 | slip | 🏥
 B|Buyurun, sıradaki. Randevunuz var mı?|다음 분 오세요. 예약하셨어요?|randevu = 예약|polite|e=buyurun
 A|Yok, randevum yok. Çok acil ama.|아뇨, 예약 안 했어요. 근데 너무 급해요.|acil = 급한|worried
@@ -114,7 +114,7 @@ B|Hoş geldiniz! Balık taze, bugün geldi.|어서 오세요! 생선이 싱싱�
 A|Hangi balığı tavsiye edersiniz?|어떤 생선을 추천하세요?|tavsiye edersiniz = 추천하세요|polite|d
 B|Bence levrek. Izgarada muhteşem olur.|저는 농어요. 구우면 끝내줘요.|muhteşem = 끝내주는|cheerful|e=bence
 A|Tamam, levrek olsun. Yanında ne çeşit salata var?|네, 농어로 할게요. 곁들이는 샐러드는 어떤 게 있어요?|ne çeşit = 어떤 종류|polite
-B|Salata ve patates. Meze de ister misiniz?|샐러드랑 감자요. 메제도 드시겠어요?|meze = 곁들이 음식|neutral
+B|Yeşil salata, bir de patates. Meze de ister misiniz?|그린 샐러드요, 감자도 있고요. 메제도 드시겠어요?|meze = 곁들이 음식|neutral
 A|Meze ne demek? İlk defa duyuyorum.|메제가 뭐예요? 처음 들어요.|ilk defa = 처음|flustered|e=ne demek
 B|Küçük tabaklar. Gelin, dolaptan seçin!|작은 접시 요리예요. 와서 진열장에서 고르세요!|seçin = 고르세요|cheerful
 A|Vay! Hepsi inanılmaz görünüyor.|와! 전부 엄청나 보여요.|inanılmaz = 믿기 힘들 만큼 좋은|excited

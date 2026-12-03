@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -92,8 +93,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Evet, biraz fazlaydı. Arabasını da üç kere söyledi.",
-   "rd": "에벳, 비라즈 파즐라이드. 아라바스느 다 위치 케레 쇠일레디.",
+   "tl": "Evet, biraz fazlaydı. Arabasını da üç kere anlattı.",
+   "rd": "에벳, 비라즈 파즐라이드. 아라바스느 다 위치 케레 안라트.",
    "ko": "응, 좀 심하긴 했어. 자기 차 얘기도 세 번 했고.",
    "note": "fazla = 지나친",
    "tags": [

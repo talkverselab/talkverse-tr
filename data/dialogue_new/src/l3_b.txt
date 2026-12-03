@@ -63,7 +63,7 @@ A|İlk geldiğimde sadece üç ay kalacaktım.|처음 왔을 땐 석 달만 있�
 B|Peki ne oldu? Neden kaldınız?|그런데 어떻게 됐어요? 왜 남으셨죠?|kaldınız = 남으셨어요|neutral|e=ne oldu
 A|İnsanlar çok sıcaktı. Çevrem genişledi, kendimi yabancı gibi hissetmedim.|사람들이 정말 따뜻했어요. 아는 사람도 늘었고, 제가 외국인 같지 않았어요.|çevre = 주변 사람들|gentle
 B|Güzel. Peki Türkçe toplantılarda zorlanır mısınız?|좋아요. 그럼 터키어 회의에서 어려움이 있을까요?|zorlanmak = 어려움을 겪다|neutral
-A|Bazen hızlı konuşunca kaçırıyorum. Ama hemen soruyorum.|가끔 말이 빠르면 놓쳐요. 근데 바로 물어봐요.|kaçırmak = 놓치다|polite
+A|Bazen hızlı konuşulunca kaçırıyorum. Ama hemen soruyorum.|가끔 말이 빠르면 놓쳐요. 근데 바로 물어봐요.|kaçırmak = 놓치다|polite
 B|Sormak iyidir. En büyük zayıf yönünüz nedir?|묻는 건 좋은 거죠. 가장 큰 약점이 뭐예요?|zayıf yön = 약점|neutral
 A|Dürüst olayım mı? Çayı hâlâ şekerli içiyorum.|솔직하게 말할까요? 아직도 차이에 설탕을 넣어 마셔요.|dürüst olmak = 솔직하다 · şekerli = 설탕 넣은|shy
 B|Bu ciddi bir sorun! Ekip sizi affetmez.|그건 심각한 문제네요! 팀원들이 용서 안 할걸요.|ekip = 팀 · affetmek = 용서하다|amused
@@ -217,7 +217,7 @@ B|Az yazıyorum çünkü yazınca çalışamıyorum. Hep seni düşünüyorum.|�
 A|Bu çok saçma bir bahane. Ama hoşuma gitti.|진짜 말도 안 되는 핑계다. 근데 마음에 들어.|saçma = 말도 안 되는 · bahane = 핑계|shy
 === r3_love_s03 | long | mixed | 10 | reveal | 👪
 B|Annem babam içeride. Hazır mısın?|엄마 아빠 안에 계셔. 준비됐어?|hazır mısın = 준비됐어?|excited
-A|Hazır değilim. Ellerim terliyor, dişlerim titriyor, bak.|안 됐어. 손에 땀 나고 이가 덜덜 떨려, 봐.|diş = 이|worried|e=bak
+A|Hazır değilim. Ellerim terliyor, dizlerim titriyor, bak.|안 됐어. 손에 땀 나고 무릎이 덜덜 떨려, 봐.|diz = 무릎|worried|e=bak
 B|Sakin ol. Seni çok sevecekler, hele büyükannem.|진정해. 널 엄청 좋아하실 거야, 특히 우리 할머니가.|büyükanne = 할머니 · hele = 특히|gentle
 A|Ya Türkçem yetmezse? Ya yanlış bir şey dersem?|터키어가 모자라면 어떡해? 말실수하면?|ya … ise = ~면 어떡해|worried|d
 B|Yanlış dersen gülerler, o kadar. Kaba insanlar değiller.|말실수하면 웃으시겠지, 그게 다야. 무례한 분들 아니야.|kaba = 무례한|amused
@@ -278,7 +278,7 @@ B|Yedinci de olabilir ama. Hazır mısın?|근데 일곱 번째까지 갈 수도
 === r3_love_s07 | chat | chat | 8 | emotion | 🕊️
 B|Uyudun mu?|자?|uyudun mu = 자?|shy
 A|Hayır. Sen neden uyumadın?|아니. 넌 왜 안 잤어?|neden uyumadın = 왜 안 잤어|stiff
-B|Uyuyamıyorum. Bugün için düşünüyorum.|잠이 안 와. 오늘 일 생각하고 있어.|uyuyamıyorum = 잠이 안 와|sad
+B|Uyuyamıyorum. Bugünü düşünüyorum.|잠이 안 와. 오늘 일 생각하고 있어.|uyuyamıyorum = 잠이 안 와|sad
 A|Ben de. Çok kötü şeyler söyledik.|나도. 우리 너무 심한 말을 했어.|kötü şeyler = 심한 말|sad|d
 B|En kötüsünü ben söyledim. Özür dilerim.|제일 심한 말은 내가 했어. 미안해.|en kötüsü = 제일 심한 것|sad|e=özür dilerim
 A|Ben de bağırdım. Bağırmamam gerekiyordu, niyetim o değildi.|나도 소리 질렀어. 그러지 말았어야 했는데, 그럴 생각은 아니었어.|niyet = 의도|sad

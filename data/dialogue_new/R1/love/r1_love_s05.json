@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -121,10 +122,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Olmaz! Merak edip uyuyamam şimdi.",
-   "rd": "올마즈! 메락 에딥 우유야맘 심디.",
+   "tl": "Olmaz! Meraktan uyuyamam şimdi.",
+   "rd": "올마즈! 메락탄 우유야맘 심디.",
    "ko": "안 돼! 궁금해서 이제 잠 못 자.",
-   "note": "merak edip = 궁금해서",
+   "note": "meraktan = 궁금해서",
    "tags": [
     "expr:olmaz"
    ],

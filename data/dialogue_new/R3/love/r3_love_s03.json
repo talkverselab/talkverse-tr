@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -46,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Hazır değilim. Ellerim terliyor, dişlerim titriyor, bak.",
-   "rd": "하즈르 데일림. 엘레림 테를리요르, 디실레림 티트리요르, 박.",
-   "ko": "안 됐어. 손에 땀 나고 이가 덜덜 떨려, 봐.",
-   "note": "diş = 이",
+   "tl": "Hazır değilim. Ellerim terliyor, dizlerim titriyor, bak.",
+   "rd": "하즈르 데일림. 엘레림 테를리요르, 디즐레림 티트리요르, 박.",
+   "ko": "안 됐어. 손에 땀 나고 무릎이 덜덜 떨려, 봐.",
+   "note": "diz = 무릎",
    "tags": [
     "expr:bak"
    ],

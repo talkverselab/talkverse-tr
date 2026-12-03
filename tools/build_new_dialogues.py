@@ -61,7 +61,7 @@ for src in sorted(glob.glob(str(OUT / 'src/*.txt'))):
         d = {'id': id_, 'region': region, 'island': dom, 'kind': kind, 'draft': True, 'purpose': PURPOSE[dom], 'domain': [dom],
              'title': title, 'emoji': emoji, 'scene': title, 'speakers': {'A': '{name}', 'B': b}, 'register': reg,
              'twist': int(tw), 'twist_type': twt, 'flags': [], 'goal': f'{title} — 핵심 표현 {len(exprs)}개를 소리와 함께 따라 말한다',
-             'expressions': exprs, 'review': {'draft': 'claude 2026-12-03'}, 'turns': turns}
+             'expressions': exprs, 'review': {'draft': 'claude 2026-12-03'}, 'written_by': 'c', 'turns': turns}
         p = OUT / region / dom / f'{id_}.json'
         p.parent.mkdir(parents=True, exist_ok=True)
         old = json.load(open(p, encoding='utf-8')) if p.exists() else None

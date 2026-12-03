@@ -31,6 +31,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -84,10 +85,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Aa, biz de üçteyiz! Evimiz yan yana.",
-   "rd": "아아, 비즈 데 위치테이즈! 에비미즈 얀 야나.",
+   "tl": "Aa, biz de üçteyiz! Evlerimiz yan yana.",
+   "rd": "아아, 비즈 데 위치테이즈! 에블레리미즈 얀 야나.",
    "ko": "어머, 저희도 3층이에요! 집이 바로 옆이네요.",
-   "note": "evimiz = 우리 집",
+   "note": "evlerimiz = 우리 집들",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -119,9 +120,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Siz de çalın. Çayım hazır!",
-   "rd": "시즈 데 찰른. 차이음 하즈르!",
-   "ko": "이웃님도 두드리세요. 차이 준비돼 있어요!",
+   "tl": "Siz de gelin. Çayım hazır!",
+   "rd": "시즈 데 겔린. 차이음 하즈르!",
+   "ko": "이웃님도 오세요. 차이 준비돼 있어요!",
    "note": "siz de = 당신도",
    "tags": [],
    "new": [],

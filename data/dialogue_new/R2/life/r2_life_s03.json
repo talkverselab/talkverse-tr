@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -139,10 +140,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Dedim size! Fişi kasaya teslim edin lütfen.",
-   "rd": "데딤 시제! 피시 카사야 테슬림 에딘 뤼트펜.",
+   "tl": "Dedim size! Fişi kasaya verin lütfen.",
+   "rd": "데딤 시제! 피시 카사야 베린 뤼트펜.",
    "ko": "제가 그랬죠! 영수증은 계산대에 내 주세요.",
-   "note": "teslim etmek = 내다, 넘기다 · fiş = 영수증",
+   "note": "kasaya vermek = 계산대에 내다 · fiş = 영수증",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

@@ -32,14 +32,15 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
    "tl": "Selam {name}. Naber?",
    "rd": "셀람 {name}. 나베르?",
-   "ko": "안녕 {name}. 뭐 해?",
-   "note": "naber = 뭐 해?",
+   "ko": "안녕 {name}. 잘 지내?",
+   "note": "naber = 잘 지내?, 별일 없어?",
    "tags": [
     "expr:selam",
     "expr:naber"

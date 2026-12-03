@@ -30,14 +30,15 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mesai bitti sonunda. Bugün çok meşguldük.",
-   "rd": "메사이 비티 소눈다. 부귄 촉 메시굴뒥.",
+   "tl": "Mesai bitti sonunda. Bugün çok yoğunduk.",
+   "rd": "메사이 비티 소눈다. 부귄 촉 요운둑.",
    "ko": "드디어 근무 끝났다. 오늘 진짜 바빴어.",
-   "note": "meşgul = 바쁜",
+   "note": "yoğun = 바쁜, 빡빡한",
    "tags": [],
    "new": [],
    "emotion": "sad"

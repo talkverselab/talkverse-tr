@@ -52,11 +52,11 @@ A|Yok artık! Zeynep!|말도 안 돼! 제이넵!|yok artık = 말도 안 돼|sho
 B|Şaka şaka. Memnun oldum!|농담이야. 만나서 반가워!|memnun oldum = 만나서 반가워|amused|e=şaka şaka
 A|Ben de. Hadi yemek yiyelim!|나도. 자, 밥 먹으러 가자!|hadi = 자|cheerful
 === r1_friends_s07 | short | casual | 5 | chaos | 🤳
-A|Elif, seninle fotoğraf çekmek istiyorum.|엘리프, 너랑 사진 찍고 싶어.|fotoğraf çekmek = 사진 찍다|cheerful|d
+A|Elif, seninle fotoğraf çekilmek istiyorum.|엘리프, 너랑 사진 찍고 싶어.|fotoğraf çekilmek = (같이) 사진 찍다|cheerful|d
 B|Olur! Dur, saçım kötü.|좋아! 잠깐, 나 머리 이상해.|dur = 잠깐|flustered|e=dur
 A|Yok, çok güzel. Hadi!|아니야, 예뻐. 자!|çok güzel = 예뻐|gentle|e=çok güzel
 B|Tamam. Bir, iki, üç!|알았어. 하나, 둘, 셋!|bir, iki, üç = 하나, 둘, 셋|excited
-A|Tanrım, gözlerim kapalı çıktı!|맙소사, 나 눈 감고 나왔어!|Tanrım = 맙소사|sad
+A|Allah'ım, gözlerim kapalı çıktı!|맙소사, 나 눈 감고 나왔어!|Allah'ım = 맙소사|sad
 B|Öldüm! Bunu kardeşime atıyorum.|웃겨 죽겠다! 이거 내 동생한테 보낼 거야.|kardeş = 동생, 형제|amused|e=öldüm
 A|Hayır! Bir daha çekelim, lütfen!|안 돼! 다시 찍자, 제발!|bir daha = 다시 한 번|shout
 B|Olmaz. Bu çok komik!|안 돼. 이거 너무 웃겨!|çok komik = 너무 웃겨|teasing
@@ -64,7 +64,7 @@ B|Olmaz. Bu çok komik!|안 돼. 이거 너무 웃겨!|çok komik = 너무 웃�
 B|{name}, Türkçen çok iyi ya!|{name}, 너 터키어 진짜 잘한다!|ya = 문장 끝 추임새(진짜)|excited|e=ya
 A|Yok ya, daha çok az biliyorum.|아니야, 아직 조금밖에 몰라.|yok ya = 에이, 아니야|shy|e=yok ya;d
 B|Ciddi misin? Aksanın bile yok.|진심이야? 억양도 없는데.|ciddi misin = 진심이야?|surprised|e=ciddi misin
-A|Estağfurullah. Sadece çay siparişi biliyorum.|별말씀을. 차이 주문만 할 줄 알아.|estağfurullah = 칭찬받고 손사래 칠 때|shy
+A|Estağfurullah. Sadece çay söylemeyi biliyorum.|별말씀을. 차이 주문만 할 줄 알아.|estağfurullah = 칭찬받고 손사래 칠 때|shy
 B|Bak, "estağfurullah" dedin! Kaç ay oldu?|봐, '에스타푸룰라'라고 했잖아! 몇 달 됐어?|kaç ay oldu = 몇 달 됐어|amused
 A|Üç ay. Yaptığın çayı her gün içiyorum.|석 달. 네가 끓인 차이를 매일 마시잖아.|yaptığın = 네가 만든|cheerful
 B|Demek öğretmenin benim. Helal olsun bana!|그럼 네 선생님은 나네. 나 대단하다!|helal olsun = 대단하다|amused
@@ -92,7 +92,7 @@ B|Tabii. Sayfa on, ikinci cümle.|그럼요. 10쪽, 둘째 문장이요.|sayfa =
 A|Yavaş lütfen. Sayfa kaç?|천천히요. 몇 쪽이요?|yavaş lütfen = 천천히요|shy|e=yavaş lütfen
 B|On. Bir, sıfır diye yazılır.|10이요. 1, 0이라고 써요.|yazılır = 쓰인다, 그렇게 쓴다|gentle
 A|Tamam, buldum! Okuyorum.|네, 찾았어요! 읽을게요.|buldum = 찾았어요|cheerful
-B|Aferin! Gördüğün gibi çok kolay.|잘했어요! 보다시피 아주 쉽죠.|gördüğün gibi = 보다시피|cheerful
+B|Aferin! Gördüğünüz gibi çok kolay.|잘했어요! 보다시피 아주 쉽죠.|gördüğünüz gibi = 보다시피|cheerful
 === r1_study_s04 | short | casual | 8 | chaos | 📚
 A|Zeynep, burası boş mu?|제이넵, 여기 비었어?|boş mu = 비었어?|neutral
 B|Boş. Gel, otur.|비었어. 와서 앉아.|gel, otur = 와서 앉아|gentle|e=gel
@@ -163,12 +163,12 @@ A|Sana da. Artık uyumalıyım.|너도. 나 이제 자야 해.|uyumalıyım = �
 B|Tamam. Dur, bir şey soracağım.|알았어. 잠깐, 뭐 하나 물어볼게.|dur = 잠깐|shy|e=dur
 A|Buyur?|응, 말해.|buyur = 응, 말해|neutral|e=buyur
 B|Yok, yarın sorarım. İyi geceler.|아냐, 내일 물어볼게. 잘 자.|yok = 아냐|shy
-A|Olmaz! Merak edip uyuyamam şimdi.|안 돼! 궁금해서 이제 잠 못 자.|merak edip = 궁금해서|tsukkomi|e=olmaz
+A|Olmaz! Meraktan uyuyamam şimdi.|안 돼! 궁금해서 이제 잠 못 자.|meraktan = 궁금해서|tsukkomi|e=olmaz
 B|Ben de uyuyamıyorum zaten.|나도 어차피 못 자고 있어.|zaten = 어차피|shy|s
 === r1_love_s06 | short | casual | 5 | emotion | ☔
 B|Şemsiyen yok mu?|우산 없어?|şemsiye = 우산|gentle
 A|Yok. Evde unuttum.|없어. 집에 두고 왔어.|unuttum = 잊었어, 두고 왔어|sad|d
-B|Gel, şemsiyem ikimizi korur.|와, 내 우산이 우리 둘 다 가려 줘.|korumak = 지키다, 가리다|gentle|e=gel
+B|Gel, şemsiyem ikimize yeter.|와, 내 우산이면 우리 둘 다 충분해.|yetmek = 충분하다|gentle|e=gel
 A|Küçük ama. İkimiz sığmayız.|근데 작잖아. 둘이 못 들어가.|sığmayız = (우리) 못 들어가|shy
 B|Sığarız. Biraz yaklaş.|들어가. 조금만 가까이 와.|yaklaş = 가까이 와|gentle|s
 A|Böyle mi?|이렇게?|böyle mi = 이렇게?|shy

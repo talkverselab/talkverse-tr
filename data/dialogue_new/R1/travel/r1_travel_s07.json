@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -93,10 +94,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Beşte. Yani yarım saatlik zamanınız var.",
-   "rd": "베시테. 야니 야름 사아틀릭 자마느느즈 바르.",
-   "ko": "5시요. 그러니까 30분어치 시간이 있어요.",
-   "note": "yarım saatlik = 30분짜리",
+   "tl": "Beşte. Yani yarım saatiniz var.",
+   "rd": "베시테. 야니 야름 사아티니즈 바르.",
+   "ko": "5시요. 그러니까 30분 있어요.",
+   "note": "yarım saat = 30분",
    "tags": [
     "expr:yani"
    ],

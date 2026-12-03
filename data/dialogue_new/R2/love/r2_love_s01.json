@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -82,8 +83,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Bir arkadaş gelemedi. Bilet boşa gitmesin.",
-   "rd": "비르 아르카다시 겔레메디. 빌렛 보샤 기트메신.",
+   "tl": "Bir arkadaş gelemiyor. Bilet boşa gitmesin.",
+   "rd": "비르 아르카다시 겔레미요르. 빌렛 보샤 기트메신.",
    "ko": "친구 하나가 못 오게 됐어. 표가 아깝잖아.",
    "note": "boşa gitmesin = 헛되지 않게",
    "tags": [],

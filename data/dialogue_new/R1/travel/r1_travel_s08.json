@@ -30,6 +30,7 @@
  "review": {
   "draft": "claude 2026-12-03"
  },
+ "written_by": "c",
  "turns": [
   {
    "num": 1,
@@ -94,9 +95,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Yarı mı? Şey… ne kadar?",
-   "rd": "야르 므? 셰이… 네 카다르?",
-   "ko": "반값이요? 저기… 얼마예요?",
+   "tl": "Özel mi? Şey… ne kadar?",
+   "rd": "외젤 미? 셰이… 네 카다르?",
+   "ko": "특별가요? 저기… 얼마예요?",
    "note": "şey = 저기…(머뭇거릴 때)",
    "tags": [
     "expr:şey"
