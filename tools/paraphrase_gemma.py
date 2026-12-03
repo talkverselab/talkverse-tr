@@ -50,6 +50,9 @@ for f in files:
     o = D / 'para_raw' / f'{d["id"]}.json'
     if o.exists():
         continue
+    if (D / 'STOP').exists():  # 차례가 끝났거나 멈추라는 말을 들으면 이 파일을 만든다(보낸 한 편은 받고 멈춤)
+        print('STOP 파일이 있어 멈춤', flush=True)
+        break
     for k in range(3):
         t0 = time.time()
         try:

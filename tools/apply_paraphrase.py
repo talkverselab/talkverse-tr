@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """젬마가 준 변형(data/dialogue_new/para_raw)을 걸러 편 JSON 본문에 넣는다.
-본문 tl = 통과한 젬마 문장(첫째), alt = 통과한 둘째, base = Claude 밑글. 통과한 변형이 없는 줄은 밑글을 두고 "gemma": false.
+본문 tl = 통과한 젬마 문장(첫째), alt = 통과한 둘째, base = Claude 밑글. 줄마다 출처 "src": gemma(젬마 그대로) · gemma+claude(젬마 문장을 Claude 가 고침) · base(쓸 변형이 없어 밑글).
+버려질 변형은 되도록 살린다(사용자 12-03): 레벨 밖 낱말·사라진 핵심 표현·구간 낱말은 para_fix.tsv 로 고쳐 확정하고 젬마에 다시 보내지 않는다. 뜻이 달라졌거나 문법이 깨진 것만 para_reject.tsv 로 버린다.
 기계 검사(다른 글자·변수·핵심 표현·낱말 수·밑글과 같음) + 사람이 읽고 버린 것(data/dialogue_new/para_reject.tsv: id<TAB>줄<TAB>1|2<TAB>이유)
 + 조금 고친 것(para_fix.tsv: id<TAB>줄<TAB>1|2<TAB>고친 문장).
 쓰기: python3 tools/apply_paraphrase.py [--list]   (--list = 걸러진 뒤 남은 후보를 읽기 좋게 찍음, 파일은 안 바꿈)"""
@@ -42,12 +43,15 @@ for f in sorted(glob.glob(str(D / 'R[1-3]/*/*.json'))):
         ex = [x[5:] for x in t.get('tags', []) if x.startswith('expr:')]
         vars_ = sorted(re.findall(r'\{\w+\}', base))
         ok = []
+        oksrc = []
+        why_l = {}
         stat['줄'] += 1
         cands = [c for c in raw.get(str(t['num']), []) if isinstance(c, str)][:2]
         for k, c in enumerate(cands, 1):
             stat['변형'] += 1
             key = (d['id'], str(t['num']), str(k))
-            if key in FIX:
+            fixed = key in FIX
+            if fixed:
                 c = FIX[key]
                 stat['고침'] += 1
             c = c.strip()
@@ -68,27 +72,30 @@ for f in sorted(glob.glob(str(D / 'R[1-3]/*/*.json'))):
             if r:
                 stat['기계 버림'] += 1
                 why[r] = why.get(r, 0) + 1
+                why_l[k] = r
                 continue
             if key in REJ:
                 stat['읽고 버림'] += 1
+                why_l[k] = '읽고 버림'
                 continue
             ok.append(c)
+            oksrc.append('gemma+claude' if fixed else 'gemma')
             stat['통과'] += 1
         if listing:
             print(f'{t["num"]} {t["speaker"]} | {base} | {t["ko"]}')
             for k, c in enumerate(cands, 1):
                 c2 = FIX.get((d['id'], str(t['num']), str(k)), c)
-                print(f'    {k}{"" if c2.strip() in ok else "x"} {c2}')
+                print(f'    {k}{"" if c2.strip() in ok else "x(" + why_l.get(k, "?") + ")"} {c2}')
             continue
         t['base'] = base
         if ok:
             t['tl'] = ok[0]
             t['alt'] = ok[1:]
-            t['gemma'] = True
+            t['src'] = oksrc[0]
         else:
             t['tl'] = base
             t['alt'] = []
-            t['gemma'] = False
+            t['src'] = 'base'
             stat['밑글 둔 줄'] += 1
         t['rd'] = ''
     if not listing:
