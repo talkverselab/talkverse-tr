@@ -1,0 +1,881 @@
+[
+{
+"ko": "자주 쓰는 문장"
+},
+{
+"ko": "네.",
+"tl": "Evet."
+},
+{
+"ko": "아니요.",
+"tl": "Hayır."
+},
+{
+"ko": "알았어요. · 좋아요.",
+"tl": "Tamam."
+},
+{
+"ko": "안녕하세요!",
+"tl": "Merhaba!"
+},
+{
+"ko": "고맙습니다.",
+"tl": "Teşekkür ederim."
+},
+{
+"ko": "천만에요.",
+"tl": "Rica ederim."
+},
+{
+"ko": "어떻게 지내?",
+"tl": "Nasılsın?"
+},
+{
+"ko": "잘 지내, 너는 어때?",
+"tl": "İyiyim, sen nasılsın?"
+},
+{
+"ko": "아주 좋아요.",
+"tl": "Çok iyi."
+},
+{
+"ko": "별일 없어?",
+"tl": "Ne var ne yok?"
+},
+{
+"ko": "이게 뭐예요?",
+"tl": "Bu ne?"
+},
+{
+"ko": "이건 내 거예요.",
+"tl": "Bu benim."
+},
+{
+"ko": "모르겠어요.",
+"tl": "Bilmiyorum."
+},
+{
+"ko": "알아요.",
+"tl": "Biliyorum."
+},
+{
+"ko": "있어요?",
+"tl": "Var mı?"
+},
+{
+"ko": "없어요.",
+"tl": "Yok."
+},
+{
+"ko": "그래요?",
+"tl": "Öyle mi?"
+},
+{
+"ko": "무슨 일이에요?",
+"tl": "Ne oldu?"
+},
+{
+"ko": "별것 아니에요.",
+"tl": "Bir şey değil."
+},
+{
+"ko": "나중에 봐요.",
+"tl": "Sonra görüşürüz."
+},
+{
+"ko": "나 왔어요.",
+"tl": "Ben geldim."
+},
+{
+"ko": "너도 와.",
+"tl": "Sen de gel."
+},
+{
+"ko": "이리 와.",
+"tl": "Buraya gel."
+},
+{
+"ko": "어디 가?",
+"tl": "Nereye gidiyorsun?"
+},
+{
+"ko": "집에 가요.",
+"tl": "Eve gidiyorum."
+},
+{
+"ko": "뭐 해?",
+"tl": "Ne yapıyorsun?"
+},
+{
+"ko": "일하고 있어요.",
+"tl": "Çalışıyorum."
+},
+{
+"ko": "뭘 원해?",
+"tl": "Ne istiyorsun?"
+},
+{
+"ko": "아무것도 원하지 않아요.",
+"tl": "Bir şey istemiyorum."
+},
+{
+"ko": "뭐라고 했어?",
+"tl": "Ne dedin?"
+},
+{
+"ko": "다시 한 번 말해 줄래?",
+"tl": "Bir daha söyler misin?"
+},
+{
+"ko": "나도 몰라요.",
+"tl": "Ben de bilmiyorum."
+},
+{
+"ko": "이거 아주 좋아요.",
+"tl": "Bu çok iyi."
+},
+{
+"ko": "이건 좋지 않아요.",
+"tl": "Bu iyi değil."
+},
+{
+"ko": "여기 있어?",
+"tl": "Burada mısın?"
+},
+{
+"ko": "여기 있어요.",
+"tl": "Buradayım."
+},
+{
+"ko": "그 사람 누구예요?",
+"tl": "O kim?"
+},
+{
+"ko": "저 남자 누구예요?",
+"tl": "Şu adam kim?"
+},
+{
+"ko": "언제요?",
+"tl": "Ne zaman?"
+},
+{
+"ko": "좀 이따가요.",
+"tl": "Daha sonra."
+},
+{
+"ko": "나를 봐.",
+"tl": "Bana bak."
+},
+{
+"ko": "어디 한번 볼게요.",
+"tl": "Bir bakayım."
+},
+{
+"ko": "이거 내가 했어요.",
+"tl": "Bunu ben yaptım."
+},
+{
+"ko": "이거 네가 했어?",
+"tl": "Bunu sen mi yaptın?"
+},
+{
+"ko": "그 사람 봤어?",
+"tl": "Onu gördün mü?"
+},
+{
+"ko": "못 봤어요.",
+"tl": "Görmedim."
+},
+{
+"ko": "나한테 줘.",
+"tl": "Bana ver."
+},
+{
+"ko": "이거 받아.",
+"tl": "Bunu al."
+},
+{
+"ko": "얼마예요?",
+"tl": "Ne kadar?"
+},
+{
+"ko": "많아요?",
+"tl": "Çok mu?"
+},
+{
+"ko": "우리 왔어요.",
+"tl": "Biz geldik."
+},
+{
+"ko": "여러분도 오세요.",
+"tl": "Siz de gelin."
+},
+{
+"ko": "모두 여기 있어요?",
+"tl": "Herkes burada mı?"
+},
+{
+"ko": "그 사람들은 안 왔어요.",
+"tl": "Onlar gelmedi."
+},
+{
+"ko": "할 일이 있어요.",
+"tl": "İşim var."
+},
+{
+"ko": "시간이 없어요.",
+"tl": "Zamanım yok."
+},
+{
+"ko": "뭐 하나 말해도 될까?",
+"tl": "Bir şey söyleyeyim mi?"
+},
+{
+"ko": "나한테 말해.",
+"tl": "Bana söyle."
+},
+{
+"ko": "아무에게도 말하지 마.",
+"tl": "Kimseye söyleme."
+},
+{
+"ko": "그런데 왜요?",
+"tl": "Ama neden?"
+},
+{
+"ko": "나도 그렇게 생각해요.",
+"tl": "Ben de öyle düşünüyorum."
+},
+{
+"ko": "무슨 생각 해?",
+"tl": "Ne düşünüyorsun?"
+},
+{
+"ko": "그건 생각 못 했어요.",
+"tl": "Bunu düşünmedim."
+},
+{
+"ko": "조금만 더 있어.",
+"tl": "Biraz daha kal."
+},
+{
+"ko": "여기서 지내고 있어요.",
+"tl": "Burada kalıyorum."
+},
+{
+"ko": "내가 직접 할게요.",
+"tl": "Kendim yaparım."
+},
+{
+"ko": "몸 잘 챙겨.",
+"tl": "Kendine iyi bak."
+},
+{
+"ko": "그게 무슨 말이야?",
+"tl": "Nasıl yani?"
+},
+{
+"ko": "이것 때문에 왔어요.",
+"tl": "Bunun için geldim."
+},
+{
+"ko": "너를 위해서 했어.",
+"tl": "Senin için yaptım."
+},
+{
+"ko": "올 수 있어?",
+"tl": "Gelebilir misin?"
+},
+{
+"ko": "못 가요.",
+"tl": "Gelemem."
+},
+{
+"ko": "할 수 있어요.",
+"tl": "Yapabilirim."
+},
+{
+"ko": "봐도 될까요?",
+"tl": "Bakabilir miyim?"
+},
+{
+"ko": "그냥 보는 거예요.",
+"tl": "Sadece bakıyorum."
+},
+{
+"ko": "못 찾았어요.",
+"tl": "Bulamadım."
+},
+{
+"ko": "찾았다!",
+"tl": "Buldum!"
+},
+{
+"ko": "어디서 찾았어?",
+"tl": "Nerede buldun?"
+},
+{
+"ko": "출근해요.",
+"tl": "İşe gidiyorum."
+},
+{
+"ko": "일 끝나고 오는 길이에요.",
+"tl": "İşten geliyorum."
+},
+{
+"ko": "그 사람은 내일 올 거예요.",
+"tl": "Yarın gelecek."
+},
+{
+"ko": "나도 갈게요.",
+"tl": "Ben de geleceğim."
+},
+{
+"ko": "우리 뭐 할 거예요?",
+"tl": "Ne yapacağız?"
+},
+{
+"ko": "너한테 말해 줄게.",
+"tl": "Sana söyleyeceğim."
+},
+{
+"ko": "그 사람이 오면 말할게요.",
+"tl": "Gelirse söylerim."
+},
+{
+"ko": "원하면 와.",
+"tl": "İstersen gel."
+},
+{
+"ko": "되면 좋겠네요.",
+"tl": "Olursa iyi olur."
+},
+{
+"ko": "좋아요. · 돼요.",
+"tl": "Olur."
+},
+{
+"ko": "안 돼요.",
+"tl": "Olmaz."
+},
+{
+"ko": "됐어요?",
+"tl": "Oldu mu?"
+},
+{
+"ko": "갔대요. · 가 버렸네요.",
+"tl": "Gitmiş."
+},
+{
+"ko": "왔대요?",
+"tl": "Gelmiş mi?"
+},
+{
+"ko": "아주 잘 됐네요.",
+"tl": "Çok iyi olmuş."
+},
+{
+"ko": "몰랐대요.",
+"tl": "Bilmiyormuş."
+},
+{
+"ko": "너처럼 생각해요.",
+"tl": "Senin gibi düşünüyorum."
+},
+{
+"ko": "그 사람처럼 해 봐.",
+"tl": "Onun gibi yap."
+},
+{
+"ko": "여기까지 왔어요.",
+"tl": "Buraya kadar geldik."
+},
+{
+"ko": "내일까지 여기 있을 거예요.",
+"tl": "Yarına kadar burada kalacağım."
+},
+{
+"ko": "다 좋아요.",
+"tl": "Her şey iyi."
+},
+{
+"ko": "늘 그래요.",
+"tl": "Her zaman öyle."
+},
+{
+"ko": "누가 왔어요.",
+"tl": "Biri geldi."
+},
+{
+"ko": "누가 나를 봤어요.",
+"tl": "Biri bana baktı."
+},
+{
+"ko": "집에 아무도 없어요.",
+"tl": "Evde kimse yok."
+},
+{
+"ko": "집에 있는 남자 누구예요?",
+"tl": "Evdeki adam kim?"
+},
+{
+"ko": "네 거 이거야?",
+"tl": "Seninki bu mu?"
+},
+{
+"ko": "그러니까 그런 거군요.",
+"tl": "Demek ki öyle."
+},
+{
+"ko": "이게 무슨 뜻이에요?",
+"tl": "Ne demek bu?"
+},
+{
+"ko": "내 생각엔 아주 좋아요.",
+"tl": "Bence çok iyi."
+},
+{
+"ko": "너는?",
+"tl": "Ya sen?"
+},
+{
+"ko": "네가 그 말을 한 줄 몰랐어.",
+"tl": "Bunu söylediğini bilmiyordum."
+},
+{
+"ko": "네가 오는 걸 봤어.",
+"tl": "Geldiğini gördüm."
+},
+{
+"ko": "네가 한 일 아주 좋아.",
+"tl": "Yaptığın şey çok iyi."
+},
+{
+"ko": "있는 그대로 두세요.",
+"tl": "Olduğu gibi kalsın."
+},
+{
+"ko": "네가 뭘 했는지 알아.",
+"tl": "Ne yaptığını biliyorum."
+},
+{
+"ko": "그 사람이 어디 갔는지 우리는 몰라요.",
+"tl": "Nereye gittiğini bilmiyoruz."
+},
+{
+"ko": "오는 남자 누구예요?",
+"tl": "Gelen adam kim?"
+},
+{
+"ko": "일하는 사람 있어요?",
+"tl": "Çalışan var mı?"
+},
+{
+"ko": "이거 한 사람이 너야?",
+"tl": "Bunu yapan sen misin?"
+},
+{
+"ko": "그 사람은 아이들이 있어요.",
+"tl": "Çocukları var."
+},
+{
+"ko": "그 사람 친구들이 왔어요.",
+"tl": "Arkadaşları geldi."
+},
+{
+"ko": "그 사람들 집은 여기예요.",
+"tl": "Onların evleri burada."
+},
+{
+"ko": "이것들 누구 거예요?",
+"tl": "Bunlar kimin?"
+},
+{
+"ko": "그 사람들은 내 친구예요.",
+"tl": "Onlar benim arkadaşlarım."
+},
+{
+"ko": "그 사람 어머니도 왔어요.",
+"tl": "Annesi de geldi."
+},
+{
+"ko": "그 사람 아버지는 일하세요.",
+"tl": "Babası çalışıyor."
+},
+{
+"ko": "너희 집 어디야?",
+"tl": "Evin nerede?"
+},
+{
+"ko": "우리 집은 여기예요.",
+"tl": "Evim burada."
+},
+{
+"ko": "이름이 뭐야?",
+"tl": "Adın ne?"
+},
+{
+"ko": "내 이름은 알렉스예요.",
+"tl": "Benim adım Alex."
+},
+{
+"ko": "동생이 있어요.",
+"tl": "Kardeşim var."
+},
+{
+"ko": "네 동생 이름이 뭐야?",
+"tl": "Kardeşinin adı ne?"
+},
+{
+"ko": "이건 누구 일이에요?",
+"tl": "Bu kimin işi?"
+},
+{
+"ko": "이 남자는 무슨 일을 해요?",
+"tl": "Bu adamın işi ne?"
+},
+{
+"ko": "학교 이름이 뭐예요?",
+"tl": "Okulun adı ne?"
+},
+{
+"ko": "터키어 할 줄 알아?",
+"tl": "Türkçe biliyor musun?"
+},
+{
+"ko": "조금 알아요.",
+"tl": "Biraz biliyorum."
+},
+{
+"ko": "물 있어요?",
+"tl": "Su var mı?"
+},
+{
+"ko": "차 마실래?",
+"tl": "Çay ister misin?"
+},
+{
+"ko": "이걸 원해요.",
+"tl": "Bunu istiyorum."
+},
+{
+"ko": "저거 사도 될까요?",
+"tl": "Şunu alabilir miyim?"
+},
+{
+"ko": "그것도 살게요.",
+"tl": "Onu da alıyorum."
+},
+{
+"ko": "이걸 드릴게요.",
+"tl": "Bunu size vereyim."
+},
+{
+"ko": "돈을 냈어요.",
+"tl": "Parayı verdim."
+},
+{
+"ko": "문 좀 열어 줄래?",
+"tl": "Kapıyı açar mısın?"
+},
+{
+"ko": "차 봤어?",
+"tl": "Arabayı gördün mü?"
+},
+{
+"ko": "그 사람은 방에 들어갔어요.",
+"tl": "Odaya girdi."
+},
+{
+"ko": "그 사람은 학교에 가요.",
+"tl": "Okula gidiyor."
+},
+{
+"ko": "그 사람은 학교에서 왔어요.",
+"tl": "Okuldan geldi."
+},
+{
+"ko": "집에서 나왔어요.",
+"tl": "Evden çıktım."
+},
+{
+"ko": "집에 없어요.",
+"tl": "Evde değilim."
+},
+{
+"ko": "그 사람 회사에 있지 않아요?",
+"tl": "İşte değil mi?"
+},
+{
+"ko": "나한테 없어요.",
+"tl": "Bende yok."
+},
+{
+"ko": "너한테 있어?",
+"tl": "Sende var mı?"
+},
+{
+"ko": "그다음에 어떻게 됐어?",
+"tl": "Ondan sonra ne oldu?"
+},
+{
+"ko": "이것보다 더 좋아요.",
+"tl": "Bundan daha iyi."
+},
+{
+"ko": "밥 먹고 나서 와.",
+"tl": "Yemekten sonra gel."
+},
+{
+"ko": "가고 싶어요.",
+"tl": "Gitmek istiyorum."
+},
+{
+"ko": "그 사람은 오고 싶어 하지 않아요.",
+"tl": "Gelmek istemiyor."
+},
+{
+"ko": "하기 아주 쉬워요.",
+"tl": "Yapmak çok kolay."
+},
+{
+"ko": "보고 싶어?",
+"tl": "Görmek ister misin?"
+},
+{
+"ko": "너를 보고 싶어.",
+"tl": "Seni görmek istiyorum."
+},
+{
+"ko": "가지 마!",
+"tl": "Gitme!"
+},
+{
+"ko": "하지 마!",
+"tl": "Yapma!"
+},
+{
+"ko": "보지 마!",
+"tl": "Bakma!"
+},
+{
+"ko": "그 사람 안 와요.",
+"tl": "Gelmiyor."
+},
+{
+"ko": "안 해요.",
+"tl": "Yapmıyorum."
+},
+{
+"ko": "자고 있어요.",
+"tl": "Uyuyor."
+},
+{
+"ko": "읽고 있어요. · 공부하고 있어요.",
+"tl": "Okuyorum."
+},
+{
+"ko": "우리는 걷고 있어요.",
+"tl": "Yürüyoruz."
+},
+{
+"ko": "웃고 있어요.",
+"tl": "Gülüyor."
+},
+{
+"ko": "보여?",
+"tl": "Görüyor musun?"
+},
+{
+"ko": "생각하고 있어요.",
+"tl": "Düşünüyorum."
+},
+{
+"ko": "웃었어요.",
+"tl": "Güldü."
+},
+{
+"ko": "봤어요.",
+"tl": "Gördüm."
+},
+{
+"ko": "그 사람은 읽었어요.",
+"tl": "Okudu."
+},
+{
+"ko": "잊어버렸어요.",
+"tl": "Unuttum."
+},
+{
+"ko": "갔어요.",
+"tl": "Gitti."
+},
+{
+"ko": "끝났어요.",
+"tl": "Bitti."
+},
+{
+"ko": "봤는데 없었어요.",
+"tl": "Baktım ama yoktu."
+},
+{
+"ko": "그 사람이 했어요?",
+"tl": "Yaptı mı?"
+},
+{
+"ko": "마음에 들어요.",
+"tl": "Sevdim."
+},
+{
+"ko": "올 거예요. · 와요.",
+"tl": "Gelir."
+},
+{
+"ko": "그 사람은 알아요.",
+"tl": "Bilir."
+},
+{
+"ko": "받을래? · 살래?",
+"tl": "Alır mısın?"
+},
+{
+"ko": "그 사람은 해요.",
+"tl": "Yapar."
+},
+{
+"ko": "한번 봅시다.",
+"tl": "Bakarız."
+},
+{
+"ko": "우리 가요.",
+"tl": "Gideriz."
+},
+{
+"ko": "우리는 알 수 없어요.",
+"tl": "Bilemeyiz."
+},
+{
+"ko": "오라고 해요.",
+"tl": "Gelsin."
+},
+{
+"ko": "하라고 해요.",
+"tl": "Yapsın."
+},
+{
+"ko": "그러라지요. · 괜찮아요.",
+"tl": "Olsun."
+},
+{
+"ko": "보라고 해요.",
+"tl": "Baksın."
+},
+{
+"ko": "예쁘게 해 주세요.",
+"tl": "Güzel olsun."
+},
+{
+"ko": "나는 갈게요.",
+"tl": "Ben gideyim."
+},
+{
+"ko": "나도 갈까?",
+"tl": "Ben de geleyim mi?"
+},
+{
+"ko": "우유 넣은 커피 주세요.",
+"tl": "Sütlü kahve istiyorum."
+},
+{
+"ko": "설탕 넣은 거예요?",
+"tl": "Şekerli mi?"
+},
+{
+"ko": "짜게 됐네요.",
+"tl": "Tuzlu olmuş."
+},
+{
+"ko": "우리 여기 있어요.",
+"tl": "Biz buradayız."
+},
+{
+"ko": "우리 준비됐어요.",
+"tl": "Hazırız."
+},
+{
+"ko": "괜찮아?",
+"tl": "İyi misin?"
+},
+{
+"ko": "너와 나.",
+"tl": "Sen ve ben."
+},
+{
+"ko": "엄마랑 아빠는 집에 계세요.",
+"tl": "Annem ve babam evde."
+},
+{
+"ko": "이 집들 아주 예뻐요.",
+"tl": "Bu evler çok güzel."
+},
+{
+"ko": "아이들 어디 있어요?",
+"tl": "Çocuklar nerede?"
+},
+{
+"ko": "너 정말 똑똑하다.",
+"tl": "Çok akıllısın."
+},
+{
+"ko": "그 사람 옆으로 가.",
+"tl": "Onun yanına git."
+},
+{
+"ko": "그 사람 차를 살펴봤어요.",
+"tl": "Arabasına baktım."
+},
+{
+"ko": "샀대요.",
+"tl": "Almış."
+},
+{
+"ko": "했대요?",
+"tl": "Yapmış mı?"
+},
+{
+"ko": "그 사람도 할 거예요.",
+"tl": "O da yapacak."
+},
+{
+"ko": "내일 볼 거야?",
+"tl": "Yarın bakacak mısın?"
+},
+{
+"ko": "안 올 거예요.",
+"tl": "Gelmez."
+},
+{
+"ko": "그 사람은 몰라요.",
+"tl": "Bilmez."
+},
+{
+"ko": "내가 산 게 이거예요.",
+"tl": "Aldığım şey bu."
+},
+{
+"ko": "내가 봤을 때는 없었어요.",
+"tl": "Baktığım zaman yoktu."
+},
+{
+"ko": "그 사람 어머니를 봤어요.",
+"tl": "Annesini gördüm."
+},
+{
+"ko": "고양이 이름이 뭐예요?",
+"tl": "Kedinin adı ne?"
+},
+{
+"ko": "그 사람 어머니 성함이 뭐예요?",
+"tl": "Annesinin adı ne?"
+}
+]

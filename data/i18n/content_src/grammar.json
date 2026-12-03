@@ -1,0 +1,1301 @@
+[
+{
+"ko": "터키어 기본 문형 1"
+},
+{
+"ko": "회화에 바로 쓰는 핵심 패턴 10개 × 예문 3"
+},
+{
+"ko": "인칭·소개·질문"
+},
+{
+"ko": "동사·시간·장소"
+},
+{
+"ko": "나는 ~이다"
+},
+{
+"ko": "명사 뒤에 인칭 어미. 모음조화 주의."
+},
+{
+"ko": "나는 알렉스야.",
+"tl": "Ben Alex'im."
+},
+{
+"ko": "나는 학생이야.",
+"tl": "Ben öğrenciyim."
+},
+{
+"ko": "나는 피곤해.",
+"tl": "Ben yorgunum."
+},
+{
+"ko": "내 이름은 ~"
+},
+{
+"ko": "adım = 내 이름."
+},
+{
+"ko": "내 이름은 엘리프야.",
+"tl": "Benim adım Elif."
+},
+{
+"ko": "네 이름은 뭐야?",
+"tl": "Senin adın ne?"
+},
+{
+"ko": "그의 이름은 알리야.",
+"tl": "Onun adı Ali."
+},
+{
+"ko": "어디 사람이야?"
+},
+{
+"ko": "-li = ~출신의."
+},
+{
+"ko": "나는 이스탄불 사람이야.",
+"tl": "İstanbulluyum."
+},
+{
+"ko": "그는 이즈미르 사람이야.",
+"tl": "O İzmirli."
+},
+{
+"ko": "있다 / 없다"
+},
+{
+"ko": "있다·없다는 var, yok."
+},
+{
+"ko": "나 시간 있어.",
+"tl": "Vaktim var."
+},
+{
+"ko": "형제 있어?",
+"tl": "Kardeşin var mı?"
+},
+{
+"ko": "나 돈 없어.",
+"tl": "Param yok."
+},
+{
+"ko": "무엇"
+},
+{
+"ko": "의문사 ne."
+},
+{
+"ko": "이게 뭐야?",
+"tl": "Bu ne?"
+},
+{
+"ko": "나는 ~하고 싶다"
+},
+{
+"ko": "istemek = 원하다."
+},
+{
+"ko": "커피 한 잔 주세요.",
+"tl": "Bir kahve istiyorum."
+},
+{
+"ko": "집에 가고 싶어.",
+"tl": "Eve gitmek istiyorum."
+},
+{
+"ko": "같이 갈래?",
+"tl": "Gelmek ister misin?"
+},
+{
+"ko": "나는 ~할 수 있다"
+},
+{
+"ko": "가능 어미 -ebil-."
+},
+{
+"ko": "나 터키어 할 수 있어.",
+"tl": "Türkçe konuşabilirim."
+},
+{
+"ko": "나 좀 도와줄래?",
+"tl": "Bana yardım edebilir misin?"
+},
+{
+"ko": "우리 내일 갈 수 있어.",
+"tl": "Yarın gidebiliriz."
+},
+{
+"ko": "~는 어디에 있어?"
+},
+{
+"ko": "장소 묻기."
+},
+{
+"ko": "역이 어디예요?",
+"tl": "İstasyon nerede?"
+},
+{
+"ko": "어디 살아?",
+"tl": "Nerede oturuyorsun?"
+},
+{
+"ko": "우리 어디야?",
+"tl": "Neredeyiz?"
+},
+{
+"ko": "~시에"
+},
+{
+"ko": "시각 + -de."
+},
+{
+"ko": "7시에.",
+"tl": "Saat yedide."
+},
+{
+"ko": "8시에 만나자.",
+"tl": "Sekizde buluşalım."
+},
+{
+"ko": "몇 시에?",
+"tl": "Saat kaçta?"
+},
+{
+"ko": "-di (과거)"
+},
+{
+"ko": "~였다"
+},
+{
+"ko": "과거 어미 -di."
+},
+{
+"ko": "좋았어.",
+"tl": "Güzeldi."
+},
+{
+"ko": "영화 좋았어.",
+"tl": "Film güzeldi."
+},
+{
+"ko": "나 어제 피곤했어.",
+"tl": "Dün yorgundum."
+},
+{
+"ko": "외우지 마세요. 이 편에 이런 꼴이 나온다는 것만 보고 넘어가세요. 편마다 되풀이해 나오니 저절로 익습니다."
+},
+{
+"ko": "-iyor · 지금 하는 일"
+},
+{
+"ko": "지금 하고 있는 일이나 요즘 하는 일. 모음에 따라 -ıyor · -iyor · -uyor · -üyor 로 바뀌고 뒤에 사람 꼴(-um · -sun · -uz)이 붙어요."
+},
+{
+"ko": "-me- · 안 ~"
+},
+{
+"ko": "동사 뿌리 바로 뒤에 -me/-ma 가 들어가면 「안 ~」. 지금 꼴에서는 -mıyor · -miyor 로 보여요."
+},
+{
+"ko": "-dı · 지난 일"
+},
+{
+"ko": "직접 겪은 지난 일. -dım(내가) · -dın(네가) · -dık(우리가). 앞소리에 따라 d 가 t 로, 모음도 ı·i·u·ü 로 바뀌어요."
+},
+{
+"ko": "-miş · 들은 일 · 이제 안 일"
+},
+{
+"ko": "남에게 들었거나 방금 알게 된 일. 「~했대」 「~했네」 느낌이에요."
+},
+{
+"ko": "-ecek · 앞일"
+},
+{
+"ko": "앞으로 할 일. -eceğim(내가 ~할 거야) · -ecek(그가 ~할 거야). 모음에 따라 -acak 으로도 써요."
+},
+{
+"ko": "mı · ~니? ~예요?"
+},
+{
+"ko": "물음을 만드는 말. 앞말과 띄어 쓰고 모음에 따라 mı · mi · mu · mü. 사람 꼴은 여기에 붙어요(misin · musunuz)."
+},
+{
+"ko": "değil · ~이 아니다"
+},
+{
+"ko": "명사·형용사 뒤에 놓아 「~이 아니에요」. 동사는 -me- 로 부정해요."
+},
+{
+"ko": "var · yok · 있다 · 없다"
+},
+{
+"ko": "있고 없음은 동사가 아니라 var · yok 으로. 「나 ~ 있어」는 「내 ~가 있다」 꼴(param var)이에요."
+},
+{
+"ko": "-mek · ~하기"
+},
+{
+"ko": "동사 원형(-mek · -mak). istiyorum(원해요) · lazım(필요해요) 앞에서 「~하고 싶어요」 「~해야 해요」가 돼요."
+},
+{
+"ko": "-ebil- · 할 수 있다"
+},
+{
+"ko": "동사 뿌리에 -ebil/-abil 이 붙으면 「~할 수 있다」. olabilir(그럴 수 있어) · alabilir miyim(받을 수 있을까요)."
+},
+{
+"ko": "-meli · ~해야 한다"
+},
+{
+"ko": "「~해야 해」. -meliyim(내가) · -melisin(네가). 모음에 따라 -malı."
+},
+{
+"ko": "-elim · ~하자"
+},
+{
+"ko": "같이 하자고 할 때. gidelim(가자) · bakalım(보자). 모음에 따라 -alım."
+},
+{
+"ko": "-se · ~하면"
+},
+{
+"ko": "조건. gelirsen(네가 오면) · istersen(원하면). eğer(만약)는 앞에 덧붙이는 말이에요."
+},
+{
+"ko": "ile · -(y)le · ~와 · ~로"
+},
+{
+"ko": "함께하는 사람이나 쓰는 도구. 따로 쓰면 ile, 붙이면 -le/-la(모음 뒤 -yle/-yla)."
+},
+{
+"ko": "için · gibi · kadar · 뒤에 놓는 말"
+},
+{
+"ko": "한국어 조사처럼 명사 뒤에 놓여요. için(~을 위해 · ~ 때문에) · gibi(~처럼) · kadar(~만큼 · ~까지) · önce(~ 전에) · sonra(~ 뒤에)."
+},
+{
+"ko": "-ken · ~하는 동안"
+},
+{
+"ko": "「~하면서」 「~할 때」. giderken(가는 길에) · beklerken(기다리면서)."
+},
+{
+"ko": "siz · 높임"
+},
+{
+"ko": "처음 만난 사람·어른에게는 sen 대신 siz. 동사 끝도 -siniz · -sınız 으로 바뀌어요."
+},
+{
+"ko": "언어감각 익히기"
+},
+{
+"ko": "L1 장소 어미부터 L10 존댓말까지 · 대화 통째로 외우기"
+},
+{
+"ko": "장소 — -de · -e · -den"
+},
+{
+"ko": "어디에 · 어디로 · 어디에서"
+},
+{
+"ko": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 색칠한 어미가 저절로 익어요."
+},
+{
+"ko": "어디야? 나 카페{에|1} 앉아 있어.",
+"tl": "Neredesin? Ben kafe{de|1} oturuyorum."
+},
+{
+"ko": "나",
+"tl": "Pardon, hâlâ otobüs{te|1}yim."
+},
+{
+"ko": "미안, 아직 버스{에|1} 있어.",
+"tl": "Pardon, hâlâ otobüs{te|1}yim."
+},
+{
+"ko": "카페{로|2} 와, 아니면 집{으로|2} 가?",
+"tl": "Kafe{ye|2} mi geliyorsun, ev{e|2} mi gidiyorsun?"
+},
+{
+"ko": "카페{로|2} 가. 5분 뒤에 버스{에서|3} 내려.",
+"tl": "Kafe{ye|2} geliyorum. Beş dakika sonra otobüs{ten|3} iniyorum."
+},
+{
+"ko": "우산 있어? 밖{에|1} 비 와.",
+"tl": "Şemsiyen var mı? Dışarı{da|1} yağmur yağıyor."
+},
+{
+"ko": "없어. 우산은 집{에|1} 두고 왔어.",
+"tl": "Yok. Şemsiye ev{de|1} kaldı."
+},
+{
+"ko": "알았어, 내가 문{으로|2} 나갈게.",
+"tl": "Tamam, ben kapı{ya|2} çıkıyorum."
+},
+{
+"ko": "정류장{에서|3} 카페{까지|2} 몇 분이야?",
+"tl": "Durak{tan|3} kafe{ye|2} kaç dakika?"
+},
+{
+"ko": "2분이면 돼. 모퉁이{에서|1} 기다릴게.",
+"tl": "Sadece iki dakika. Köşe{de|1} seni bekliyorum."
+},
+{
+"ko": "왔어! 멀리{서|3} 네가 보여.",
+"tl": "Geldim! Seni uzak{tan|3} görüyorum."
+},
+{
+"ko": "-de·-da — 「있는 곳」. 한국어 「에 있어 / 에서 기다려」 둘 다 -de 예요."
+},
+{
+"ko": "-e·-a — 「가는 곳」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 터키어는 갈라요. 모음 뒤엔 -ye·-ya."
+},
+{
+"ko": "-den·-dan — 「떠나는 곳」. 버스에서 내리다 = otobüsten inmek."
+},
+{
+"ko": "어미 모음은 앞 낱말 모음을 따라가요(모음조화) — a·ı·o·u 뒤엔 -da, e·i·ö·ü 뒤엔 -de. p·ç·t·k·f·h·s·ş 뒤에선 d 가 t 로(otobüste)."
+},
+{
+"ko": "장소 한눈에"
+},
+{
+"ko": "-de / -da (-te / -ta)  ~에, ~에서"
+},
+{
+"ko": "있는 곳. a·ı·o·u 단어는 -da, e·i·ö·ü 단어는 -de. 센 자음 뒤에선 -te·-ta."
+},
+{
+"ko": "집에 있어요.",
+"tl": "Evdeyim."
+},
+{
+"ko": "책에 그림이 있어요.",
+"tl": "Kitapta resim var."
+},
+{
+"ko": "-e / -a (-ye / -ya)  ~에, ~로"
+},
+{
+"ko": "가는 곳. 모음으로 끝나면 y 를 넣어 -ye·-ya."
+},
+{
+"ko": "학교에 가요.",
+"tl": "Okula gidiyorum."
+},
+{
+"ko": "카페로 가요.",
+"tl": "Kafeye geliyorum."
+},
+{
+"ko": "-den / -dan (-ten / -tan)  ~에서, ~부터"
+},
+{
+"ko": "떠나는 곳·출발점. 나라·사람 이름 뒤엔 작은따옴표."
+},
+{
+"ko": "회사에서 나왔어요.",
+"tl": "İşten çıktım."
+},
+{
+"ko": "학교에서 왔어요.",
+"tl": "Okuldan geldim."
+},
+{
+"ko": "정해진 「을/를」 — -(y)ı"
+},
+{
+"ko": "그거 사 · 아무거나 사"
+},
+{
+"ko": "저녁에 먹을 거 뭐 사?",
+"tl": "Akşam için ne alıyorsun?"
+},
+{
+"ko": "빵 사, 그리고 치즈도.",
+"tl": "Ekmek alıyorum, bir de peynir."
+},
+{
+"ko": "지난주 그 치즈{를|1} 엄청 좋아했어.",
+"tl": "Geçen haftaki peynir{i|1} çok sevdim."
+},
+{
+"ko": "어느 거{를|1}? 흰 치즈{를|1}?",
+"tl": "Hangisi{ni|1}? Beyaz peynir{i|1} mi?"
+},
+{
+"ko": "응, 그거{를|1}. 그리고 올리브도 사.",
+"tl": "Evet, o{nu|1}. Bir de zeytin al."
+},
+{
+"ko": "알았어. 네 목록{을|1} 나한테 보내 줘.",
+"tl": "Tamam. Listen{i|1} bana gönder."
+},
+{
+"ko": "보냈어. 메시지{를|1} 읽었어?",
+"tl": "Gönderdim. Mesaj{ı|1} okudun mu?"
+},
+{
+"ko": "읽었어. 차도 살게.",
+"tl": "Okudum. Çay da alıyorum."
+},
+{
+"ko": "차{를|1} 잊지 마! 지난번에 잊었잖아.",
+"tl": "Çay{ı|1} unutma! Geçen sefer unuttun."
+},
+{
+"ko": "이번엔 안 잊어. 약속!",
+"tl": "Bu sefer unutmam. Söz!"
+},
+{
+"ko": "-ı·-i·-u·-ü — 「그」 물건·이미 말한 것에만 붙는 「을/를」. 아무 빵이나는 맨몸(ekmek alıyorum)."
+},
+{
+"ko": "한국어는 「빵을 사 / 그 빵을 사」 둘 다 「을」이지만 터키어는 정해진 것에만 붙여요."
+},
+{
+"ko": "모음으로 끝나면 y·n 을 넣어요 — o → onu, hangisi → hangisini."
+},
+{
+"ko": "정해진 「을/를」 한눈에"
+},
+{
+"ko": "-(y)ı · -(y)i · -(y)u · -(y)ü  정해진 「을/를」"
+},
+{
+"ko": "그 물건·이미 말한 것에만. 아무거나는 맨몸."
+},
+{
+"ko": "책 읽어요. (아무 책)",
+"tl": "Kitap okuyorum."
+},
+{
+"ko": "그 책을 읽었어요.",
+"tl": "Kitabı okudum."
+},
+{
+"ko": "모음 어미가 붙으면 끝 자음이 부드러워져요."
+},
+{
+"ko": "그 나무 보여?",
+"tl": "Ağacı görüyor musun?"
+},
+{
+"ko": "그 책 탁자에 놔.",
+"tl": "Kitabı masaya koy."
+},
+{
+"ko": "이름·대명사는 늘"
+},
+{
+"ko": "사람 이름과 beni·seni·onu 는 늘 「을/를」 꼴."
+},
+{
+"ko": "너를 사랑해.",
+"tl": "Seni seviyorum."
+},
+{
+"ko": "Elif 를 봤어.",
+"tl": "Elif'i gördüm."
+},
+{
+"ko": "소유 — 내·네·그의를 끝에"
+},
+{
+"ko": "내 거 · 네 거 · 누구 거"
+},
+{
+"ko": "이 가방 네 거야?",
+"tl": "Bu çanta senin mi?"
+},
+{
+"ko": "응, {내|1} 가방이야. 고마워!",
+"tl": "Evet, çanta{m|1}. Teşekkürler!"
+},
+{
+"ko": "{네|2} 폰도 바닥에 있어.",
+"tl": "Telefon{un|2} da yerde."
+},
+{
+"ko": "아, {내|1} 열쇠 어디 있지?",
+"tl": "Of, anahtar{ım|1} nerede?"
+},
+{
+"ko": "{네|2} 열쇠 탁자 위에 있어.",
+"tl": "Anahtar{ın|2} masada."
+},
+{
+"ko": "이건 Emre{의|3} 책이야.",
+"tl": "Bu da Emre'nin kitab{ı|3}."
+},
+{
+"ko": "Emre{의|3} 책이 왜 너한테 있어?",
+"tl": "Emre'nin kitab{ı|3} neden sende?"
+},
+{
+"ko": "{내|1} 친구잖아, 나한테 줬어.",
+"tl": "Arkadaş{ım|1} ya, bana verdi."
+},
+{
+"ko": "그럼 {내|1} 펜은 어디 있어?",
+"tl": "Peki benim kalem{im|1} nerede?"
+},
+{
+"ko": "{네|2} 펜, {네|2} 머리에 꽂혀 있어!",
+"tl": "Kalem{in|2} saç{ın|2}da!"
+},
+{
+"ko": "「내·네」를 앞에 두지 않고 명사 끝에 붙여요 — çantam 내 가방, çantan 네 가방."
+},
+{
+"ko": "「Emre 의 책」은 양쪽에 다 붙어요 — Emre'nin(의) kitabı(그의 책)."
+},
+{
+"ko": "saçında = saç(머리카락) + ın(네) + da(에). 어미가 차례로 쌓여요."
+},
+{
+"ko": "소유 한눈에"
+},
+{
+"ko": "-(ı)m  내 · -(ı)n  네"
+},
+{
+"ko": "명사 끝에. 모음으로 끝나면 -m·-n 만."
+},
+{
+"ko": "내 집은 아주 작아요.",
+"tl": "Evim çok küçük."
+},
+{
+"ko": "네 차 어디 있어?",
+"tl": "Araban nerede?"
+},
+{
+"ko": "-(s)ı  그의 · -(ı)mız  우리"
+},
+{
+"ko": "모음 뒤엔 -sı. 「우리」는 -(ı)mız."
+},
+{
+"ko": "그의 엄마는 선생님이에요.",
+"tl": "Annesi öğretmen."
+},
+{
+"ko": "우리 집은 가까워요.",
+"tl": "Evimiz yakın."
+},
+{
+"ko": "X'in Y'si  X의 Y"
+},
+{
+"ko": "가진 사람에 -(n)in, 가진 것에 -(s)ı — 양쪽에 다 붙어요."
+},
+{
+"ko": "Elif 의 고양이는 너무 귀여워요.",
+"tl": "Elif'in kedisi çok tatlı."
+},
+{
+"ko": "문 색깔은 파란색이에요.",
+"tl": "Kapının rengi mavi."
+},
+{
+"ko": "지금 하는 일 — -iyor"
+},
+{
+"ko": "뭐 하고 있어?"
+},
+{
+"ko": "뭐 하{고 있어|1}?",
+"tl": "Ne yap{ıyor|1}sun?"
+},
+{
+"ko": "밥 하{고 있어|1}. 너는?",
+"tl": "Yemek yap{ıyor|1}um. Sen?"
+},
+{
+"ko": "나도 너한테 가{고 있어|1}.",
+"tl": "Ben de sana gel{iyor|1}um."
+},
+{
+"ko": "지금? 집 엄청 지저분해!",
+"tl": "Şimdi mi? Ev çok dağınık!"
+},
+{
+"ko": "괜찮아. 계단 올라가{고 있어|1}.",
+"tl": "Sorun değil. Merdivenleri çık{ıyor|1}um."
+},
+{
+"ko": "잠깐! 빨리 치우{고 있어|1}.",
+"tl": "Bekle! Hızlıca topl{uyor|1}um."
+},
+{
+"ko": "벨 누르{고 있어|1}. 들려?",
+"tl": "Zili çal{ıyor|1}um. Duyuyor musun?"
+},
+{
+"ko": "나가{고 있어|1}, 나간다고!",
+"tl": "Gel{iyor|1}um, gel{iyor|1}um!"
+},
+{
+"ko": "왜 웃{고 있어|1}?",
+"tl": "Neden gül{üyor|1}sun?"
+},
+{
+"ko": "아직 잠옷 입{고 있거든|1}.",
+"tl": "Çünkü hâlâ pijama giy{iyor|1}um."
+},
+{
+"ko": "-iyor 는 「지금 ~하고 있다」와 「요즘·곧 ~한다」를 다 맡아요."
+},
+{
+"ko": "누가 하는지는 맨 끝에 — yapıyorum 나, yapıyorsun 너, yapıyor 그. 한국어는 끝이 같아도 터키어는 사람마다 달라요."
+},
+{
+"ko": "모음으로 끝나는 동사는 그 모음이 빠져요 — topla → topluyorum, bekle → bekliyorum."
+},
+{
+"ko": "지금 하는 일 한눈에"
+},
+{
+"ko": "-iyor  ~하고 있다 · ~한다"
+},
+{
+"ko": "모음조화로 -ıyor·-iyor·-uyor·-üyor. 모음 끝 동사는 그 모음이 빠져요."
+},
+{
+"ko": "기다리고 있어요.",
+"tl": "Bekliyorum."
+},
+{
+"ko": "터키어 배우고 있어요.",
+"tl": "Türkçe öğreniyorum."
+},
+{
+"ko": "-um · -sun · -uz  누가"
+},
+{
+"ko": "geliyorum 나, geliyorsun 너, geliyor 그, geliyoruz 우리."
+},
+{
+"ko": "우리도 가.",
+"tl": "Biz de geliyoruz."
+},
+{
+"ko": "-iyor 로 가까운 미래"
+},
+{
+"ko": "「내일 가」도 -iyor 로 말해요."
+},
+{
+"ko": "내일 이스탄불에 가요.",
+"tl": "Yarın İstanbul'a gidiyorum."
+},
+{
+"ko": "저녁에 와?",
+"tl": "Akşam geliyor musun?"
+},
+{
+"ko": "지난 일 — -dı 와 -mış"
+},
+{
+"ko": "봤어 · 했대"
+},
+{
+"ko": "어제 Emre {봤|1}어?",
+"tl": "Dün Emre'yi gör{dü|1}n mü?"
+},
+{
+"ko": "{봤|1}어. 공원에서 같이 {뛰었|1}어.",
+"tl": "Gör{dü|1}m. Parkta beraber koş{tu|1}k."
+},
+{
+"ko": "Emre 새 일 {찾았대|2}.",
+"tl": "Emre yeni bir iş bul{muş|2}."
+},
+{
+"ko": "진짜? 나한테 전혀 말 안 {했|1}어.",
+"tl": "Gerçekten mi? Bana hiç söyleme{di|1}."
+},
+{
+"ko": "나도 몰랐어. Ayşe 가 얘기{했|1}어.",
+"tl": "Ben de bilmiyordum. Ayşe anlat{tı|1}."
+},
+{
+"ko": "Ayşe 가 또 뭐라고 {했대|2}?",
+"tl": "Ayşe başka ne de{miş|2}?"
+},
+{
+"ko": "Emre 가 누구를 {만났대|2}.",
+"tl": "Emre biriyle tanış{mış|2}."
+},
+{
+"ko": "잠깐! 어제 공원에 어떤 여자가 {있었|1}어.",
+"tl": "Dur! Dün parkta bir kız var{dı|1}."
+},
+{
+"ko": "뭐 {했|1}어?",
+"tl": "Ne yap{tı|1}nız?"
+},
+{
+"ko": "나는 {뛰었|1}고, 걔네는 아이스크림 {먹었|1}어.",
+"tl": "Ben koş{tu|1}m, onlar dondurma ye{di|1}."
+},
+{
+"ko": "-dı — 내가 직접 본 지난 일. 센 자음 뒤에선 -tı (koştuk, anlattı)."
+},
+{
+"ko": "-mış — 남한테 들었거나 나중에 알게 된 일. 한국어 「~했대」「~했네」 자리예요."
+},
+{
+"ko": "한국어는 「했어」 하나로 말해도 터키어는 본 일(-dı)과 들은 일(-mış)을 갈라요."
+},
+{
+"ko": "지난 일 한눈에"
+},
+{
+"ko": "-dı (-di · -du · -dü · -tı …)  ~했다"
+},
+{
+"ko": "직접 본 일. 모음조화 넷, 센 자음 뒤에선 t."
+},
+{
+"ko": "어제 영화 봤어요.",
+"tl": "Dün film izledim."
+},
+{
+"ko": "버스가 늦게 왔어요.",
+"tl": "Otobüs geç geldi."
+},
+{
+"ko": "-mış (-miş · -muş · -müş)  ~했대 · ~했네"
+},
+{
+"ko": "들은 일·나중에 안 일."
+},
+{
+"ko": "Elif 결혼했대!",
+"tl": "Elif evlenmiş!"
+},
+{
+"ko": "(일어나 보니) 눈이 왔네.",
+"tl": "Kar yağmış."
+},
+{
+"ko": "부정은 -me- 를 앞에"
+},
+{
+"ko": "gelmedi 안 왔어 · gelmemiş 안 왔대."
+},
+{
+"ko": "Emre 안 왔어요.",
+"tl": "Emre gelmedi."
+},
+{
+"ko": "택배가 안 왔대요.",
+"tl": "Paket gelmemiş."
+},
+{
+"ko": "있다 · 없다 — var · yok"
+},
+{
+"ko": "있어? 없어!"
+},
+{
+"ko": "근처에 약국 {있어|1}?",
+"tl": "Yakında eczane {var|1} mı?"
+},
+{
+"ko": "{있어|1}, 근데 지금 닫았어.",
+"tl": "{Var|1}, ama şimdi kapalı."
+},
+{
+"ko": "아. 머리 아픈데 약이 {없어|2}.",
+"tl": "Of. Başım ağrıyor, ilacım {yok|2}."
+},
+{
+"ko": "나한테 {있어|1}. 내 가방엔 늘 약이 {있어|1}.",
+"tl": "Bende {var|1}. Çantamda hep ilaç {var|1}."
+},
+{
+"ko": "물도 {있어|1}?",
+"tl": "Su da {var|1} mı?"
+},
+{
+"ko": "물은 {없고|2}, 차는 {있어|1}.",
+"tl": "Su {yok|2}, ama çay {var|1}."
+},
+{
+"ko": "뜨거운 차? 근데 컵이 {없잖아|2}.",
+"tl": "Sıcak çay mı? Ama bardak {yok|2}."
+},
+{
+"ko": "보온병이 {있어|1}. 뚜껑이 컵이 돼.",
+"tl": "Termosum {var|1}. Kapağı bardak oluyor."
+},
+{
+"ko": "네 가방엔 {없는|2} 게 뭐야?",
+"tl": "Senin çantanda ne {yok|2} ki?"
+},
+{
+"ko": "돈만 {없어|2}.",
+"tl": "Sadece para {yok|2}."
+},
+{
+"ko": "var 「있다」·yok 「없다」는 동사 없이 말 끝에 놓아요. 물을 땐 var mı? / yok mu?"
+},
+{
+"ko": "「나는 약이 있다」는 「내 약 있다」 — ilacım var. 「가지다」 동사를 쓰지 않아요."
+},
+{
+"ko": "「나한테 있어」는 bende var (ben + de)."
+},
+{
+"ko": "있다 · 없다 한눈에"
+},
+{
+"ko": "var  있다 · yok  없다"
+},
+{
+"ko": "말 끝에. 물을 땐 var mı? / yok mu?"
+},
+{
+"ko": "오늘 회의 있어요.",
+"tl": "Bugün toplantı var."
+},
+{
+"ko": "우유 없어?",
+"tl": "Süt yok mu?"
+},
+{
+"ko": "-(ı)m var  나는 ~가 있다"
+},
+{
+"ko": "소유 어미 + var. 「가지다」 동사 없이."
+},
+{
+"ko": "동생이 하나 있어요.",
+"tl": "Bir kardeşim var."
+},
+{
+"ko": "bende · sende  나한테 · 너한테"
+},
+{
+"ko": "사람 + -de + var."
+},
+{
+"ko": "나한테 충전기 있어.",
+"tl": "Bende şarj aleti var."
+},
+{
+"ko": "너 펜 있어?",
+"tl": "Sende kalem var mı?"
+},
+{
+"ko": "안 · ~니? — -me 와 mı"
+},
+{
+"ko": "안 마셔 · 마실래?"
+},
+{
+"ko": "커피 마실{래|2}?",
+"tl": "Kahve ister {mi|2}sin?"
+},
+{
+"ko": "아니, 커피 {안|1} 마셔.",
+"tl": "Hayır, kahve iç{mi|1}yorum."
+},
+{
+"ko": "한 번도 {안|1} 마셔 봤{어|2}?",
+"tl": "Hiç {mi|2} iç{me|1}din?"
+},
+{
+"ko": "마셔 봤는데 {안|1} 좋았어.",
+"tl": "İçtim ama sev{me|1}dim."
+},
+{
+"ko": "차는 좋아{해|2}?",
+"tl": "Çay sever {mi|2}sin?"
+},
+{
+"ko": "완전 좋아해!",
+"tl": "Çok severim!"
+},
+{
+"ko": "설탕 넣을{까|2}?",
+"tl": "Şeker koyayım {mı|2}?"
+},
+{
+"ko": "아니, 설탕 넣지 {마|1}.",
+"tl": "Hayır, şeker koy{ma|1}."
+},
+{
+"ko": "디저트도 {안|1} 먹{어|2}?",
+"tl": "Tatlı da ye{mi|1}yor {mu|2}sun?"
+},
+{
+"ko": "디저트는 거절 {안|1} 해!",
+"tl": "Tatlıya hayır de{me|1}m!"
+},
+{
+"ko": "-me·-ma 「안」은 동사 줄기 바로 뒤에 — sevmedim 안 좋았어, koyma 넣지 마. -iyor 앞에선 -mi (içmiyorum)."
+},
+{
+"ko": "mı·mi·mu·mü 「~니?」는 띄어 쓰고, 누가 하는지는 mı 뒤에 붙어요 — ister misin, yemiyor musun."
+},
+{
+"ko": "mı 는 물을 낱말 바로 뒤에 — Hiç mi? 「한 번도?」를 묻는 거예요."
+},
+{
+"ko": "안 · ~니? 한눈에"
+},
+{
+"ko": "-me / -ma  안 ~"
+},
+{
+"ko": "동사 줄기 바로 뒤. -iyor 앞에선 -mi·-mı·-mu·-mü."
+},
+{
+"ko": "안 가요.",
+"tl": "Gelmiyorum."
+},
+{
+"ko": "담배 안 피워요.",
+"tl": "Sigara içmem."
+},
+{
+"ko": "mı · mi · mu · mü  ~니?"
+},
+{
+"ko": "물을 말 뒤에 띄어 써요. 누가 하는지는 mı 에 붙어요."
+},
+{
+"ko": "터키 사람이야?",
+"tl": "Türk müsün?"
+},
+{
+"ko": "내일 오는 거야?",
+"tl": "Yarın mı geliyorsun?"
+},
+{
+"ko": "-me 명령  ~하지 마"
+},
+{
+"ko": "동사 줄기 + -me·-ma."
+},
+{
+"ko": "잊지 마!",
+"tl": "Unutma!"
+},
+{
+"ko": "겁먹지 마.",
+"tl": "Korkma."
+},
+{
+"ko": "앞일 — -ecek 와 -mek istiyorum"
+},
+{
+"ko": "할 거야 · 하고 싶어"
+},
+{
+"ko": "주말에 뭐 {할 거야|1}?",
+"tl": "Hafta sonu ne yap{acak|1}sın?"
+},
+{
+"ko": "바다에 가{고 싶어|2}.",
+"tl": "Denize git{mek istiyorum|2}."
+},
+{
+"ko": "나도 가{고 싶어|2}!",
+"tl": "Ben de gel{mek istiyorum|2}!"
+},
+{
+"ko": "좋아, 토요일 아침에 출발{할 거야|1}.",
+"tl": "Tamam, cumartesi sabah çık{acağ|1}ız."
+},
+{
+"ko": "운전은 내가 {할게|1}.",
+"tl": "Arabayı ben sür{eceğ|1}im."
+},
+{
+"ko": "가는 길에 아침 먹{고 싶어|2}.",
+"tl": "Yolda kahvaltı yap{mak istiyorum|2}."
+},
+{
+"ko": "우리 엄마가 뵈렉 만드{실 거야|1}.",
+"tl": "Annem börek yap{acak|1}."
+},
+{
+"ko": "좋다! 나는 과일 가져{갈게|1}.",
+"tl": "Harika! Ben de meyve getir{eceğ|1}im."
+},
+{
+"ko": "수영{하고 싶어|2}? 물 차{가울 거야|1}.",
+"tl": "Yüz{mek istiyor|2} musun? Su soğuk ol{acak|1}."
+},
+{
+"ko": "난 그냥 모래 위에서 자{고 싶어|2}.",
+"tl": "Ben sadece kumda uyu{mak istiyorum|2}."
+},
+{
+"ko": "-ecek·-acak — 「~할 거야 / ~할게」. 사람 어미 앞에서 k 가 ğ 로 (çıkacağız, süreceğim)."
+},
+{
+"ko": "-mek istiyorum — 「~하고 싶어」. 동사 원형(-mek·-mak) + istemek(원하다)."
+},
+{
+"ko": "모음으로 끝나는 동사엔 y 를 넣어요 — oku → okuyacağım."
+},
+{
+"ko": "앞일 한눈에"
+},
+{
+"ko": "-ecek / -acak  ~할 것이다"
+},
+{
+"ko": "모음 뒤엔 y (okuyacağım). 사람 어미 앞에서 k → ğ."
+},
+{
+"ko": "내일 전화할게요.",
+"tl": "Yarın arayacağım."
+},
+{
+"ko": "날씨 좋을 거예요.",
+"tl": "Hava güzel olacak."
+},
+{
+"ko": "-mek / -mak istiyorum  ~하고 싶다"
+},
+{
+"ko": "동사 원형 + istiyorum."
+},
+{
+"ko": "튀르키예에 가고 싶어요.",
+"tl": "Türkiye'ye gitmek istiyorum."
+},
+{
+"ko": "뭐 먹고 싶어?",
+"tl": "Ne yemek istiyorsun?"
+},
+{
+"ko": "-(y)elim / -(y)alım  ~하자"
+},
+{
+"ko": "같이 하자고 할 때."
+},
+{
+"ko": "가자!",
+"tl": "Gidelim!"
+},
+{
+"ko": "좀 앉자.",
+"tl": "Biraz oturalım."
+},
+{
+"ko": "할 수 있어 · ~하면 — -ebil 과 -se"
+},
+{
+"ko": "도와줄 수 있어?"
+},
+{
+"ko": "나 좀 도와{줄 수 있|1}어?",
+"tl": "Bana yardım ed{ebil|1}ir misin?"
+},
+{
+"ko": "당연하지. 내가 뭘 {할 수 있|1}어?",
+"tl": "Tabii. Ne yap{abil|1}irim?"
+},
+{
+"ko": "이 상자 옮{길 수 있|1}어?",
+"tl": "Bu kutuyu taşı{yabil|1}ir misin?"
+},
+{
+"ko": "너무 무거우{면|2}, Emre 부르자.",
+"tl": "Çok ağır{sa|2}, Emre'yi çağırırız."
+},
+{
+"ko": "Emre {올 수 있|1}을까? 오늘 일하는데.",
+"tl": "Emre gel{ebil|1}ir mi? Bugün çalışıyor."
+},
+{
+"ko": "네가 전화하{면|2} 와.",
+"tl": "Arar{sa|2}n gelir."
+},
+{
+"ko": "내가 전화하{면|2} 안 받아. 네가 해!",
+"tl": "Ben arar{sa|2}m açmaz. Sen ara!"
+},
+{
+"ko": "알았어. 대신 네가 피자 사{면|2}.",
+"tl": "Peki. Ama bana pizza ısmarlar{sa|2}n."
+},
+{
+"ko": "네가 상자 옮{길 수 있|1}으{면|2}, 피자 두 판!",
+"tl": "Kutuyu sen taşı{yabil|1}ir{sen|2}, iki pizza!"
+},
+{
+"ko": "콜! 나 뭐든 옮{길 수 있|1}어!",
+"tl": "Anlaştık! Ben her şeyi taşı{yabil|1}irim!"
+},
+{
+"ko": "-ebil·-abil — 「~할 수 있다」. 동사 줄기 뒤에, 모음 뒤엔 y (taşıyabilir)."
+},
+{
+"ko": "-se·-sa — 「~하면」. 보통 -r 꼴 뒤에 붙어요 (ararsan 네가 전화하면)."
+},
+{
+"ko": "「못 해」는 -ebil 의 부정이 아니라 -eme (gelemiyorum 못 가)."
+},
+{
+"ko": "할 수 있어 · ~하면 한눈에"
+},
+{
+"ko": "-ebil / -abil  ~할 수 있다"
+},
+{
+"ko": "모음 뒤엔 y. 부탁할 땐 -ebilir misin?"
+},
+{
+"ko": "터키어 할 수 있어요.",
+"tl": "Türkçe konuşabiliyorum."
+},
+{
+"ko": "창문 열어 줄 수 있어?",
+"tl": "Pencereyi açabilir misin?"
+},
+{
+"ko": "-eme / -ama  ~할 수 없다"
+},
+{
+"ko": "부정은 -ebil 이 아니라 -eme."
+},
+{
+"ko": "잠을 못 잤어요.",
+"tl": "Uyuyamadım."
+},
+{
+"ko": "-se / -sa  ~하면"
+},
+{
+"ko": "조건. var·yok 뒤에도 바로 붙어요 (varsa 있으면)."
+},
+{
+"ko": "비 오면 우리 집에 있을 거예요.",
+"tl": "Yağmur yağarsa evde kalırız."
+},
+{
+"ko": "시간 있으면 와.",
+"tl": "Zamanın varsa gel."
+},
+{
+"ko": "존댓말 — siz 와 -in"
+},
+{
+"ko": "호텔에서"
+},
+{
+"ko": "직원",
+"tl": "Hoş geldi{niz|1}! Nasıl yardımcı olabilirim?"
+},
+{
+"ko": "어서 오{세요|1}! 무엇을 도와드릴까요?",
+"tl": "Hoş geldi{niz|1}! Nasıl yardımcı olabilirim?"
+},
+{
+"ko": "예약했어요, 이틀 밤이요.",
+"tl": "Bir rezervasyonum var, iki gece."
+},
+{
+"ko": "여권 주시겠어{요|1}?",
+"tl": "Pasaportunuzu verir mi{siniz|1}?"
+},
+{
+"ko": "네, 여기요.",
+"tl": "Tabii, buyurun."
+},
+{
+"ko": "이 서류 작성해 주{세요|2}.",
+"tl": "Şu formu doldur{un|2}, lütfen."
+},
+{
+"ko": "아침은 몇 시예요?",
+"tl": "Kahvaltı saat kaçta?"
+},
+{
+"ko": "7시부터 10시까지예요. 식당은 2층에 있어요.",
+"tl": "Yediden ona kadar. Restoran ikinci katta."
+},
+{
+"ko": "와이파이 비밀번호 알려 주시겠어{요|1}?",
+"tl": "Wi-fi şifresini söyler mi{siniz|1}?"
+},
+{
+"ko": "카드 뒷면에 있어요. 잘 보관하{세요|2}.",
+"tl": "Kartın arkasında. Lütfen sakla{yın|2}."
+},
+{
+"ko": "정말 감사합니다. 좋은 저녁 되세요!",
+"tl": "Çok teşekkür ederim. İyi akşamlar!"
+},
+{
+"ko": "모르는 어른·손님·가게에선 siz(당신) — 동사 끝이 -siniz·-sınız (verir misiniz)."
+},
+{
+"ko": "「~하세요」는 동사 줄기 + -(y)ın (doldurun, saklayın). 친구에겐 줄기만 (doldur, sakla)."
+},
+{
+"ko": "부탁을 부드럽게 할 땐 -ir misiniz? 「~해 주시겠어요?」."
+},
+{
+"ko": "존댓말 한눈에"
+},
+{
+"ko": "siz  당신 (존댓말·여럿)"
+},
+{
+"ko": "처음 보는 사람·가게·윗사람. 동사 끝 -siniz·-sınız."
+},
+{
+"ko": "어디 분이세요?",
+"tl": "Nerelisiniz?"
+},
+{
+"ko": "터키어 하세요?",
+"tl": "Türkçe biliyor musunuz?"
+},
+{
+"ko": "-(y)ın / -(y)in  ~하세요"
+},
+{
+"ko": "동사 줄기 + -(y)ın. lütfen 을 붙이면 더 부드러워요."
+},
+{
+"ko": "어서 앉으세요.",
+"tl": "Buyurun, oturun."
+},
+{
+"ko": "기다려 주세요.",
+"tl": "Lütfen bekleyin."
+},
+{
+"ko": "-ir misiniz?  ~해 주시겠어요?"
+},
+{
+"ko": "손님이 부탁할 때 가장 많이 쓰는 꼴."
+},
+{
+"ko": "도와주시겠어요?",
+"tl": "Yardım eder misiniz?"
+},
+{
+"ko": "계산서 갖다주시겠어요?",
+"tl": "Hesabı getirir misiniz?"
+},
+{
+"ko": "문법 스텝 목록 — 이 목록 그대로 그린다(개수·순서·제목). 내용 파일이 없거나 빈 스텝은 숨김. 서버 원고에서 이 파일·lessonN.json 을 바꾸면 앱을 다시 내지 않고 스텝이 늘거나 줄어든다(2026-11-23, 지금 15칸)."
+},
+{
+"ko": "핵심 동사 (콘텐츠 대기). persons = [ben, sen, o, biz, siz, onlar]"
+}
+]
