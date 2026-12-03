@@ -1,0 +1,131 @@
+{
+ "id": "r1_life_s12",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "길고양이 밥 주는 이웃 아주머니",
+ "emoji": "🐈",
+ "scene": "길고양이 밥 주는 이웃 아주머니",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teyze"
+ },
+ "register": "mixed",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "길고양이 밥 주는 이웃 아주머니 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "bak",
+  "bayıldım"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba teyze. Bu kedi sizin mi?",
+   "rd": "메르하바 테이제. 부 케디 시진 미?",
+   "ko": "안녕하세요 아주머니. 이 고양이 아주머니 거예요?",
+   "note": "teyze = 아주머니(친근하게)",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Yok, sokak kedisi. Ama benim gibi.",
+   "rd": "욕, 소칵 케디시. 아마 베님 기비.",
+   "ko": "아니, 길고양이야. 그래도 내 새끼 같지.",
+   "note": "sokak kedisi = 길고양이",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Çok tatlı! Adı ne?",
+   "rd": "촉 타틀르! 아드 네?",
+   "ko": "너무 귀여워요! 이름이 뭐예요?",
+   "note": "adı ne = 이름이 뭐예요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Pamuk. Her sabah buraya gelir.",
+   "rd": "파묵. 헤르 사바흐 부라야 겔리르.",
+   "ko": "파묵이야. 매일 아침 여기 와.",
+   "note": "her sabah = 매일 아침",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ben de mama verebilir miyim?",
+   "rd": "벤 데 마마 베레빌리르 미임?",
+   "ko": "저도 밥 줘도 돼요?",
+   "note": "verebilir miyim = 줘도 돼요?",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tabii! Bak, seni sevdi.",
+   "rd": "타비이! 박, 세니 세브디.",
+   "ko": "그럼! 봐, 널 좋아하네.",
+   "note": "tabii = 그럼 · bak = 봐",
+   "tags": [
+    "expr:tabii",
+    "expr:bak"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Aa, kucağıma geldi! Bayıldım!",
+   "rd": "아아, 쿠자으마 겔디! 바이을듬!",
+   "ko": "어, 제 무릎에 왔어요! 완전 반했어요!",
+   "note": "bayıldım = 완전 반했어요",
+   "tags": [
+    "expr:bayıldım"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Maşallah. Artık iki arkadaşı var.",
+   "rd": "마샬라흐. 아르특 이키 아르카다시 바르.",
+   "ko": "아이고 예뻐라. 이제 친구가 둘이네.",
+   "note": "maşallah = 예쁜 것을 보고 하는 말",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

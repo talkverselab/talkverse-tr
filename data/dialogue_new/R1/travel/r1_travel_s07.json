@@ -1,0 +1,131 @@
+{
+ "id": "r1_travel_s07",
+ "region": "R1",
+ "island": "travel",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "박물관 표 사기, 문 닫는 시간",
+ "emoji": "🏛️",
+ "scene": "박물관 표 사기, 문 닫는 시간",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gişe görevlisi"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "박물관 표 사기, 문 닫는 시간 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "harika",
+  "yani",
+  "görüşürüz"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Bir bilet lütfen.",
+   "rd": "메르하바. 비르 빌렛 뤼트펜.",
+   "ko": "안녕하세요. 표 한 장 주세요.",
+   "note": "bir bilet = 표 한 장",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Öğrenci misiniz?",
+   "rd": "외렌지 미시니즈?",
+   "ko": "학생이세요?",
+   "note": "öğrenci = 학생",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Evet, öğrenciyim. Kartım var.",
+   "rd": "에벳, 외렌지임. 카르틈 바르.",
+   "ko": "네, 학생이에요. 학생증 있어요.",
+   "note": "öğrenciyim = 학생이에요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "O zaman yarı fiyat. Elli lira.",
+   "rd": "오 자만 야르 피얏. 엘리 리라.",
+   "ko": "그럼 반값이에요. 50리라요.",
+   "note": "yarı fiyat = 반값",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Harika! Kaçta kapanıyor?",
+   "rd": "하리카! 카치타 카파느요르?",
+   "ko": "좋네요! 몇 시에 닫아요?",
+   "note": "harika = 아주 좋아요 · kaçta = 몇 시에",
+   "tags": [
+    "expr:harika"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Beşte. Yani yarım saat sonra.",
+   "rd": "베시테. 야니 야름 사앗 손라.",
+   "ko": "5시요. 그러니까 30분 뒤예요.",
+   "note": "yani = 그러니까",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yarım saat mi? Yarın geleyim o zaman!",
+   "rd": "야름 사앗 미? 야른 겔레임 오 자만!",
+   "ko": "30분이요? 그럼 내일 올게요!",
+   "note": "o zaman = 그럼",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bence de. Yarın görüşürüz!",
+   "rd": "벤제 데. 야른 괴뤼쉬뤼즈!",
+   "ko": "저도 그게 좋겠어요. 내일 봬요!",
+   "note": "bence de = 제 생각도 그래요 · görüşürüz = 또 봬요",
+   "tags": [
+    "expr:görüşürüz"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

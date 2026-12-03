@@ -1,0 +1,162 @@
+{
+ "id": "r2_life_s05",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "은행에서 계좌 여는 서류 묻기",
+ "emoji": "🏦",
+ "scene": "은행에서 계좌 여는 서류 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Memur"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "은행에서 계좌 여는 서류 묻기 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "anlamadım",
+  "ne demek",
+  "olur",
+  "kusura bakmayın",
+  "önemli değil"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "İyi günler. Hesap açmak istiyorum.",
+   "rd": "이이 귄레르. 헤삽 아치막 이스티요룸.",
+   "ko": "안녕하세요. 계좌를 만들고 싶어요.",
+   "note": "hesap açmak = 계좌를 만들다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tabii. Kimliğiniz yanınızda mı?",
+   "rd": "타비이. 킴리이니즈 야느느즈다 므?",
+   "ko": "네. 신분증 가지고 계세요?",
+   "note": "yanınızda mı = 가지고 계세요?",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Pasaportum var. Bu yeterli mi?",
+   "rd": "파사포르툼 바르. 부 예테를리 미?",
+   "ko": "여권 있어요. 이걸로 돼요?",
+   "note": "yeterli mi = 충분해요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Pasaport tamam. Bir de vergi numarası lazım.",
+   "rd": "파사포르트 타맘. 비르 데 베르기 누마라스 라즘.",
+   "ko": "여권은 됐어요. 그리고 납세 번호가 필요해요.",
+   "note": "vergi numarası = 납세 번호",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Pardon, anlamadım. Vergi ne demek?",
+   "rd": "파르돈, 안라마듬. 베르기 네 데멕?",
+   "ko": "죄송해요, 못 알아들었어요. '베르기'가 무슨 뜻이에요?",
+   "note": "ne demek = 무슨 뜻이에요",
+   "tags": [
+    "expr:anlamadım",
+    "expr:ne demek"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Devlete ödenen para. Numarayı internetten alabilirsiniz.",
+   "rd": "데블레테 외데넨 파라. 누마라이으 인테르네텐 알라빌리르시니즈.",
+   "ko": "나라에 내는 돈이요. 번호는 인터넷으로 받을 수 있어요.",
+   "note": "alabilirsiniz = 받을 수 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Şimdi telefondan alabilir miyim?",
+   "rd": "심디 텔레폰단 알라빌리르 미임?",
+   "ko": "지금 휴대폰으로 받아도 돼요?",
+   "note": "alabilir miyim = 받아도 돼요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Olur, ben yardım edeyim. Telefonu verin.",
+   "rd": "올루르, 벤 야르듬 에데임. 텔레포누 베린.",
+   "ko": "그럼요, 제가 도와드릴게요. 휴대폰 주세요.",
+   "note": "yardım edeyim = 도와드릴게요",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Çok naziksiniz. Ekran kırık, kusura bakmayın.",
+   "rd": "촉 나직시니즈. 엑란 크륵, 쿠수라 박마이은.",
+   "ko": "정말 친절하시네요. 화면이 깨졌어요, 죄송해요.",
+   "note": "kusura bakmayın = 죄송해요",
+   "tags": [
+    "expr:kusura bakmayın"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Önemli değil. Benimki daha kötü!",
+   "rd": "외넴리 데일. 베님키 다하 쾨튀!",
+   "ko": "괜찮아요. 제 건 더 심해요!",
+   "note": "önemli değil = 괜찮아요",
+   "tags": [
+    "expr:önemli değil"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

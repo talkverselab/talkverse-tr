@@ -1,0 +1,131 @@
+{
+ "id": "r1_study_s04",
+ "region": "R1",
+ "island": "study",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "도서관에서 자리 맡아 달라고 하기",
+ "emoji": "📚",
+ "scene": "도서관에서 자리 맡아 달라고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "도서관에서 자리 맡아 달라고 하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "gel",
+  "olur",
+  "bekle"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Zeynep, burası boş mu?",
+   "rd": "제이넵, 부라스 보시 무?",
+   "ko": "제이넵, 여기 비었어?",
+   "note": "boş mu = 비었어?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Boş. Gel, otur.",
+   "rd": "보시. 겔, 오투르.",
+   "ko": "비었어. 와서 앉아.",
+   "note": "gel, otur = 와서 앉아",
+   "tags": [
+    "expr:gel"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Bir su alacağım. Yerime bakar mısın?",
+   "rd": "비르 수 알라자음. 예리메 바카르 므슨?",
+   "ko": "물 좀 사 올게. 내 자리 좀 봐 줄래?",
+   "note": "bakar mısın = 봐 줄래?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Olur. Ama çabuk gel.",
+   "rd": "올루르. 아마 차북 겔.",
+   "ko": "그래. 근데 빨리 와.",
+   "note": "çabuk = 빨리",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Beş dakika. Sana da alayım mı?",
+   "rd": "베시 다키카. 사나 다 알라이음 므?",
+   "ko": "5분. 네 것도 사 올까?",
+   "note": "alayım mı = 사 올까?",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Kahve olsun. Şekersiz.",
+   "rd": "카흐베 올순. 셰케르시즈.",
+   "ko": "커피로. 설탕 없이.",
+   "note": "olsun = ~로 해 줘",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tamam. Bekle, hemen geliyorum!",
+   "rd": "타맘. 베클레, 헤멘 겔리요룸!",
+   "ko": "알았어. 기다려, 금방 올게!",
+   "note": "hemen = 금방",
+   "tags": [
+    "expr:bekle"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Şşt! Burası kütüphane!",
+   "rd": "스트! 부라스 퀴튑하네!",
+   "ko": "쉿! 여기 도서관이야!",
+   "note": "kütüphane = 도서관",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

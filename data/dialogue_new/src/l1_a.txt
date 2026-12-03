@@ -1,0 +1,177 @@
+=== r1_life_s01 | short | polite | 6 | reveal | ☕
+A|Merhaba, kolay gelsin.|안녕하세요, 수고하세요.|kolay gelsin = 일하는 사람에게 건네는 인사|polite|e=kolay gelsin
+B|Sağ olun! Buyurun, ne istersiniz?|감사합니다! 네, 뭐 드릴까요?|buyurun = (손님에게) 말씀하세요|cheerful|e=buyurun
+A|Bir çay lütfen. Şekersiz.|차이 한 잔이요. 설탕 없이요.|şekersiz = 설탕 없이|polite|d
+B|Tamam. Büyük mü, küçük mü?|네. 큰 거요, 작은 거요?|… mü, … mü? = 둘 중 고르라고 물을 때|neutral
+A|Küçük olsun. Ne kadar?|작은 걸로요. 얼마예요?|ne kadar = 값을 물을 때|polite|e=ne kadar
+B|İlk çay bizden. Hoş geldiniz!|첫 차이는 저희가 드려요. 어서 오세요!|bizden = 우리가 내는 것(서비스)|cheerful
+A|Gerçekten mi? Artık hep buraya gelirim!|정말요? 이제 맨날 여기 올게요!|gerçekten mi = 정말요?|surprised|e=gerçekten mi
+=== r1_life_s02 | short | polite | 5 | slip | 🥯
+A|Günaydın! İki simit lütfen.|좋은 아침이에요! 시미트 두 개 주세요.|günaydın = 아침 인사|cheerful|e=günaydın
+B|Günaydın. Sıcak mı olsun?|좋은 아침입니다. 따뜻한 걸로 드릴까요?|olsun = ~로 할까요|polite
+A|Evet, sıcak olsun lütfen.|네, 따뜻한 걸로요.|sıcak olsun = 따뜻한 걸로|polite|d
+B|Buyurun. Başka bir şey?|여기요. 더 필요한 거 있으세요?|başka bir şey = 다른 것|neutral
+A|Yok, sağ olun. İki yüz lira mı?|아뇨, 감사해요. 200리라예요?|iki yüz = 200 (yirmi = 20 과 헷갈림)|polite
+B|Yok artık! Yirmi lira.|에이 설마요! 20리라예요.|yok artık = 말도 안 돼(놀라며 웃을 때)|amused|e=yok artık
+A|Oh, çok şükür!|휴, 다행이다!|çok şükür = 다행이다|cheerful|e=çok şükür
+=== r1_life_s03 | survival | polite | 4 | slip | 🛍️
+B|Hoş geldiniz. Poşet ister misiniz?|어서 오세요. 봉지 필요하세요?|poşet = 비닐봉지|polite
+A|Pardon, anlamadım.|죄송해요, 못 알아들었어요.|anlamadım = 못 알아들었을 때 그대로 쓰는 말|flustered|e=anlamadım;d
+B|Poşet. Poşet lazım mı?|봉지요. 봉지 필요하세요?|lazım mı = 필요해요?|gentle
+A|Ha, poşet! Evet, bir tane.|아, 봉지! 네, 하나요.|bir tane = 한 개|surprised
+B|Tamam. Kart mı, nakit mi?|네. 카드예요, 현금이에요?|kart mı, nakit mi = 계산대에서 꼭 듣는 말|neutral
+A|Kart lütfen.|카드로요.|lütfen = 부탁할 때 끝에 붙임|polite
+B|Buyurun. İyi günler!|여기요. 좋은 하루 보내세요!|iyi günler = 낮에 헤어질 때|cheerful
+A|Size de, kolay gelsin!|그쪽도요, 수고하세요!|size de = 당신도요 · kolay gelsin = 수고하세요|cheerful|e=kolay gelsin
+=== r1_life_s04 | survival | polite | 5 | emotion | 💊
+A|Merhaba. Biraz hastayım galiba.|안녕하세요. 저 좀 아픈 것 같아요.|galiba = ~인 것 같아요(끝에 붙임)|worried|e=galiba
+B|Geçmiş olsun. Neyiniz var?|빨리 나으세요. 어디가 안 좋으세요?|geçmiş olsun = 아픈 사람에게 건네는 말|gentle|e=geçmiş olsun
+A|Başım ağrıyor. Boğazım da.|머리가 아파요. 목도요.|başım ağrıyor = 머리가 아파요|sad|d
+B|Ateşiniz var mı?|열 있으세요?|ateş = 열|neutral
+A|Bilmiyorum. Ama çok üşüyorum.|모르겠어요. 근데 너무 추워요.|üşüyorum = 추워요(몸이)|worried|e=bilmiyorum
+B|Bu ilaç iyi gelir. Günde iki tane.|이 약이 잘 들어요. 하루에 두 알이요.|iyi gelir = 잘 듣는다|gentle
+A|Tamam, anladım. Ne kadar?|네, 알겠어요. 얼마예요?|anladım = 알겠어요|polite
+B|Seksen lira. Bol su için!|80리라예요. 물 많이 드세요!|bol su = 물 많이|cheerful
+=== r1_life_s05 | short | polite | 5 | reveal | 🛗
+B|Merhaba! Yeni komşu siz misiniz?|안녕하세요! 새로 온 이웃이세요?|komşu = 이웃|cheerful
+A|Evet, merhaba. Ben {name}.|네, 안녕하세요. 저는 {name}이에요.|ben … = 저는 …예요|polite
+B|Hoş geldiniz! Kaçıncı kat?|환영해요! 몇 층이세요?|hoş geldiniz = 어서 오세요|cheerful|e=hoş geldiniz
+A|Hoş bulduk. Üçüncü kat.|반갑습니다. 3층이요.|hoş bulduk = hoş geldiniz 에 돌려주는 대답|polite|e=hoş bulduk;d
+B|Aa, ben de üçteyim!|어머, 저도 3층이에요!|ben de = 저도|surprised
+A|Gerçekten mi? Ne güzel!|정말요? 잘됐네요!|ne güzel = 잘됐네요|cheerful|e=gerçekten mi
+B|Bir şey lazım olursa kapımı çalın.|필요한 거 있으면 문 두드리세요.|lazım olursa = 필요하면|gentle
+A|Siz de çalın. Çayım hazır!|이웃님도 두드리세요. 차이 준비돼 있어요!|siz de = 당신도|cheerful
+=== r1_life_s06 | survival | polite | 7 | reveal | 🚿
+A|Merhaba, ben {name}. Kiracınız.|안녕하세요, {name}이에요. 세입자요.|kiracı = 세입자|polite
+B|Merhaba {name}. Hayırdır?|안녕하세요 {name}. 무슨 일이에요?|hayırdır = 무슨 일이에요?(좋은 일이길 바라며)|gentle|e=hayırdır
+A|Sıcak su yok. Dünden beri.|더운물이 안 나와요. 어제부터요.|dünden beri = 어제부터|worried|d
+B|Allah Allah! Kombi açık mı?|어머 이상하네! 보일러 켜져 있어요?|allah allah = 이상하네(고개를 갸웃할 때)|surprised|e=allah allah
+A|Kombi mi? O ne demek?|콤비요? 그게 무슨 뜻이에요?|ne demek = 무슨 뜻이에요?|flustered|e=ne demek
+B|Mutfaktaki beyaz kutu. Düğmeye basın.|부엌에 있는 흰 상자요. 버튼을 누르세요.|düğmeye basın = 버튼을 누르세요|gentle
+A|Bastım… Aa, sıcak su geldi!|눌렀어요… 어, 더운물 나와요!|geldi = 왔어요(나와요)|surprised
+B|Gördünüz mü? Geçmiş olsun!|보셨죠? 고생하셨어요!|geçmiş olsun = 고생 끝났네요|amused
+=== r1_life_s07 | survival | polite | 6 | slip | 📦
+B|Merhaba, kargo var. {name} siz misiniz?|안녕하세요, 택배입니다. {name} 씨 맞으세요?|kargo = 택배|polite
+A|Evet, benim.|네, 저예요.|benim = 저예요|polite|d
+B|Kimlik var mı?|신분증 있으세요?|kimlik = 신분증|neutral
+A|Bir dakika… Buyurun.|잠깐만요… 여기요.|bir dakika = 잠깐만요 · buyurun = (건네며) 여기요|polite|e=bir dakika
+B|Tamam. Şuraya imza lütfen.|네. 여기 서명 부탁드려요.|imza = 서명|neutral|e=tamam
+A|Ama bu çok büyük! Ben kitap aldım.|근데 이거 너무 큰데요! 저 책 샀는데.|ama = 근데|surprised
+B|Kutu büyük, kitap küçük. Hep böyle.|상자는 크고 책은 작죠. 늘 그래요.|hep böyle = 늘 그래요|amused
+A|Peki. Kolay gelsin!|그렇군요. 수고하세요!|peki = 그렇군요/알겠어요|cheerful|e=kolay gelsin
+=== r1_life_s08 | short | polite | 6 | chaos | ✂️
+B|Hoş geldiniz. Nasıl keselim?|어서 오세요. 어떻게 잘라 드릴까요?|nasıl keselim = 어떻게 자를까요|polite
+A|Az lütfen. Sadece uçlardan.|조금만요. 끝만요.|sadece uçlardan = 끝만|polite|d
+B|Tamam, az. İki parmak mı?|네, 조금. 손가락 두 마디요?|parmak = 손가락(길이를 잴 때)|neutral
+A|Yok, bir parmak. Çok az.|아뇨, 한 마디요. 아주 조금만.|yok = 아뇨(편한 말)|worried|e=yok
+B|Anladım. Siz rahat olun.|알겠어요. 편하게 계세요.|rahat olun = 편하게 계세요|gentle|e=anladım
+A|Bir dakika! O çok oldu!|잠깐만요! 그건 너무 많아요!|çok oldu = 너무 많이 됐어요|shout|e=bir dakika
+B|Merak etmeyin, çok güzel olacak.|걱정 마세요, 정말 예쁠 거예요.|merak etmeyin = 걱정 마세요|gentle
+A|İnşallah…|제발 그러길…|inşallah = 그러길 바라요|worried|e=inşallah
+=== r1_life_s09 | survival | polite | 5 | reveal | 🍲
+B|Buyurun, mercimek çorbanız.|여기 렌틸콩 수프 나왔습니다.|çorba = 수프|polite
+A|Pardon, ben tavuk istedim.|저기요, 저는 닭고기 시켰는데요.|pardon = 저기요/실례지만|polite|e=pardon;d
+B|Öyle mi? Bir dakika, bakayım.|그래요? 잠깐만요, 확인해 볼게요.|bakayım = 볼게요|surprised
+A|Tamam, sorun yok.|네, 괜찮아요.|sorun yok = 문제없어요|gentle|e=sorun yok
+B|Haklısınız, kusura bakmayın. Hemen getiriyorum.|맞네요, 죄송합니다. 바로 가져올게요.|kusura bakmayın = 죄송합니다(가게에서)|flustered|e=kusura bakmayın
+A|Önemli değil. Çorba da güzel kokuyor!|괜찮아요. 수프도 냄새 좋네요!|önemli değil = 괜찮아요|cheerful
+B|O zaman çorba bizden olsun.|그럼 수프는 저희가 드릴게요.|bizden olsun = 저희가 낼게요|cheerful
+A|Vay! O zaman hep yanlış getirin!|와! 그럼 맨날 잘못 가져다주세요!|vay = 와 · o zaman = 그럼|amused|e=vay
+=== r1_life_s10 | short | casual | 6 | reveal | 🔌
+A|Can, şarjım bitiyor. Priz var mı?|잔, 나 배터리 다 돼 가. 콘센트 있어?|şarjım bitiyor = 배터리가 다 돼 가|worried|d
+B|Var. Şu masanın altında.|있어. 저 테이블 밑에.|var = 있어|neutral
+A|Süper! Şarj aletin de var mı?|최고! 충전기도 있어?|süper = 최고|cheerful|e=süper
+B|Ee, senin yok mu?|엥, 네 건 없어?|ee = 그래서?/엥?|teasing
+A|Evde kaldı. Kusura bakma.|집에 두고 왔어. 미안.|kusura bakma = 미안(친구에게)|flustered|e=kusura bakma
+B|Tamam ama bir şartım var.|알았어, 근데 조건이 하나 있어.|şart = 조건|teasing
+A|Ne? Hayırdır?|뭔데? 무슨 일인데?|hayırdır = 무슨 일인데?|worried
+B|Bir çay daha iç. Şaka şaka!|차이 한 잔 더 마셔. 농담이야!|şaka şaka = 농담이야|amused|e=şaka şaka
+=== r1_life_s11 | survival | polite | 6 | emotion | 🍓
+A|Kolay gelsin! Çilek ne kadar?|수고하세요! 딸기 얼마예요?|ne kadar = 얼마예요|cheerful|e=ne kadar
+B|Kilosu yüz lira. Çok tatlı!|1킬로에 100리라예요. 아주 달아요!|kilosu = 1킬로에|cheerful
+A|Çok pahalı! Seksen olur mu?|너무 비싸요! 80 돼요?|olur mu = 돼요?(흥정할 때)|surprised|e=çok pahalı;d
+B|Olmaz, olmaz. Doksan olsun.|안 돼요, 안 돼. 90으로 하죠.|olmaz = 안 돼요|amused|e=olmaz
+A|Seksen beş? Lütfen!|85요? 제발요!|lütfen = 제발요|teasing
+B|Tamam, tamam. Türkçeniz çok güzel!|알았어요, 알았어. 터키어 참 잘하시네요!|Türkçeniz = 당신의 터키어|cheerful
+A|Sağ olun. Bir kilo lütfen.|감사해요. 1킬로 주세요.|bir kilo = 1킬로|cheerful
+B|Buyurun. Afiyet olsun!|여기요. 맛있게 드세요!|afiyet olsun = 맛있게 드세요|cheerful
+=== r1_life_s12 | short | mixed | 6 | emotion | 🐈
+A|Merhaba teyze. Bu kedi sizin mi?|안녕하세요 아주머니. 이 고양이 아주머니 거예요?|teyze = 아주머니(친근하게)|polite
+B|Yok, sokak kedisi. Ama benim gibi.|아니, 길고양이야. 그래도 내 새끼 같지.|sokak kedisi = 길고양이|gentle
+A|Çok tatlı! Adı ne?|너무 귀여워요! 이름이 뭐예요?|adı ne = 이름이 뭐예요|cheerful|d
+B|Pamuk. Her sabah buraya gelir.|파묵이야. 매일 아침 여기 와.|her sabah = 매일 아침|gentle
+A|Ben de mama verebilir miyim?|저도 밥 줘도 돼요?|verebilir miyim = 줘도 돼요?|shy
+B|Tabii! Bak, seni sevdi.|그럼! 봐, 널 좋아하네.|tabii = 그럼 · bak = 봐|cheerful|e=tabii;e=bak
+A|Aa, kucağıma geldi! Bayıldım!|어, 제 무릎에 왔어요! 완전 반했어요!|bayıldım = 완전 반했어요|excited|e=bayıldım
+B|Maşallah. Artık iki arkadaşı var.|아이고 예뻐라. 이제 친구가 둘이네.|maşallah = 예쁜 것을 보고 하는 말|gentle
+=== r1_travel_s01 | survival | polite | 4 | chaos | 🚌
+A|Affedersiniz, merkeze otobüs var mı?|실례합니다, 시내 가는 버스 있어요?|affedersiniz = 실례합니다(말을 걸 때)|polite|e=affedersiniz;d
+B|Var. On iki numaralı kapıdan kalkıyor.|있어요. 12번 문에서 출발해요.|kalkıyor = 출발해요|neutral
+A|Ne zaman kalkıyor?|언제 출발해요?|ne zaman = 언제|polite
+B|Beş dakika sonra. Koşun!|5분 뒤요. 뛰세요!|koşun = 뛰세요|shout
+A|Eyvah! Bilet nereden alıyorum?|큰일이네! 표는 어디서 사요?|eyvah = 큰일 났다|flustered|e=eyvah
+B|Otobüste kartla ödeyin. Hadi, hadi!|버스에서 카드로 내세요. 어서요, 어서!|hadi = 어서|excited|e=hadi
+A|Koşuyorum! İyi günler!|뛸게요! 좋은 하루 되세요!|iyi günler = 좋은 하루 되세요|excited
+=== r1_travel_s02 | survival | polite | 7 | slip | 🚕
+A|Merhaba. Taksim'e gider misiniz?|안녕하세요. 탁심 가 주시겠어요?|…'e gider misiniz = ~로 가 주시겠어요|polite|d
+B|Tabii, buyurun. Acele var mı?|그럼요, 타세요. 급하세요?|acele var mı = 급하세요?|cheerful|e=tabii
+A|Yok, yavaş gidelim lütfen.|아뇨, 천천히 가 주세요.|yavaş = 천천히|polite
+B|Tamam. Trafik var ama.|네. 근데 차가 막혀요.|trafik var = 차가 막혀요|neutral
+A|Ne kadar tutar, sizce?|얼마 나올까요?|ne kadar tutar = 얼마 나와요|polite|e=ne kadar
+B|Üç yüz lira falan. Taksimetre açık.|300리라쯤이요. 미터기 켰어요.|falan = ~쯤|neutral
+A|Tamam. Şurada inebilir miyim?|네. 저기서 내려도 될까요?|inebilir miyim = 내려도 될까요|polite
+B|Daha gelmedik! Sabır, sabır.|아직 안 왔어요! 참으세요, 참아.|daha gelmedik = 아직 안 왔어요|amused
+=== r1_travel_s03 | survival | polite | 4 | emotion | 💳
+A|Merhaba. Kartıma para yüklemek istiyorum.|안녕하세요. 카드에 돈을 충전하고 싶어요.|para yüklemek = 돈을 충전하다|polite|d
+B|Makine şurada. Türkçe mi, İngilizce mi?|기계는 저기 있어요. 터키어요, 영어요?|şurada = 저기에|neutral
+A|Türkçe olsun. Deniyorum!|터키어로요. 해 볼게요!|deniyorum = 해 볼게요|excited
+B|Helal olsun! Kartı buraya koyun.|멋지네요! 카드를 여기 놓으세요.|helal olsun = 대단해요(칭찬)|cheerful|e=helal olsun
+A|Koydum. Şimdi ne yapıyorum?|놨어요. 이제 뭐 해요?|şimdi = 이제|polite
+B|Parayı buraya. Yüz lira mı?|돈은 여기요. 100리라요?|buraya = 여기에|neutral
+A|Evet. Aa, oldu galiba!|네. 어, 된 것 같아요!|oldu galiba = 된 것 같아요|surprised|e=galiba
+B|Oldu. İyi yolculuklar!|됐어요. 잘 다녀오세요!|iyi yolculuklar = 잘 다녀오세요|cheerful
+=== r1_travel_s04 | survival | polite | 6 | reveal | 🗼
+A|Affedersiniz, Galata Kulesi nerede?|실례합니다, 갈라타 탑이 어디예요?|nerede = 어디예요|polite|e=affedersiniz
+B|Kule mi? Çok yakın.|탑이요? 아주 가까워요.|yakın = 가까워요|cheerful
+A|Pardon, yavaş lütfen.|죄송한데, 천천히요.|yavaş lütfen = 천천히 말해 달라고 할 때|flustered|e=yavaş lütfen;d
+B|Çok yakın. Anladınız mı?|아주 가까워요. 알아들으셨어요?|anladınız mı = 알아들으셨어요?|gentle
+A|Anladım! Sağa mı, sola mı?|알겠어요! 오른쪽이요, 왼쪽이요?|sağa mı, sola mı = 오른쪽이요, 왼쪽이요|cheerful|e=anladım
+B|Yok, arkanızda. Bakın!|아뇨, 뒤에 있어요. 보세요!|arkanızda = 당신 뒤에|amused
+A|Aa! Çok büyükmüş. Görmedim!|어! 엄청 크네요. 못 봤어요!|görmedim = 못 봤어요|surprised
+B|Olur öyle. İyi gezmeler!|그럴 수 있죠. 구경 잘 하세요!|olur öyle = 그럴 수 있죠|amused
+=== r1_travel_s05 | survival | polite | 7 | reveal | 🏨
+A|İyi akşamlar. Rezervasyonum var.|안녕하세요. 예약했어요.|iyi akşamlar = 저녁 인사|polite|e=iyi akşamlar;d
+B|Hoş geldiniz. Adınız nedir?|어서 오세요. 성함이 어떻게 되세요?|adınız nedir = 성함이 뭐예요|polite|e=hoş geldiniz
+A|{name}. İki gece kalacağım.|{name}이요. 이틀 묵을 거예요.|iki gece = 이틀 밤|polite
+B|Tamam, buldum. Odanız üçüncü katta.|네, 찾았어요. 방은 3층입니다.|buldum = 찾았어요|neutral
+A|Teşekkürler. Wifi şifresi ne?|감사합니다. 와이파이 비밀번호가 뭐예요?|şifre = 비밀번호|polite|e=teşekkürler
+B|Şifre: çayseverim. Hepsi küçük harf.|비밀번호는 'çayseverim'이에요. 전부 소문자요.|çay severim = 차이를 좋아해요|neutral
+A|Çay… severim? Ben de severim!|차이를… 좋아해요? 저도 좋아해요!|ben de = 저도|amused
+B|O zaman bir çay ikram edelim!|그럼 차이 한 잔 대접할게요!|ikram = 대접|cheerful
+=== r1_travel_s06 | short | polite | 6 | chaos | ⛴️
+A|Pardon, burası boş mu?|실례지만, 여기 비었어요?|burası boş mu = 자리 물을 때|polite|e=pardon;d
+B|Boş, buyurun oturun.|비었어요, 앉으세요.|buyurun oturun = 앉으세요|gentle|e=buyurun
+A|Sağ olun. Manzara çok güzel!|감사해요. 경치가 정말 좋네요!|manzara = 경치|cheerful|e=çok güzel
+B|Evet. İlk defa mı?|네. 처음이세요?|ilk defa = 처음|neutral
+A|Evet, ilk defa. Martılar çok yakın!|네, 처음이에요. 갈매기가 엄청 가까워요!|martı = 갈매기|excited
+B|Dikkat edin, simidinizi alırlar!|조심하세요, 시미트 뺏어 가요!|dikkat edin = 조심하세요|teasing
+A|Eyvah, aldı bile!|헉, 벌써 가져갔어요!|bile = 벌써 · eyvah = 헉|shout
+B|Hoş geldiniz İstanbul'a!|이스탄불에 오신 걸 환영해요!|hoş geldiniz = 환영해요|amused
+=== r1_travel_s07 | survival | polite | 6 | reveal | 🏛️
+A|Merhaba. Bir bilet lütfen.|안녕하세요. 표 한 장 주세요.|bir bilet = 표 한 장|polite|d
+B|Öğrenci misiniz?|학생이세요?|öğrenci = 학생|neutral
+A|Evet, öğrenciyim. Kartım var.|네, 학생이에요. 학생증 있어요.|öğrenciyim = 학생이에요|polite
+B|O zaman yarı fiyat. Elli lira.|그럼 반값이에요. 50리라요.|yarı fiyat = 반값|cheerful
+A|Harika! Kaçta kapanıyor?|좋네요! 몇 시에 닫아요?|harika = 아주 좋아요 · kaçta = 몇 시에|cheerful|e=harika
+B|Beşte. Yani yarım saat sonra.|5시요. 그러니까 30분 뒤예요.|yani = 그러니까|neutral|e=yani
+A|Yarım saat mi? Yarın geleyim o zaman!|30분이요? 그럼 내일 올게요!|o zaman = 그럼|surprised
+B|Bence de. Yarın görüşürüz!|저도 그게 좋겠어요. 내일 봬요!|bence de = 제 생각도 그래요 · görüşürüz = 또 봬요|amused|e=görüşürüz
+=== r1_travel_s08 | short | polite | 6 | slip | 🧿
+B|Hoş geldiniz! Buyurun, ne arıyorsunuz?|어서 오세요! 뭐 찾으세요?|ne arıyorsunuz = 뭐 찾으세요|cheerful
+A|Teşekkürler, sadece bakıyorum.|감사해요, 그냥 볼게요.|sadece bakıyorum = 가게에서 「그냥 볼게요」|polite|e=teşekkürler;d
+B|Tabii, tabii. Bu çok güzel ama!|그럼요, 그럼요. 근데 이거 정말 예뻐요!|tabii = 그럼요|cheerful|e=tabii
+A|Güzel, evet. Ama sadece bakıyorum.|예쁘네요, 네. 근데 그냥 보는 거예요.|ama = 근데|stiff
+B|Size özel fiyat! Yarı yarıya.|손님한테만 특별가! 반값이에요.|size özel = 당신에게만|excited
+A|Yarı mı? Şey… ne kadar?|반값이요? 저기… 얼마예요?|şey = 저기…(머뭇거릴 때)|flustered|e=şey
+B|Gördünüz mü? Bakmak tehlikeli!|보셨죠? 보는 게 위험해요!|tehlikeli = 위험한|teasing
+A|Tamam, tamam. Bir tane alıyorum!|알았어요, 알았어. 하나 살게요!|bir tane = 한 개|amused

@@ -1,0 +1,128 @@
+{
+ "id": "r1_travel_s03",
+ "region": "R1",
+ "island": "travel",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "교통카드 충전하기",
+ "emoji": "💳",
+ "scene": "교통카드 충전하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Görevli"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "교통카드 충전하기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "helal olsun",
+  "galiba"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Kartıma para yüklemek istiyorum.",
+   "rd": "메르하바. 카르트마 파라 위클레멕 이스티요룸.",
+   "ko": "안녕하세요. 카드에 돈을 충전하고 싶어요.",
+   "note": "para yüklemek = 돈을 충전하다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Makine şurada. Türkçe mi, İngilizce mi?",
+   "rd": "마키네 슈라다. 튀르크체 미, 인길리즈제 미?",
+   "ko": "기계는 저기 있어요. 터키어요, 영어요?",
+   "note": "şurada = 저기에",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Türkçe olsun. Deniyorum!",
+   "rd": "튀르크체 올순. 데니요룸!",
+   "ko": "터키어로요. 해 볼게요!",
+   "note": "deniyorum = 해 볼게요",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Helal olsun! Kartı buraya koyun.",
+   "rd": "헬랄 올순! 카르트 부라야 코윤.",
+   "ko": "멋지네요! 카드를 여기 놓으세요.",
+   "note": "helal olsun = 대단해요(칭찬)",
+   "tags": [
+    "expr:helal olsun"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Koydum. Şimdi ne yapıyorum?",
+   "rd": "코이둠. 심디 네 야프요룸?",
+   "ko": "놨어요. 이제 뭐 해요?",
+   "note": "şimdi = 이제",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Parayı buraya. Yüz lira mı?",
+   "rd": "파라이으 부라야. 위즈 리라 므?",
+   "ko": "돈은 여기요. 100리라요?",
+   "note": "buraya = 여기에",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Evet. Aa, oldu galiba!",
+   "rd": "에벳. 아아, 올두 갈리바!",
+   "ko": "네. 어, 된 것 같아요!",
+   "note": "oldu galiba = 된 것 같아요",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Oldu. İyi yolculuklar!",
+   "rd": "올두. 이이 욜줄루클라르!",
+   "ko": "됐어요. 잘 다녀오세요!",
+   "note": "iyi yolculuklar = 잘 다녀오세요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "r3_travel_s01",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "비행기를 놓쳤다, 다음 편 구하기",
+ "emoji": "✈️",
+ "scene": "비행기를 놓쳤다, 다음 편 구하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Görevli"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "비행기를 놓쳤다, 다음 편 구하기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "affedersiniz",
+  "ne kadar",
+  "buyurun",
+  "yani"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Affedersiniz, İzmir uçağını kaçırdım galiba.",
+   "rd": "아페데르시니즈, 이즈미르 우차으느 카츠르듬 갈리바.",
+   "ko": "실례합니다, 이즈미르행 비행기를 놓친 것 같아요.",
+   "note": "kaçırmak = 놓치다",
+   "tags": [
+    "expr:affedersiniz",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Biletinizi görebilir miyim? Evet, kapı kapanmış.",
+   "rd": "빌레티니지 괴레빌리르 미임? 에벳, 카프 카판므시.",
+   "ko": "표 좀 볼 수 있을까요? 네, 탑승구가 닫혔네요.",
+   "note": "kapı kapanmış = 문이 닫혔네요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Güvenlikte sıra çok uzundu. Ne yapabilirim şimdi?",
+   "rd": "귀벤릭테 스라 촉 우준두. 네 야파빌리림 심디?",
+   "ko": "보안 검색 줄이 너무 길었어요. 이제 어떻게 해요?",
+   "note": "güvenlik = 보안 검색",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bir sonraki uçuş akşam yedide. Yer var.",
+   "rd": "비르 손라키 우추시 악샴 예디데. 예르 바르.",
+   "ko": "다음 비행기는 저녁 7시예요. 자리 있어요.",
+   "note": "uçuş = 비행 편",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Akşam yedi mi? Daha erken bir şey yok mu?",
+   "rd": "악샴 예디 미? 다하 에르켄 비르 셰이 욕 무?",
+   "ko": "저녁 7시요? 더 이른 건 없어요?",
+   "note": "daha erken = 더 이른",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Maalesef yok. Değişim ücreti de var ayrıca.",
+   "rd": "마알레세프 욕. 데이심 위지레티 데 바르 아이르자.",
+   "ko": "아쉽게도 없어요. 그리고 변경 수수료도 있어요.",
+   "note": "değişim ücreti = 변경 수수료",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ne kadar? Biletim zaten pahalıydı.",
+   "rd": "네 카다르? 빌레팀 자텐 파할르이드.",
+   "ko": "얼마예요? 표가 원래도 비쌌는데요.",
+   "note": "zaten = 원래도",
+   "tags": [
+    "expr:ne kadar"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bin iki yüz lira. Kartla ödeyebilirsiniz.",
+   "rd": "빈 이키 위즈 리라. 카르틀라 외데예빌리르시니즈.",
+   "ko": "1200리라요. 카드로 내실 수 있어요.",
+   "note": "ödeyebilirsiniz = 낼 수 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Tamam, başka çarem yok. Buyurun kartım.",
+   "rd": "타맘, 바시카 차렘 욕. 부유룬 카르틈.",
+   "ko": "네, 다른 방법이 없네요. 여기 카드요.",
+   "note": "çare = 방법",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bir saniye… Sizin uçak da rötar yapmış.",
+   "rd": "비르 사니예… 시진 우착 다 뢰타르 얍므시.",
+   "ko": "잠시만요… 손님 비행기도 지연됐네요.",
+   "note": "rötar yapmak = 지연되다",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Nasıl yani? Hâlâ burada mı?",
+   "rd": "나슬 야니? 할라 부라다 므?",
+   "ko": "무슨 말씀이에요? 아직 여기 있어요?",
+   "note": "hâlâ = 아직",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Evet, yirmi dakika sonra kalkıyor. Koşarsanız yetişirsiniz!",
+   "rd": "에벳, 이르미 다키카 손라 칼크요르. 코샤르사느즈 예티시르시니즈!",
+   "ko": "네, 20분 뒤에 떠요. 뛰면 탈 수 있어요!",
+   "note": "yetişmek = 시간 안에 닿다",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Koşuyorum! Kartımı geri verin lütfen!",
+   "rd": "코슈요룸! 카르트므 게리 베린 뤼트펜!",
+   "ko": "뛸게요! 카드 돌려주세요!",
+   "note": "geri vermek = 돌려주다",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  }
+ ]
+}

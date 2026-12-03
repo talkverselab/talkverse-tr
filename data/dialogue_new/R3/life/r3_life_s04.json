@@ -1,0 +1,187 @@
+{
+ "id": "r3_life_s04",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "응급실에서 증상 설명하기",
+ "emoji": "🚑",
+ "scene": "응급실에서 증상 설명하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Doktor"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "응급실에서 증상 설명하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "geçmiş olsun",
+  "şey",
+  "gerçekten mi"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Geçmiş olsun. Şikâyetinizi anlatır mısınız?",
+   "rd": "게치미시 올순. 시카예티니지 안라트르 므스느즈?",
+   "ko": "고생 많으세요. 어디가 불편한지 말씀해 주시겠어요?",
+   "note": "şikâyet = 불편한 곳, 증상",
+   "tags": [
+    "expr:geçmiş olsun"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Bir saattir göğsüm ağrıyor, nefes alamıyorum.",
+   "rd": "비르 사아티르 괴쉼 아르요르, 네페스 알라므요룸.",
+   "ko": "한 시간째 가슴이 아프고 숨을 못 쉬겠어요.",
+   "note": "göğsüm = 가슴 · nefes almak = 숨 쉬다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ağrı nerede tam olarak? Gösterir misiniz?",
+   "rd": "아르 네레데 탐 올라락? 괴스테리르 미시니즈?",
+   "ko": "정확히 어디가 아파요? 가리켜 보시겠어요?",
+   "note": "tam olarak = 정확히",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tam burada, sol tarafta. Koluma da vuruyor.",
+   "rd": "탐 부라다, 솔 타라프타. 콜루마 다 부루요르.",
+   "ko": "바로 여기, 왼쪽이요. 팔까지 뻗쳐요.",
+   "note": "sol taraf = 왼쪽",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Daha önce böyle bir şey oldu mu?",
+   "rd": "다하 왼제 뵈일레 비르 셰이 올두 무?",
+   "ko": "전에도 이런 적 있었어요?",
+   "note": "daha önce = 전에",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hayır, ilk defa oluyor. Çok korkuyorum.",
+   "rd": "하이으르, 일크 데파 올루요르. 촉 코르쿠요룸.",
+   "ko": "아뇨, 처음이에요. 너무 무서워요.",
+   "note": "korkuyorum = 무서워요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Sakin olun, hemen bakıyoruz. Bugün ne yaptınız?",
+   "rd": "사킨 올룬, 헤멘 바크요루즈. 부귄 네 얍트느즈?",
+   "ko": "진정하세요, 바로 볼게요. 오늘 뭐 하셨어요?",
+   "note": "sakin olun = 진정하세요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hiçbir şey. Sadece arkadaşıma taşınmada yardım ettim.",
+   "rd": "히치비르 셰이. 사데제 아르카다시마 타신마다 야르듬 에팀.",
+   "ko": "아무것도요. 그냥 친구 이사를 도왔어요.",
+   "note": "taşınma = 이사",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ağır bir şey kaldırdınız mı peki?",
+   "rd": "아으르 비르 셰이 칼드르드느즈 므 페키?",
+   "ko": "그럼 무거운 걸 드셨어요?",
+   "note": "kaldırmak = 들다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Şey… Bir buzdolabını üç kat taşıdım.",
+   "rd": "셰이… 비르 부즈돌라브느 위치 캇 타시듬.",
+   "ko": "그게… 냉장고를 3층까지 옮겼어요.",
+   "note": "taşımak = 옮기다",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tek başınıza mı? Kalbiniz değil, kasınız ağrıyor.",
+   "rd": "텍 바시느자 므? 칼비니즈 데일, 카스느즈 아르요르.",
+   "ko": "혼자서요? 심장이 아니라 근육이 아픈 거예요.",
+   "note": "kas = 근육 · kalp = 심장",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Gerçekten mi? Yani ölmüyor muyum?",
+   "rd": "게르첵텐 미? 야니 욀뮈요르 무윰?",
+   "ko": "정말요? 그러니까 저 안 죽어요?",
+   "note": "ölmüyor muyum = 저 안 죽어요?",
+   "tags": [
+    "expr:gerçekten mi"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ölmüyorsunuz. Ama bir daha buzdolabı taşımayın!",
+   "rd": "욀뮈요르수누즈. 아마 비르 다하 부즈돌라브 타시마이은!",
+   "ko": "안 죽어요. 그런데 다시는 냉장고 옮기지 마세요!",
+   "note": "bir daha = 다시는",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "r3_work_s01",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work_abroad"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "면접에서 「왜 튀르키예입니까」",
+ "emoji": "💼",
+ "scene": "면접에서 「왜 튀르키예입니까」",
+ "speakers": {
+  "A": "{name}",
+  "B": "Müdür"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "면접에서 「왜 튀르키예입니까」 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hoş geldiniz",
+  "teşekkür ederim",
+  "ne oldu"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldiniz {name}. Özgeçmişinizi okudum, çok ilginç.",
+   "rd": "호시 겔디니즈 {name}. 외즈게치미시니지 오쿠둠, 촉 일긴치.",
+   "ko": "어서 오세요 {name}. 이력서 읽었어요, 아주 흥미롭네요.",
+   "note": "özgeçmiş = 이력서 · ilginç = 흥미로운",
+   "tags": [
+    "expr:hoş geldiniz"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Teşekkür ederim. Burada olmak benim için çok önemli.",
+   "rd": "테셰퀴르 에데림. 부라다 올막 베님 이친 촉 외넴리.",
+   "ko": "감사합니다. 이 자리에 온 게 저한테는 정말 중요해요.",
+   "note": "önemli = 중요한",
+   "tags": [
+    "expr:teşekkür ederim"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Size ilk sorum şu: Neden Türkiye?",
+   "rd": "시제 일크 소룸 슈 네덴 튀르키예?",
+   "ko": "첫 질문은 이거예요. 왜 튀르키예죠?",
+   "note": "ilk sorum = 내 첫 질문",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "İlk geldiğimde sadece üç ay kalacaktım.",
+   "rd": "일크 겔디임데 사데제 위치 아이 칼라작틈.",
+   "ko": "처음 왔을 땐 석 달만 있을 생각이었어요.",
+   "note": "kalacaktım = 있을 생각이었어요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Peki ne oldu? Neden kaldınız?",
+   "rd": "페키 네 올두? 네덴 칼드느즈?",
+   "ko": "그런데 어떻게 됐어요? 왜 남으셨죠?",
+   "note": "kaldınız = 남으셨어요",
+   "tags": [
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "İnsanlar çok sıcaktı. Kendimi yabancı gibi hissetmedim.",
+   "rd": "인산라르 촉 스작트. 켄디미 야반즈 기비 히세트메딤.",
+   "ko": "사람들이 정말 따뜻했어요. 제가 외국인 같지 않았어요.",
+   "note": "yabancı = 외국인 · hissetmek = 느끼다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Güzel. Peki Türkçe toplantılarda zorlanır mısınız?",
+   "rd": "귀젤. 페키 튀르크체 토플란틀라르다 조를라느르 므스느즈?",
+   "ko": "좋아요. 그럼 터키어 회의에서 어려움이 있을까요?",
+   "note": "zorlanmak = 어려움을 겪다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bazen hızlı konuşunca kaçırıyorum. Ama hemen soruyorum.",
+   "rd": "바젠 흐즐르 코누슌자 카츠르요룸. 아마 헤멘 소루요룸.",
+   "ko": "가끔 말이 빠르면 놓쳐요. 근데 바로 물어봐요.",
+   "note": "kaçırmak = 놓치다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sormak iyidir. En büyük zayıf yönünüz nedir?",
+   "rd": "소르막 이이디르. 엔 뷔윅 자이으프 외뉘뉘즈 네디르?",
+   "ko": "묻는 건 좋은 거죠. 가장 큰 약점이 뭐예요?",
+   "note": "zayıf yön = 약점",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dürüst olayım mı? Çayı hâlâ şekerli içiyorum.",
+   "rd": "뒤뤼스트 올라이음 므? 차이으 할라 셰케를리 이치요룸.",
+   "ko": "솔직하게 말할까요? 아직도 차이에 설탕을 넣어 마셔요.",
+   "note": "dürüst olmak = 솔직하다 · şekerli = 설탕 넣은",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bu ciddi bir sorun! Ekip sizi affetmez.",
+   "rd": "부 지디 비르 소룬! 에킵 시지 아페트메즈.",
+   "ko": "그건 심각한 문제네요! 팀원들이 용서 안 할걸요.",
+   "note": "ekip = 팀 · affetmek = 용서하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Değiştirmeye hazırım. Ne zaman başlayabilirim?",
+   "rd": "데이시티르메예 하즈름. 네 자만 바실라야빌리림?",
+   "ko": "고칠 준비 됐습니다. 언제부터 일할 수 있나요?",
+   "note": "hazırım = 준비됐어요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Pazartesi gelin. İlk çay benden, şekersiz.",
+   "rd": "파자르테시 겔린. 일크 차이 벤덴, 셰케르시즈.",
+   "ko": "월요일에 오세요. 첫 차이는 제가 사죠, 설탕 없이.",
+   "note": "benden = 내가 낼게요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "r3_life_s05",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "거주 허가 예약, 서류가 하나 모자랄 때",
+ "emoji": "🗂️",
+ "scene": "거주 허가 예약, 서류가 하나 모자랄 때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Memur"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "거주 허가 예약, 서류가 하나 모자랄 때 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "buyurun",
+  "gerçekten mi",
+  "hadi"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Sıradaki! Randevu kâğıdınız ve belgeleriniz lütfen.",
+   "rd": "스라다키! 란데부 카으드느즈 베 벨겔레리니즈 뤼트펜.",
+   "ko": "다음 분! 예약 확인서랑 서류 주세요.",
+   "note": "belge = 서류",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Buyurun. Pasaport, fotoğraflar ve kira sözleşmesi.",
+   "rd": "부유룬. 파사포르트, 포토라플라르 베 키라 쇠즐레시메시.",
+   "ko": "여기요. 여권, 사진, 임대 계약서예요.",
+   "note": "kira sözleşmesi = 임대 계약서",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sağlık sigortası nerede? Onu göremiyorum.",
+   "rd": "살륵 시고르타스 네레데? 오누 괴레미요룸.",
+   "ko": "건강보험은 어디 있어요? 안 보이는데요.",
+   "note": "sağlık sigortası = 건강보험",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sigorta mı? Listede yazmıyordu ki!",
+   "rd": "시고르타 므? 리스테데 야즈므요르두 키!",
+   "ko": "보험이요? 목록에는 없었는데요!",
+   "note": "yazmıyordu = 안 써 있었어요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yeni listede var. Geçen ay değişti.",
+   "rd": "예니 리스테데 바르. 게첸 아이 데이시티.",
+   "ko": "새 목록에는 있어요. 지난달에 바뀌었어요.",
+   "note": "geçen ay = 지난달",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Peki şimdi ne yapabilirim? Randevuyu üç ay bekledim.",
+   "rd": "페키 심디 네 야파빌리림? 란데부유 위치 아이 베클레딤.",
+   "ko": "그럼 지금 어떻게 해요? 예약을 석 달 기다렸어요.",
+   "note": "ne yapabilirim = 뭘 할 수 있어요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bugün saat beşe kadar getirirseniz kabul ederim.",
+   "rd": "부귄 사앗 베셰 카다르 게티리르세니즈 카불 에데림.",
+   "ko": "오늘 5시까지 가져오시면 받아 드릴게요.",
+   "note": "getirirseniz = 가져오시면 · kabul etmek = 받아 주다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Beşe kadar mı? Şu an saat üç buçuk!",
+   "rd": "베셰 카다르 므? 슈 안 사앗 위치 부축!",
+   "ko": "5시까지요? 지금 3시 반인데요!",
+   "note": "buçuk = 반",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Karşıda bir sigorta ofisi var. On dakikada veriyorlar.",
+   "rd": "카르시다 비르 시고르타 오피시 바르. 온 다키카다 베리요를라르.",
+   "ko": "건너편에 보험 사무실이 있어요. 10분이면 해 줘요.",
+   "note": "karşıda = 건너편에",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Gerçekten mi? Neden daha önce söylemediniz?",
+   "rd": "게르첵텐 미? 네덴 다하 왼제 쇠일레메디니즈?",
+   "ko": "정말요? 왜 진작 말씀 안 하셨어요?",
+   "note": "daha önce = 진작",
+   "tags": [
+    "expr:gerçekten mi"
+   ],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Sormadınız ki. Hadi koşun, sıranız duruyor.",
+   "rd": "소르마드느즈 키. 하디 코슌, 스라느즈 두루요르.",
+   "ko": "안 물어보셨잖아요. 어서 뛰세요, 순서는 그대로 둘게요.",
+   "note": "sormadınız ki = 안 물어보셨잖아요",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hemen dönüyorum! Lütfen çaya çıkmayın!",
+   "rd": "헤멘 되뉘요룸! 뤼트펜 차야 측마이은!",
+   "ko": "금방 올게요! 제발 차이 마시러 나가지 마세요!",
+   "note": "çaya çıkmak = 차이 마시러 자리를 뜨다",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  }
+ ]
+}

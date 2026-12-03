@@ -1,0 +1,131 @@
+{
+ "id": "r1_study_s02",
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "숙제가 뭐였는지 묻기",
+ "emoji": "📝",
+ "scene": "숙제가 뭐였는지 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "chat",
+ "twist": 4,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "숙제가 뭐였는지 묻기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "eyvah",
+  "bekle"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Zeynep, ödev neydi?",
+   "rd": "제이넵, 외데브 네이디?",
+   "ko": "제이넵, 숙제 뭐였지?",
+   "note": "ödev = 숙제 · neydi = 뭐였지",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hangi ödev?",
+   "rd": "한기 외데브?",
+   "ko": "무슨 숙제?",
+   "note": "hangi = 어느",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Türkçe dersi. Yarın için.",
+   "rd": "튀르크체 데르시. 야른 이친.",
+   "ko": "터키어 수업. 내일까지.",
+   "note": "yarın için = 내일 것",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ben tasarım okuyorum, unuttun mu?",
+   "rd": "벤 타사름 오쿠요룸, 우누툰 무?",
+   "ko": "나 디자인 전공이야, 잊었어?",
+   "note": "unuttun mu = 잊었어?",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Eyvah, yanlış kişiye yazdım!",
+   "rd": "에이바흐, 얀르시 키시예 야즈듬!",
+   "ko": "헉, 다른 사람한테 보냈네!",
+   "note": "eyvah = 헉 · yanlış = 잘못",
+   "tags": [
+    "expr:eyvah"
+   ],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ama yardım ederim. Gönder bakayım.",
+   "rd": "아마 야르듬 에데림. 괸데르 바카이음.",
+   "ko": "근데 도와줄게. 보내 봐.",
+   "note": "bakayım = 어디 보자",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Canımsın! Şimdi atıyorum, bekle.",
+   "rd": "자늠슨! 심디 아트요룸, 베클레.",
+   "ko": "넌 최고야! 지금 보낼게, 기다려.",
+   "note": "canımsın = 넌 최고야 · bekle = 기다려",
+   "tags": [
+    "expr:bekle"
+   ],
+   "new": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "21:17"
+  }
+ ]
+}

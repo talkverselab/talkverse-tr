@@ -1,0 +1,198 @@
+{
+ "id": "r3_culture_s05",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "「한 잔만 더」 끝나지 않는 차이 대접",
+ "emoji": "🫖",
+ "scene": "「한 잔만 더」 끝나지 않는 차이 대접",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teyze"
+ },
+ "register": "mixed",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "「한 잔만 더」 끝나지 않는 차이 대접 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "dur",
+  "tabii",
+  "çok güzel"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Çayın bitmiş evladım. Dur, tazeleyeyim.",
+   "rd": "차이은 비트미시 에블라듬. 두르, 타젤레예임.",
+   "ko": "차이 다 마셨네 얘야. 가만, 새로 따라 줄게.",
+   "note": "tazelemek = 새로 채우다",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Çok sağ olun teyze, bu kadar yeter.",
+   "rd": "촉 사 올룬 테이제, 부 카다르 예테르.",
+   "ko": "정말 감사해요 아주머니, 이만하면 됐어요.",
+   "note": "bu kadar yeter = 이만하면 됐어요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yeter mi? Daha iki bardak içtin.",
+   "rd": "예테르 미? 다하 이키 바르닥 이치틴.",
+   "ko": "됐다고? 겨우 두 잔 마셨는데.",
+   "note": "bardak = 잔",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Aslında dört oldu. Ben saydım.",
+   "rd": "아슬른다 되르트 올두. 벤 사이듬.",
+   "ko": "사실 네 잔이에요. 제가 셌어요.",
+   "note": "saydım = 셌어요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dört bardak çay mı olur? Bir tane daha.",
+   "rd": "되르트 바르닥 차이 므 올루르? 비르 타네 다하.",
+   "ko": "네 잔이 무슨 차이야? 한 잔만 더.",
+   "note": "bir tane daha = 하나 더",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam, son bir bardak. Ama gerçekten son.",
+   "rd": "타맘, 손 비르 바르닥. 아마 게르첵텐 손.",
+   "ko": "네, 마지막 한 잔. 근데 진짜 마지막이에요.",
+   "note": "son = 마지막",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tabii tabii, son. Yanına kurabiye de al.",
+   "rd": "타비이 타비이, 손. 야느나 쿠라비예 데 알.",
+   "ko": "그럼 그럼, 마지막. 쿠키도 같이 먹어.",
+   "note": "kurabiye = 쿠키",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Teyze, bardağım yine doldu. Ne zaman doldurdunuz?",
+   "rd": "테이제, 바르다음 이네 돌두. 네 자만 돌두르두누즈?",
+   "ko": "아주머니, 제 잔이 또 찼어요. 언제 따르셨어요?",
+   "note": "doldurmak = 채우다",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ben bir şey yapmadım. Çaydanlık kendi kendine doldurdu.",
+   "rd": "벤 비르 셰이 얍마듬. 차이단륵 켄디 켄디네 돌두르두.",
+   "ko": "난 아무것도 안 했어. 주전자가 혼자 따랐지.",
+   "note": "kendi kendine = 저절로 · çaydanlık = 차 주전자",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Bunu nasıl durduracağım? Bir işaret var mı?",
+   "rd": "부누 나슬 두르두라자음? 비르 이샤렛 바르 므?",
+   "ko": "이걸 어떻게 멈춰요? 무슨 신호가 있어요?",
+   "note": "durdurmak = 멈추다 · işaret = 신호",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Kaşığı bardağın üstüne koyarsan anlarım.",
+   "rd": "카시으 바르다은 위스튀네 코야르산 안라름.",
+   "ko": "숟가락을 잔 위에 올려 두면 내가 알아.",
+   "note": "kaşık = 숟가락",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bunu iki saat önce söyleseydiniz keşke!",
+   "rd": "부누 이키 사앗 왼제 쇠일레세이디니즈 케시케!",
+   "ko": "그걸 두 시간 전에 말씀해 주시지 그랬어요!",
+   "note": "keşke = ~했으면 좋았을걸",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Söyleseydim gidecektin. Seninle konuşmak çok güzel.",
+   "rd": "쇠일레세이딤 기데젝틴. 세닌레 코누시막 촉 귀젤.",
+   "ko": "말했으면 갔을 거잖아. 너랑 얘기하는 게 참 좋아서.",
+   "note": "seninle konuşmak = 너랑 얘기하는 것",
+   "tags": [
+    "expr:çok güzel"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "O zaman kaşık biraz daha beklesin.",
+   "rd": "오 자만 카식 비라즈 다하 베클레신.",
+   "ko": "그럼 숟가락은 조금 더 기다리라고 하죠.",
+   "note": "beklesin = 기다리게 두죠",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "r1_love_s01",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "언어교류앱에서 「목소리 듣고 싶다」",
+ "emoji": "📱",
+ "scene": "언어교류앱에서 「목소리 듣고 싶다」",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "chat",
+ "twist": 3,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "언어교류앱에서 「목소리 듣고 싶다」 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "seni düşünüyorum",
+  "şey",
+  "olsun"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ne yapıyorsun?",
+   "rd": "{name}, 네 야프요르순?",
+   "ko": "{name}, 뭐 해?",
+   "note": "ne yapıyorsun = 뭐 해?",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Türkçe çalışıyorum. Sen?",
+   "rd": "튀르크체 찰르시요룸. 센?",
+   "ko": "터키어 공부해. 너는?",
+   "note": "çalışıyorum = 공부해",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hiç. Seni düşünüyorum.",
+   "rd": "히치. 세니 뒤쉬뉘요룸.",
+   "ko": "아무것도. 네 생각 해.",
+   "note": "seni düşünüyorum = 네 생각 해",
+   "tags": [
+    "expr:seni düşünüyorum"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Şey… Ne dedin?",
+   "rd": "셰이… 네 데딘?",
+   "ko": "저기… 뭐라고?",
+   "note": "ne dedin = 뭐라고?",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yok bir şey. Sesini duymak istiyorum.",
+   "rd": "욕 비르 셰이. 세시니 두이막 이스티요룸.",
+   "ko": "아무것도 아냐. 네 목소리 듣고 싶어.",
+   "note": "sesini duymak = 네 목소리를 듣다",
+   "tags": [
+    "dictation",
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Şimdi mi? Türkçem kötü ama.",
+   "rd": "심디 미? 튀르크쳄 쾨튀 아마.",
+   "ko": "지금? 나 터키어 못하는데.",
+   "note": "şimdi mi = 지금?",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Olsun. Sadece \"merhaba\" de.",
+   "rd": "올순. 사데제 \"메르하바\" 데.",
+   "ko": "괜찮아. 그냥 '안녕'이라고만 해.",
+   "note": "olsun = 괜찮아, 그래도",
+   "tags": [
+    "expr:olsun"
+   ],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tamam… Arıyorum.",
+   "rd": "타맘… 아르요룸.",
+   "ko": "알았어… 걸게.",
+   "note": "arıyorum = 전화 걸게",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:19"
+  }
+ ]
+}

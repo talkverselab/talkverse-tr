@@ -1,0 +1,210 @@
+{
+ "id": "r3_love_s05",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "헤어진 뒤 우연히 마주친 카페",
+ "emoji": "☕",
+ "scene": "헤어진 뒤 우연히 마주친 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "헤어진 뒤 우연히 마주친 카페 — 핵심 표현 7개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "merhaba",
+  "yani",
+  "nasılsın",
+  "iyiyim",
+  "sağ ol",
+  "galiba",
+  "kendine iyi bak"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}? Sen misin gerçekten?",
+   "rd": "{name}? 센 미신 게르첵텐?",
+   "ko": "{name}? 진짜 너야?",
+   "note": "gerçekten = 진짜",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Elif… Merhaba. Hiç beklemiyordum seni burada.",
+   "rd": "엘리프… 메르하바. 히치 베클레미요르둠 세니 부라다.",
+   "ko": "엘리프… 안녕. 여기서 널 볼 줄은 몰랐어.",
+   "note": "beklemiyordum = 예상 못 했어",
+   "tags": [
+    "expr:merhaba"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ben de. Bir yıl oldu, değil mi?",
+   "rd": "벤 데. 비르 이을 올두, 데일 미?",
+   "ko": "나도. 1년 됐지, 맞지?",
+   "note": "bir yıl oldu = 1년 됐어",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bir yıl iki ay. Yani… öyle bir şey.",
+   "rd": "비르 이을 이키 아이. 야니… 외일레 비르 셰이.",
+   "ko": "1년 2개월. 그러니까… 그쯤.",
+   "note": "öyle bir şey = 그쯤",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nasılsın? Çok iyi görünüyorsun.",
+   "rd": "나슬슨? 촉 이이 괴뤼뉘요르순.",
+   "ko": "어떻게 지내? 되게 좋아 보인다.",
+   "note": "iyi görünüyorsun = 좋아 보여",
+   "tags": [
+    "expr:nasılsın"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "İyiyim, sağ ol. Sen nasılsın? İşler nasıl?",
+   "rd": "이이임, 사 올. 센 나슬슨? 이실레르 나슬?",
+   "ko": "잘 지내, 고마워. 넌 어때? 일은 어때?",
+   "note": "işler nasıl = 일은 어때",
+   "tags": [
+    "expr:iyiyim",
+    "expr:sağ ol"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "İyi. Hâlâ aynı yerde çalışıyorum.",
+   "rd": "이이. 할라 아이느 예르데 찰르시요룸.",
+   "ko": "좋아. 아직 같은 데서 일해.",
+   "note": "aynı yerde = 같은 곳에서",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hâlâ sade kahve mi içiyorsun?",
+   "rd": "할라 사데 카흐베 미 이치요르순?",
+   "ko": "아직도 블랙커피 마셔?",
+   "note": "sade kahve = 설탕 없는 커피",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hatırlıyorsun demek. Evet, hâlâ sade.",
+   "rd": "하트를르요르순 데멕. 에벳, 할라 사데.",
+   "ko": "기억하는구나. 응, 아직도 블랙.",
+   "note": "hatırlıyorsun = 기억하네",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Bazı şeyler unutulmuyor işte.",
+   "rd": "바즈 셰일레르 우누툴무요르 이시테.",
+   "ko": "어떤 건 안 잊히더라.",
+   "note": "unutulmuyor = 안 잊혀",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Biliyorum. Ben de senin şarkını hâlâ dinliyorum.",
+   "rd": "빌리요룸. 벤 데 세닌 샤르크느 할라 딘리요룸.",
+   "ko": "알아. 나도 네가 좋아하던 노래 아직 들어.",
+   "note": "şarkı = 노래",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Sıra sana geldi galiba. Kahveni alacaksın.",
+   "rd": "스라 사나 겔디 갈리바. 카흐베니 알라작슨.",
+   "ko": "네 차례인 것 같아. 커피 받아야지.",
+   "note": "sıra sana geldi = 네 차례야",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Evet. Belki bir gün beraber içeriz yine.",
+   "rd": "에벳. 벨키 비르 귄 베라베르 이체리즈 이네.",
+   "ko": "응. 언젠가 다시 같이 마실 수도 있겠지.",
+   "note": "belki bir gün = 언젠가",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Belki. Kendine iyi bak, Elif.",
+   "rd": "벨키. 켄디네 이이 박, 엘리프.",
+   "ko": "그럴지도. 잘 지내, 엘리프.",
+   "note": "kendine iyi bak = 잘 지내",
+   "tags": [
+    "expr:kendine iyi bak"
+   ],
+   "new": [],
+   "emotion": "sad"
+  }
+ ]
+}

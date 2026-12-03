@@ -1,0 +1,176 @@
+{
+ "id": "r3_life_s08",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "이웃이 열쇠를 맡기며 고양이를 부탁할 때",
+ "emoji": "🐈‍⬛",
+ "scene": "이웃이 열쇠를 맡기며 고양이를 부탁할 때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Komşu"
+ },
+ "register": "mixed",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "이웃이 열쇠를 맡기며 고양이를 부탁할 때 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "anladım",
+  "öldüm"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, bir ricam olacak. Müsait misiniz?",
+   "rd": "{name}, 비르 리잠 올라작. 뮈사잇 미시니즈?",
+   "ko": "{name}, 부탁이 하나 있어요. 시간 괜찮으세요?",
+   "note": "rica = 부탁 · müsait = 시간이 되는",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tabii, buyurun. Bir şey mi oldu?",
+   "rd": "타비이, 부유룬. 비르 셰이 미 올두?",
+   "ko": "그럼요, 말씀하세요. 무슨 일 있으세요?",
+   "note": "bir şey mi oldu = 무슨 일 있어요?",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Üç günlüğüne Ankara'ya gidiyorum. Kedim yalnız kalacak.",
+   "rd": "위치 귄뤼위네 안카라야 기디요룸. 케딤 얄느즈 칼라작.",
+   "ko": "사흘 동안 앙카라에 가요. 고양이가 혼자 남아요.",
+   "note": "yalnız kalmak = 혼자 남다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ben bakarım, hiç merak etmeyin.",
+   "rd": "벤 바카름, 히치 메락 에트메인.",
+   "ko": "제가 볼게요, 걱정 마세요.",
+   "note": "bakarım = 돌볼게요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Çok sağ olun! İşte anahtar. Günde iki kere mama.",
+   "rd": "촉 사 올룬! 이시테 아나흐타르. 귄데 이키 케레 마마.",
+   "ko": "정말 고마워요! 여기 열쇠요. 밥은 하루에 두 번이에요.",
+   "note": "anahtar = 열쇠 · mama = (동물) 밥",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam. Başka dikkat etmem gereken bir şey var mı?",
+   "rd": "타맘. 바시카 디캇 에트멤 게레켄 비르 셰이 바르 므?",
+   "ko": "네. 또 조심해야 할 게 있어요?",
+   "note": "dikkat etmek = 조심하다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Kapıyı açık bırakmayın, hemen kaçar.",
+   "rd": "카프이으 아측 브락마이은, 헤멘 카차르.",
+   "ko": "문 열어 두지 마세요, 바로 도망가요.",
+   "note": "açık bırakmak = 열어 두다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Anladım. Adı neydi bu arada?",
+   "rd": "안라듬. 아드 네이디 부 아라다?",
+   "ko": "알겠어요. 그런데 이름이 뭐였죠?",
+   "note": "bu arada = 그런데",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Paşa. Ama sadece \"Paşam\" derseniz gelir.",
+   "rd": "파샤. 아마 사데제 \"파샴\" 데르세니즈 겔리르.",
+   "ko": "파샤예요. 근데 '파샴'이라고 불러야만 와요.",
+   "note": "paşam = 나의 파샤(높여 부르는 말)",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Paşam mı? Kedinize böyle mi diyorsunuz?",
+   "rd": "파샴 므? 케디니제 뵈일레 미 디요르수누즈?",
+   "ko": "파샴이요? 고양이를 그렇게 부르세요?",
+   "note": "böyle = 이렇게",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Evin sahibi o. Ben sadece kirayı ödüyorum.",
+   "rd": "에빈 사히비 오. 벤 사데제 키라이으 외뒤요룸.",
+   "ko": "집주인은 걔예요. 저는 월세만 내는 사람이고요.",
+   "note": "evin sahibi = 집주인",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Öldüm! Tamam, Paşa'ya iyi bakacağım.",
+   "rd": "욀뒴! 타맘, 파샤야 이이 바카자음.",
+   "ko": "웃겨 죽겠네요! 네, 파샤 잘 돌볼게요.",
+   "note": "öldüm = 웃겨 죽겠다",
+   "tags": [
+    "expr:öldüm"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

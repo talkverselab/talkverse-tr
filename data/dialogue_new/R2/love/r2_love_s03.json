@@ -1,0 +1,172 @@
+{
+ "id": "r2_love_s03",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "질투 아닌 척하기",
+ "emoji": "😒",
+ "scene": "질투 아닌 척하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "chat",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "질투 아닌 척하기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "kıskandın mı",
+  "ne alaka"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bugün kiminle yemek yedin?",
+   "rd": "부귄 키민레 예멕 예딘?",
+   "ko": "오늘 누구랑 밥 먹었어?",
+   "note": "kiminle = 누구랑",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "İş arkadaşımla. Neden sordun?",
+   "rd": "이시 아르카다심라. 네덴 소르둔?",
+   "ko": "회사 동료랑. 왜 물어봐?",
+   "note": "iş arkadaşı = 회사 동료",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hiç. Fotoğrafı gördüm de.",
+   "rd": "히치. 포토라프 괴르뒴 데.",
+   "ko": "아니 그냥. 사진 봤길래.",
+   "note": "hiç = 아무것도 아냐",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Kıskandın mı yoksa?",
+   "rd": "크스칸든 므 욕사?",
+   "ko": "혹시 질투했어?",
+   "note": "kıskandın mı = 질투했어? · yoksa = 혹시",
+   "tags": [
+    "expr:kıskandın mı"
+   ],
+   "new": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ben mi? Ne alaka! Sadece merak ettim.",
+   "rd": "벤 미? 네 알라카! 사데제 메락 에팀.",
+   "ko": "내가? 무슨 소리야! 그냥 궁금했어.",
+   "note": "merak ettim = 궁금했어 · ne alaka = 무슨 소리야",
+   "tags": [
+    "expr:ne alaka"
+   ],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam, tamam. Kıskanmadın.",
+   "rd": "타맘, 타맘. 크스칸마든.",
+   "ko": "알았어, 알았어. 질투 안 했어.",
+   "note": "kıskanmadın = 질투 안 했네",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Kıskanmadım. Ama çok mu güldünüz?",
+   "rd": "크스칸마듬. 아마 촉 무 귈뒤뉘즈?",
+   "ko": "안 했어. 근데 그렇게 많이 웃었어?",
+   "note": "güldünüz = (너희) 웃었어",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Elif, o benim müdürüm. Elli yaşında.",
+   "rd": "엘리프, 오 베님 뮈뒤륌. 엘리 야신다.",
+   "ko": "엘리프, 그분 우리 팀장님이야. 쉰 살이야.",
+   "note": "elli yaşında = 쉰 살",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:19"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Öyle mi? Fotoğrafta genç duruyordu.",
+   "rd": "외일레 미? 포토라프타 겐치 두루요르두.",
+   "ko": "그래? 사진에선 젊어 보이던데.",
+   "note": "genç duruyordu = 젊어 보였어",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:21"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Yarın seninle yiyelim. Sen de gül ama!",
+   "rd": "야른 세닌레 이옐림. 센 데 귈 아마!",
+   "ko": "내일은 너랑 먹자. 너도 웃어야 해!",
+   "note": "seninle = 너랑",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:23"
+  }
+ ]
+}

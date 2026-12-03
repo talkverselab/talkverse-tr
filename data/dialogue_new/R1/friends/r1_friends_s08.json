@@ -1,0 +1,119 @@
+{
+ "id": "r1_friends_s08",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "내 터키어 칭찬받고 손사래 치기",
+ "emoji": "🗣️",
+ "scene": "내 터키어 칭찬받고 손사래 치기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "내 터키어 칭찬받고 손사래 치기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "ya",
+  "yok ya",
+  "ciddi misin"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, Türkçen çok iyi ya!",
+   "rd": "{name}, 튀르크첸 촉 이이 야!",
+   "ko": "{name}, 너 터키어 진짜 잘한다!",
+   "note": "ya = 문장 끝 추임새(진짜)",
+   "tags": [
+    "expr:ya"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yok ya, daha çok az biliyorum.",
+   "rd": "욕 야, 다하 촉 아즈 빌리요룸.",
+   "ko": "아니야, 아직 조금밖에 몰라.",
+   "note": "yok ya = 에이, 아니야",
+   "tags": [
+    "expr:yok ya",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ciddi misin? Aksanın bile yok.",
+   "rd": "지디 미신? 악사는 빌레 욕.",
+   "ko": "진심이야? 억양도 없는데.",
+   "note": "ciddi misin = 진심이야?",
+   "tags": [
+    "expr:ciddi misin"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Estağfurullah. Sadece çay siparişi biliyorum.",
+   "rd": "에스타푸룰라흐. 사데제 차이 시파리시 빌리요룸.",
+   "ko": "별말씀을. 차이 주문만 할 줄 알아.",
+   "note": "estağfurullah = 칭찬받고 손사래 칠 때",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bak, \"estağfurullah\" dedin! Kaç ay oldu?",
+   "rd": "박, \"에스타푸룰라흐\" 데딘! 카치 아이 올두?",
+   "ko": "봐, '에스타푸룰라'라고 했잖아! 몇 달 됐어?",
+   "note": "kaç ay oldu = 몇 달 됐어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Üç ay. Her gün buraya geliyorum.",
+   "rd": "위치 아이. 헤르 귄 부라야 겔리요룸.",
+   "ko": "석 달. 매일 여기 오잖아.",
+   "note": "her gün = 매일",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Demek öğretmenin benim. Helal olsun bana!",
+   "rd": "데멕 외레트메닌 베님. 헬랄 올순 바나!",
+   "ko": "그럼 네 선생님은 나네. 나 대단하다!",
+   "note": "helal olsun = 대단하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

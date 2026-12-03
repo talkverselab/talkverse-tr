@@ -1,0 +1,130 @@
+{
+ "id": "r1_friends_s02",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "처음 만난 날 서로 이름 부르기",
+ "emoji": "🤝",
+ "scene": "처음 만난 날 서로 이름 부르기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "처음 만난 날 서로 이름 부르기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "vay",
+  "yani",
+  "hadi ya"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}? Sen misin?",
+   "rd": "{name}? 센 미신?",
+   "ko": "{name}? 너 맞아?",
+   "note": "sen misin = 너야?",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Evet, benim! Elif?",
+   "rd": "에벳, 베님! 엘리프?",
+   "ko": "응, 나야! 엘리프?",
+   "note": "benim = 나야",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Evet! Vay, sonunda tanıştık!",
+   "rd": "에벳! 바이, 소눈다 타느시특!",
+   "ko": "응! 와, 드디어 만났네!",
+   "note": "sonunda = 드디어 · vay = 와",
+   "tags": [
+    "expr:vay",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Fotoğraftan farklısın.",
+   "rd": "포토라프탄 파르클르슨.",
+   "ko": "사진이랑 다르네.",
+   "note": "farklı = 다른",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nasıl yani? İyi mi, kötü mü?",
+   "rd": "나슬 야니? 이이 미, 쾨튀 뮈?",
+   "ko": "무슨 뜻이야? 좋게, 나쁘게?",
+   "note": "nasıl yani = 그게 무슨 뜻이야(따질 때)",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "İyi, iyi! Daha güzelsin.",
+   "rd": "이이, 이이! 다하 귀젤신.",
+   "ko": "좋게, 좋게! 더 예뻐.",
+   "note": "daha = 더",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hadi ya! Türkçen çok iyi olmuş.",
+   "rd": "하디 야! 튀르크첸 촉 이이 올무시.",
+   "ko": "에이 설마! 너 터키어 엄청 늘었다.",
+   "note": "hadi ya = 에이 설마",
+   "tags": [
+    "expr:hadi ya"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bunu dün ezberledim.",
+   "rd": "부누 뒨 에즈베를레딤.",
+   "ko": "이거 어제 외웠어.",
+   "note": "ezberledim = 외웠어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

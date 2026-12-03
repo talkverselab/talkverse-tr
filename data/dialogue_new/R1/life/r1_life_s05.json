@@ -1,0 +1,131 @@
+{
+ "id": "r1_life_s05",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "이웃과 엘리베이터에서 첫 인사",
+ "emoji": "🛗",
+ "scene": "이웃과 엘리베이터에서 첫 인사",
+ "speakers": {
+  "A": "{name}",
+  "B": "Komşu"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "이웃과 엘리베이터에서 첫 인사 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hoş geldiniz",
+  "hoş bulduk",
+  "gerçekten mi"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Merhaba! Yeni komşu siz misiniz?",
+   "rd": "메르하바! 예니 콤슈 시즈 미시니즈?",
+   "ko": "안녕하세요! 새로 온 이웃이세요?",
+   "note": "komşu = 이웃",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Evet, merhaba. Ben {name}.",
+   "rd": "에벳, 메르하바. 벤 {name}.",
+   "ko": "네, 안녕하세요. 저는 {name}이에요.",
+   "note": "ben … = 저는 …예요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hoş geldiniz! Kaçıncı kat?",
+   "rd": "호시 겔디니즈! 카츤즈 캇?",
+   "ko": "환영해요! 몇 층이세요?",
+   "note": "hoş geldiniz = 어서 오세요",
+   "tags": [
+    "expr:hoş geldiniz"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hoş bulduk. Üçüncü kat.",
+   "rd": "호시 불둑. 위췬쥐 캇.",
+   "ko": "반갑습니다. 3층이요.",
+   "note": "hoş bulduk = hoş geldiniz 에 돌려주는 대답",
+   "tags": [
+    "expr:hoş bulduk",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Aa, ben de üçteyim!",
+   "rd": "아아, 벤 데 위치테임!",
+   "ko": "어머, 저도 3층이에요!",
+   "note": "ben de = 저도",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Gerçekten mi? Ne güzel!",
+   "rd": "게르첵텐 미? 네 귀젤!",
+   "ko": "정말요? 잘됐네요!",
+   "note": "ne güzel = 잘됐네요",
+   "tags": [
+    "expr:gerçekten mi"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bir şey lazım olursa kapımı çalın.",
+   "rd": "비르 셰이 라즘 올루르사 카프므 찰른.",
+   "ko": "필요한 거 있으면 문 두드리세요.",
+   "note": "lazım olursa = 필요하면",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Siz de çalın. Çayım hazır!",
+   "rd": "시즈 데 찰른. 차이음 하즈르!",
+   "ko": "이웃님도 두드리세요. 차이 준비돼 있어요!",
+   "note": "siz de = 당신도",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "r1_love_s05",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "잘 자 인사가 길어지는 밤",
+ "emoji": "🌙",
+ "scene": "잘 자 인사가 길어지는 밤",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "chat",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "잘 자 인사가 길어지는 밤 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "iyi geceler",
+  "dur",
+  "buyur",
+  "olmaz"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Geç oldu. İyi geceler, Elif.",
+   "rd": "게치 올두. 이이 게젤레르, 엘리프.",
+   "ko": "늦었다. 잘 자, 엘리프.",
+   "note": "iyi geceler = 잘 자",
+   "tags": [
+    "expr:iyi geceler"
+   ],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "İyi geceler! Tatlı rüyalar.",
+   "rd": "이이 게젤레르! 타틀르 뤼얄라르.",
+   "ko": "잘 자! 좋은 꿈 꿔.",
+   "note": "tatlı rüyalar = 좋은 꿈 꿔",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sana da. Yarın konuşuruz.",
+   "rd": "사나 다. 야른 코누슈루즈.",
+   "ko": "너도. 내일 얘기하자.",
+   "note": "sana da = 너도",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tamam. Dur, bir şey soracağım.",
+   "rd": "타맘. 두르, 비르 셰이 소라자음.",
+   "ko": "알았어. 잠깐, 뭐 하나 물어볼게.",
+   "note": "dur = 잠깐",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Buyur?",
+   "rd": "부유르?",
+   "ko": "응, 말해.",
+   "note": "buyur = 응, 말해",
+   "tags": [
+    "expr:buyur"
+   ],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Yok, yarın sorarım. İyi geceler.",
+   "rd": "욕, 야른 소라름. 이이 게젤레르.",
+   "ko": "아냐, 내일 물어볼게. 잘 자.",
+   "note": "yok = 아냐",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Olmaz! Şimdi uyuyamam.",
+   "rd": "올마즈! 심디 우유야맘.",
+   "ko": "안 돼! 이제 잠 못 자.",
+   "note": "uyuyamam = 잠 못 자",
+   "tags": [
+    "expr:olmaz"
+   ],
+   "new": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ben de uyuyamıyorum zaten.",
+   "rd": "벤 데 우유야므요룸 자텐.",
+   "ko": "나도 어차피 못 자고 있어.",
+   "note": "zaten = 어차피",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:19"
+  }
+ ]
+}

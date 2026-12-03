@@ -1,0 +1,155 @@
+{
+ "id": "r2_love_s01",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "첫 데이트 신청, 돌려 말하다 들키기",
+ "emoji": "🎟️",
+ "scene": "첫 데이트 신청, 돌려 말하다 들키기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "첫 데이트 신청, 돌려 말하다 들키기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "şey",
+  "yani",
+  "tabii ki"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Elif, cumartesi boş musun?",
+   "rd": "엘리프, 주마르테시 보시 무순?",
+   "ko": "엘리프, 토요일에 시간 있어?",
+   "note": "boş musun = 시간 있어?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Boşum. Neden sordun?",
+   "rd": "보슘. 네덴 소르둔?",
+   "ko": "있어. 왜 물어봐?",
+   "note": "neden sordun = 왜 물어봤어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Şey… İki tane konser bileti var.",
+   "rd": "셰이… 이키 타네 콘세르 빌레티 바르.",
+   "ko": "그게… 콘서트 표가 두 장 있어.",
+   "note": "bilet = 표",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Güzelmiş. Kiminle gidiyorsun?",
+   "rd": "귀젤미시. 키민레 기디요르순?",
+   "ko": "좋겠다. 누구랑 가?",
+   "note": "kiminle = 누구랑",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bir arkadaş gelemedi. Bilet boşa gitmesin.",
+   "rd": "비르 아르카다시 겔레메디. 빌렛 보샤 기트메신.",
+   "ko": "친구 하나가 못 오게 됐어. 표가 아깝잖아.",
+   "note": "boşa gitmesin = 헛되지 않게",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hangi arkadaş? Ben tanıyor muyum?",
+   "rd": "한기 아르카다시? 벤 타느요르 무윰?",
+   "ko": "어떤 친구? 내가 아는 사람이야?",
+   "note": "tanıyor muyum = 내가 알아?",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tanımıyorsun. Yani… Uzakta oturuyor.",
+   "rd": "타느므요르순. 야니… 우작타 오투루요르.",
+   "ko": "모르는 사람이야. 그러니까… 멀리 살아.",
+   "note": "uzakta = 멀리",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "{name}, sen iki bileti benim için mi aldın?",
+   "rd": "{name}, 센 이키 빌레티 베님 이친 미 알든?",
+   "ko": "{name}, 너 표 두 장 나 때문에 산 거지?",
+   "note": "benim için = 나를 위해",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Hayır! Yani evet. Belli oluyor mu?",
+   "rd": "하이으르! 야니 에벳. 벨리 올루요르 무?",
+   "ko": "아니! 그러니까 응. 티 나?",
+   "note": "belli oluyor mu = 티 나?",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Çok belli. Ama gelirim, tabii ki.",
+   "rd": "촉 벨리. 아마 겔리림, 타비이 키.",
+   "ko": "엄청 티 나. 근데 갈게, 당연하지.",
+   "note": "tabii ki = 당연하지",
+   "tags": [
+    "expr:tabii ki"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "r2_work_s03",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work_abroad"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "퇴근하고 차이 한잔 어때",
+ "emoji": "🫖",
+ "scene": "퇴근하고 차이 한잔 어때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "퇴근하고 차이 한잔 어때 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "olur",
+  "yok",
+  "hayırdır"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mesai bitti sonunda. Çok yoruldum.",
+   "rd": "메사이 비티 소눈다. 촉 요룰둠.",
+   "ko": "드디어 근무 끝났다. 너무 피곤해.",
+   "note": "mesai = 근무 시간 · yoruldum = 피곤해",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ben de. Bugün hiç oturmadım.",
+   "rd": "벤 데. 부귄 히치 오투르마듬.",
+   "ko": "나도. 오늘 한 번도 못 앉았어.",
+   "note": "hiç oturmadım = 한 번도 못 앉았어",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bir çay içelim mi? Köşede güzel bir yer var.",
+   "rd": "비르 차이 이첼림 미? 쾨셰데 귀젤 비르 예르 바르.",
+   "ko": "차이 한잔할까? 모퉁이에 좋은 데 있어.",
+   "note": "içelim mi = 마실까?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Olur ama uzun kalamam.",
+   "rd": "올루르 아마 우준 칼라맘.",
+   "ko": "좋아, 근데 오래는 못 있어.",
+   "note": "uzun kalamam = 오래 못 있어",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Neden? Bir planın mı var?",
+   "rd": "네덴? 비르 프라는 므 바르?",
+   "ko": "왜? 약속 있어?",
+   "note": "plan = 약속, 계획",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Yok, sadece erken yatacağım.",
+   "rd": "욕, 사데제 에르켄 야타자음.",
+   "ko": "아니, 그냥 일찍 자려고.",
+   "note": "erken yatmak = 일찍 자다",
+   "tags": [
+    "expr:yok"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Yarım saat, söz. Çay benden.",
+   "rd": "야름 사앗, 쇠즈. 차이 벤덴.",
+   "ko": "30분만, 약속. 차이는 내가 살게.",
+   "note": "söz = 약속 · benden = 내가 낼게",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Senden mi? Hayırdır, bir şey mi oldu?",
+   "rd": "센덴 미? 하이으르드르, 비르 셰이 미 올두?",
+   "ko": "네가 산다고? 무슨 일이야, 뭔 일 있었어?",
+   "note": "hayırdır = 무슨 일이야",
+   "tags": [
+    "expr:hayırdır"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yarın izin alacağım. Yerime sen bakar mısın?",
+   "rd": "야른 이진 알라자음. 예리메 센 바카르 므슨?",
+   "ko": "내일 휴가 낼 거야. 내 일 좀 봐 줄래?",
+   "note": "izin almak = 휴가를 내다",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Biliyordum! Tamam ama tatlı da ısmarla.",
+   "rd": "빌리요르둠! 타맘 아마 타틀르 다 으스마를라.",
+   "ko": "그럴 줄 알았어! 좋아, 근데 디저트도 사.",
+   "note": "biliyordum = 그럴 줄 알았어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

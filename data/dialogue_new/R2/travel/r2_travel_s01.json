@@ -1,0 +1,159 @@
+{
+ "id": "r2_travel_s01",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "버스 터미널에서 표 바꾸기",
+ "emoji": "🚏",
+ "scene": "버스 터미널에서 표 바꾸기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Görevli"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "버스 터미널에서 표 바꾸기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "olur",
+  "harika",
+  "sorun yok",
+  "yok artık"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Biletimi değiştirmek istiyorum.",
+   "rd": "메르하바. 빌레티미 데이시티르멕 이스티요룸.",
+   "ko": "안녕하세요. 표를 바꾸고 싶어요.",
+   "note": "değiştirmek = 바꾸다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tabii. Hangi sefer, nereye?",
+   "rd": "타비이. 한기 세페르, 네레예?",
+   "ko": "네. 어느 편, 어디 가는 거예요?",
+   "note": "sefer = (버스) 편",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Saat üçte İzmir'e. Ama yetişemiyorum.",
+   "rd": "사앗 위치테 이즈미레. 아마 예티셰미요룸.",
+   "ko": "3시 이즈미르행이요. 근데 시간에 못 맞춰요.",
+   "note": "yetişemiyorum = 시간에 못 맞춰요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bir sonraki otobüs beşte. Olur mu?",
+   "rd": "비르 손라키 오토뷔스 베시테. 올루르 무?",
+   "ko": "다음 버스는 5시예요. 괜찮으세요?",
+   "note": "bir sonraki = 그다음",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Olur, harika. Fark var mı?",
+   "rd": "올루르, 하리카. 파르크 바르 므?",
+   "ko": "네, 좋아요. 차액 있어요?",
+   "note": "fark = 차액",
+   "tags": [
+    "expr:harika"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Yok. Ama sadece arka koltuk kaldı.",
+   "rd": "욕. 아마 사데제 아르카 콜툭 칼드.",
+   "ko": "없어요. 근데 맨 뒷자리만 남았어요.",
+   "note": "arka koltuk = 뒷자리",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sorun yok. Cam kenarı mı?",
+   "rd": "소룬 욕. 잠 케나르 므?",
+   "ko": "괜찮아요. 창가예요?",
+   "note": "cam kenarı = 창가",
+   "tags": [
+    "expr:sorun yok"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Maalesef ortada. İki bebekli ailenin arasında.",
+   "rd": "마알레세프 오르타다. 이키 베베클리 아일레닌 아라슨다.",
+   "ko": "아쉽게도 가운데요. 아기 있는 두 가족 사이예요.",
+   "note": "arasında = 사이에",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Yok artık! Altı saat böyle mi gideceğim?",
+   "rd": "욕 아르특! 알트 사앗 뵈일레 미 기데제임?",
+   "ko": "말도 안 돼요! 여섯 시간을 그렇게 가요?",
+   "note": "yok artık = 말도 안 돼",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Kulaklık da satıyoruz. Yüz lira!",
+   "rd": "쿨라클륵 다 사트요루즈. 위즈 리라!",
+   "ko": "이어폰도 팔아요. 100리라!",
+   "note": "kulaklık = 이어폰",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

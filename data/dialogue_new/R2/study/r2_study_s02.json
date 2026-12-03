@@ -1,0 +1,164 @@
+{
+ "id": "r2_study_s02",
+ "region": "R2",
+ "island": "study",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "발표 조 짜기, 역할 나누기",
+ "emoji": "👥",
+ "scene": "발표 조 짜기, 역할 나누기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "발표 조 짜기, 역할 나누기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "yok ya",
+  "olur",
+  "hadi"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Sunum için görev dağıtalım. Kim ne yapıyor?",
+   "rd": "수눔 이친 괴레브 다으탈름. 킴 네 야프요르?",
+   "ko": "발표 역할 나누자. 누가 뭐 할래?",
+   "note": "görev dağıtmak = 역할을 나누다 · sunum = 발표",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ben slaytları hazırlayabilirim.",
+   "rd": "벤 스라이틀라르 하즈를라야빌리림.",
+   "ko": "내가 슬라이드 만들 수 있어.",
+   "note": "hazırlayabilirim = 준비할 수 있어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Güzel. Peki kim konuşacak?",
+   "rd": "귀젤. 페키 킴 코누샤작?",
+   "ko": "좋아. 그럼 말은 누가 해?",
+   "note": "kim konuşacak = 누가 말할 거야",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sen konuş. Türkçem yetmez benim.",
+   "rd": "센 코누시. 튀르크쳄 예트메즈 베님.",
+   "ko": "네가 해. 난 터키어가 모자라.",
+   "note": "yetmez = 모자라",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yok ya, yeter. Çok güzel konuşuyorsun.",
+   "rd": "욕 야, 예테르. 촉 귀젤 코누슈요르순.",
+   "ko": "아니야, 충분해. 너 말 잘해.",
+   "note": "yeter = 충분해",
+   "tags": [
+    "expr:yok ya"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Herkesin önünde heyecanlanıyorum ama.",
+   "rd": "헤르케신 외뉜데 헤예잔라느요룸 아마.",
+   "ko": "근데 사람들 앞에선 떨려.",
+   "note": "heyecanlanıyorum = 떨려",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ben de heyecanlanıyorum. Yarı yarıya yapalım mı?",
+   "rd": "벤 데 헤예잔라느요룸. 야르 야르야 야팔름 므?",
+   "ko": "나도 떨려. 반반 할까?",
+   "note": "yarı yarıya = 반반",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Olur. Ben ilk iki dakikayı alayım.",
+   "rd": "올루르. 벤 일크 이키 다키카이으 알라이음.",
+   "ko": "좋아. 내가 처음 2분 맡을게.",
+   "note": "alayım = 내가 맡을게",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Anlaştık. Bu arada hoca seni seçti zaten.",
+   "rd": "안라시특. 부 아라다 호자 세니 세치티 자텐.",
+   "ko": "약속. 그런데 선생님이 이미 널 골랐어.",
+   "note": "bu arada = 그런데 말이야 · zaten = 이미",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ne? Neden şimdi söylüyorsun?",
+   "rd": "네? 네덴 심디 쇠일뤼요르순?",
+   "ko": "뭐? 왜 그걸 지금 말해?",
+   "note": "neden şimdi = 왜 지금",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Kaçmayasın diye. Hadi, çalışalım!",
+   "rd": "카치마야슨 디예. 하디, 찰르샬름!",
+   "ko": "도망 못 가게. 자, 연습하자!",
+   "note": "kaçmayasın diye = 네가 도망 못 가게",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

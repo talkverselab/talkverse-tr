@@ -1,0 +1,173 @@
+{
+ "id": "r2_culture_s01",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "처음 가 본 터키 가정집 저녁, 자꾸 더 주는 음식",
+ "emoji": "🍛",
+ "scene": "처음 가 본 터키 가정집 저녁, 자꾸 더 주는 음식",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teyze"
+ },
+ "register": "mixed",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "처음 가 본 터키 가정집 저녁, 자꾸 더 주는 음식 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hoş geldin",
+  "hoş bulduk",
+  "elinize sağlık",
+  "afiyet olsun",
+  "dur",
+  "olmaz"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldin evladım! Geç, otur şöyle.",
+   "rd": "호시 겔딘 에블라듬! 게치, 오투르 쇠일레.",
+   "ko": "어서 와라 얘야! 들어와, 여기 앉아.",
+   "note": "evladım = 얘야(어른이 다정하게)",
+   "tags": [
+    "expr:hoş geldin"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hoş bulduk teyze. Elinize sağlık, çok güzel kokuyor.",
+   "rd": "호시 불둑 테이제. 엘리니제 살륵, 촉 귀젤 코쿠요르.",
+   "ko": "반갑습니다 아주머니. 수고하셨어요, 냄새가 정말 좋아요.",
+   "note": "elinize sağlık = 음식 해 준 사람에게 하는 인사",
+   "tags": [
+    "expr:hoş bulduk",
+    "expr:elinize sağlık"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Afiyet olsun. Hadi, tabağını ver.",
+   "rd": "아피옛 올순. 하디, 타바으느 베르.",
+   "ko": "맛있게 먹어라. 자, 접시 줘.",
+   "note": "afiyet olsun = 맛있게 드세요",
+   "tags": [
+    "expr:afiyet olsun"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Az olsun lütfen. Çok yiyemem.",
+   "rd": "아즈 올순 뤼트펜. 촉 이예멤.",
+   "ko": "조금만 주세요. 많이 못 먹어요.",
+   "note": "az olsun = 조금만요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Az mı? Çok zayıfsın, ye biraz!",
+   "rd": "아즈 므? 촉 자이으프슨, 예 비라즈!",
+   "ko": "조금? 너 너무 말랐어, 좀 먹어!",
+   "note": "zayıf = 마른",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam teyze. Mmm, çok lezzetli!",
+   "rd": "타맘 테이제. 므므므, 촉 레제틀리!",
+   "ko": "네 아주머니. 음, 정말 맛있어요!",
+   "note": "lezzetli = 맛있는",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Beğendin mi? Dur, biraz daha koyayım.",
+   "rd": "베엔딘 미? 두르, 비라즈 다하 코야이음.",
+   "ko": "맛있어? 잠깐, 조금 더 줄게.",
+   "note": "koyayım = 담아 줄게",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yok, doydum, çok sağ olun!",
+   "rd": "욕, 도이둠, 촉 사 올룬!",
+   "ko": "아니에요, 배불러요, 정말 감사해요!",
+   "note": "doydum = 배불러요",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Doymadın, doymadın. Bak, dolma da var.",
+   "rd": "도이마든, 도이마든. 박, 돌마 다 바르.",
+   "ko": "안 불렀어, 안 불렀어. 봐, 돌마도 있어.",
+   "note": "dolma = 속을 채운 채소 요리",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dolma mı? Tamam, sadece bir tane…",
+   "rd": "돌마 므? 타맘, 사데제 비르 타네…",
+   "ko": "돌마요? 네, 딱 하나만…",
+   "note": "sadece bir tane = 딱 하나만",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bir tane olmaz! Beş tane koydum.",
+   "rd": "비르 타네 올마즈! 베시 타네 코이둠.",
+   "ko": "하나는 안 되지! 다섯 개 담았다.",
+   "note": "olmaz = 안 돼",
+   "tags": [
+    "expr:olmaz"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

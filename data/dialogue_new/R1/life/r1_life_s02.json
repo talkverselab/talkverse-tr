@@ -1,0 +1,121 @@
+{
+ "id": "r1_life_s02",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "빵집에서 시미트 두 개 사기",
+ "emoji": "🥯",
+ "scene": "빵집에서 시미트 두 개 사기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Fırıncı"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "빵집에서 시미트 두 개 사기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "günaydın",
+  "yok artık",
+  "çok şükür"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Günaydın! İki simit lütfen.",
+   "rd": "귀나이든! 이키 시밋 뤼트펜.",
+   "ko": "좋은 아침이에요! 시미트 두 개 주세요.",
+   "note": "günaydın = 아침 인사",
+   "tags": [
+    "expr:günaydın"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Günaydın. Sıcak mı olsun?",
+   "rd": "귀나이든. 스작 므 올순?",
+   "ko": "좋은 아침입니다. 따뜻한 걸로 드릴까요?",
+   "note": "olsun = ~로 할까요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Evet, sıcak olsun lütfen.",
+   "rd": "에벳, 스작 올순 뤼트펜.",
+   "ko": "네, 따뜻한 걸로요.",
+   "note": "sıcak olsun = 따뜻한 걸로",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Buyurun. Başka bir şey?",
+   "rd": "부유룬. 바시카 비르 셰이?",
+   "ko": "여기요. 더 필요한 거 있으세요?",
+   "note": "başka bir şey = 다른 것",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Yok, sağ olun. İki yüz lira mı?",
+   "rd": "욕, 사 올룬. 이키 위즈 리라 므?",
+   "ko": "아뇨, 감사해요. 200리라예요?",
+   "note": "iki yüz = 200 (yirmi = 20 과 헷갈림)",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Yok artık! Yirmi lira.",
+   "rd": "욕 아르특! 이르미 리라.",
+   "ko": "에이 설마요! 20리라예요.",
+   "note": "yok artık = 말도 안 돼(놀라며 웃을 때)",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Oh, çok şükür!",
+   "rd": "오흐, 촉 쉬퀴르!",
+   "ko": "휴, 다행이다!",
+   "note": "çok şükür = 다행이다",
+   "tags": [
+    "expr:çok şükür"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

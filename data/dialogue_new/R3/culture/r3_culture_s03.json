@@ -1,0 +1,203 @@
+{
+ "id": "r3_culture_s03",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "이발소 수다, 축구 팀을 잘못 말했다",
+ "emoji": "💈",
+ "scene": "이발소 수다, 축구 팀을 잘못 말했다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Berber"
+ },
+ "register": "mixed",
+ "twist": 8,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "이발소 수다, 축구 팀을 잘못 말했다 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "galiba",
+  "maşallah",
+  "olmaz",
+  "şaka şaka",
+  "yani"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Otur bakalım. Nasıl kesiyoruz bugün?",
+   "rd": "오투르 바칼름. 나슬 케시요루즈 부귄?",
+   "ko": "앉아 봐요. 오늘은 어떻게 자를까요?",
+   "note": "nasıl kesiyoruz = 어떻게 자를까요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yanlar kısa, üstü biraz uzun kalsın.",
+   "rd": "얀라르 크사, 위스튀 비라즈 우준 칼슨.",
+   "ko": "옆은 짧게, 위는 좀 길게 남겨 주세요.",
+   "note": "yanlar = 옆 · üstü = 윗부분",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tamamdır. Sen buralı değilsin galiba?",
+   "rd": "타맘드르. 센 부랄르 데일신 갈리바?",
+   "ko": "알겠어요. 여기 사람은 아닌 것 같은데?",
+   "note": "buralı = 여기 사람",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Değilim ama iki yıldır burada yaşıyorum.",
+   "rd": "데일림 아마 이키 이을드르 부라다 야시요룸.",
+   "ko": "아니에요, 근데 2년째 여기 살아요.",
+   "note": "iki yıldır = 2년째",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Maşallah, Türkçen çok iyi. Peki hangi takımı tutuyorsun?",
+   "rd": "마샬라흐, 튀르크첸 촉 이이. 페키 한기 타크므 투투요르순?",
+   "ko": "대단하네, 터키어 잘하네요. 그런데 어느 팀 응원해요?",
+   "note": "takım tutmak = 팀을 응원하다",
+   "tags": [
+    "expr:maşallah"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Futbolu pek takip etmiyorum aslında.",
+   "rd": "푸트볼루 펙 타킵 에트미요룸 아슬른다.",
+   "ko": "사실 축구는 잘 안 챙겨 봐요.",
+   "note": "takip etmek = 챙겨 보다",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Olmaz öyle şey! Burada herkesin bir takımı vardır.",
+   "rd": "올마즈 외일레 셰이! 부라다 헤르케신 비르 타크므 바르드르.",
+   "ko": "그런 게 어디 있어요! 여기선 누구나 팀이 하나씩 있어요.",
+   "note": "olmaz öyle şey = 그런 게 어디 있어",
+   "tags": [
+    "expr:olmaz"
+   ],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "O zaman… sarı kırmızı olan takım güzel.",
+   "rd": "오 자만… 사르 크르므즈 올란 타큼 귀젤.",
+   "ko": "그럼… 노랑 빨강인 팀이 좋아요.",
+   "note": "sarı kırmızı = 노랑 빨강",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ne dedin sen? Makas elimde, dikkat et!",
+   "rd": "네 데딘 센? 마카스 엘림데, 디캇 엣!",
+   "ko": "지금 뭐라고 했어요? 가위가 내 손에 있어요, 조심해요!",
+   "note": "makas = 가위",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Şaka şaka! Yani… sizin takım hangisiydi?",
+   "rd": "샤카 샤카! 야니… 시진 타큼 한기시이디?",
+   "ko": "농담이에요! 그러니까… 사장님 팀이 어디였죠?",
+   "note": "sizin takım = 당신 팀",
+   "tags": [
+    "expr:şaka şaka",
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Duvara bak. Otuz yıldır o forma orada asılı.",
+   "rd": "두바라 박. 오투즈 이을드르 오 포르마 오라다 아슬르.",
+   "ko": "벽을 봐요. 30년째 저 유니폼이 걸려 있어요.",
+   "note": "forma = 유니폼 · asılı = 걸려 있는",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lacivert! En sevdiğim renk zaten lacivert.",
+   "rd": "라지베르트! 엔 세브디임 렌크 자텐 라지베르트.",
+   "ko": "남색! 제가 제일 좋아하는 색이 원래 남색이에요.",
+   "note": "lacivert = 남색",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Aferin, şimdi oldu. Çay ister misin?",
+   "rd": "아페린, 심디 올두. 차이 이스테르 미신?",
+   "ko": "잘했어요, 이제 됐네. 차이 마실래요?",
+   "note": "şimdi oldu = 이제 됐네",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "İsterim. Saçım da bugün güvende yani.",
+   "rd": "이스테림. 사츰 다 부귄 귀벤데 야니.",
+   "ko": "마실게요. 그럼 제 머리도 오늘은 안전하겠네요.",
+   "note": "güvende = 안전한",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

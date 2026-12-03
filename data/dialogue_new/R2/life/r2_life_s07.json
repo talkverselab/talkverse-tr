@@ -1,0 +1,142 @@
+{
+ "id": "r2_life_s07",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "배달이 한 시간째 안 올 때",
+ "emoji": "🛵",
+ "scene": "배달이 한 시간째 안 올 때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kurye"
+ },
+ "register": "mixed",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "배달이 한 시간째 안 올 때 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "yoldayım",
+  "az kaldı",
+  "iyiyim"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Alo, merhaba. Siparişim bir saattir gelmedi.",
+   "rd": "알로, 메르하바. 시파리심 비르 사아티르 겔메디.",
+   "ko": "여보세요. 주문한 게 한 시간째 안 왔어요.",
+   "note": "sipariş = 주문 · bir saattir = 한 시간째",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Çok özür dilerim. Yoldayım, az kaldı.",
+   "rd": "촉 외쥐르 딜레림. 욜다이음, 아즈 칼드.",
+   "ko": "정말 죄송합니다. 가는 중이에요, 거의 다 왔어요.",
+   "note": "yoldayım = 가는 중이에요 · az kaldı = 거의 다 왔어요",
+   "tags": [
+    "expr:yoldayım",
+    "expr:az kaldı"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yarım saat önce de öyle dediniz.",
+   "rd": "야름 사앗 왼제 데 외일레 데디니즈.",
+   "ko": "30분 전에도 그러셨잖아요.",
+   "note": "öyle dediniz = 그렇게 말씀하셨잖아요",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Haklısınız. Ama motor bozuldu, yürüyorum.",
+   "rd": "하클르스느즈. 아마 모토르 보줄두, 위뤼요룸.",
+   "ko": "맞아요. 근데 오토바이가 고장 나서 걷고 있어요.",
+   "note": "haklısınız = 맞는 말씀이에요",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Yürüyor musunuz? Bu yağmurda mı?",
+   "rd": "위뤼요르 무수누즈? 부 야무르다 므?",
+   "ko": "걷고 계신다고요? 이 빗속에요?",
+   "note": "bu yağmurda = 이 빗속에",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Evet. Ama pideniz sıcak, merak etmeyin.",
+   "rd": "에벳. 아마 피데니즈 스작, 메락 에트메인.",
+   "ko": "네. 근데 피데는 따뜻해요, 걱정 마세요.",
+   "note": "merak etmeyin = 걱정 마세요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Boş verin pideyi! Siz iyi misiniz?",
+   "rd": "보시 베린 피데이! 시즈 이이 미시니즈?",
+   "ko": "피데는 됐어요! 괜찮으세요?",
+   "note": "boş verin = 그건 됐어요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "İyiyim, sağ olun. İki dakikaya kapıdayım.",
+   "rd": "이이임, 사 올룬. 이키 다키카야 카프다이음.",
+   "ko": "괜찮아요, 감사합니다. 2분이면 문 앞이에요.",
+   "note": "iki dakikaya = 2분이면",
+   "tags": [
+    "expr:iyiyim"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Tamam. Size de sıcak bir çay koyuyorum.",
+   "rd": "타맘. 시제 데 스작 비르 차이 코유요룸.",
+   "ko": "네. 따뜻한 차이 한 잔 따라 놓을게요.",
+   "note": "çay koymak = 차이를 따르다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

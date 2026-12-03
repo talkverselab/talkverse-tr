@@ -56,6 +56,7 @@
 `id` `region`(R1~R3) `island` `kind`(survival · short · long · chat) `draft:true` `purpose[]` `domain[]`(life·friends·love·work·study·culture·travel) `title` `emoji` `scene` `speakers{"A":"{name}","B":…}` `register`(polite·casual·chat·mixed) `twist`(꺾이는 턴 번호) `twist_type`(chaos·slip·reveal·emotion·ignore) `flags[]` `goal` `expressions[]`(핵심 표현) `review{"draft":"<누가 날짜>"}` `turns[{num,speaker,tl,rd,ko,note,tags[],new[],emotion}]`
 - `expressions[]` = 그 편의 핵심 표현 3~5개. 해당 줄 tags 에 `expr:<표현>`, note 에 쓰임 풀이.
 - 받아쓰기 줄은 tags 에 `dictation`.
+- 연애 편은 마음이 드러나는 줄 하나에 tags `simkung`(검사기가 본다).
 - `emotion` 은 모든 턴에(neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle). 한 턴에서 바뀌면 `segs`. neutral 만 쓰지 않는다 — 감정이 소리에 실려야 따라 할 맛이 난다.
 - 채팅 편은 모든 턴 `"ui":"bubble"`, `"at":"21:03"`.
 - `rd` 는 비우고 `python3 tools/check_dialogues.py --fix-rd <파일>`.

@@ -1,0 +1,156 @@
+{
+ "id": "r2_travel_s04",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "바닷가 식당에서 추천받기",
+ "emoji": "🐟",
+ "scene": "바닷가 식당에서 추천받기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Garson"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "바닷가 식당에서 추천받기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "iyi akşamlar",
+  "bence",
+  "ne demek",
+  "galiba"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "İyi akşamlar. Buranın en güzel yemeği ne?",
+   "rd": "이이 악샴라르. 부라는 엔 귀젤 예메이 네?",
+   "ko": "안녕하세요. 여기서 제일 맛있는 게 뭐예요?",
+   "note": "en güzel = 제일 좋은",
+   "tags": [
+    "expr:iyi akşamlar"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hoş geldiniz! Balık taze, bugün geldi.",
+   "rd": "호시 겔디니즈! 발륵 타제, 부귄 겔디.",
+   "ko": "어서 오세요! 생선이 싱싱해요, 오늘 들어왔어요.",
+   "note": "taze = 싱싱한",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hangi balığı tavsiye edersiniz?",
+   "rd": "한기 발르으 타브시예 에데르시니즈?",
+   "ko": "어떤 생선을 추천하세요?",
+   "note": "tavsiye edersiniz = 추천하세요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bence levrek. Izgarada çok güzel olur.",
+   "rd": "벤제 레브렉. 으즈가라다 촉 귀젤 올루르.",
+   "ko": "저는 농어요. 구우면 정말 맛있어요.",
+   "note": "ızgarada = 그릴에 구워서",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tamam, levrek olsun. Yanında ne var?",
+   "rd": "타맘, 레브렉 올순. 야는다 네 바르?",
+   "ko": "네, 농어로 할게요. 곁들이는 건 뭐 있어요?",
+   "note": "yanında = 곁들여서",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Salata ve patates. Meze de ister misiniz?",
+   "rd": "살라타 베 파타테스. 메제 데 이스테르 미시니즈?",
+   "ko": "샐러드랑 감자요. 메제도 드시겠어요?",
+   "note": "meze = 곁들이 음식",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Meze ne demek? İlk defa duyuyorum.",
+   "rd": "메제 네 데멕? 일크 데파 두유요룸.",
+   "ko": "메제가 뭐예요? 처음 들어요.",
+   "note": "ilk defa = 처음",
+   "tags": [
+    "expr:ne demek"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Küçük tabaklar. Gelin, dolaptan seçin!",
+   "rd": "퀴췩 타바클라르. 겔린, 돌랍탄 세친!",
+   "ko": "작은 접시 요리예요. 와서 진열장에서 고르세요!",
+   "note": "seçin = 고르세요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vay! Hepsinden istiyorum galiba.",
+   "rd": "바이! 헵신덴 이스티요룸 갈리바.",
+   "ko": "와! 다 먹고 싶은 것 같아요.",
+   "note": "hepsinden = 전부 다",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Herkes öyle diyor. Sonra balığı yiyemiyor!",
+   "rd": "헤르케스 외일레 디요르. 손라 발르으 이예미요르!",
+   "ko": "다들 그러세요. 그러고는 생선을 못 드세요!",
+   "note": "herkes öyle diyor = 다들 그렇게 말해요",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

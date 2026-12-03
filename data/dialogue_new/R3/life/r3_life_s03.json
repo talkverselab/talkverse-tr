@@ -1,0 +1,194 @@
+{
+ "id": "r3_life_s03",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "잘못 청구된 요금 따지기",
+ "emoji": "🧾",
+ "scene": "잘못 청구된 요금 따지기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Müşteri temsilcisi"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "잘못 청구된 요금 따지기 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "galiba",
+  "ne kadar",
+  "bir dakika",
+  "özür dilerim",
+  "çok şükür",
+  "tabii"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Faturamda bir yanlışlık var galiba.",
+   "rd": "메르하바. 파투람다 비르 얀르실륵 바르 갈리바.",
+   "ko": "안녕하세요. 제 요금 청구서에 잘못된 게 있는 것 같아요.",
+   "note": "fatura = 청구서 · yanlışlık = 잘못",
+   "tags": [
+    "expr:galiba",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Merhaba, yardımcı olayım. Adınızı alabilir miyim?",
+   "rd": "메르하바, 야르듬즈 올라이음. 아드느즈 알라빌리르 미임?",
+   "ko": "안녕하세요, 도와드릴게요. 성함 알려 주시겠어요?",
+   "note": "yardımcı olayım = 도와드릴게요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "{name}. Bu ay fatura iki katı gelmiş.",
+   "rd": "{name}. 부 아이 파투라 이키 카트 겔미시.",
+   "ko": "{name}이요. 이번 달 요금이 두 배로 나왔어요.",
+   "note": "iki katı = 두 배",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bakıyorum hemen. Ek paket almışsınız görünüyor.",
+   "rd": "바크요룸 헤멘. 엑 파켓 알므시스느즈 괴뤼뉘요르.",
+   "ko": "바로 확인할게요. 추가 패키지를 사신 걸로 나오네요.",
+   "note": "ek paket = 추가 패키지",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ben hiçbir paket almadım ki!",
+   "rd": "벤 히치비르 파켓 알마듬 키!",
+   "ko": "저는 아무 패키지도 안 샀는데요!",
+   "note": "almadım ki = 안 샀는데요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sistemde ayın beşinde onay verilmiş.",
+   "rd": "시스템데 아이은 베신데 오나이 베릴미시.",
+   "ko": "시스템에는 5일에 승인된 걸로 돼 있어요.",
+   "note": "onay = 승인",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ayın beşinde ben uçaktaydım. Telefonum kapalıydı.",
+   "rd": "아이은 베신데 벤 우착타이듬. 텔레포눔 카팔르이드.",
+   "ko": "5일에 저는 비행기 안이었어요. 휴대폰이 꺼져 있었어요.",
+   "note": "uçaktaydım = 비행기 안이었어요",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Anlıyorum. O zaman bir inceleme başlatalım.",
+   "rd": "안르요룸. 오 자만 비르 인젤레메 바실라탈름.",
+   "ko": "알겠습니다. 그럼 조사를 시작하겠습니다.",
+   "note": "inceleme = 조사",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "İnceleme ne kadar sürer? Ödeme günü yarın.",
+   "rd": "인젤레메 네 카다르 쉬레르? 외데메 귀뉘 야른.",
+   "ko": "조사는 얼마나 걸려요? 납부일이 내일인데요.",
+   "note": "sürmek = 걸리다",
+   "tags": [
+    "expr:ne kadar"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bir dakika… Aa, hata bizdeymiş. Özür dilerim.",
+   "rd": "비르 다키카… 아아, 하타 비즈데이미시. 외쥐르 딜레림.",
+   "ko": "잠깐만요… 아, 저희 쪽 실수였네요. 죄송합니다.",
+   "note": "hata = 실수 · bizdeymiş = 우리 쪽이었네요",
+   "tags": [
+    "expr:bir dakika",
+    "expr:özür dilerim"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Çok şükür! Peki fazla para geri gelecek mi?",
+   "rd": "촉 쉬퀴르! 페키 파즐라 파라 게리 겔레젝 미?",
+   "ko": "다행이네요! 그럼 더 낸 돈은 돌려받아요?",
+   "note": "geri gelecek mi = 돌아와요?",
+   "tags": [
+    "expr:çok şükür"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tabii, üç gün içinde hesabınıza yatar.",
+   "rd": "타비이, 위치 귄 이친데 헤사브느자 야타르.",
+   "ko": "그럼요, 사흘 안에 계좌로 들어가요.",
+   "note": "hesabınıza yatar = 계좌로 들어가요",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Tamam. Bir de o paketi tamamen kapatın lütfen!",
+   "rd": "타맘. 비르 데 오 파케티 타마멘 카파튼 뤼트펜!",
+   "ko": "네. 그리고 그 패키지는 완전히 해지해 주세요!",
+   "note": "kapatın = 해지해 주세요",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

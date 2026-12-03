@@ -1,0 +1,159 @@
+{
+ "id": "r2_life_s01",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "집 보러 가서 월세 흥정하기",
+ "emoji": "🏠",
+ "scene": "집 보러 가서 월세 흥정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emlakçı"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "집 보러 가서 월세 흥정하기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hoş geldiniz",
+  "ne kadar",
+  "olur",
+  "bir dakika",
+  "tabii"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldiniz, buyurun. Daire üçüncü katta.",
+   "rd": "호시 겔디니즈, 부유룬. 다이레 위췬쥐 카타.",
+   "ko": "어서 오세요. 집은 3층이에요.",
+   "note": "daire = (아파트) 집 한 채",
+   "tags": [
+    "expr:hoş geldiniz"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Teşekkürler. Bu binada asansör var mı?",
+   "rd": "테셰퀴를레르. 부 비나다 아산쇠르 바르 므?",
+   "ko": "감사합니다. 이 건물에 엘리베이터 있어요?",
+   "note": "asansör = 엘리베이터",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Maalesef yok. Ama manzara çok güzel!",
+   "rd": "마알레세프 욕. 아마 만자라 촉 귀젤!",
+   "ko": "아쉽게도 없어요. 대신 전망이 아주 좋아요!",
+   "note": "maalesef = 아쉽게도",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Güzelmiş, evet. Kira ne kadar?",
+   "rd": "귀젤미시, 에벳. 키라 네 카다르?",
+   "ko": "좋네요, 네. 월세가 얼마예요?",
+   "note": "kira = 월세",
+   "tags": [
+    "expr:ne kadar",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yirmi bin lira. Aidat dahil.",
+   "rd": "이르미 빈 리라. 아이닷 다힐.",
+   "ko": "2만 리라요. 관리비 포함이에요.",
+   "note": "aidat dahil = 관리비 포함",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bana biraz pahalı geldi. On sekiz olur mu?",
+   "rd": "바나 비라즈 파할르 겔디. 온 세키즈 올루르 무?",
+   "ko": "저한테는 좀 비싸네요. 1만 8천 될까요?",
+   "note": "pahalı geldi = 비싸게 느껴져요 · olur mu = 될까요",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ev sahibine sorayım. Bir dakika bekleyin.",
+   "rd": "에브 사히비네 소라이음. 비르 다키카 베클레인.",
+   "ko": "집주인한테 물어볼게요. 잠깐만 기다리세요.",
+   "note": "sorayım = 물어볼게요",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tabii, bekliyorum. Hiç acelem yok.",
+   "rd": "타비이, 베클리요룸. 히치 아젤렘 욕.",
+   "ko": "그럼요, 기다릴게요. 전혀 급하지 않아요.",
+   "note": "acelem yok = 급하지 않아요",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "On dokuz diyor. Ama depozito iki kira.",
+   "rd": "온 도쿠즈 디요르. 아마 데포지토 이키 키라.",
+   "ko": "1만 9천이래요. 대신 보증금은 두 달 치예요.",
+   "note": "depozito = 보증금 · diyor = ~래요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tamam ama mutfağa bir daha bakayım.",
+   "rd": "타맘 아마 무트파아 비르 다하 바카이음.",
+   "ko": "좋아요, 근데 부엌 한 번 더 볼게요.",
+   "note": "bir daha bakayım = 한 번 더 볼게요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

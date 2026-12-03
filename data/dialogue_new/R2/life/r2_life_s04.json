@@ -1,0 +1,159 @@
+{
+ "id": "r2_life_s04",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "병원 접수, 어디가 아픈지 말하기",
+ "emoji": "🏥",
+ "scene": "병원 접수, 어디가 아픈지 말하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sekreter"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "병원 접수, 어디가 아픈지 말하기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "buyurun",
+  "geçmiş olsun",
+  "şey",
+  "yani",
+  "anladım"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buyurun, sıradaki. Randevunuz var mı?",
+   "rd": "부유룬, 스라다키. 란데부누즈 바르 므?",
+   "ko": "다음 분 오세요. 예약하셨어요?",
+   "note": "randevu = 예약",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yok, randevum yok. Çok acil ama.",
+   "rd": "욕, 란데붐 욕. 촉 아질 아마.",
+   "ko": "아뇨, 예약 안 했어요. 근데 너무 급해요.",
+   "note": "acil = 급한",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Geçmiş olsun. Şikâyetiniz nedir?",
+   "rd": "게치미시 올순. 시카예티니즈 네디르?",
+   "ko": "빨리 나으세요. 어디가 불편하세요?",
+   "note": "şikâyetiniz nedir = 어디가 불편하세요",
+   "tags": [
+    "expr:geçmiş olsun"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Midem çok ağrıyor. Dünden beri böyle.",
+   "rd": "미뎀 촉 아르요르. 뒨덴 베리 뵈일레.",
+   "ko": "배가 너무 아파요. 어제부터 이래요.",
+   "note": "midem ağrıyor = 배(위)가 아파요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dün ne yediniz, hatırlıyor musunuz?",
+   "rd": "뒨 네 예디니즈, 하트를르요르 무수누즈?",
+   "ko": "어제 뭐 드셨는지 기억나세요?",
+   "note": "hatırlıyor musunuz = 기억나세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sokakta midye yedim. Belki yirmi tane.",
+   "rd": "소칵타 미드예 예딤. 벨키 이르미 타네.",
+   "ko": "길에서 홍합 먹었어요. 한 스무 개쯤요.",
+   "note": "midye = 홍합(길거리 음식)",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Yirmi tane mi? Tek başınıza mı?",
+   "rd": "이르미 타네 미? 텍 바시느자 므?",
+   "ko": "스무 개요? 혼자서요?",
+   "note": "tek başınıza = 혼자서",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Şey… Çok güzeldi. Duramadım yani.",
+   "rd": "셰이… 촉 귀젤디. 두라마듬 야니.",
+   "ko": "저기… 너무 맛있었어요. 멈출 수가 없었어요.",
+   "note": "duramadım = 멈출 수 없었어요",
+   "tags": [
+    "expr:şey",
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Anladım. İki numaralı odaya geçin lütfen.",
+   "rd": "안라듬. 이키 누마랄르 오다야 게친 뤼트펜.",
+   "ko": "알겠습니다. 2번 방으로 가세요.",
+   "note": "geçin = (그쪽으로) 가세요",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tamam. Doktora midye demesem olur mu?",
+   "rd": "타맘. 독토라 미드예 데메셈 올루르 무?",
+   "ko": "네. 의사 선생님께 홍합 얘기 안 하면 안 돼요?",
+   "note": "demesem olur mu = 말 안 하면 안 돼요?",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

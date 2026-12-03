@@ -1,0 +1,146 @@
+{
+ "id": "r1_friends_s05",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "늦는다고 알리기",
+ "emoji": "🏃",
+ "scene": "늦는다고 알리기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "chat",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "늦는다고 알리기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "yoldayım",
+  "az kaldı",
+  "şey"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Emre, neredesin?",
+   "rd": "엠레, 네레데신?",
+   "ko": "에므레, 어디야?",
+   "note": "neredesin = 어디야?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Yoldayım. Az kaldı.",
+   "rd": "욜다이음. 아즈 칼드.",
+   "ko": "가는 중. 거의 다 왔어.",
+   "note": "yoldayım = 가는 중이야 · az kaldı = 거의 다 왔어",
+   "tags": [
+    "expr:yoldayım",
+    "expr:az kaldı"
+   ],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "On dakika önce de öyle dedin.",
+   "rd": "온 다키카 왼제 데 외일레 데딘.",
+   "ko": "10분 전에도 그랬잖아.",
+   "note": "öyle dedin = 그렇게 말했잖아",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bu sefer gerçekten az kaldı.",
+   "rd": "부 세페르 게르첵텐 아즈 칼드.",
+   "ko": "이번엔 진짜 거의 다 왔어.",
+   "note": "bu sefer = 이번엔",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Peki. Çay söylüyorum sana.",
+   "rd": "페키. 차이 쇠일뤼요룸 사나.",
+   "ko": "알았어. 네 차이 시켜 놓을게.",
+   "note": "söylüyorum = (가게에서) 시킬게",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sağ ol. Şey… iki tane söyle.",
+   "rd": "사 올. 셰이… 이키 타네 쇠일레.",
+   "ko": "고마워. 저기… 두 잔 시켜.",
+   "note": "şey = 저기…",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Neden iki?",
+   "rd": "네덴 이키?",
+   "ko": "왜 두 잔?",
+   "note": "neden = 왜",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Daha evdeyim. Kusura bakma!",
+   "rd": "다하 에브데임. 쿠수라 박마!",
+   "ko": "아직 집이야. 미안!",
+   "note": "daha evdeyim = 아직 집이야",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:19"
+  }
+ ]
+}

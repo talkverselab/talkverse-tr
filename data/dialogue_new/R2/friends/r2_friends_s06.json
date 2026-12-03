@@ -1,0 +1,156 @@
+{
+ "id": "r2_friends_s06",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구가 권한 드라마, 보다가 잠든 이야기",
+ "emoji": "📺",
+ "scene": "친구가 권한 드라마, 보다가 잠든 이야기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "친구가 권한 드라마, 보다가 잠든 이야기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "yani",
+  "bir dakika",
+  "kusura bakma"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Sana söylediğim diziyi izledin mi?",
+   "rd": "사나 쇠일레디임 디지이 이즐레딘 미?",
+   "ko": "내가 말한 드라마 봤어?",
+   "note": "dizi = 드라마",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "İzledim tabii. Çok güzeldi.",
+   "rd": "이즐레딤 타비이. 촉 귀젤디.",
+   "ko": "봤지 그럼. 정말 좋더라.",
+   "note": "izledim = 봤어",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Değil mi? Son sahne nasıldı ama!",
+   "rd": "데일 미? 손 사흐네 나슬드 아마!",
+   "ko": "그렇지? 근데 마지막 장면 어땠어!",
+   "note": "son sahne = 마지막 장면",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Evet, son sahne… Çok etkileyiciydi.",
+   "rd": "에벳, 손 사흐네… 촉 에트킬레이지이디.",
+   "ko": "응, 마지막 장면… 되게 인상적이었어.",
+   "note": "etkileyici = 인상적인",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Kadın gidince ağladın mı sen de?",
+   "rd": "카든 기딘제 알라든 므 센 데?",
+   "ko": "여자가 떠날 때 너도 울었어?",
+   "note": "gidince = 떠날 때 · ağladın mı = 울었어?",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Kadın mı gitti? Yani… evet, çok ağladım.",
+   "rd": "카든 므 기티? 야니… 에벳, 촉 알라듬.",
+   "ko": "여자가 떠났어? 그러니까… 응, 엄청 울었어.",
+   "note": "yani = 그러니까",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bir dakika. Sen bunu izlemedin, değil mi?",
+   "rd": "비르 다키카. 센 부누 이즐레메딘, 데일 미?",
+   "ko": "잠깐. 너 이거 안 봤지, 맞지?",
+   "note": "izlemedin = 안 봤지",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "İzledim! İlk on dakikayı. Sonra uyumuşum.",
+   "rd": "이즐레딤! 일크 온 다키카이으. 손라 우유무슘.",
+   "ko": "봤어! 처음 10분. 그러고 잠들었나 봐.",
+   "note": "uyumuşum = 잠들었나 봐",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "On dakika mı? Ben sana güvendim!",
+   "rd": "온 다키카 므? 벤 사나 귀벤딤!",
+   "ko": "10분? 난 널 믿었는데!",
+   "note": "güvendim = 믿었어",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Kusura bakma. Bu akşam beraber izleyelim mi?",
+   "rd": "쿠수라 박마. 부 악샴 베라베르 이즐레옐림 미?",
+   "ko": "미안. 오늘 저녁에 같이 볼까?",
+   "note": "beraber = 같이",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

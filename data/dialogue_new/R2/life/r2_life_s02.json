@@ -1,0 +1,156 @@
+{
+ "id": "r2_life_s02",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "고장 난 세탁기, 수리 기사 부르기",
+ "emoji": "🧺",
+ "scene": "고장 난 세탁기, 수리 기사 부르기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Usta"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "고장 난 세탁기, 수리 기사 부르기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "geçmiş olsun",
+  "ne oldu",
+  "anladım",
+  "eyvah"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba usta, çamaşır makinem bozuldu.",
+   "rd": "메르하바 우스타, 차마시르 마키넴 보줄두.",
+   "ko": "안녕하세요 기사님, 세탁기가 고장 났어요.",
+   "note": "usta = 기사님(기술자를 부르는 말) · bozuldu = 고장 났어요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Geçmiş olsun. Ne oldu tam olarak?",
+   "rd": "게치미시 올순. 네 올두 탐 올라락?",
+   "ko": "고생하시네요. 정확히 어떻게 됐어요?",
+   "note": "geçmiş olsun = 고생하시네요 · ne oldu = 어떻게 됐어요",
+   "tags": [
+    "expr:geçmiş olsun",
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Su geliyor ama makine dönmüyor.",
+   "rd": "수 겔리요르 아마 마키네 된뮈요르.",
+   "ko": "물은 들어오는데 기계가 안 돌아요.",
+   "note": "dönmüyor = 안 돌아요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ses var mı? Garip bir ses?",
+   "rd": "세스 바르 므? 가립 비르 세스?",
+   "ko": "소리 나요? 이상한 소리요?",
+   "note": "garip = 이상한",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Evet, \"tak tak\" diye bir ses.",
+   "rd": "에벳, \"탁 탁\" 디예 비르 세스.",
+   "ko": "네, '탁탁' 하는 소리요.",
+   "note": "… diye bir ses = …하는 소리",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Anladım. Yarın sabah gelebilirim.",
+   "rd": "안라듬. 야른 사바흐 겔레빌리림.",
+   "ko": "알겠어요. 내일 아침에 갈 수 있어요.",
+   "note": "gelebilirim = 갈 수 있어요",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yarın mı? İçinde ıslak çamaşır var!",
+   "rd": "야른 므? 이친데 으슬락 차마시르 바르!",
+   "ko": "내일이요? 안에 젖은 빨래가 있어요!",
+   "note": "ıslak çamaşır = 젖은 빨래",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "O zaman kapağı açmayın, su akar.",
+   "rd": "오 자만 카파으 아치마이은, 수 아카르.",
+   "ko": "그럼 문 열지 마세요, 물 쏟아져요.",
+   "note": "açmayın = 열지 마세요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Eyvah! Ben az önce açtım.",
+   "rd": "에이바흐! 벤 아즈 왼제 아치틈.",
+   "ko": "헉! 저 방금 열었는데요.",
+   "note": "eyvah = 헉 · az önce = 방금",
+   "tags": [
+    "expr:eyvah"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tamam, bir saate oradayım. Havlu hazırlayın!",
+   "rd": "타맘, 비르 사아테 오라다이음. 하블루 하즈를라이은!",
+   "ko": "알았어요, 한 시간 안에 갈게요. 수건 준비하세요!",
+   "note": "bir saate = 한 시간 안에",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

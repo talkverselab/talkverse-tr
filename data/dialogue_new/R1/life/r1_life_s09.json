@@ -1,0 +1,134 @@
+{
+ "id": "r1_life_s09",
+ "region": "R1",
+ "island": "life",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "식당에서 주문이 잘못 나왔을 때",
+ "emoji": "🍲",
+ "scene": "식당에서 주문이 잘못 나왔을 때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Garson"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "식당에서 주문이 잘못 나왔을 때 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "pardon",
+  "sorun yok",
+  "kusura bakmayın",
+  "vay"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buyurun, mercimek çorbanız.",
+   "rd": "부유룬, 메르지멕 초르바느즈.",
+   "ko": "여기 렌틸콩 수프 나왔습니다.",
+   "note": "çorba = 수프",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Pardon, ben tavuk istedim.",
+   "rd": "파르돈, 벤 타북 이스테딤.",
+   "ko": "저기요, 저는 닭고기 시켰는데요.",
+   "note": "pardon = 저기요/실례지만",
+   "tags": [
+    "expr:pardon",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Öyle mi? Bir dakika, bakayım.",
+   "rd": "외일레 미? 비르 다키카, 바카이음.",
+   "ko": "그래요? 잠깐만요, 확인해 볼게요.",
+   "note": "bakayım = 볼게요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tamam, sorun yok.",
+   "rd": "타맘, 소룬 욕.",
+   "ko": "네, 괜찮아요.",
+   "note": "sorun yok = 문제없어요",
+   "tags": [
+    "expr:sorun yok"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Haklısınız, kusura bakmayın. Hemen getiriyorum.",
+   "rd": "하클르스느즈, 쿠수라 박마이은. 헤멘 게티리요룸.",
+   "ko": "맞네요, 죄송합니다. 바로 가져올게요.",
+   "note": "kusura bakmayın = 죄송합니다(가게에서)",
+   "tags": [
+    "expr:kusura bakmayın"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Önemli değil. Çorba da güzel kokuyor!",
+   "rd": "외넴리 데일. 초르바 다 귀젤 코쿠요르!",
+   "ko": "괜찮아요. 수프도 냄새 좋네요!",
+   "note": "önemli değil = 괜찮아요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "O zaman çorba bizden olsun.",
+   "rd": "오 자만 초르바 비즈덴 올순.",
+   "ko": "그럼 수프는 저희가 드릴게요.",
+   "note": "bizden olsun = 저희가 낼게요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vay! O zaman hep yanlış getirin!",
+   "rd": "바이! 오 자만 헵 얀르시 게티린!",
+   "ko": "와! 그럼 맨날 잘못 가져다주세요!",
+   "note": "vay = 와 · o zaman = 그럼",
+   "tags": [
+    "expr:vay"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "r3_culture_s02",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "라마단 저녁, 해 지기 십 분 전 식탁",
+ "emoji": "🌇",
+ "scene": "라마단 저녁, 해 지기 십 분 전 식탁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teyze"
+ },
+ "register": "mixed",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "라마단 저녁, 해 지기 십 분 전 식탁 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hoş geldin",
+  "hoş bulduk",
+  "dur"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldin evladım. Ezana on dakika var.",
+   "rd": "호시 겔딘 에블라듬. 에자나 온 다키카 바르.",
+   "ko": "어서 와라 얘야. 에잔까지 10분 남았다.",
+   "note": "ezan = 기도 시간을 알리는 소리",
+   "tags": [
+    "expr:hoş geldin"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hoş bulduk. Masa çok güzel olmuş.",
+   "rd": "호시 불둑. 마사 촉 귀젤 올무시.",
+   "ko": "반갑습니다. 상을 정말 잘 차리셨네요.",
+   "note": "masa = 식탁",
+   "tags": [
+    "expr:hoş bulduk"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Otur şöyle. Ama daha başlamıyoruz, bekliyoruz.",
+   "rd": "오투르 쇠일레. 아마 다하 바실라므요루즈, 베클리요루즈.",
+   "ko": "여기 앉아. 근데 아직 시작 안 해, 기다리는 거야.",
+   "note": "daha = 아직",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Biliyorum teyze. Bugün ben de sizinle oruç tuttum.",
+   "rd": "빌리요룸 테이제. 부귄 벤 데 시진레 오루치 투툼.",
+   "ko": "알아요 아주머니. 오늘은 저도 같이 금식했어요.",
+   "note": "oruç tutmak = 금식하다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sen mi? Bütün gün hiçbir şey yemedin mi?",
+   "rd": "센 미? 뷔튄 귄 히치비르 셰이 예메딘 미?",
+   "ko": "네가? 하루 종일 아무것도 안 먹었어?",
+   "note": "bütün gün = 하루 종일",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hiçbir şey. Su bile içmedim.",
+   "rd": "히치비르 셰이. 수 빌레 이치메딤.",
+   "ko": "아무것도요. 물도 안 마셨어요.",
+   "note": "su bile = 물조차",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Aferin sana! Zor oldu mu peki?",
+   "rd": "아페린 사나! 조르 올두 무 페키?",
+   "ko": "장하다! 그런데 힘들었니?",
+   "note": "aferin = 장하다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Öğlene kadar iyiydi. Sonra saate bakmaya başladım.",
+   "rd": "욀레네 카다르 이이이디. 손라 사아테 박마야 바실라듬.",
+   "ko": "점심때까지는 괜찮았어요. 그 뒤론 시계만 보기 시작했어요.",
+   "note": "saate bakmak = 시계를 보다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Herkes öyle yapar. Son on dakika en uzunudur.",
+   "rd": "헤르케스 외일레 야파르. 손 온 다키카 엔 우주누두르.",
+   "ko": "다들 그래. 마지막 10분이 제일 길지.",
+   "note": "en uzunu = 제일 긴 것",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Şu çorbaya bakıyorum, o da bana bakıyor.",
+   "rd": "슈 초르바야 바크요룸, 오 다 바나 바크요르.",
+   "ko": "저 수프를 보고 있는데, 수프도 저를 보네요.",
+   "note": "çorba = 수프",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dur, sabret biraz. Bak, ezan okunuyor!",
+   "rd": "두르, 사브렛 비라즈. 박, 에잔 오쿠누요르!",
+   "ko": "가만, 조금만 참아. 봐, 에잔이 들린다!",
+   "note": "sabretmek = 참다",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Sonunda! Önce ne yapıyoruz, teyze?",
+   "rd": "소눈다! 왼제 네 야프요루즈, 테이제?",
+   "ko": "드디어! 먼저 뭘 해요, 아주머니?",
+   "note": "sonunda = 드디어",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Önce bir hurma, sonra su. Yavaş yavaş, kuzum.",
+   "rd": "왼제 비르 후르마, 손라 수. 야바시 야바시, 쿠줌.",
+   "ko": "먼저 대추야자 하나, 그다음 물. 천천히, 얘야.",
+   "note": "hurma = 대추야자 · yavaş yavaş = 천천히",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Hayatımda içtiğim en güzel su bu.",
+   "rd": "하야틈다 이치티임 엔 귀젤 수 부.",
+   "ko": "살면서 마신 물 중에 이게 제일 맛있어요.",
+   "note": "hayatımda = 내 평생",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

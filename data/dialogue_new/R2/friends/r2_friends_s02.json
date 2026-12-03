@@ -1,0 +1,161 @@
+{
+ "id": "r2_friends_s02",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구에게 돈 조금 빌려주기",
+ "emoji": "💸",
+ "scene": "친구에게 돈 조금 빌려주기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "친구에게 돈 조금 빌려주기 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "utanıyorum",
+  "ne oldu",
+  "tabii ki",
+  "ne kadar",
+  "şey",
+  "öldüm"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, bir şey isteyeceğim ama utanıyorum.",
+   "rd": "{name}, 비르 셰이 이스테예제임 아마 우타느요룸.",
+   "ko": "{name}, 부탁이 있는데 민망하다.",
+   "note": "utanıyorum = 민망해, 부끄러워",
+   "tags": [
+    "expr:utanıyorum"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Söyle ya, ne oldu?",
+   "rd": "쇠일레 야, 네 올두?",
+   "ko": "말해 봐, 무슨 일인데?",
+   "note": "söyle = 말해",
+   "tags": [
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Biraz borç verebilir misin? Maaş yarın yatıyor.",
+   "rd": "비라즈 보르치 베레빌리르 미신? 마아시 야른 야트요르.",
+   "ko": "돈 좀 빌려줄 수 있어? 월급이 내일 들어와.",
+   "note": "borç vermek = 돈을 빌려주다 · maaş = 월급",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tabii ki. Ne kadar lazım?",
+   "rd": "타비이 키. 네 카다르 라즘?",
+   "ko": "당연하지. 얼마 필요해?",
+   "note": "tabii ki = 당연하지",
+   "tags": [
+    "expr:tabii ki",
+    "expr:ne kadar"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Beş yüz lira yeter. Yarın hemen veririm.",
+   "rd": "베시 위즈 리라 예테르. 야른 헤멘 베리림.",
+   "ko": "500리라면 돼. 내일 바로 갚을게.",
+   "note": "yeter = 충분해 · veririm = 갚을게",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Acelesi yok. Ne için lazım ki?",
+   "rd": "아젤레시 욕. 네 이친 라즘 키?",
+   "ko": "급할 거 없어. 근데 뭐에 쓰려고?",
+   "note": "acelesi yok = 급할 거 없어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Şey… Sana doğum günü hediyesi alacağım.",
+   "rd": "셰이… 사나 도움 귀뉘 헤디예시 알라자음.",
+   "ko": "그게… 네 생일 선물 사려고.",
+   "note": "doğum günü hediyesi = 생일 선물",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Benim paramla bana hediye mi alıyorsun?",
+   "rd": "베님 파람라 바나 헤디예 미 알르요르순?",
+   "ko": "내 돈으로 내 선물을 산다고?",
+   "note": "benim paramla = 내 돈으로",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yarın geri veriyorum ama! Sürpriz bozuldu.",
+   "rd": "야른 게리 베리요룸 아마! 쉬르프리즈 보줄두.",
+   "ko": "내일 갚는다니까! 깜짝 선물 망했네.",
+   "note": "sürpriz bozuldu = 깜짝 선물이 들통났어",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Öldüm ya! Al, bin lira olsun.",
+   "rd": "욀뒴 야! 알, 빈 리라 올순.",
+   "ko": "웃겨 죽겠다! 자, 1000리라 가져가.",
+   "note": "öldüm = 웃겨 죽겠다",
+   "tags": [
+    "expr:öldüm"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

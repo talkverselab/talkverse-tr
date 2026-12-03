@@ -1,0 +1,189 @@
+{
+ "id": "r3_travel_s04",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "지갑을 잃어버려 경찰서에 신고하기",
+ "emoji": "👮",
+ "scene": "지갑을 잃어버려 경찰서에 신고하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Polis"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "지갑을 잃어버려 경찰서에 신고하기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "geçmiş olsun",
+  "galiba",
+  "çok şükür",
+  "buyurun"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "İyi günler. Cüzdanımı kaybettim, ne yapmam lazım?",
+   "rd": "이이 귄레르. 쥐즈다느므 카이베팀, 네 얍맘 라즘?",
+   "ko": "안녕하세요. 지갑을 잃어버렸는데, 어떻게 해야 해요?",
+   "note": "cüzdan = 지갑 · kaybettim = 잃어버렸어요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Geçmiş olsun. Nerede kaybettiniz, biliyor musunuz?",
+   "rd": "게치미시 올순. 네레데 카이베티니즈, 빌리요르 무수누즈?",
+   "ko": "안됐네요. 어디서 잃어버렸는지 아세요?",
+   "note": "nerede = 어디서",
+   "tags": [
+    "expr:geçmiş olsun"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tramvayda galiba. İndiğimde cebimde yoktu.",
+   "rd": "트람바이다 갈리바. 인디임데 제빔데 욕투.",
+   "ko": "트램에서인 것 같아요. 내리니까 주머니에 없었어요.",
+   "note": "indiğimde = 내렸을 때 · cep = 주머니",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Saat kaçta oldu bu? Hangi durakta indiniz?",
+   "rd": "사앗 카치타 올두 부? 한기 두락타 인디니즈?",
+   "ko": "그게 몇 시였어요? 어느 정류장에서 내리셨어요?",
+   "note": "durak = 정류장",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bir saat önce, Sultanahmet'te indim.",
+   "rd": "비르 사앗 왼제, 술타나흐메테 인딤.",
+   "ko": "한 시간 전에, 술탄아흐메트에서 내렸어요.",
+   "note": "bir saat önce = 한 시간 전에",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cüzdanın içinde ne vardı? Tek tek söyleyin.",
+   "rd": "쥐즈다는 이친데 네 바르드? 텍 텍 쇠일레인.",
+   "ko": "지갑 안에 뭐가 있었어요? 하나씩 말씀하세요.",
+   "note": "tek tek = 하나씩",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Biraz para, bir banka kartı ve öğrenci kimliğim.",
+   "rd": "비라즈 파라, 비르 반카 카르트 베 외렌지 킴리임.",
+   "ko": "돈 조금, 은행 카드 한 장, 그리고 학생증이요.",
+   "note": "kimlik = 신분증",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Pasaportunuz da içinde miydi?",
+   "rd": "파사포르투누즈 다 이친데 미이디?",
+   "ko": "여권도 안에 있었어요?",
+   "note": "içinde miydi = 안에 있었어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Hayır, çok şükür o otelde.",
+   "rd": "하이으르, 촉 쉬퀴르 오 오텔데.",
+   "ko": "아뇨, 다행히 그건 호텔에 있어요.",
+   "note": "çok şükür = 다행히",
+   "tags": [
+    "expr:çok şükür"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Cüzdan kahverengi mi? İçinde bir kedi fotoğrafı var mı?",
+   "rd": "쥐즈단 카흐베렌기 미? 이친데 비르 케디 포토라프 바르 므?",
+   "ko": "지갑이 갈색이에요? 안에 고양이 사진 있어요?",
+   "note": "kahverengi = 갈색",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Evet! Siz nereden biliyorsunuz?",
+   "rd": "에벳! 시즈 네레덴 빌리요르수누즈?",
+   "ko": "네! 어떻게 아세요?",
+   "note": "nereden biliyorsunuz = 어떻게 아세요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Yarım saat önce bir teyze getirdi. Buyurun.",
+   "rd": "야름 사앗 왼제 비르 테이제 게티르디. 부유룬.",
+   "ko": "30분 전에 어떤 아주머니가 가져다주셨어요. 여기요.",
+   "note": "getirdi = 가져왔어요",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "İnanamıyorum! Parası bile duruyor. O teyzeyi bulmam lazım!",
+   "rd": "이나나므요룸! 파라스 빌레 두루요르. 오 테이제이 불맘 라즘!",
+   "ko": "믿을 수가 없어요! 돈도 그대로예요. 그 아주머니를 찾아야겠어요!",
+   "note": "inanamıyorum = 믿을 수가 없어요",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

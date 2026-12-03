@@ -1,0 +1,176 @@
+{
+ "id": "r3_life_s07",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "미용실에서 원한 머리와 나온 머리",
+ "emoji": "💇",
+ "scene": "미용실에서 원한 머리와 나온 머리",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuaför"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "미용실에서 원한 머리와 나온 머리 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bence",
+  "yok artık",
+  "neyse"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Evet, bitti! Aynaya bakabilirsiniz artık.",
+   "rd": "에벳, 비티! 아이나야 바카빌리르시니즈 아르특.",
+   "ko": "자, 끝났어요! 이제 거울 보셔도 돼요.",
+   "note": "ayna = 거울",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Bu… Bu benim istediğim saç değil ki.",
+   "rd": "부… 부 베님 이스테디임 사치 데일 키.",
+   "ko": "이건… 제가 원한 머리가 아닌데요.",
+   "note": "istediğim = 내가 원한",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nasıl değil? Fotoğraftakinin aynısını yaptım.",
+   "rd": "나슬 데일? 포토라프타키닌 아이느스느 얍틈.",
+   "ko": "어떻게 아니에요? 사진이랑 똑같이 했는데요.",
+   "note": "aynısı = 똑같은 것",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Fotoğrafta saç omuza geliyordu. Bu kulağımda!",
+   "rd": "포토라프타 사치 오무자 겔리요르두. 부 쿨라음다!",
+   "ko": "사진에선 머리가 어깨까지 왔어요. 이건 귀까지잖아요!",
+   "note": "omuz = 어깨 · kulak = 귀",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yüzünüze böylesi daha çok yakışıyor bence.",
+   "rd": "위쥐뉘제 뵈일레시 다하 촉 야크시요르 벤제.",
+   "ko": "얼굴엔 이게 훨씬 잘 어울리는 것 같아요.",
+   "note": "yakışıyor = 어울려요",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ben sadece uçlarından alın demiştim.",
+   "rd": "벤 사데제 우칠라른단 알른 데미시팀.",
+   "ko": "저는 끝만 다듬어 달라고 했잖아요.",
+   "note": "uçlarından almak = 끝만 다듬다",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Uçları çok yıpranmıştı. Almak zorunda kaldım.",
+   "rd": "우칠라르 촉 이읍란므시트. 알막 조룬다 칼듬.",
+   "ko": "끝이 너무 상해 있었어요. 자를 수밖에 없었어요.",
+   "note": "yıpranmış = 상한 · zorunda kaldım = 할 수밖에 없었어요",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "On beş santim mi yıpranmıştı? Yok artık!",
+   "rd": "온 베시 산팀 미 이읍란므시트? 욕 아르특!",
+   "ko": "15센티가 상해 있었다고요? 말도 안 돼요!",
+   "note": "santim = 센티",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Saç uzar, merak etmeyin. İki aya eski hâline gelir.",
+   "rd": "사치 우자르, 메락 에트메인. 이키 아야 에스키 할리네 겔리르.",
+   "ko": "머리는 자라요, 걱정 마세요. 두 달이면 원래대로 돼요.",
+   "note": "uzar = 자라요 · eski hâli = 원래 모습",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "İki ay mı? Yarın iş görüşmem var benim!",
+   "rd": "이키 아이 므? 야른 이시 괴뤼시멤 바르 베님!",
+   "ko": "두 달이요? 저 내일 면접이에요!",
+   "note": "iş görüşmesi = 면접",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "O zaman çok iyi oldu. Bu saç ciddi gösteriyor.",
+   "rd": "오 자만 촉 이이 올두. 부 사치 지디 괴스테리요르.",
+   "ko": "그럼 아주 잘됐네요. 이 머리는 진지해 보여요.",
+   "note": "ciddi = 진지한",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Neyse, olan oldu. Ama para vermeden önce biraz ağlayacağım.",
+   "rd": "네이세, 올란 올두. 아마 파라 베르메덴 왼제 비라즈 알라야자음.",
+   "ko": "됐어요, 이미 벌어진 일이죠. 근데 돈 내기 전에 좀 울게요.",
+   "note": "olan oldu = 이미 벌어진 일이야 · neyse = 됐어요",
+   "tags": [
+    "expr:neyse"
+   ],
+   "new": [],
+   "emotion": "sad"
+  }
+ ]
+}

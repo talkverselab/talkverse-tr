@@ -1,0 +1,189 @@
+{
+ "id": "r3_study_s03",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "시험 끝난 날, 답 맞춰 보다 싸우기",
+ "emoji": "📝",
+ "scene": "시험 끝난 날, 답 맞춰 보다 싸우기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "시험 끝난 날, 답 맞춰 보다 싸우기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "aynen",
+  "bak",
+  "yani",
+  "hadi"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sonunda bitti! Sınav nasıl geçti sence?",
+   "rd": "소눈다 비티! 스나브 나슬 게치티 센제?",
+   "ko": "드디어 끝났다! 시험 어땠던 것 같아?",
+   "note": "nasıl geçti = 어땠어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Fena değildi. Üçüncü soruya ne yazdın?",
+   "rd": "페나 데일디. 위췬쥐 소루야 네 야즈든?",
+   "ko": "나쁘지 않았어. 3번에 뭐라고 썼어?",
+   "note": "fena değil = 나쁘지 않아",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "B şıkkını işaretledim. Sen ne yaptın?",
+   "rd": "브 시크느 이샤레틀레딤. 센 네 얍튼?",
+   "ko": "B에 표시했어. 넌 뭐 했어?",
+   "note": "şık = 보기 · işaretlemek = 표시하다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ben C dedim. B olamaz ki!",
+   "rd": "벤 즈 데딤. 브 올라마즈 키!",
+   "ko": "난 C라고 했어. B일 리가 없는데!",
+   "note": "olamaz ki = 그럴 리가 없는데",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Neden olamasın? Kitapta aynen öyle yazıyordu.",
+   "rd": "네덴 올라마슨? 키탑타 아이넨 외일레 야즈요르두.",
+   "ko": "왜 안 돼? 책에 딱 그렇게 써 있었어.",
+   "note": "aynen öyle = 딱 그렇게",
+   "tags": [
+    "expr:aynen"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hayır, kitapta C yazıyordu. Ben dün okudum.",
+   "rd": "하이으르, 키탑타 즈 야즈요르두. 벤 뒨 오쿠둠.",
+   "ko": "아니야, 책엔 C라고 써 있었어. 나 어제 읽었어.",
+   "note": "okudum = 읽었어",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ben de bu sabah okudum! Daha yeni.",
+   "rd": "벤 데 부 사바흐 오쿠둠! 다하 예니.",
+   "ko": "나도 오늘 아침에 읽었어! 내가 더 최근이야.",
+   "note": "daha yeni = 더 최근",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tamam, kitaba bakalım. Kim haklı görelim.",
+   "rd": "타맘, 키타바 바칼름. 킴 하클르 괴렐림.",
+   "ko": "좋아, 책 보자. 누가 맞는지 보자고.",
+   "note": "kim haklı = 누가 맞는지",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bak, sayfa yüz on iki. Cevap… D mi?",
+   "rd": "박, 사이파 위즈 온 이키. 제밥… 드 미?",
+   "ko": "봐, 112쪽. 답은… D야?",
+   "note": "cevap = 답",
+   "tags": [
+    "expr:bak"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "D mi? İkimiz de yanlış yapmışız.",
+   "rd": "드 미? 이키미즈 데 얀르시 얍므시즈.",
+   "ko": "D라고? 우리 둘 다 틀렸네.",
+   "note": "ikimiz de = 우리 둘 다",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Yarım saat boşuna kavga ettik yani.",
+   "rd": "야름 사앗 보슈나 카브가 에틱 야니.",
+   "ko": "그러니까 30분을 괜히 싸운 거네.",
+   "note": "boşuna = 괜히 · kavga etmek = 싸우다",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "En azından beraber yanlış yaptık. Bu da bir şey.",
+   "rd": "엔 아즌단 베라베르 얀르시 얍특. 부 다 비르 셰이.",
+   "ko": "적어도 같이 틀렸잖아. 그것도 뭐라도 된 거지.",
+   "note": "en azından = 적어도",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Hadi, dördüncü soruya hiç bakmayalım.",
+   "rd": "하디, 되르뒨쥐 소루야 히치 박마얄름.",
+   "ko": "자, 4번은 아예 보지 말자.",
+   "note": "hiç bakmayalım = 아예 보지 말자",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

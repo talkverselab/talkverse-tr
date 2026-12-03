@@ -1,0 +1,130 @@
+{
+ "id": "r1_travel_s05",
+ "region": "R1",
+ "island": "travel",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "숙소 체크인, 와이파이 비밀번호",
+ "emoji": "🏨",
+ "scene": "숙소 체크인, 와이파이 비밀번호",
+ "speakers": {
+  "A": "{name}",
+  "B": "Resepsiyonist"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "숙소 체크인, 와이파이 비밀번호 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "iyi akşamlar",
+  "hoş geldiniz",
+  "teşekkürler"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "İyi akşamlar. Rezervasyonum var.",
+   "rd": "이이 악샴라르. 레제르바스요눔 바르.",
+   "ko": "안녕하세요. 예약했어요.",
+   "note": "iyi akşamlar = 저녁 인사",
+   "tags": [
+    "expr:iyi akşamlar",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hoş geldiniz. Adınız nedir?",
+   "rd": "호시 겔디니즈. 아드느즈 네디르?",
+   "ko": "어서 오세요. 성함이 어떻게 되세요?",
+   "note": "adınız nedir = 성함이 뭐예요",
+   "tags": [
+    "expr:hoş geldiniz"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "{name}. İki gece kalacağım.",
+   "rd": "{name}. 이키 게제 칼라자음.",
+   "ko": "{name}이요. 이틀 묵을 거예요.",
+   "note": "iki gece = 이틀 밤",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tamam, buldum. Odanız üçüncü katta.",
+   "rd": "타맘, 불둠. 오다느즈 위췬쥐 카타.",
+   "ko": "네, 찾았어요. 방은 3층입니다.",
+   "note": "buldum = 찾았어요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Teşekkürler. Wifi şifresi ne?",
+   "rd": "테셰퀴를레르. 이피 시프레시 네?",
+   "ko": "감사합니다. 와이파이 비밀번호가 뭐예요?",
+   "note": "şifre = 비밀번호",
+   "tags": [
+    "expr:teşekkürler"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Şifre: çayseverim. Hepsi küçük harf.",
+   "rd": "시프레 차이세베림. 헵시 퀴췩 하르프.",
+   "ko": "비밀번호는 'çayseverim'이에요. 전부 소문자요.",
+   "note": "çay severim = 차이를 좋아해요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Çay… severim? Ben de severim!",
+   "rd": "차이… 세베림? 벤 데 세베림!",
+   "ko": "차이를… 좋아해요? 저도 좋아해요!",
+   "note": "ben de = 저도",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "O zaman bir çay ikram edelim!",
+   "rd": "오 자만 비르 차이 익람 에델림!",
+   "ko": "그럼 차이 한 잔 대접할게요!",
+   "note": "ikram = 대접",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "r3_study_s02",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "조별 과제에 안 나오는 조원",
+ "emoji": "😤",
+ "scene": "조별 과제에 안 나오는 조원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "조별 과제에 안 나오는 조원 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bilmiyorum",
+  "bence",
+  "dur",
+  "yok artık"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Yine sadece ikimiz varız. Mert nerede?",
+   "rd": "이네 사데제 이키미즈 바르즈. 메르트 네레데?",
+   "ko": "또 우리 둘뿐이네. 메르트는 어디 있어?",
+   "note": "yine = 또",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Bilmiyorum. Mesaj attım, cevap vermedi.",
+   "rd": "빌미요룸. 메사즈 아틈, 제밥 베르메디.",
+   "ko": "몰라. 문자 보냈는데 답이 없어.",
+   "note": "mesaj atmak = 문자 보내다",
+   "tags": [
+    "expr:bilmiyorum"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bu üçüncü toplantı. Bir kere bile gelmedi.",
+   "rd": "부 위췬쥐 토플란트. 비르 케레 빌레 겔메디.",
+   "ko": "이번이 세 번째 모임이야. 한 번도 안 왔어.",
+   "note": "toplantı = 모임 · bir kere bile = 한 번도",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Belki bir sorunu vardır. Soralım mı?",
+   "rd": "벨키 비르 소루누 바르드르. 소랄름 므?",
+   "ko": "무슨 사정이 있을지도 몰라. 물어볼까?",
+   "note": "sorun = 문제, 사정",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ne sorunu? Dün gece parti fotoğrafı paylaştı.",
+   "rd": "네 소루누? 뒨 게제 파르티 포토라프 파일라시트.",
+   "ko": "사정은 무슨. 어젯밤에 파티 사진 올렸던데.",
+   "note": "paylaşmak = (사진을) 올리다",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Öyle mi? O zaman durum değişti.",
+   "rd": "외일레 미? 오 자만 두룸 데이시티.",
+   "ko": "그래? 그럼 얘기가 달라지네.",
+   "note": "durum değişti = 상황이 달라졌어",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hocaya söyleyelim mi? Notu bizimle aynı olmasın.",
+   "rd": "호자야 쇠일레옐림 미? 노투 비짐레 아이느 올마슨.",
+   "ko": "교수님께 말할까? 점수가 우리랑 같으면 안 되지.",
+   "note": "not = 점수",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Önce bir daha konuşalım bence. Son bir şans.",
+   "rd": "왼제 비르 다하 코누샬름 벤제. 손 비르 샨스.",
+   "ko": "난 먼저 한 번 더 얘기해 보자는 쪽이야. 마지막 기회.",
+   "note": "son bir şans = 마지막 기회",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sen çok iyi kalplisin. Dur, Mert yazıyor.",
+   "rd": "센 촉 이이 칼플리신. 두르, 메르트 야즈요르.",
+   "ko": "넌 너무 착해. 잠깐, 메르트한테 문자 온다.",
+   "note": "iyi kalpli = 착한",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ne diyor? \"Sunumu ben bitirdim\" mi?",
+   "rd": "네 디요르? \"수누무 벤 비티르딤\" 미?",
+   "ko": "뭐래? '발표 자료 내가 다 했어'라고?",
+   "note": "bitirdim = 끝냈어",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Evet! Bütün slaytları tek başına yapmış. Kırk sayfa.",
+   "rd": "에벳! 뷔튄 스라이틀라르 텍 바시나 얍므시. 크르크 사이파.",
+   "ko": "응! 슬라이드를 혼자 다 만들었대. 40쪽.",
+   "note": "tek başına = 혼자서",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Yok artık! Biz burada onu kötülüyorduk.",
+   "rd": "욕 아르특! 비즈 부라다 오누 쾨튈뤼요르둑.",
+   "ko": "말도 안 돼! 우린 여기서 걔 흉보고 있었는데.",
+   "note": "kötülemek = 흉보다",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Bu konuşma hiç olmadı, tamam mı?",
+   "rd": "부 코누시마 히치 올마드, 타맘 므?",
+   "ko": "이 대화는 없었던 거야, 알았지?",
+   "note": "hiç olmadı = 없었던 일이야",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

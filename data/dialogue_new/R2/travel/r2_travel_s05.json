@@ -1,0 +1,155 @@
+{
+ "id": "r2_travel_s05",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "숙소에 두고 온 물건 찾기",
+ "emoji": "🧳",
+ "scene": "숙소에 두고 온 물건 찾기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Resepsiyonist"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "숙소에 두고 온 물건 찾기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "buyurun",
+  "galiba",
+  "bir dakika",
+  "eyvah"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Alo, merhaba. Bu sabah otelinizden ayrıldım.",
+   "rd": "알로, 메르하바. 부 사바흐 오텔리니즈덴 아이를듬.",
+   "ko": "여보세요. 오늘 아침에 호텔에서 나왔는데요.",
+   "note": "ayrıldım = 떠났어요, 체크아웃했어요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Buyurun, nasıl yardımcı olabilirim?",
+   "rd": "부유룬, 나슬 야르듬즈 올라빌리림?",
+   "ko": "네, 어떻게 도와드릴까요?",
+   "note": "yardımcı olabilirim = 도와드릴 수 있어요",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Odada bir şey unuttum galiba.",
+   "rd": "오다다 비르 셰이 우누툼 갈리바.",
+   "ko": "방에 뭔가 두고 온 것 같아요.",
+   "note": "unuttum = 두고 왔어요",
+   "tags": [
+    "expr:galiba",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Oda numaranız kaçtı? Ne unuttunuz?",
+   "rd": "오다 누마라느즈 카치트? 네 우누투누즈?",
+   "ko": "방 번호가 몇 번이었죠? 뭘 두고 가셨어요?",
+   "note": "kaçtı = 몇 번이었죠",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Üç yüz beş. Mavi bir şarj aleti.",
+   "rd": "위치 위즈 베시. 마비 비르 샤르즈 알레티.",
+   "ko": "305호요. 파란색 충전기요.",
+   "note": "şarj aleti = 충전기",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bir dakika, kat görevlisine soruyorum.",
+   "rd": "비르 다키카, 캇 괴레블리시네 소루요룸.",
+   "ko": "잠깐만요, 층 담당자한테 물어볼게요.",
+   "note": "soruyorum = 물어볼게요",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Çok sağ olun. Bekliyorum.",
+   "rd": "촉 사 올룬. 베클리요룸.",
+   "ko": "정말 감사해요. 기다릴게요.",
+   "note": "bekliyorum = 기다릴게요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Şarj aleti yok. Ama bir pasaport bulmuşlar.",
+   "rd": "샤르즈 알레티 욕. 아마 비르 파사포르트 불무실라르.",
+   "ko": "충전기는 없대요. 근데 여권을 하나 찾았대요.",
+   "note": "bulmuşlar = 찾았대요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Pasaport mu? Eyvah, benim olabilir!",
+   "rd": "파사포르트 무? 에이바흐, 베님 올라빌리르!",
+   "ko": "여권이요? 헉, 제 것일 수도 있어요!",
+   "note": "olabilir = ~일 수도 있어요",
+   "tags": [
+    "expr:eyvah"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Evet, sizin. Şarj aleti de içindeymiş!",
+   "rd": "에벳, 시진. 샤르즈 알레티 데 이친데이미시!",
+   "ko": "네, 손님 거예요. 충전기도 그 안에 있었대요!",
+   "note": "içindeymiş = 안에 있었대요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "r1_friends_s01",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "언어교류앱 첫 메시지",
+ "emoji": "💬",
+ "scene": "언어교류앱 첫 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "chat",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "언어교류앱 첫 메시지 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "selam",
+  "hoş geldin",
+  "kusura bakma"
+ ],
+ "review": {
+  "draft": "claude 2026-12-03"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba! Ben {name}. Türkçe öğreniyorum.",
+   "rd": "메르하바! 벤 {name}. 튀르크체 외레니요룸.",
+   "ko": "안녕! 나는 {name}. 터키어 배우고 있어.",
+   "note": "öğreniyorum = 배우고 있어",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Selam {name}! Hoş geldin.",
+   "rd": "셀람 {name}! 호시 겔딘.",
+   "ko": "안녕 {name}! 환영해.",
+   "note": "selam = 안녕(친구끼리) · hoş geldin = 환영해",
+   "tags": [
+    "expr:selam",
+    "expr:hoş geldin"
+   ],
+   "new": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hoş bulduk! Yavaş yazıyorum, kusura bakma.",
+   "rd": "호시 불둑! 야바시 야즈요룸, 쿠수라 박마.",
+   "ko": "반가워! 내가 느리게 써, 미안.",
+   "note": "kusura bakma = 미안, 봐줘",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Sorun yok ya. Ben de {lang} öğreniyorum.",
+   "rd": "소룬 욕 야. 벤 데 {lang} 외레니요룸.",
+   "ko": "괜찮아. 나도 {lang} 배워.",
+   "note": "sorun yok = 괜찮아",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Gerçekten mi? Neden?",
+   "rd": "게르첵텐 미? 네덴?",
+   "ko": "진짜? 왜?",
+   "note": "neden = 왜",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dizi izliyorum. Çok izliyorum.",
+   "rd": "디지 이즐리요룸. 촉 이즐리요룸.",
+   "ko": "드라마 봐. 엄청 많이 봐.",
+   "note": "dizi = 드라마",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "O zaman ben Türkçe, sen {lang}!",
+   "rd": "오 자만 벤 튀르크체, 센 {lang}!",
+   "ko": "그럼 나는 터키어, 너는 {lang}!",
+   "note": "o zaman = 그럼",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Anlaştık! Yarın da yaz, tamam mı?",
+   "rd": "안라시특! 야른 다 야즈, 타맘 므?",
+   "ko": "좋아! 내일도 써, 알았지?",
+   "note": "anlaştık = 약속한 거다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:19"
+  }
+ ]
+}
