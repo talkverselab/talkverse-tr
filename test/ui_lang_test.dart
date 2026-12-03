@@ -40,7 +40,7 @@ void main() {
     await UiLang.set('en');
     expect(UiLang.chosen, isTrue);
     expect(tr('설정'), isNot('설정'));
-    expect(trf('{0}회', [3]), 'Session 3');
+    expect(trf('{0}회', [3]), 'Lesson 3');
     expect(tr('묶음에 없는 문장이에요'), '묶음에 없는 문장이에요');
     expect(tr('Merhaba'), 'Merhaba');
     await UiLang.set('ko');

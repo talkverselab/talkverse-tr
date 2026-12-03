@@ -17,8 +17,6 @@ MENU = Path(sys.argv[1] if len(sys.argv) > 1 else '~/talkverse/_shared/menu').ex
 HAN, PH = re.compile('[가-힣]'), re.compile(r'\{\d+\}')
 # 「한국어와 비교」 = 「내 언어와 비교」(국기 없음), 「한국어」 칩 = 뜻(학습자 언어) 켜기
 KEEP = {'🇰🇷 한국어와 비교', '한국어'}
-# 이 앱의 「{0}회」는 회차(몇째 과)인데 표가 「n번」으로 옮긴 언어
-KEEP_BY_CODE = {c: {'{0}회'} for c in ('de', 'fil', 'fr', 'it', 'km', 'my', 'nl', 'pt')}
 
 src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
 for path in sorted((ROOT / 'data/i18n/tr').glob('*.json')):
@@ -35,7 +33,7 @@ for path in sorted((ROOT / 'data/i18n/tr').glob('*.json')):
     for kind in ('s', 't'):
         for k in src[kind]:
             v = table.get(k)
-            if not v or k in KEEP or k in KEEP_BY_CODE.get(code, ()):
+            if not v or k in KEEP:
                 continue
             if sorted(PH.findall(k)) != sorted(PH.findall(v)) or HAN.search(v) or k.count('\n') != v.count('\n'):
                 bad.append((k, v))

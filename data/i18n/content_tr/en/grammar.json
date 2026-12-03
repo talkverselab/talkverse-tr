@@ -367,5 +367,7 @@
 "여권 주시겠어{요|1}?": "Would you {mind|1} giving me your passport?",
 "이 서류 작성해 주{세요|2}.": "Please fill this form {out|2}.",
 "와이파이 비밀번호 알려 주시겠어{요|1}?": "Could {you|1} tell me the Wi-Fi password?",
-"카드 뒷면에 있어요. 잘 보관하{세요|2}.": "It's on the back of the card. Please keep it {safe|2}."
+"카드 뒷면에 있어요. 잘 보관하{세요|2}.": "It's on the back of the card. Please keep it {safe|2}.",
+"나": "Me",
+"어느 거{를|1}? 흰 치즈{를|1}?": "Which {one|1}? The white {cheese|1}?"
 }
