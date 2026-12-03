@@ -376,7 +376,7 @@ class _Bubble extends StatelessWidget {
                 ]),
                 const SizedBox(height: 4),
                 // 내용어를 누르면 단어창
-                LemmaText(text: LearnerPrefs.fill(t.tl), lemmas: t.lemmas, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4)),
+                LemmaText(text: LearnerPrefs.fill(t.tl), lemmas: t.lemmas, level: d.region, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4)),
                 if (t.reading.isNotEmpty && t.reading != t.tl) Text(LearnerPrefs.fill(t.reading), style: const TextStyle(fontSize: 12, color: AppColors.ai, fontWeight: FontWeight.w700)),
                 if (t.rd.isNotEmpty) KoReadingText(LearnerPrefs.fill(t.rd, 'rd'), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                 const SizedBox(height: 3),

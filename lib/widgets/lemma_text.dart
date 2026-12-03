@@ -1,6 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
+import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../services/dialogue_service.dart';
@@ -12,7 +13,19 @@ class LemmaText extends StatefulWidget {
   final String text;
   final List<Lemma> lemmas;
   final TextStyle style;
-  const LemmaText({super.key, required this.text, required this.lemmas, required this.style});
+  /// 이 문장이 든 편의 단계(R0~R4). 주면 그 단계에서 새로 나오는 낱말에만 밑줄을 긋고,
+  /// 앞 단계에서 배운 것으로 치는 낱말은 「누적 단어 포함」을 켰을 때만 긋는다. 안 주면 단어장에 있는 말 전부.
+  final String? level;
+  const LemmaText({super.key, required this.text, required this.lemmas, required this.style, this.level});
+
+  /// 이 낱말이 그 단계에서 새 낱말인가 — 절벽 구간 R1~R5(= L0~L4)가 편의 단계보다 앞이면 누적 단어.
+  static bool isNew(String? wordRegion, String? level) {
+    final lv = RegExp(r'^R([0-4])$').firstMatch(level ?? '');
+    final wr = RegExp(r'^R([1-5])$').firstMatch(wordRegion ?? '');
+    if (lv == null || wr == null) return true; // 회화에만 나오는 말(conv)·단계 모름
+    final n = int.parse(lv.group(1)!);
+    return int.parse(wr.group(1)!) - 1 >= (n < 1 ? 1 : n); // R0·R1 편 = L1
+  }
 
   @override
   State<LemmaText> createState() => _LemmaTextState();
@@ -25,7 +38,13 @@ class _LemmaTextState extends State<LemmaText> {
   @override
   void initState() {
     super.initState();
+    CumWords.load();
+    CumWords.show.addListener(_onCum);
     _load();
+  }
+
+  void _onCum() {
+    if (mounted) setState(() {});
   }
 
   @override
@@ -49,6 +68,7 @@ class _LemmaTextState extends State<LemmaText> {
 
   @override
   void dispose() {
+    CumWords.show.removeListener(_onCum);
     _clearTaps();
     super.dispose();
   }
@@ -64,6 +84,7 @@ class _LemmaTextState extends State<LemmaText> {
       final i = text.indexOf(l.surface, at);
       if (i < 0) continue;
       if (w == null) continue; // 단어장에 없는 말은 앞뒤 글자와 함께 그대로 둔다
+      if (!CumWords.show.value && !LemmaText.isNew(w.region, widget.level)) continue; // 앞 단계 낱말은 「누적 단어 포함」일 때만
       if (i > at) spans.add(TextSpan(text: text.substring(at, i)));
       final tap = TapGestureRecognizer()..onTap = () => LemmaChips.showWord(context, w);
       _taps.add(tap);
@@ -76,5 +97,23 @@ class _LemmaTextState extends State<LemmaText> {
     }
     if (at < text.length) spans.add(TextSpan(text: text.substring(at)));
     return Text.rich(TextSpan(style: widget.style, children: spans));
+  }
+}
+
+/// 회화의 「누적 단어 포함」 — 켜면 앞 단계에서 배운 것으로 치는 낱말에도 밑줄을 긋고 누르면 단어창이 뜬다
+/// (자주 쓰는 문장·앞 단계를 건너뛴 사람용, vi 12-02 구현을 옮김). 기본 꺼짐.
+class CumWords {
+  CumWords._();
+  static const _key = 'show_cum_words';
+  static final ValueNotifier<bool> show = ValueNotifier<bool>(false);
+  static Future<void>? _loading;
+
+  static Future<void> load() => _loading ??= () async {
+        show.value = (await Prefs.getInstance()).getBool(_key) ?? false;
+      }();
+
+  static Future<void> toggle() async {
+    show.value = !show.value;
+    await (await Prefs.getInstance()).setBool(_key, show.value);
   }
 }

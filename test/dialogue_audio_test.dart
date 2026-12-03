@@ -1,3 +1,4 @@
+import 'package:turkish_universe/widgets/lemma_text.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:turkish_universe/screens/sense_course_screen.dart';
 import 'package:turkish_universe/services/dialogue_audio.dart';
@@ -41,5 +42,14 @@ void main() {
     DialogueService.applyTopics(null);
     expect(DialogueService.islands.first, 'survival');
     expect(DialogueService.islandKo.containsKey('chat'), isFalse);
+  });
+
+  test('누적 단어 — 편의 단계보다 앞 구간 낱말은 새 낱말이 아님', () {
+    expect(LemmaText.isNew('R1', 'R0'), isFalse); // L0 낱말, L1 편
+    expect(LemmaText.isNew('R2', 'R1'), isTrue); // L1 낱말, L1 편
+    expect(LemmaText.isNew('R2', 'R2'), isFalse); // L1 낱말, L2 편
+    expect(LemmaText.isNew('R4', 'R3'), isTrue); // L3 낱말, L3 편
+    expect(LemmaText.isNew('conv', 'R3'), isTrue); // 회화에만 나오는 말
+    expect(LemmaText.isNew('R1', null), isTrue); // 단계를 안 주면 옛 동작(전부 밑줄)
   });
 }
