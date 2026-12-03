@@ -104,16 +104,21 @@ class DialogueAudio {
   }
 
   /// 이 턴에 쓸 음성(지금 학습자 성별 판, 없으면 다른 판) — 녹음 문장이 대사와 다르면 null.
-  ({String key, int ms, String text})? line(String episode, DialogueTurn t) {
-    final v = _idx[episode]?[t.num];
+  ({String key, int ms, String text})? line(String episode, DialogueTurn t) => lineAt(episode, t.num, t.tl);
+
+  /// 묶음 [episode] 의 [num] 번째 줄 녹음 — 회화 턴 말고도 L0 문장(묶음 `l0`, 번호 = 문장 번호)이 같은 목록에 실린다.
+  ({String key, int ms, String text})? lineAt(String episode, int num, String text) {
+    final v = _idx[episode]?[num];
     if (v == null) return null;
     final l = v[LearnerPrefs.isFemale ? 'f' : 'm'] ?? v['m'] ?? v['f'];
-    return l != null && sameText(l.text, t.tl) ? l : null;
+    return l != null && sameText(l.text, text) ? l : null;
   }
 
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 기기 음성으로 넘긴다).
-  Future<bool> play(String episode, DialogueTurn t, {double rate = 1.0}) async {
-    final l = line(episode, t);
+  Future<bool> play(String episode, DialogueTurn t, {double rate = 1.0}) => playAt(episode, t.num, t.tl, rate: rate);
+
+  Future<bool> playAt(String episode, int num, String text, {double rate = 1.0}) async {
+    final l = lineAt(episode, num, text);
     if (l == null) return false;
     final my = ++_gen;
     try {
@@ -137,7 +142,7 @@ class DialogueAudio {
       }
       return true;
     } catch (e) {
-      debugPrint('DialogueAudio: 재생 실패 $episode/${t.num} $e');
+      debugPrint('DialogueAudio: 재생 실패 $episode/$num $e');
       return false;
     }
   }
@@ -158,4 +163,11 @@ Future<void> speakTurn(Dialogue d, DialogueTurn t, {double? ttsRate}) async {
   final rate = ((ttsRate ?? 0.45) / 0.45).clamp(0.5, 2.0).toDouble();
   if (await DialogueAudio.instance.play(d.id, t, rate: rate)) return;
   await TtsService.instance.speakAs(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'[（(][^)）]*[)）]'), ''), gender: d.voiceGender(t.speaker), rate: ttsRate);
+}
+
+/// L0 「자주 쓰는 문장」 한 줄 읽기: 서버 녹음(묶음 `l0`, 번호 = 문장 id `s012` 의 12)이 있고 문장이 같으면 그것, 아니면 기기 음성.
+Future<void> speakL0(String id, String tl) async {
+  final n = int.tryParse(id.replaceAll(RegExp(r'\D'), '')) ?? 0;
+  if (n > 0 && await DialogueAudio.instance.playAt('l0', n, tl)) return;
+  await TtsService.instance.speak(tl);
 }

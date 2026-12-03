@@ -78,4 +78,12 @@ void main() {
     }
     expect(some, greaterThan(DialogueService.instance.all.length * 0.9)); // 거의 모든 편에 문법 한 장이 나온다
   });
+
+  test('L0 문장 녹음: 묶음 l0 의 문장 번호로 찾고, 문장이 다르면 기기 음성으로 넘긴다', () {
+    final a = DialogueAudio.instance;
+    expect(a.apply('{"items":[{"episode":"l0","turn":5,"voice":"f","key":"audio/tr/l0/005_f.mp4","ms":700,"text":"Teşekkür ederim."}]}'), isTrue);
+    expect(a.lineAt('l0', 5, 'Teşekkür ederim.')?.key, 'audio/tr/l0/005_f.mp4');
+    expect(a.lineAt('l0', 5, 'Rica ederim.'), isNull);
+    expect(a.lineAt('l0', 6, 'Teşekkür ederim.'), isNull);
+  });
 }

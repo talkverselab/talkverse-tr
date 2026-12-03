@@ -8,9 +8,9 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
+import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
-import '../services/tts_service.dart';
 import '../services/usage.dart';
 
 /// L0 자주 쓰는 문장 — 하루 20문장, 2일차부터 맨 위에 누적 복습(필수). 베트남어앱 「L0 자주 쓰는 문장」 과정을 본보기로(2026-12-02).
@@ -200,7 +200,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -285,7 +285,7 @@ class _SentenceRow extends StatelessWidget {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppColors.line)),
           child: InkWell(
             borderRadius: BorderRadius.circular(12),
-            onTap: () => TtsService.instance.speak(item.tl),
+            onTap: () => speakL0(item.id, item.tl),
             child: Padding(
               padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
               child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -324,13 +324,13 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
   void _flip() {
     setState(() => _flipped = true);
-    TtsService.instance.speak(_q[_i].tl);
+    speakL0(_q[_i].id, _q[_i].tl);
   }
 
   void _next(bool known) {
@@ -370,7 +370,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
               child: InkWell(
                 key: const ValueKey('l0-card'),
                 borderRadius: BorderRadius.circular(16),
-                onTap: _flipped ? () => TtsService.instance.speak(x.tl) : _flip,
+                onTap: _flipped ? () => speakL0(x.id, x.tl) : _flip,
                 child: Center(
                   child: SingleChildScrollView(
                     padding: const EdgeInsets.all(20),
