@@ -1,0 +1,48 @@
+{
+ "id": "r1_friends_s01",
+ "model": "gemma4:31b-it-qat",
+ "src": {
+  "1": "Merhaba! Ben {name}. Türkçe öğreniyorum.",
+  "2": "Selam {name}! Hoş geldin.",
+  "3": "Hoş bulduk! Yavaş yazıyorum, kusura bakma.",
+  "4": "Sorun yok ya. Ben de {lang} öğreniyorum.",
+  "5": "Gerçekten mi? Neden?",
+  "6": "Dizi izliyorum. Çok izliyorum.",
+  "7": "O zaman birlikte çalışalım!",
+  "8": "Anlaştık! Yarın da yaz, tamam mı?"
+ },
+ "para": {
+  "1": [
+   "Selam! Ben {name}. Türkçe çalışıyorum.",
+   "Merhaba, {name} ben. Türkçe öğreniyorum."
+  ],
+  "2": [
+   "Selam, hoş geldin {name}!",
+   "{name}, selam, hoş geldin!"
+  ],
+  "3": [
+   "Hoş buldum! Yavaş yazıyorum, kusura bakma.",
+   "Teşekkürler! Biraz yavaşım, kusura bakma."
+  ],
+  "4": [
+   "Sıkıntı yok. Ben de {lang} öğreniyorum.",
+   "Önemli değil. Ben de {lang} çalışıyorum."
+  ],
+  "5": [
+   "Hadi ya, neden?",
+   "Sahi mi? Niye?"
+  ],
+  "6": [
+   "Dizileri seviyorum. Çok izliyorum.",
+   "Dizi izliyorum. Çok fazla izliyorum."
+  ],
+  "7": [
+   "Hadi beraber çalışalım!",
+   "O zaman beraber öğrenelim!"
+  ],
+  "8": [
+   "Tamamdır! Yarın yine yaz, olur mu?",
+   "Tamam! Yarın tekrar yaz, tamam mı?"
+  ]
+ }
+}

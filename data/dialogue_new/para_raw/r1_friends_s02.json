@@ -1,0 +1,48 @@
+{
+ "id": "r1_friends_s02",
+ "model": "gemma4:31b-it-qat",
+ "src": {
+  "1": "{name}? Sen misin?",
+  "2": "Evet, benim! Elif?",
+  "3": "Evet! Vay, sonunda tanıştık!",
+  "4": "Fotoğraftan farklısın.",
+  "5": "Nasıl yani? İyi mi, kötü mü?",
+  "6": "İyi, iyi! Daha güzelsin.",
+  "7": "Hadi ya! Türkçen çok iyi olmuş.",
+  "8": "Bunu dün ezberledim."
+ },
+ "para": {
+  "1": [
+   "{name}? Sen mi geldin?",
+   "{name}? Sen miydin?"
+  ],
+  "2": [
+   "Evet, benim! Sen Elif misin?",
+   "Evet, öyle! Elif, sen misin?"
+  ],
+  "3": [
+   "Evet! Vay, nihayet tanıştık!",
+   "Evet! Vay, görüşebildik sonunda!"
+  ],
+  "4": [
+   "Fotoğraftakine benzemiyorsun.",
+   "Resimden biraz farklı görünüyorsun."
+  ],
+  "5": [
+   "Ne demek yani? İyi mi?",
+   "Yani nasıl? Güzel mi, kötü mü?"
+  ],
+  "6": [
+   "İyi, gerçekten! Çok daha güzelsin.",
+   "İyi anlamda! Daha güzelsin."
+  ],
+  "7": [
+   "Hadi ya! Türkçen çok gelişmiş.",
+   "Hadi ya! Türkçen bayağı iyi olmuş."
+  ],
+  "8": [
+   "Bunu dün akşam ezberledim.",
+   "Dün bunu ezberledim sadece."
+  ]
+ }
+}
