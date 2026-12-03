@@ -439,7 +439,7 @@ class _WordTileState extends State<_WordTile> {
                           ),
                         ),
                       ),
-                      if (word.rd.isNotEmpty && !hideTx)
+                      if (word.rd.isNotEmpty && !hideTx && UiLang.code == 'ko')
                         KoReadingText(
                           word.rd,
                           style: const TextStyle(
@@ -521,7 +521,7 @@ class _WordDetailSheet extends StatelessWidget {
                 height: 1.3,
               ),
             ),
-            if (word.rd.isNotEmpty) ...[
+            if (word.rd.isNotEmpty && UiLang.code == 'ko') ...[
               const SizedBox(height: 6),
               KoReadingText(
                 word.rd,
@@ -625,7 +625,7 @@ class _WordRowState extends State<_WordRow> {
                         ),
                       ),
                       const SizedBox(height: 2),
-                      if (word.rd.isNotEmpty && !hideTx)
+                      if (word.rd.isNotEmpty && !hideTx && UiLang.code == 'ko')
                         KoReadingText(
                           word.rd,
                           style: const TextStyle(

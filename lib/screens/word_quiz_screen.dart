@@ -170,7 +170,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         ),
         const SizedBox(height: 8),
         Text(tr(q.spelling ? '터키어로 바르게 쓴 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
-        if (_picked != null && w.rd.isNotEmpty) ...[
+        if (_picked != null && w.rd.isNotEmpty && UiLang.code == 'ko') ...[
           const SizedBox(height: 4),
           Text(q.spelling ? '${w.tx} · ${w.rd}' : w.rd, style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w700)),
         ],

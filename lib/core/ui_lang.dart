@@ -108,10 +108,19 @@ class UiLang {
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
-    try {
-      final f = await _contentFile(code);
-      if (f.existsSync()) texts.add(await f.readAsString());
-    } catch (_) {}
+    // 뜻풀이는 영어 묶음을 밑에 깔고 고른 언어 것을 덮는다 — 아직 그 언어 뜻풀이가 없으면 영어로 보인다.
+    final content = <String, String>{};
+    for (final c in {'en', code}) {
+      try {
+        final f = await _contentFile(c);
+        if (!f.existsSync()) continue;
+        final j = json.decode(await f.readAsString()) as Map<String, dynamic>;
+        (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+          if (v is String && v.isNotEmpty) content[k] = v;
+        });
+      } catch (_) {}
+    }
+    s.addAll(content);
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -142,7 +151,10 @@ class UiLang {
     }
     _s = s;
     _t = t;
-    if (fetch) _fetchContent(code).ignore();
+    if (fetch) {
+      _fetchContent(code).ignore();
+      if (code != 'en') _fetchContent('en').ignore();
+    }
   }
 
   /// 학습 자료 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 고른 언어 것만, 서버 자리
@@ -172,7 +184,7 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load0(fetch: false);
+      if (c == code || c == 'en') await _load0(fetch: false);
     } catch (_) {
       /* 없거나 끊기면 다음에 */
     }

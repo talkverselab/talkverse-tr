@@ -12,6 +12,9 @@ class KoReadingPrefs {
   /// 기본 **미표시**(사용자 지시 2026-11-07, 일본어앱 후리가나와 같은 원칙).
   static final ValueNotifier<bool> show = ValueNotifier<bool>(false);
 
+  /// 한글 독음은 한국어 화면에서만 — 다른 화면 언어를 고른 사람에게 한글 소리 표기는 읽을 수 없는 글자다.
+  static bool get on => show.value && UiLang.code == 'ko';
+
   static Future<void> load() async {
     final p = await Prefs.getInstance();
     show.value = p.getBool(_key) ?? false;
@@ -40,6 +43,7 @@ class KoReadingToggleAction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (UiLang.code != 'ko') return const SizedBox.shrink();
     final base = IconTheme.of(context).color ??
         Theme.of(context).colorScheme.onSurface;
     return ValueListenableBuilder<bool>(
@@ -89,7 +93,7 @@ class KoReadingText extends StatelessWidget {
     return ValueListenableBuilder<bool>(
       valueListenable: KoReadingPrefs.show,
       builder: (context, on, _) {
-        if (!on) return const SizedBox.shrink();
+        if (!on || UiLang.code != 'ko') return const SizedBox.shrink();
         return Text(reading, textAlign: textAlign, style: style);
       },
     );

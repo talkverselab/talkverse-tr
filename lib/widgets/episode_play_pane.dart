@@ -43,7 +43,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   bool _playing = false;
   double _rate = 1.0; // 0.75 / 1.0 / 1.25
   bool _showKana = true;
-  bool get _showRd => KoReadingPrefs.show.value; // 독음은 전역 설정 하나(기본 미표시)
+  bool get _showRd => KoReadingPrefs.on; // 독음은 전역 설정 하나(기본 미표시)
   bool _showKo = true;
   int _session = 0; // 재생 루프 세대(중단 판별)
   bool _done = false; // 완주 연출 표시
