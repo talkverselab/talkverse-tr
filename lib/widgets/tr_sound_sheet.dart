@@ -263,7 +263,7 @@ class _TrSoundBodyState extends State<TrSoundBody> {
         const SizedBox(height: 14),
         _section(
           tr('🇰🇷 한국어와 비교'),
-          trf('비슷한 소리: {0}\n\n{1}', [l.korSim, l.korDiff]),
+          trf('비슷한 소리: {0}\n\n{1}', [tr(l.korSim), tr(l.korDiff)]),
           color,
         ),
       ],

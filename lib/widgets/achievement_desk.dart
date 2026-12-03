@@ -92,6 +92,21 @@ class _WeekLine extends StatelessWidget {
   }
 }
 
+/// 일요일의 「일」은 주제 「일」(work)과 원문이 같아 번역 언어에서는 따로 적는다.
+const _sunday = {
+  'en': 'Sun', 'ja': '日', 'zh-Hant': '週日', 'zh': '周日', 'th': 'อา.', 'id': 'Min', 'ms': 'Ahd', 'fil': 'Lin',
+  'my': 'နွေ', 'km': 'អា', 'lo': 'ອາ', 'hi': 'रवि', 'uz': 'Ya', 'kk': 'Жс', 'mn': 'Ня', 'es': 'dom',
+  'pt': 'Dom', 'de': 'So', 'fr': 'dim.', 'it': 'Dom', 'nl': 'zo', 'vi': 'CN',
+};
+
+String _dayName(List<String> names, int weekday) {
+  if (weekday == DateTime.sunday) {
+    final s = _sunday[UiLang.code];
+    if (s != null) return s;
+  }
+  return tr(names[weekday - 1]);
+}
+
 class _WeekDots extends StatelessWidget {
   final AchievementService a;
   const _WeekDots({required this.a});
@@ -111,7 +126,7 @@ class _WeekDots extends StatelessWidget {
                   margin: const EdgeInsets.symmetric(horizontal: 3),
                   alignment: Alignment.center,
                   decoration: BoxDecoration(color: n > 0 ? AppColors.beni.withValues(alpha: 0.14) : AppColors.washi, border: Border.all(color: n > 0 ? AppColors.beni : AppColors.line), borderRadius: BorderRadius.circular(8)),
-                  child: Text(tr(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(_dayName(names, DateTime.parse(d).weekday), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 const SizedBox(height: 3),
                 Text(n > 0 ? trf('{0}편', [n]) : ' ', style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w800, color: AppColors.beni)),
