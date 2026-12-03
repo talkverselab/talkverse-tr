@@ -1,0 +1,124 @@
+{
+ "id": "r1_travel_s06",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "페리에서 옆자리 사람과 한마디",
+ "emoji": "⛴️",
+ "scene": "페리에서 옆자리 사람과 한마디",
+ "speakers": {
+  "A": "{name}",
+  "B": "Yolcu"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "페리에서 옆자리 사람과 한마디 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "pardon",
+  "buyurun"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Pardon, burası boş mu?",
+   "rd": "파르돈, 부라스 보시 무?",
+   "ko": "실례지만, 여기 비었어요?",
+   "note": "burası boş mu = 자리 물을 때",
+   "tags": [
+    "expr:pardon",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Boş, buyurun oturun.",
+   "rd": "보시, 부유룬 오투룬.",
+   "ko": "비었어요, 앉으세요.",
+   "note": "buyurun oturun = 앉으세요",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sağ olun. Dünyanın en güzel manzarası!",
+   "rd": "사 올룬. 뒨야는 엔 귀젤 만자라스!",
+   "ko": "감사해요. 세상에서 제일 멋진 경치네요!",
+   "note": "dünya = 세상",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Evet. İlk defa mı?",
+   "rd": "에벳. 일크 데파 므?",
+   "ko": "네. 처음이세요?",
+   "note": "ilk defa = 처음",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Evet, ilk defa. Martılar çok yakın!",
+   "rd": "에벳, 일크 데파. 마르틀라르 촉 야큰!",
+   "ko": "네, 처음이에요. 갈매기가 엄청 가까워요!",
+   "note": "martı = 갈매기",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dikkat edin, gelip simidinizi alırlar!",
+   "rd": "디캇 에딘, 겔립 시미디니지 알르를라르!",
+   "ko": "조심하세요, 와서 시미트 뺏어 가요!",
+   "note": "gelip = 와서",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Eyvah, aldı bile! Polis yok mu?",
+   "rd": "에이바흐, 알드 빌레! 폴리스 욕 무?",
+   "ko": "헉, 벌써 가져갔어요! 경찰 없어요?",
+   "note": "polis = 경찰 · bile = 벌써",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hoş geldiniz İstanbul'a!",
+   "rd": "호시 겔디니즈 이스탄불라!",
+   "ko": "이스탄불에 오신 걸 환영해요!",
+   "note": "hoş geldiniz = 환영해요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "r2_life_s06",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "윗집 소음, 조심스럽게 말 꺼내기",
+ "emoji": "🔊",
+ "scene": "윗집 소음, 조심스럽게 말 꺼내기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Komşu"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "윗집 소음, 조심스럽게 말 꺼내기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "iyi akşamlar",
+  "tabii",
+  "özür dilerim"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "İyi akşamlar. Ben alt kattaki komşunuzum.",
+   "rd": "이이 악샴라르. 벤 알트 카타키 콤슈누줌.",
+   "ko": "안녕하세요. 저 아래층 이웃이에요.",
+   "note": "alt kat = 아래층",
+   "tags": [
+    "expr:iyi akşamlar"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Aa, hoş geldiniz! Buyurun, içeri girin.",
+   "rd": "아아, 호시 겔디니즈! 부유룬, 이체리 기린.",
+   "ko": "어머, 어서 오세요! 들어오세요.",
+   "note": "içeri girin = 들어오세요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sağ olun, rahatsız etmeyeyim. Ufak bir mesele var.",
+   "rd": "사 올룬, 라하트스즈 에트메예임. 우팍 비르 메셀레 바르.",
+   "ko": "감사해요, 폐 끼치지 않을게요. 작은 일이 하나 있어서요.",
+   "note": "ufak = 작은 · mesele = 일, 문제",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tabii, buyurun. Bir sorun mu var?",
+   "rd": "타비이, 부유룬. 비르 소룬 무 바르?",
+   "ko": "그럼요, 말씀하세요. 무슨 문제 있어요?",
+   "note": "bir sorun mu var = 문제 있어요?",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Geceleri ses geliyor. Ses yüzünden uyuyamıyorum.",
+   "rd": "게젤레리 세스 겔리요르. 세스 위쥔덴 우유야므요룸.",
+   "ko": "밤에 소리가 나요. 소리 때문에 잠을 못 자요.",
+   "note": "… yüzünden = ~ 때문에",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Eyvah! Çok özür dilerim. Oğlum davul çalıyor.",
+   "rd": "에이바흐! 촉 외쥐르 딜레림. 올룸 다불 찰르요르.",
+   "ko": "어머나! 정말 죄송해요. 아들이 드럼을 쳐요.",
+   "note": "özür dilerim = 죄송해요 · davul = 북, 드럼",
+   "tags": [
+    "expr:özür dilerim"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Davul mu? Ben televizyon sanıyordum, şaşırdım!",
+   "rd": "다불 무? 벤 텔레비즈욘 사느요르둠, 샤시르듬!",
+   "ko": "드럼이요? 전 텔레비전인 줄 알았어요, 놀랐네요!",
+   "note": "şaşırmak = 놀라다",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Keşke öyle olsa… Saat ondan sonra çalmasın.",
+   "rd": "케시케 외일레 올사… 사앗 온단 손라 찰마슨.",
+   "ko": "그랬으면 좋겠네요… 10시 넘어선 못 치게 할게요.",
+   "note": "keşke = ~면 좋을 텐데",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Çok sevinirim. Aslında oldukça iyi çalıyor!",
+   "rd": "촉 세비니림. 아슬른다 올둑차 이이 찰르요르!",
+   "ko": "그럼 정말 좋죠. 사실 꽤 잘 치긴 해요!",
+   "note": "oldukça = 꽤",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ona söylemeyin, daha çok çalar!",
+   "rd": "오나 쇠일레메인, 다하 촉 찰라르!",
+   "ko": "걔한테 말하지 마세요, 더 쳐요!",
+   "note": "söylemeyin = 말하지 마세요",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

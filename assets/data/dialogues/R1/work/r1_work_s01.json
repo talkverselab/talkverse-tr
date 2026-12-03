@@ -1,0 +1,127 @@
+{
+ "id": "r1_work_s01",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "work_abroad"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "출근 첫날 동료와 인사",
+ "emoji": "🖥️",
+ "scene": "출근 첫날 동료와 인사",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "mixed",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "출근 첫날 동료와 인사 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "günaydın",
+  "hoş geldin",
+  "hoş bulduk"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Günaydın! Yeni gelen sen misin?",
+   "rd": "귀나이든! 예니 겔렌 센 미신?",
+   "ko": "좋은 아침! 새로 온 사람이 너야?",
+   "note": "yeni gelen = 새로 온 사람",
+   "tags": [
+    "expr:günaydın"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Günaydın. Evet, ben {name}.",
+   "rd": "귀나이든. 에벳, 벤 {name}.",
+   "ko": "좋은 아침이에요. 네, {name}이에요.",
+   "note": "ben … = 저는 …",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ben Emre. Hoş geldin!",
+   "rd": "벤 엠레. 호시 겔딘!",
+   "ko": "난 에므레. 환영해!",
+   "note": "hoş geldin = 환영해",
+   "tags": [
+    "expr:hoş geldin"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hoş bulduk. Masam hangisi?",
+   "rd": "호시 불둑. 마삼 한기시?",
+   "ko": "반갑습니다. 제 자리가 어디예요?",
+   "note": "hangisi = 어느 것",
+   "tags": [
+    "expr:hoş bulduk",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Şu, pencerenin yanı. En güzel yer.",
+   "rd": "슈, 펜제레닌 야느. 엔 귀젤 예르.",
+   "ko": "저기, 창가. 제일 좋은 자리야.",
+   "note": "en güzel = 제일 좋은",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Gerçekten mi? Çok şanslıyım!",
+   "rd": "게르첵텐 미? 촉 샨슬르이음!",
+   "ko": "정말요? 저 운 좋네요!",
+   "note": "şanslıyım = 운이 좋아요",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Kahve makinesi de yanında. Yani herkes gelir.",
+   "rd": "카흐베 마키네시 데 야는다. 야니 헤르케스 겔리르.",
+   "ko": "커피 머신도 옆에 있어. 그래서 다들 와.",
+   "note": "yani = 그러니까",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Olsun. Oturup herkesle tanışırım!",
+   "rd": "올순. 오투룹 헤르케슬레 타느시름!",
+   "ko": "괜찮아요. 앉아서 다들 만나죠 뭐!",
+   "note": "oturup = 앉아서",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

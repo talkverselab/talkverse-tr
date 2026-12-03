@@ -1,0 +1,115 @@
+{
+ "id": "r1_study_s03",
+ "region": "R1",
+ "island": "study",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "선생님께 다시 말해 달라고 하기",
+ "emoji": "🧑‍🏫",
+ "scene": "선생님께 다시 말해 달라고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Öğretmen"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "선생님께 다시 말해 달라고 하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hocam",
+  "tekrar eder misiniz",
+  "yavaş lütfen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Evet, sıra sizde. Okuyun lütfen.",
+   "rd": "에벳, 스라 시즈데. 오쿠윤 뤼트펜.",
+   "ko": "자, 이제 차례예요. 읽어 보세요.",
+   "note": "sıra sizde = 당신 차례예요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hocam, anlamadım. Tekrar eder misiniz?",
+   "rd": "호잠, 안라마듬. 텍라르 에데르 미시니즈?",
+   "ko": "선생님, 못 알아들었어요. 다시 말씀해 주시겠어요?",
+   "note": "hocam = 선생님 · tekrar eder misiniz = 다시 말씀해 주시겠어요",
+   "tags": [
+    "expr:hocam",
+    "expr:tekrar eder misiniz",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tabii. Sayfa on, ikinci cümle.",
+   "rd": "타비이. 사이파 온, 이킨지 쥠레.",
+   "ko": "그럼요. 10쪽, 둘째 문장이요.",
+   "note": "sayfa = 쪽",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Yavaş lütfen. Sayfa kaç?",
+   "rd": "야바시 뤼트펜. 사이파 카치?",
+   "ko": "천천히요. 몇 쪽이요?",
+   "note": "yavaş lütfen = 천천히요",
+   "tags": [
+    "expr:yavaş lütfen"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "On. Bir, sıfır diye yazılır.",
+   "rd": "온. 비르, 스프르 디예 야즐르르.",
+   "ko": "10이요. 1, 0이라고 써요.",
+   "note": "yazılır = 쓰인다, 그렇게 쓴다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam, buldum! Okuyorum.",
+   "rd": "타맘, 불둠! 오쿠요룸.",
+   "ko": "네, 찾았어요! 읽을게요.",
+   "note": "buldum = 찾았어요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Aferin! Gördüğünüz gibi çok kolay.",
+   "rd": "아페린! 괴르뒤위뉘즈 기비 촉 콜라이.",
+   "ko": "잘했어요! 보다시피 아주 쉽죠.",
+   "note": "gördüğünüz gibi = 보다시피",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "r3_work_s04",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work_abroad"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "그만두려는 동료 붙잡기",
+ "emoji": "🚪",
+ "scene": "그만두려는 동료 붙잡기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "그만두려는 동료 붙잡기 — 핵심 표현 1개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bir dakika"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Emre, doğru mu? İstifa ediyormuşsun.",
+   "rd": "엠레, 도루 무? 이스티파 에디요르무시순.",
+   "ko": "에므레, 진짜야? 그만둔다며.",
+   "note": "istifa etmek = 그만두다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Kimden duydun? Daha kimseye söylemedim.",
+   "rd": "킴덴 두이둔? 다하 킴세예 쇠일레메딤.",
+   "ko": "누구한테 들었어? 아직 아무한테도 말 안 했는데.",
+   "note": "kimden duydun = 누구한테 들었어",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Masanda kutu gördüm. Anlamak zor değil.",
+   "rd": "마산다 쿠투 괴르뒴. 안라막 조르 데일.",
+   "ko": "네 책상에 상자 있는 거 봤어. 알아채기 어렵지 않아.",
+   "note": "kutu = 상자",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Evet, doğru. Ay sonunda gidiyorum.",
+   "rd": "에벳, 도루. 아이 소눈다 기디요룸.",
+   "ko": "응, 맞아. 월말에 나가.",
+   "note": "ay sonunda = 월말에",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Neden ama? Müdürle mi tartıştın?",
+   "rd": "네덴 아마? 뮈뒤를레 미 타르트시튼?",
+   "ko": "근데 왜? 팀장님이랑 싸웠어?",
+   "note": "tartışmak = 다투다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Yok, kimseyle sorunum yok. Sadece yoruldum.",
+   "rd": "욕, 킴세일레 소루눔 욕. 사데제 요룰둠.",
+   "ko": "아니, 누구랑도 문제 없어. 그냥 지쳤어.",
+   "note": "yoruldum = 지쳤어",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yorulduysan izin al. Gitmek zorunda değilsin.",
+   "rd": "요룰두이산 이진 알. 기트멕 조룬다 데일신.",
+   "ko": "지쳤으면 휴가를 내. 꼭 떠나야 하는 건 아니잖아.",
+   "note": "zorunda değilsin = 꼭 그럴 필요 없어",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "İzin yetmez. Başka bir şey yapmak istiyorum.",
+   "rd": "이진 예트메즈. 바시카 비르 셰이 얍막 이스티요룸.",
+   "ko": "휴가로는 안 돼. 다른 일을 하고 싶어.",
+   "note": "yetmez = 충분하지 않아",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ne mesela? Hiç anlatmadın bana.",
+   "rd": "네 메셀라? 히치 안라트마든 바나.",
+   "ko": "예를 들면? 나한테 한 번도 얘기 안 했잖아.",
+   "note": "mesela = 예를 들면",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Küçük bir kafe açmak. Yıllardır hayalim, kariyer falan istemiyorum.",
+   "rd": "퀴췩 비르 카페 아치막. 이을라르드르 하얄림, 카리예르 팔란 이스테미요룸.",
+   "ko": "작은 카페를 여는 거. 몇 년째 꿈이야, 출세 같은 건 바라지 않아.",
+   "note": "kariyer = 경력, 출세",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Kafe mi? Sen çay bile yapamazsın ki!",
+   "rd": "카페 미? 센 차이 빌레 야파마즈슨 키!",
+   "ko": "카페? 넌 차이도 못 끓이잖아!",
+   "note": "bile = ~조차",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "O yüzden sana ihtiyacım var. Ortak olur musun?",
+   "rd": "오 위즈덴 사나 이흐티야즘 바르. 오르탁 올루르 무순?",
+   "ko": "그래서 네가 필요해. 동업할래?",
+   "note": "ortak = 동업자 · ihtiyacım var = 필요해",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Bir dakika, beni de mi istifa ettiriyorsun?",
+   "rd": "비르 다키카, 베니 데 미 이스티파 에티리요르순?",
+   "ko": "잠깐, 나까지 그만두게 하려는 거야?",
+   "note": "istifa ettirmek = 그만두게 하다",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Düşün sadece. Cevabı yarın çay içerken ver.",
+   "rd": "뒤쉰 사데제. 제바브 야른 차이 이체르켄 베르.",
+   "ko": "생각만 해 봐. 대답은 내일 차이 마시면서 해.",
+   "note": "cevap = 대답",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

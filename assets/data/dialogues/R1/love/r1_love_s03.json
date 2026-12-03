@@ -1,0 +1,136 @@
+{
+ "id": "r1_love_s03",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "「오늘 예쁘다」에 대답 못 하는 순간",
+ "emoji": "😳",
+ "scene": "「오늘 예쁘다」에 대답 못 하는 순간",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "「오늘 예쁘다」에 대답 못 하는 순간 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "şey",
+  "teşekkürler",
+  "yani",
+  "anladım",
+  "utanıyorum"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}! Bugün çok iyi görünüyorsun.",
+   "rd": "{name}! 부귄 촉 이이 괴뤼뉘요르순.",
+   "ko": "{name}! 오늘 되게 멋있다.",
+   "note": "iyi görünüyorsun = 좋아 보인다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ben mi? Şey…",
+   "rd": "벤 미? 셰이…",
+   "ko": "내가? 저기…",
+   "note": "şey = 저기…",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Evet, sen. Bu renk sana yakışmış.",
+   "rd": "에벳, 센. 부 렌크 사나 야크시므시.",
+   "ko": "응, 너. 이 색 너한테 잘 어울려.",
+   "note": "yakışmış = 잘 어울리네",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Teşekkürler. Sen de…",
+   "rd": "테셰퀴를레르. 센 데…",
+   "ko": "고마워. 너도…",
+   "note": "sen de = 너도",
+   "tags": [
+    "expr:teşekkürler"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ben de ne?",
+   "rd": "벤 데 네?",
+   "ko": "나도 뭐?",
+   "note": "ben de ne = 나도 뭐?(말끝을 재촉할 때)",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sen de… Yani… çok…",
+   "rd": "센 데… 야니… 촉…",
+   "ko": "너도… 그러니까… 엄청…",
+   "note": "yani = 그러니까",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tamam, anladım. Yüzün kıpkırmızı!",
+   "rd": "타맘, 안라듬. 위쥔 큽크르므즈!",
+   "ko": "됐어, 알았어. 너 얼굴 새빨개!",
+   "note": "kıpkırmızı = 새빨간",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Utanıyorum! Bakma öyle!",
+   "rd": "우타느요룸! 박마 외일레!",
+   "ko": "부끄러워! 그렇게 보지 마!",
+   "note": "utanıyorum = 부끄러워",
+   "tags": [
+    "expr:utanıyorum"
+   ],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

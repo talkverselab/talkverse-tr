@@ -1,0 +1,189 @@
+{
+ "id": "r3_life_s01",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "집주인이 보증금을 안 돌려주려 할 때",
+ "emoji": "🔑",
+ "scene": "집주인이 보증금을 안 돌려주려 할 때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ev sahibi"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "집주인이 보증금을 안 돌려주려 할 때 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "buyurun",
+  "bir dakika",
+  "kusura bakmayın",
+  "önemli değil",
+  "görüşürüz"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba, depozitoyu konuşmak için aradım.",
+   "rd": "메르하바, 데포지토유 코누시막 이친 아라듬.",
+   "ko": "안녕하세요, 보증금 얘기하려고 전화드렸어요.",
+   "note": "depozito = 보증금 · aradım = 전화했어요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Buyurun {name}. Evi ne zaman boşaltıyorsunuz?",
+   "rd": "부유룬 {name}. 에비 네 자만 보샬트요르수누즈?",
+   "ko": "네 {name}. 집은 언제 비우세요?",
+   "note": "boşaltmak = 비우다",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ayın sonunda çıkıyorum. Depozitoyu o gün alabilir miyim?",
+   "rd": "아이은 소눈다 츠크요룸. 데포지토유 오 귄 알라빌리르 미임?",
+   "ko": "월말에 나가요. 보증금을 그날 받을 수 있을까요?",
+   "note": "ayın sonunda = 월말에",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Önce eve bir bakmam lazım. Zarar var mı?",
+   "rd": "왼제 에베 비르 박맘 라즘. 자라르 바르 므?",
+   "ko": "먼저 집을 한번 봐야 해요. 망가진 데 있어요?",
+   "note": "zarar = 손해, 망가진 곳",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hiçbir şey yok. Banyo, mutfak, her şey ilk günkü gibi.",
+   "rd": "히치비르 셰이 욕. 반요, 무트팍, 헤르 셰이 일크 귄퀴 기비.",
+   "ko": "아무것도 없어요. 욕실, 부엌, 전부 첫날 그대로예요.",
+   "note": "banyo = 욕실",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Duvarlar nasıl? Boya gerekiyor mu?",
+   "rd": "두바를라르 나슬? 보야 게레키요르 무?",
+   "ko": "벽은 어때요? 칠해야 하나요?",
+   "note": "boya = 페인트칠",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Duvarlar temiz. İsterseniz önceden fotoğraf göndereyim.",
+   "rd": "두바를라르 테미즈. 이스테르세니즈 왼제덴 포토라프 괸데레임.",
+   "ko": "벽은 깨끗해요. 원하시면 미리 사진 보내 드릴게요.",
+   "note": "önceden = 미리",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Fotoğraf yetmez. Bir de mutfak dolabı vardı.",
+   "rd": "포토라프 예트메즈. 비르 데 무트팍 돌라브 바르드.",
+   "ko": "사진으로는 안 돼요. 그리고 부엌 찬장 건이 있었죠.",
+   "note": "yetmez = 충분하지 않아요",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "O dolap ben gelmeden önce kırıktı. Sözleşmede yazıyor.",
+   "rd": "오 돌랍 벤 겔메덴 왼제 크륵트. 쇠즐레시메데 야즈요르.",
+   "ko": "그 찬장은 제가 오기 전부터 부서져 있었어요. 계약서에 써 있어요.",
+   "note": "sözleşme = 계약서 · kırık = 부서진",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Öyle mi? Bir dakika, sözleşmeye bakayım.",
+   "rd": "외일레 미? 비르 다키카, 쇠즐레시메예 바카이음.",
+   "ko": "그래요? 잠깐만요, 계약서 좀 볼게요.",
+   "note": "bakayım = 볼게요",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Üçüncü sayfada, sizin imzanızla. Bekliyorum.",
+   "rd": "위췬쥐 사이파다, 시진 임자느즐라. 베클리요룸.",
+   "ko": "3쪽에 있어요, 사장님 서명이랑요. 기다릴게요.",
+   "note": "imza = 서명",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Haklısınız, yazıyormuş. Kusura bakmayın, unutmuşum.",
+   "rd": "하클르스느즈, 야즈요르무시. 쿠수라 박마이은, 우누트무슘.",
+   "ko": "맞네요, 써 있네요. 죄송해요, 잊고 있었어요.",
+   "note": "haklısınız = 맞는 말씀이에요",
+   "tags": [
+    "expr:kusura bakmayın"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Önemli değil. O zaman ayın sonunda görüşürüz!",
+   "rd": "외넴리 데일. 오 자만 아이은 소눈다 괴뤼쉬뤼즈!",
+   "ko": "괜찮아요. 그럼 월말에 봬요!",
+   "note": "önemli değil = 괜찮아요",
+   "tags": [
+    "expr:önemli değil",
+    "expr:görüşürüz"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

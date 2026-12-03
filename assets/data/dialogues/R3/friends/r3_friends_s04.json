@@ -1,0 +1,180 @@
+{
+ "id": "r3_friends_s04",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "이사 가는 친구 배웅",
+ "emoji": "📦",
+ "scene": "이사 가는 친구 배웅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "이사 가는 친구 배웅 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "ya",
+  "kendine iyi bak"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Son koli de bu. Bütün eşyalar toplandı artık.",
+   "rd": "손 콜리 데 부. 뷔튄 에시얄라르 토플란드 아르특.",
+   "ko": "이게 마지막 상자야. 이제 짐을 다 쌌다.",
+   "note": "eşya = 짐 · toplamak = 싸다, 모으다",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "İnanamıyorum. Gerçekten gidiyorsun demek.",
+   "rd": "이나나므요룸. 게르첵텐 기디요르순 데멕.",
+   "ko": "안 믿겨. 진짜 가는구나.",
+   "note": "inanamıyorum = 안 믿겨",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "İzmir çok uzak değil ya. Otobüsle altı saat.",
+   "rd": "이즈미르 촉 우작 데일 야. 오토뷔슬레 알트 사앗.",
+   "ko": "이즈미르 그렇게 안 멀어. 버스로 여섯 시간.",
+   "note": "uzak = 먼",
+   "tags": [
+    "expr:ya"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Altı saat çok uzak. Kim bana çay yapacak şimdi?",
+   "rd": "알트 사앗 촉 우작. 킴 바나 차이 야파작 심디?",
+   "ko": "여섯 시간이면 엄청 멀지. 이제 누가 나한테 차이 끓여 줘?",
+   "note": "çay yapmak = 차이를 끓이다",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Kendin yaparsın. Sana öğrettim ya.",
+   "rd": "켄딘 야파르슨. 사나 외레팀 야.",
+   "ko": "네가 끓여. 내가 가르쳐 줬잖아.",
+   "note": "kendin = 네가 직접",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Seninki gibi olmuyor ama. Hep acı oluyor.",
+   "rd": "세닌키 기비 올무요르 아마. 헵 아즈 올루요르.",
+   "ko": "근데 네 것처럼 안 돼. 맨날 써.",
+   "note": "acı = 쓴",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Çünkü çok bekletiyorsun. On beş dakika yeter.",
+   "rd": "췬퀴 촉 베클레티요르순. 온 베시 다키카 예테르.",
+   "ko": "너무 오래 둬서 그래. 15분이면 돼.",
+   "note": "bekletmek = 오래 두다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tamam, on beş dakika. Başka tavsiyen var mı?",
+   "rd": "타맘, 온 베시 다키카. 바시카 타브시옌 바르 므?",
+   "ko": "알았어, 15분. 또 해 줄 말 있어?",
+   "note": "tavsiye = 조언",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Var. Her hafta ara beni, unutma.",
+   "rd": "바르. 헤르 하프타 아라 베니, 우누트마.",
+   "ko": "있어. 매주 전화해, 잊지 말고.",
+   "note": "ara beni = 나한테 전화해",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Unutmam. Sen de kendine iyi bak, tamam mı?",
+   "rd": "우누트맘. 센 데 켄디네 이이 박, 타맘 므?",
+   "ko": "안 잊어. 너도 몸 잘 챙겨, 알았지?",
+   "note": "kendine iyi bak = 몸 잘 챙겨",
+   "tags": [
+    "expr:kendine iyi bak"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ağlama ya! Ben de ağlayacağım şimdi.",
+   "rd": "알라마 야! 벤 데 알라야자음 심디.",
+   "ko": "울지 마! 나도 울 것 같잖아.",
+   "note": "ağlama = 울지 마",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ağlamıyorum. Gözüme toz kaçtı sadece.",
+   "rd": "알라므요룸. 괴쥐메 토즈 카치트 사데제.",
+   "ko": "안 울어. 눈에 먼지 들어간 거야.",
+   "note": "toz kaçtı = 먼지가 들어갔어",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Benim gözüme de kaçtı. Çok tozlu bir gün.",
+   "rd": "베님 괴쥐메 데 카치트. 촉 토즐루 비르 귄.",
+   "ko": "내 눈에도 들어갔어. 먼지 많은 날이네.",
+   "note": "tozlu = 먼지 많은",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "r2_love_s02",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "매번 늦는 사람에게 서운한 날",
+ "emoji": "⏰",
+ "scene": "매번 늦는 사람에게 서운한 날",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "매번 늦는 사람에게 서운한 날 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "kusura bakma",
+  "ne oldu",
+  "olsun"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Emre, yine yirmi dakika geç kaldın.",
+   "rd": "엠레, 이네 이르미 다키카 게치 칼든.",
+   "ko": "에므레, 또 20분 늦었어.",
+   "note": "yine = 또 · geç kaldın = 늦었어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Biliyorum, kusura bakma. Trafik vardı.",
+   "rd": "빌리요룸, 쿠수라 박마. 트라픽 바르드.",
+   "ko": "알아, 미안. 차가 막혔어.",
+   "note": "trafik vardı = 차가 막혔어",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Her seferinde trafik var zaten.",
+   "rd": "헤르 세페린데 트라픽 바르 자텐.",
+   "ko": "매번 차가 막히더라.",
+   "note": "her seferinde = 매번",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Haklısın. Bu sefer başka bir şey oldu.",
+   "rd": "하클르슨. 부 세페르 바시카 비르 셰이 올두.",
+   "ko": "맞아. 이번엔 다른 일이 있었어.",
+   "note": "bu sefer = 이번엔 · haklısın = 네 말이 맞아",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ne oldu? Dinliyorum.",
+   "rd": "네 올두? 딘리요룸.",
+   "ko": "무슨 일인데? 듣고 있어.",
+   "note": "dinliyorum = 듣고 있어",
+   "tags": [
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Çiçekçide bekledim. Sıra çok uzundu.",
+   "rd": "치첵치데 베클레딤. 스라 촉 우준두.",
+   "ko": "꽃집에서 기다렸어. 줄이 엄청 길었어.",
+   "note": "çiçekçi = 꽃집 · sıra = 줄",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Çiçekçi mi? Niçin çiçekçi?",
+   "rd": "치첵치 미? 니친 치첵치?",
+   "ko": "꽃집? 어째서 꽃집이야?",
+   "note": "niçin = 어째서",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bunlar senin için. Bugün tanışalı altı ay oldu.",
+   "rd": "분라르 세닌 이친. 부귄 타느샬르 알트 아이 올두.",
+   "ko": "이거 네 거야. 오늘이 우리 만난 지 여섯 달이야.",
+   "note": "tanışalı = 만난 지",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sen bunu hatırladın mı? Ben unutmuşum, çok üzüldüm.",
+   "rd": "센 부누 하트를라든 므? 벤 우누트무슘, 촉 위쥘뒴.",
+   "ko": "이걸 기억했어? 난 잊고 있었네, 미안해서 어쩌지.",
+   "note": "üzüldüm = 속상해, 미안해",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Olsun. O zaman bir dahaki sefere sen geç kal.",
+   "rd": "올순. 오 자만 비르 다하키 세페레 센 게치 칼.",
+   "ko": "괜찮아. 그럼 다음엔 네가 늦어.",
+   "note": "bir dahaki sefere = 다음번엔",
+   "tags": [
+    "expr:olsun"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

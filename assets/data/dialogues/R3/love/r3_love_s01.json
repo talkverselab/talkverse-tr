@@ -1,0 +1,202 @@
+{
+ "id": "r3_love_s01",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "고백하려던 날 상대가 먼저 꺼낸 말",
+ "emoji": "💌",
+ "scene": "고백하려던 날 상대가 먼저 꺼낸 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "고백하려던 날 상대가 먼저 꺼낸 말 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "dur",
+  "harika",
+  "anladım",
+  "yani",
+  "galiba"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Elif, sana bir şey söylemek istiyorum.",
+   "rd": "엘리프, 사나 비르 셰이 쇠일레멕 이스티요룸.",
+   "ko": "엘리프, 너한테 하고 싶은 말이 있어.",
+   "note": "söylemek istiyorum = 말하고 싶어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dur, önce ben söyleyeyim. Çok önemli.",
+   "rd": "두르, 왼제 벤 쇠일레예임. 촉 외넴리.",
+   "ko": "잠깐, 내가 먼저 말할게. 엄청 중요해.",
+   "note": "önce ben = 내가 먼저",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tamam, sen söyle. Ben beklerim.",
+   "rd": "타맘, 센 쇠일레. 벤 베클레림.",
+   "ko": "알았어, 네가 말해. 난 기다릴게.",
+   "note": "beklerim = 기다릴게",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Geçen hafta bana bir iş teklifi geldi.",
+   "rd": "게첸 하프타 바나 비르 이시 테클리피 겔디.",
+   "ko": "지난주에 나한테 일자리 제안이 왔어.",
+   "note": "iş teklifi = 일자리 제안",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bu harika bir haber! Neden üzgünsün?",
+   "rd": "부 하리카 비르 하베르! 네덴 위즈귄쉰?",
+   "ko": "진짜 좋은 소식이네! 근데 왜 시무룩해?",
+   "note": "üzgün = 시무룩한",
+   "tags": [
+    "expr:harika"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Çünkü iş Ankara'da. Oraya yerleşmem gerekiyor.",
+   "rd": "췬퀴 이시 안카라다. 오라야 예를레시멤 게레키요르.",
+   "ko": "일자리가 앙카라에 있거든. 거기 가서 살아야 해.",
+   "note": "yerleşmek = 자리 잡고 살다",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anladım… Peki ne cevap verdin?",
+   "rd": "안라듬… 페키 네 제밥 베르딘?",
+   "ko": "그렇구나… 그래서 뭐라고 대답했어?",
+   "note": "ne cevap verdin = 뭐라고 대답했어",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Daha vermedim. Önce seninle konuşmak istedim.",
+   "rd": "다하 베르메딤. 왼제 세닌레 코누시막 이스테딤.",
+   "ko": "아직 안 했어. 먼저 너랑 얘기하고 싶었어.",
+   "note": "daha vermedim = 아직 안 했어",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Benimle mi? Neden benimle?",
+   "rd": "베님레 미? 네덴 베님레?",
+   "ko": "나랑? 왜 나랑?",
+   "note": "benimle = 나랑",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Çünkü gidersem en çok seni özleyeceğim.",
+   "rd": "췬퀴 기데르셈 엔 촉 세니 외즐레예제임.",
+   "ko": "가면 네가 제일 보고 싶을 테니까.",
+   "note": "özleyeceğim = 보고 싶을 거야",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ben de tam bunu söyleyecektim sana.",
+   "rd": "벤 데 탐 부누 쇠일레예젝팀 사나.",
+   "ko": "나도 딱 그 말을 하려던 참이었어.",
+   "note": "söyleyecektim = 말하려던 참이었어",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Hangisini? Özlemek kısmını mı?",
+   "rd": "한기시니? 외즐레멕 크스므느 므?",
+   "ko": "어느 쪽? 보고 싶다는 부분?",
+   "note": "kısım = 부분",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Gitme kısmını. Yani… gitme demek istiyordum.",
+   "rd": "기트메 크스므느. 야니… 기트메 데멕 이스티요르둠.",
+   "ko": "가지 말라는 부분. 그러니까… 가지 말라고 하려고 했어.",
+   "note": "gitme = 가지 마",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "O zaman cevabım belli oldu galiba.",
+   "rd": "오 자만 제바븜 벨리 올두 갈리바.",
+   "ko": "그럼 내 대답은 정해진 것 같네.",
+   "note": "belli oldu = 정해졌어",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

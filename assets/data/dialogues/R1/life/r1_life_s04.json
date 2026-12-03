@@ -1,0 +1,129 @@
+{
+ "id": "r1_life_s04",
+ "region": "R1",
+ "island": "life",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "약국에서 감기약 찾기",
+ "emoji": "💊",
+ "scene": "약국에서 감기약 찾기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Eczacı"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "약국에서 감기약 찾기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "galiba",
+  "geçmiş olsun",
+  "bilmiyorum"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Biraz hastayım galiba.",
+   "rd": "메르하바. 비라즈 하스타이음 갈리바.",
+   "ko": "안녕하세요. 저 좀 아픈 것 같아요.",
+   "note": "galiba = ~인 것 같아요(끝에 붙임)",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Geçmiş olsun. Neyiniz var?",
+   "rd": "게치미시 올순. 네이니즈 바르?",
+   "ko": "빨리 나으세요. 어디가 안 좋으세요?",
+   "note": "geçmiş olsun = 아픈 사람에게 건네는 말",
+   "tags": [
+    "expr:geçmiş olsun"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Başım ağrıyor. Boğazım da.",
+   "rd": "바심 아르요르. 보아즘 다.",
+   "ko": "머리가 아파요. 목도요.",
+   "note": "başım ağrıyor = 머리가 아파요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ateşiniz var mı?",
+   "rd": "아테시니즈 바르 므?",
+   "ko": "열 있으세요?",
+   "note": "ateş = 열",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bilmiyorum. Ama çok üşüyorum.",
+   "rd": "빌미요룸. 아마 촉 위쉬요룸.",
+   "ko": "모르겠어요. 근데 너무 추워요.",
+   "note": "üşüyorum = 추워요(몸이)",
+   "tags": [
+    "expr:bilmiyorum"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bu ilaç iyi gelir. Bunu suyla için.",
+   "rd": "부 일라치 이이 겔리르. 부누 수일라 이친.",
+   "ko": "이 약이 잘 들어요. 물이랑 같이 드세요.",
+   "note": "suyla = 물과 함께",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tamam, anladım. Ne kadar?",
+   "rd": "타맘, 안라듬. 네 카다르?",
+   "ko": "네, 알겠어요. 얼마예요?",
+   "note": "anladım = 알겠어요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Seksen lira. Umarım çabuk iyileşirsiniz!",
+   "rd": "섹센 리라. 우마름 차북 이일레시르시니즈!",
+   "ko": "80리라예요. 빨리 나으시길 바라요!",
+   "note": "umarım = ~하길 바라요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

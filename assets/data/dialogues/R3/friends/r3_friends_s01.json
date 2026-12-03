@@ -1,0 +1,186 @@
+{
+ "id": "r3_friends_s01",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구의 새 애인이 마음에 안 들 때",
+ "emoji": "🙄",
+ "scene": "친구의 새 애인이 마음에 안 들 때",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "친구의 새 애인이 마음에 안 들 때 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "şey",
+  "bilmiyorum ki",
+  "bence",
+  "dur"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, sana bir şey soracağım. Dürüst ol.",
+   "rd": "{name}, 사나 비르 셰이 소라자음. 뒤뤼스트 올.",
+   "ko": "{name}, 하나만 물어볼게. 솔직하게 말해.",
+   "note": "dürüst ol = 솔직하게 말해",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tamam, sor. Ama korkuttun beni şimdi.",
+   "rd": "타맘, 소르. 아마 코르쿠툰 베니 심디.",
+   "ko": "응, 물어봐. 근데 지금 좀 무섭다.",
+   "note": "korkuttun = 겁줬어",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Elif'in yeni sevgilisini nasıl buldun?",
+   "rd": "엘리핀 예니 세브길리시니 나슬 불둔?",
+   "ko": "엘리프 새 남자친구 어땠어?",
+   "note": "nasıl buldun = 어땠어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Şey… İyi birine benziyor. Bayağı konuşkan.",
+   "rd": "셰이… 이이 비리네 벤지요르. 바야으 코누시칸.",
+   "ko": "그게… 좋은 사람 같아. 꽤 말이 많더라.",
+   "note": "bayağı = 꽤",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Konuşkan mı? İki saat sadece kendini anlattı!",
+   "rd": "코누시칸 므? 이키 사앗 사데제 켄디니 안라트!",
+   "ko": "말이 많다고? 두 시간 동안 자기 얘기만 했잖아!",
+   "note": "kendini anlatmak = 자기 얘기를 하다",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Evet, biraz fazlaydı. Arabasını da üç kere anlattı.",
+   "rd": "에벳, 비라즈 파즐라이드. 아라바스느 다 위치 케레 안라트.",
+   "ko": "응, 좀 심하긴 했어. 자기 차 얘기도 세 번 했고.",
+   "note": "fazla = 지나친",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dört kere. Ben saydım.",
+   "rd": "되르트 케레. 벤 사이듬.",
+   "ko": "네 번이야. 내가 셌어.",
+   "note": "saymak = 세다",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Peki Elif'e söyleyecek miyiz bunu?",
+   "rd": "페키 엘리페 쇠일레예젝 미이즈 부누?",
+   "ko": "그럼 이거 엘리프한테 말할 거야?",
+   "note": "söyleyecek miyiz = 말할 거야?",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bilmiyorum ki. Çok mutlu görünüyor, âşık olmuş.",
+   "rd": "빌미요룸 키. 촉 무틀루 괴뤼뉘요르, 아식 올무시.",
+   "ko": "모르겠어. 엄청 행복해 보여, 사랑에 빠졌어.",
+   "note": "âşık olmak = 사랑에 빠지다",
+   "tags": [
+    "expr:bilmiyorum ki"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Bence karışmayalım. Elif'i üzmek istemem.",
+   "rd": "벤제 카르시마얄름. 엘리피 위즈멕 이스테멤.",
+   "ko": "난 끼어들지 말자는 쪽이야. 엘리프 속상하게 하고 싶지 않아.",
+   "note": "üzmek = 속상하게 하다",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dur, Elif yazıyor. \"Sizi sevmemiş\" diyor!",
+   "rd": "두르, 엘리프 야즈요르. \"시지 세브메미시\" 디요르!",
+   "ko": "잠깐, 엘리프한테 문자 왔어. '걔가 너희를 안 좋아했대'래!",
+   "note": "sevmemiş = 안 좋아했대",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bizi mi sevmemiş? Biz hiç konuşamadık ki!",
+   "rd": "비지 미 세브메미시? 비즈 히치 코누샤마득 키!",
+   "ko": "우리를 안 좋아했다고? 우린 말 한마디 못 했는데!",
+   "note": "konuşamadık = 말 못 했어",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tamam, şimdi söylüyorum. Her şeyi söylüyorum!",
+   "rd": "타맘, 심디 쇠일뤼요룸. 헤르 셰이 쇠일뤼요룸!",
+   "ko": "됐어, 이제 말한다. 전부 말할 거야!",
+   "note": "her şeyi = 전부",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  }
+ ]
+}

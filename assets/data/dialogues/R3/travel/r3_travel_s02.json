@@ -1,0 +1,197 @@
+{
+ "id": "r3_travel_s02",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "밤 버스에서 옆자리 수다쟁이",
+ "emoji": "🌙",
+ "scene": "밤 버스에서 옆자리 수다쟁이",
+ "speakers": {
+  "A": "{name}",
+  "B": "Yolcu"
+ },
+ "register": "mixed",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "밤 버스에서 옆자리 수다쟁이 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "maşallah",
+  "olmaz",
+  "tabii ki",
+  "iyi geceler"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Evladım, sen uyumuyor musun?",
+   "rd": "에블라듬, 센 우유무요르 무순?",
+   "ko": "얘야, 넌 안 자니?",
+   "note": "evladım = 얘야",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Uyuyamıyorum teyze. Otobüste hiç uyuyamam.",
+   "rd": "우유야므요룸 테이제. 오토뷔스테 히치 우유야맘.",
+   "ko": "잠이 안 와요 아주머니. 버스에선 통 못 자요.",
+   "note": "uyuyamam = 못 자요",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ben de. Nereye seyahat ediyorsun böyle gece gece?",
+   "rd": "벤 데. 네레예 세야핫 에디요르순 뵈일레 게제 게제?",
+   "ko": "나도 그래. 이 밤중에 어디로 여행 가니?",
+   "note": "seyahat etmek = 여행하다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Kapadokya'ya gidiyorum. Balonları görmek istiyorum.",
+   "rd": "카파독야야 기디요룸. 발론라르 괴르멕 이스티요룸.",
+   "ko": "카파도키아에 가요. 열기구를 보고 싶어서요.",
+   "note": "görmek istiyorum = 보고 싶어요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ne güzel! Yalnız mı gidiyorsun? Evli misin, annen izin verdi mi?",
+   "rd": "네 귀젤! 얄느즈 므 기디요르순? 에블리 미신, 안넨 이진 베르디 미?",
+   "ko": "좋겠다! 혼자 가니? 결혼은 했니, 엄마가 허락하셨니?",
+   "note": "evli = 결혼한",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Verdi teyze. Ben yirmi beş yaşındayım.",
+   "rd": "베르디 테이제. 벤 이르미 베시 야신다이음.",
+   "ko": "허락하셨어요 아주머니. 저 스물다섯 살이에요.",
+   "note": "yaşındayım = ~살이에요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Maşallah, hiç göstermiyorsun. Aç mısın? Börek var, ekmek var.",
+   "rd": "마샬라흐, 히치 괴스테르미요르순. 아치 므슨? 뵈렉 바르, 엑멕 바르.",
+   "ko": "어머, 전혀 그렇게 안 보여. 배고프니? 뵈렉 있고, 빵도 있어.",
+   "note": "ekmek = 빵 · börek = 파이 같은 음식",
+   "tags": [
+    "expr:maşallah"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yok, sağ olun, tokum. Az önce yedim.",
+   "rd": "욕, 사 올룬, 토쿰. 아즈 왼제 예딤.",
+   "ko": "아니에요, 감사해요, 배불러요. 방금 먹었어요.",
+   "note": "tokum = 배불러요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Olmaz öyle şey. Al bakalım, bir tane.",
+   "rd": "올마즈 외일레 셰이. 알 바칼름, 비르 타네.",
+   "ko": "그런 게 어디 있어. 자, 하나 받아.",
+   "note": "olmaz öyle şey = 그런 게 어디 있어",
+   "tags": [
+    "expr:olmaz"
+   ],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tamam, bir tane… Mmm, bunu siz mi yaptınız?",
+   "rd": "타맘, 비르 타네… 므므므, 부누 시즈 미 얍트느즈?",
+   "ko": "네, 하나만… 음, 이거 직접 만드셨어요?",
+   "note": "siz mi yaptınız = 직접 만드셨어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tabii ki ben yaptım. Bir de torunumun fotoğrafına bak.",
+   "rd": "타비이 키 벤 얍틈. 비르 데 토루누문 포토라프나 박.",
+   "ko": "당연히 내가 만들었지. 우리 손주 사진도 좀 봐.",
+   "note": "torun = 손주",
+   "tags": [
+    "expr:tabii ki"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Çok tatlı. Kaç yaşında?",
+   "rd": "촉 타틀르. 카치 야신다?",
+   "ko": "너무 귀여워요. 몇 살이에요?",
+   "note": "kaç yaşında = 몇 살",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Otuz iki, bekâr, yakışıklı. Numaranı versene bana!",
+   "rd": "오투즈 이키, 베카르, 야크시클르. 누마라느 베르세네 바나!",
+   "ko": "서른둘, 미혼, 잘생겼어. 네 번호 좀 줘 봐!",
+   "note": "yakışıklı = 잘생긴 · bekâr = 미혼",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Teyze! Uyuyorum ben, iyi geceler!",
+   "rd": "테이제! 우유요룸 벤, 이이 게젤레르!",
+   "ko": "아주머니! 저 잘게요, 안녕히 주무세요!",
+   "note": "uyuyorum = 잘게요",
+   "tags": [
+    "expr:iyi geceler"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

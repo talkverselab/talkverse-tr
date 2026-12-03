@@ -1,0 +1,198 @@
+{
+ "id": "r3_love_s04",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "멀리 떨어져 지내게 된 두 사람",
+ "emoji": "🌍",
+ "scene": "멀리 떨어져 지내게 된 두 사람",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "멀리 떨어져 지내게 된 두 사람 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "olsun",
+  "bak",
+  "çok özledim",
+  "hadi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Alo? Beni duyabiliyor musun? Ses kesiliyor.",
+   "rd": "알로? 베니 두야빌리요르 무순? 세스 케실리요르.",
+   "ko": "여보세요? 내 말 들려? 소리가 끊겨.",
+   "note": "ses kesiliyor = 소리가 끊겨",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Duyuyorum şimdi. Orada saat kaç?",
+   "rd": "두유요룸 심디. 오라다 사앗 카치?",
+   "ko": "이제 들려. 거긴 몇 시야?",
+   "note": "saat kaç = 몇 시",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Gece üç. Ama uyumadım, seni bekledim.",
+   "rd": "게제 위치. 아마 우유마듬, 세니 베클레딤.",
+   "ko": "새벽 3시. 근데 안 잤어, 널 기다렸어.",
+   "note": "seni bekledim = 널 기다렸어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Deli misin? Yarın sınavın var senin.",
+   "rd": "델리 미신? 야른 스나븐 바르 세닌.",
+   "ko": "미쳤어? 너 내일 시험 있잖아.",
+   "note": "deli misin = 미쳤어?",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Olsun. Sesini duymadan uyuyamıyorum zaten.",
+   "rd": "올순. 세시니 두이마단 우유야므요룸 자텐.",
+   "ko": "괜찮아. 어차피 네 목소리 안 들으면 잠이 안 와.",
+   "note": "duymadan = 듣지 않고는",
+   "tags": [
+    "expr:olsun"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ben de bütün gün bu saati bekledim.",
+   "rd": "벤 데 뷔튄 귄 부 사아티 베클레딤.",
+   "ko": "나도 하루 종일 이 시간만 기다렸어.",
+   "note": "bütün gün = 하루 종일",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bugün nasıl geçti? Anlat, her şeyi anlat.",
+   "rd": "부귄 나슬 게치티? 안랏, 헤르 셰이 안랏.",
+   "ko": "오늘은 어땠어? 얘기해 줘, 전부 다.",
+   "note": "nasıl geçti = 어땠어",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sıradan bir gün. Senin sevdiğin kafenin önünden geçtim.",
+   "rd": "스라단 비르 귄. 세닌 세브디인 카페닌 외뉜덴 게치팀.",
+   "ko": "평범한 하루였어. 네가 좋아하는 카페 앞을 지나갔어.",
+   "note": "sıradan = 평범한",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bizim masa hâlâ orada mı?",
+   "rd": "비짐 마사 할라 오라다 므?",
+   "ko": "우리 자리 아직 거기 있어?",
+   "note": "bizim masa = 우리 테이블",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Orada. Ama oturamadım, tek başıma garip geldi.",
+   "rd": "오라다. 아마 오투라마듬, 텍 바시마 가립 겔디.",
+   "ko": "있어. 근데 못 앉았어, 혼자는 이상하더라.",
+   "note": "garip geldi = 이상하게 느껴졌어",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Kırk iki gün kaldı. Sayıyorum her gün.",
+   "rd": "크르크 이키 귄 칼드. 사이으요룸 헤르 귄.",
+   "ko": "42일 남았어. 매일 세고 있어.",
+   "note": "kaldı = 남았어 · saymak = 세다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Kırk bir. Orada gece yarısını geçti.",
+   "rd": "크르크 비르. 오라다 게제 야르스느 게치티.",
+   "ko": "41일이야. 거긴 자정 넘었잖아.",
+   "note": "gece yarısı = 자정",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Bak, bir gün daha yaklaştık. Çok özledim seni.",
+   "rd": "박, 비르 귄 다하 야클라시특. 촉 외즐레딤 세니.",
+   "ko": "봐, 하루 더 가까워졌네. 정말 보고 싶어.",
+   "note": "yaklaştık = 가까워졌어",
+   "tags": [
+    "expr:bak",
+    "expr:çok özledim"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Ben de. Hadi şimdi uyu, sınavını geçmen lazım.",
+   "rd": "벤 데. 하디 심디 우유, 스나브느 게치멘 라즘.",
+   "ko": "나도. 이제 자, 시험 붙어야지.",
+   "note": "geçmek = 붙다, 통과하다",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

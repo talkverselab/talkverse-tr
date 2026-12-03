@@ -1,0 +1,127 @@
+{
+ "id": "r1_travel_s04",
+ "region": "R1",
+ "island": "travel",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "길 잃었을 때 방향 묻기",
+ "emoji": "🗼",
+ "scene": "길 잃었을 때 방향 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Yoldan geçen"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "길 잃었을 때 방향 묻기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "affedersiniz",
+  "yavaş lütfen",
+  "anladım"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Affedersiniz, Galata Kulesi nerede?",
+   "rd": "아페데르시니즈, 갈라타 쿨레시 네레데?",
+   "ko": "실례합니다, 갈라타 탑이 어디예요?",
+   "note": "nerede = 어디예요",
+   "tags": [
+    "expr:affedersiniz"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Kule mi? Çok yakın.",
+   "rd": "쿨레 미? 촉 야큰.",
+   "ko": "탑이요? 아주 가까워요.",
+   "note": "yakın = 가까워요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Pardon, yavaş lütfen.",
+   "rd": "파르돈, 야바시 뤼트펜.",
+   "ko": "죄송한데, 천천히요.",
+   "note": "yavaş lütfen = 천천히 말해 달라고 할 때",
+   "tags": [
+    "expr:yavaş lütfen",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Çok yakın. Anladınız mı?",
+   "rd": "촉 야큰. 안라드느즈 므?",
+   "ko": "아주 가까워요. 알아들으셨어요?",
+   "note": "anladınız mı = 알아들으셨어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Anladım! Sağa mı, sola mı?",
+   "rd": "안라듬! 사아 므, 솔라 므?",
+   "ko": "알겠어요! 오른쪽이요, 왼쪽이요?",
+   "note": "sağa mı, sola mı = 오른쪽이요, 왼쪽이요",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Yok, arkanızda. Kafanızı çevirin!",
+   "rd": "욕, 아르카느즈다. 카파느즈 체비린!",
+   "ko": "아뇨, 뒤에 있어요. 고개를 돌려 보세요!",
+   "note": "kafa = 머리, 고개",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Aa! Çok büyükmüş. Görmedim!",
+   "rd": "아아! 촉 뷔윅뮈시. 괴르메딤!",
+   "ko": "어! 엄청 크네요. 못 봤어요!",
+   "note": "görmedim = 못 봤어요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Olur öyle. İyi gezmeler!",
+   "rd": "올루르 외일레. 이이 게즈멜레르!",
+   "ko": "그럴 수 있죠. 구경 잘 하세요!",
+   "note": "olur öyle = 그럴 수 있죠",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "r1_life_s08",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "미용실에서 「조금만」 잘라 달라고 하기",
+ "emoji": "✂️",
+ "scene": "미용실에서 「조금만」 잘라 달라고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuaför"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "미용실에서 「조금만」 잘라 달라고 하기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "yok",
+  "anladım",
+  "bir dakika",
+  "inşallah"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldiniz. Nasıl keselim?",
+   "rd": "호시 겔디니즈. 나슬 케셀림?",
+   "ko": "어서 오세요. 어떻게 잘라 드릴까요?",
+   "note": "nasıl keselim = 어떻게 자를까요",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Az lütfen. Sadece uçlardan.",
+   "rd": "아즈 뤼트펜. 사데제 우칠라르단.",
+   "ko": "조금만요. 끝만요.",
+   "note": "sadece uçlardan = 끝만",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tamam, az. İki parmak mı?",
+   "rd": "타맘, 아즈. 이키 파르막 므?",
+   "ko": "네, 조금. 손가락 두 마디요?",
+   "note": "parmak = 손가락(길이를 잴 때)",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Yok, bir parmak. Çok az.",
+   "rd": "욕, 비르 파르막. 촉 아즈.",
+   "ko": "아뇨, 한 마디요. 아주 조금만.",
+   "note": "yok = 아뇨(편한 말)",
+   "tags": [
+    "expr:yok"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Anladım. Siz rahat olun.",
+   "rd": "안라듬. 시즈 라핫 올룬.",
+   "ko": "알겠어요. 편하게 계세요.",
+   "note": "rahat olun = 편하게 계세요",
+   "tags": [
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bir dakika! Çok oldu!",
+   "rd": "비르 다키카! 촉 올두!",
+   "ko": "잠깐만요! 너무 많아요!",
+   "note": "çok oldu = 너무 많이 됐어요",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Merak etmeyin, çok güzel olacak.",
+   "rd": "메락 에트메인, 촉 귀젤 올라작.",
+   "ko": "걱정 마세요, 정말 예쁠 거예요.",
+   "note": "merak etmeyin = 걱정 마세요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "İnşallah…",
+   "rd": "인샬라흐…",
+   "ko": "제발 그러길…",
+   "note": "inşallah = 그러길 바라요",
+   "tags": [
+    "expr:inşallah"
+   ],
+   "new": [],
+   "emotion": "worried"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "r3_work_s03",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work_abroad"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "월급 올려 달라고 말 꺼내기",
+ "emoji": "📈",
+ "scene": "월급 올려 달라고 말 꺼내기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Müdür"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "월급 올려 달라고 말 꺼내기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "sorun yok",
+  "ne kadar",
+  "bence",
+  "şaka şaka"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Müsaitseniz sizinle özel bir konu konuşmak istiyorum.",
+   "rd": "뮈사이트세니즈 시진레 외젤 비르 코누 코누시막 이스티요룸.",
+   "ko": "시간 괜찮으시면 개인적인 얘기를 좀 드리고 싶어요.",
+   "note": "özel bir konu = 개인적인 얘기",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tabii, kapıyı kapat. Bir sorun mu var?",
+   "rd": "타비이, 카프이으 카팟. 비르 소룬 무 바르?",
+   "ko": "그럼, 문 닫아요. 무슨 문제 있어요?",
+   "note": "kapıyı kapat = 문 닫아",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sorun yok. Sadece maaşımı konuşmak istiyorum.",
+   "rd": "소룬 욕. 사데제 마아시므 코누시막 이스티요룸.",
+   "ko": "문제는 없어요. 그냥 제 월급 얘기를 하고 싶어서요.",
+   "note": "maaş = 월급",
+   "tags": [
+    "expr:sorun yok"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Anlıyorum. Devam et, dinliyorum.",
+   "rd": "안르요룸. 데밤 엣, 딘리요룸.",
+   "ko": "알겠어요. 계속해요, 듣고 있어요.",
+   "note": "devam et = 계속해",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bir yıldır buradayım, sorumluluğum iki katına çıktı.",
+   "rd": "비르 이을드르 부라다이음, 소룸룰루움 이키 카트나 측트.",
+   "ko": "여기 온 지 1년이고, 맡은 일은 두 배로 늘었어요.",
+   "note": "sorumluluk = 맡은 일, 책임",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Doğru. Yeni projeyi de sen yönetiyorsun.",
+   "rd": "도루. 예니 프로제이 데 센 외네티요르순.",
+   "ko": "맞아요. 새 프로젝트도 당신이 이끌고 있죠.",
+   "note": "yönetmek = 이끌다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Evet. Ama maaşım ilk günkü gibi.",
+   "rd": "에벳. 아마 마아심 일크 귄퀴 기비.",
+   "ko": "네. 근데 월급은 첫날 그대로예요.",
+   "note": "ilk günkü gibi = 첫날 그대로",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ne kadar bir artış düşünüyorsun?",
+   "rd": "네 카다르 비르 아르트시 뒤쉬뉘요르순?",
+   "ko": "얼마나 올리면 좋겠다고 생각해요?",
+   "note": "artış = 인상",
+   "tags": [
+    "expr:ne kadar"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Yüzde yirmi. Bence adil bir rakam.",
+   "rd": "위즈데 이르미. 벤제 아딜 비르 라캄.",
+   "ko": "20퍼센트요. 공평한 숫자라고 생각해요.",
+   "note": "yüzde yirmi = 20퍼센트 · rakam = 숫자",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Yüzde yirmi mi? Ben sana otuz teklif edecektim.",
+   "rd": "위즈데 이르미 미? 벤 사나 오투즈 테클리프 에데젝팀.",
+   "ko": "20퍼센트? 난 30을 제안하려고 했는데.",
+   "note": "teklif etmek = 제안하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ciddi misiniz? O zaman otuz diyorum!",
+   "rd": "지디 미시니즈? 오 자만 오투즈 디요룸!",
+   "ko": "진심이세요? 그럼 30으로 하겠습니다!",
+   "note": "ciddi misiniz = 진심이세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Geç kaldın, yirmi dedin bir kere. Şaka şaka!",
+   "rd": "게치 칼든, 이르미 데딘 비르 케레. 샤카 샤카!",
+   "ko": "늦었어요, 이미 20이라고 했잖아요. 농담이에요!",
+   "note": "geç kaldın = 늦었어",
+   "tags": [
+    "expr:şaka şaka"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Kalbim durdu! Bir daha böyle şaka yapmayın lütfen.",
+   "rd": "칼빔 두르두! 비르 다하 뵈일레 샤카 얍마이은 뤼트펜.",
+   "ko": "심장 멎는 줄 알았어요! 다시는 그런 농담 하지 마세요.",
+   "note": "şaka yapmak = 농담하다",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

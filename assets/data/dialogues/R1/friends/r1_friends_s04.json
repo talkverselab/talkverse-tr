@@ -1,0 +1,125 @@
+{
+ "id": "r1_friends_s04",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "약속 시간 정하기",
+ "emoji": "🕔",
+ "scene": "약속 시간 정하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "약속 시간 정하기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "olur",
+  "ne alaka"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Zeynep, yarın buluşalım mı?",
+   "rd": "제이넵, 야른 불루샬름 므?",
+   "ko": "제이넵, 내일 만날까?",
+   "note": "buluşalım mı = 만날까?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Olur. Saat kaçta?",
+   "rd": "올루르. 사앗 카치타?",
+   "ko": "좋아. 몇 시에?",
+   "note": "olur = 좋아 · saat kaçta = 몇 시에",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Üçte iyi mi?",
+   "rd": "위치테 이이 미?",
+   "ko": "3시 괜찮아?",
+   "note": "üçte = 3시에",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Üçte dersim var. Beşte olsun.",
+   "rd": "위치테 데르심 바르. 베시테 올순.",
+   "ko": "3시에 수업 있어. 5시로 하자.",
+   "note": "olsun = ~로 하자",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tamam, beşte. Nerede?",
+   "rd": "타맘, 베시테. 네레데?",
+   "ko": "좋아, 5시. 어디서?",
+   "note": "nerede = 어디서",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Her zamanki kafede. Geç kalma ama!",
+   "rd": "헤르 자만키 카페데. 게치 칼마 아마!",
+   "ko": "늘 가던 카페에서. 근데 늦지 마!",
+   "note": "geç kalma = 늦지 마",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ben mi? Sen hep geç kalıyorsun!",
+   "rd": "벤 미? 센 헵 게치 칼르요르순!",
+   "ko": "내가? 늘 늦는 건 너잖아!",
+   "note": "hep = 늘",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ne alaka! Bir kere… Tamam, üç kere.",
+   "rd": "네 알라카! 비르 케레… 타맘, 위치 케레.",
+   "ko": "무슨 소리야! 한 번… 알았어, 세 번.",
+   "note": "ne alaka = 무슨 소리야(억울할 때)",
+   "tags": [
+    "expr:ne alaka"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

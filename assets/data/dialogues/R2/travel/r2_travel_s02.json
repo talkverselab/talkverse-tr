@@ -1,0 +1,164 @@
+{
+ "id": "r2_travel_s02",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "렌터카 빌리며 보험 묻기",
+ "emoji": "🚗",
+ "scene": "렌터카 빌리며 보험 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Görevli"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "렌터카 빌리며 보험 묻기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "buyurun",
+  "aynen",
+  "ne kadar",
+  "bence"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Üç günlüğüne araba kiralamak istiyorum.",
+   "rd": "메르하바. 위치 귄뤼위네 아라바 키랄라막 이스티요룸.",
+   "ko": "안녕하세요. 사흘 동안 차를 빌리고 싶어요.",
+   "note": "üç günlüğüne = 사흘 동안 · kiralamak = 빌리다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hoş geldiniz. Ehliyetiniz var mı?",
+   "rd": "호시 겔디니즈. 에흘리예티니즈 바르 므?",
+   "ko": "어서 오세요. 면허증 있으세요?",
+   "note": "ehliyet = 운전면허증",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Var, buyurun. Uluslararası ehliyet bu, resmî belge.",
+   "rd": "바르, 부유룬. 울루슬라라라스 에흘리옛 부, 레스미 벨게.",
+   "ko": "있어요, 여기요. 국제 면허증이에요, 공식 서류예요.",
+   "note": "resmî = 공식적인",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tamam. Küçük araba mı, büyük mü?",
+   "rd": "타맘. 퀴췩 아라바 므, 뷔윅 뮈?",
+   "ko": "네. 작은 차요, 큰 차요?",
+   "note": "küçük = 작은",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Küçük olsun. Köy yolları dar, değil mi?",
+   "rd": "퀴췩 올순. 쾨이 욜라르 다르, 데일 미?",
+   "ko": "작은 걸로요. 시골길이 좁잖아요, 그렇죠?",
+   "note": "köy = 시골 마을",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Aynen öyle. Sigorta da ister misiniz?",
+   "rd": "아이넨 외일레. 시고르타 다 이스테르 미시니즈?",
+   "ko": "맞아요. 보험도 드시겠어요?",
+   "note": "sigorta = 보험 · aynen öyle = 맞아요",
+   "tags": [
+    "expr:aynen"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sigorta ne kadar? Gerekli mi sizce?",
+   "rd": "시고르타 네 카다르? 게레클리 미 시즈제?",
+   "ko": "보험은 얼마예요? 필요할까요?",
+   "note": "gerekli mi = 필요해요?",
+   "tags": [
+    "expr:ne kadar"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Günlük iki yüz. Bence alın. Buranın şoförleri…",
+   "rd": "귄뤽 이키 위즈. 벤제 알른. 부라는 쇼푀를레리…",
+   "ko": "하루 200이요. 드는 게 좋아요. 여기 운전자들이…",
+   "note": "bence alın = 제 생각엔 드세요",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ne olmuş buranın şoförlerine?",
+   "rd": "네 올무시 부라는 쇼푀를레리네?",
+   "ko": "여기 운전자들이 어떤데요?",
+   "note": "ne olmuş = 어떤데요",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Çok hızlılar diyelim. Kaza riski yüksek.",
+   "rd": "촉 흐즐를라르 디옐림. 카자 리스키 윅섹.",
+   "ko": "아주 빠르다고만 해 두죠. 사고 위험이 높아요.",
+   "note": "kaza = 사고 · risk = 위험 · yüksek = 높은",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tamam, tamam. Tam sigorta olsun o zaman!",
+   "rd": "타맘, 타맘. 탐 시고르타 올순 오 자만!",
+   "ko": "알았어요, 알았어. 그럼 완전 보험으로 할게요!",
+   "note": "tam sigorta = 완전 보험",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

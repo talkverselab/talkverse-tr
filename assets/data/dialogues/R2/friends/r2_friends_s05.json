@@ -1,0 +1,147 @@
+{
+ "id": "r2_friends_s05",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "주말에 산이냐 바다냐",
+ "emoji": "🏖️",
+ "scene": "주말에 산이냐 바다냐",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "주말에 산이냐 바다냐 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bence",
+  "şey"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hafta sonu ne yapalım? Tatil gibi olsun.",
+   "rd": "하프타 소누 네 야팔름? 타틸 기비 올순.",
+   "ko": "주말에 뭐 할까? 휴가처럼 보내자.",
+   "note": "tatil = 휴가",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Denize gidelim mi? Hava çok sıcak.",
+   "rd": "데니제 기델림 미? 하바 촉 스작.",
+   "ko": "바다 갈까? 날씨 엄청 더워.",
+   "note": "gidelim mi = 갈까?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Deniz mi? Bence dağa gidelim. Orman serin olur.",
+   "rd": "데니즈 미? 벤제 다아 기델림. 오르만 세린 올루르.",
+   "ko": "바다? 난 산에 가자. 숲은 시원하잖아.",
+   "note": "orman = 숲",
+   "tags": [
+    "expr:bence"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dağda ne yapacağız ki?",
+   "rd": "다다 네 야파자으즈 키?",
+   "ko": "산에서 뭘 하게?",
+   "note": "ne yapacağız ki = 뭘 하겠어",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yürürüz, piknik yaparız. Hem de çok eğleniriz.",
+   "rd": "위뤼뤼즈, 픽닉 야파르즈. 헴 데 촉 엘레니리즈.",
+   "ko": "걷고, 소풍 하고. 게다가 엄청 재밌을걸.",
+   "note": "hem de = 게다가 · eğlenmek = 즐기다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ben yürümeyi sevmem. Yüzmek istiyorum.",
+   "rd": "벤 위뤼메이 세브멤. 위즈멕 이스티요룸.",
+   "ko": "난 걷는 거 싫어. 수영하고 싶어.",
+   "note": "yüzmek = 수영하다",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Sen yüzme bilmiyorsun ki!",
+   "rd": "센 위즈메 빌미요르순 키!",
+   "ko": "너 수영 못 하잖아!",
+   "note": "yüzme bilmiyorsun = 수영 못 하잖아",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Şey… Kumda yatmayı biliyorum ama.",
+   "rd": "셰이… 쿰다 야트마이으 빌리요룸 아마.",
+   "ko": "그게… 모래에 눕는 건 할 줄 알아.",
+   "note": "kumda yatmak = 모래에 눕다",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tamam, sabah dağ, öğleden sonra deniz.",
+   "rd": "타맘, 사바흐 다, 욀레덴 손라 데니즈.",
+   "ko": "좋아, 아침엔 산, 오후엔 바다.",
+   "note": "öğleden sonra = 오후",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Anlaştık. Ama dağda sırt çantamı sen taşırsın!",
+   "rd": "안라시특. 아마 다다 스르트 찬타므 센 타시르슨!",
+   "ko": "약속. 근데 산에선 내 배낭은 네가 들어!",
+   "note": "sırt çantası = 배낭",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

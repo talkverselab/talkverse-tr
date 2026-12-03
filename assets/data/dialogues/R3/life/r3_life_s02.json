@@ -1,0 +1,193 @@
+{
+ "id": "r3_life_s02",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "이사하는 날, 짐이 계단에 걸렸다",
+ "emoji": "🛋️",
+ "scene": "이사하는 날, 짐이 계단에 걸렸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nakliyeci"
+ },
+ "register": "mixed",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "이사하는 날, 짐이 계단에 걸렸다 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "dur",
+  "tabii",
+  "olmaz",
+  "eyvah",
+  "hadi",
+  "yok artık"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Abi, bu koltuk kapıdan geçmez ki!",
+   "rd": "아비, 부 콜툭 카프단 게치메즈 키!",
+   "ko": "이야, 이 소파 문으로 안 들어가겠는데!",
+   "note": "geçmez ki = 안 들어가겠는데 · abi = (일꾼끼리) 형님",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nasıl geçmez? Eski evden çıktı ama.",
+   "rd": "나슬 게치메즈? 에스키 에브덴 측트 아마.",
+   "ko": "어떻게 안 들어가요? 전 집에서는 나왔는데요.",
+   "note": "nasıl = 어떻게",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Orada kapı genişti. Burada merdiven dar.",
+   "rd": "오라다 카프 게니시티. 부라다 메르디벤 다르.",
+   "ko": "거긴 문이 넓었죠. 여긴 계단이 좁아요.",
+   "note": "geniş = 넓은 · dar = 좁은",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Peki ne yapacağız? Koltuksuz mu kalacağım?",
+   "rd": "페키 네 야파자으즈? 콜툭수즈 무 칼라자음?",
+   "ko": "그럼 어떻게 해요? 소파 없이 살아야 해요?",
+   "note": "koltuksuz = 소파 없이",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dur bakalım. Ayaklarını sökersek belki geçer.",
+   "rd": "두르 바칼름. 아야클라르느 쇠케르섹 벨키 게체르.",
+   "ko": "가만있어 봐요. 다리를 빼면 들어갈지도 몰라요.",
+   "note": "sökmek = 떼어 내다 · dur bakalım = 가만있어 봐",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam, sökelim. Alet var mı yanınızda? Dikkatli olalım.",
+   "rd": "타맘, 쇠켈림. 알렛 바르 므 야느느즈다? 디카틀리 올랄름.",
+   "ko": "좋아요, 뺍시다. 연장 갖고 계세요? 조심합시다.",
+   "note": "dikkatli = 조심스러운",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Var tabii. Siz şu ucundan sıkı tutun.",
+   "rd": "바르 타비이. 시즈 슈 우준단 스크 투툰.",
+   "ko": "있죠 그럼. 그쪽 끝을 꽉 잡으세요.",
+   "note": "sıkı tutun = 꽉 잡으세요",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tuttum ama çok ağır! Biraz sola!",
+   "rd": "투툼 아마 촉 아으르! 비라즈 솔라!",
+   "ko": "잡았는데 너무 무거워요! 좀 왼쪽으로!",
+   "note": "ağır = 무거운",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sola olmaz, duvar var! Yukarı kaldırın!",
+   "rd": "솔라 올마즈, 두바르 바르! 유카르 칼드른!",
+   "ko": "왼쪽은 안 돼요, 벽이에요! 위로 드세요!",
+   "note": "kaldırın = 드세요",
+   "tags": [
+    "expr:olmaz"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Kaldıramıyorum! Sıkıştı! Eyvah, komşu da çıkmak istiyor.",
+   "rd": "칼드라므요룸! 스크시트! 에이바흐, 콤슈 다 측막 이스티요르.",
+   "ko": "못 들겠어요! 끼었어요! 큰일이다, 이웃도 나가려고 해요.",
+   "note": "sıkıştı = 끼었어요",
+   "tags": [
+    "expr:eyvah"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Beklesin biraz. Bir, iki, üç, hadi!",
+   "rd": "베클레신 비라즈. 비르, 이키, 위치, 하디!",
+   "ko": "좀 기다리라고 해요. 하나, 둘, 셋, 자!",
+   "note": "beklesin = 기다리게 해요",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Geçti! Yok artık, gerçekten geçti!",
+   "rd": "게치티! 욕 아르특, 게르첵텐 게치티!",
+   "ko": "들어갔어요! 말도 안 돼, 진짜 들어갔어요!",
+   "note": "geçti = 통과했어요",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Dedim size. Şimdilik bu kadar, sırada buzdolabı var.",
+   "rd": "데딤 시제. 심딜릭 부 카다르, 스라다 부즈돌라브 바르.",
+   "ko": "제가 그랬잖아요. 일단 여기까지, 다음은 냉장고예요.",
+   "note": "şimdilik = 일단은",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

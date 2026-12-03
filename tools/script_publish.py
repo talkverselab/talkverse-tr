@@ -99,9 +99,10 @@ def main():
         return
     if subprocess.run([sys.executable, str(ROOT / 'tools/turn_lock.py')], cwd=ROOT).returncode != 0:
         sys.exit('턴 번호 잠금 경고 — 번호를 다시 매기지 말고 고친 뒤 다시')
-    for p in chg + add:
-        put(p, DATA / p)
-        print(f'  올림 {p}')
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as ex:  # 한 개씩은 100편에 십여 분 — 여섯 줄로
+        list(ex.map(lambda p: put(p, DATA / p), chg + add))
+    print(f'  올림 {len(chg + add)}개')
     rev = base['rev'] + 1
     put_index(rev, now)  # 파일을 다 올린 뒤에 목록 — 앱이 없는 파일을 찾지 않게
     write_base(rev, now)

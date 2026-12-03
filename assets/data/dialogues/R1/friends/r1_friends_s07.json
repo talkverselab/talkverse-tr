@@ -1,0 +1,128 @@
+{
+ "id": "r1_friends_s07",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "같이 사진 찍자고 하기",
+ "emoji": "🤳",
+ "scene": "같이 사진 찍자고 하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "같이 사진 찍자고 하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "dur",
+  "çok güzel",
+  "öldüm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Elif, seninle fotoğraf çekilmek istiyorum.",
+   "rd": "엘리프, 세닌레 포토라프 체킬멕 이스티요룸.",
+   "ko": "엘리프, 너랑 사진 찍고 싶어.",
+   "note": "fotoğraf çekilmek = (같이) 사진 찍다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Olur! Dur, saçım kötü.",
+   "rd": "올루르! 두르, 사츰 쾨튀.",
+   "ko": "좋아! 잠깐, 나 머리 이상해.",
+   "note": "dur = 잠깐",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yok, çok güzel. Hadi!",
+   "rd": "욕, 촉 귀젤. 하디!",
+   "ko": "아니야, 예뻐. 자!",
+   "note": "çok güzel = 예뻐",
+   "tags": [
+    "expr:çok güzel"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tamam. Bir, iki, üç!",
+   "rd": "타맘. 비르, 이키, 위치!",
+   "ko": "알았어. 하나, 둘, 셋!",
+   "note": "bir, iki, üç = 하나, 둘, 셋",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Allah'ım, gözlerim kapalı çıktı!",
+   "rd": "알라흠, 괴즐레림 카팔르 측트!",
+   "ko": "맙소사, 나 눈 감고 나왔어!",
+   "note": "Allah'ım = 맙소사",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Öldüm! Bunu kardeşime atıyorum.",
+   "rd": "욀뒴! 부누 카르데시메 아트요룸.",
+   "ko": "웃겨 죽겠다! 이거 내 동생한테 보낼 거야.",
+   "note": "kardeş = 동생, 형제",
+   "tags": [
+    "expr:öldüm"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hayır! Bir daha çekelim, lütfen!",
+   "rd": "하이으르! 비르 다하 체켈림, 뤼트펜!",
+   "ko": "안 돼! 다시 찍자, 제발!",
+   "note": "bir daha = 다시 한 번",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Olmaz. Bu çok komik!",
+   "rd": "올마즈. 부 촉 코믹!",
+   "ko": "안 돼. 이거 너무 웃겨!",
+   "note": "çok komik = 너무 웃겨",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

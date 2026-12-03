@@ -1,0 +1,128 @@
+{
+ "id": "r1_friends_s06",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구의 친구와 인사하기",
+ "emoji": "👋",
+ "scene": "친구의 친구와 인사하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Deniz"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "친구의 친구와 인사하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "aynen",
+  "yok artık",
+  "şaka şaka"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Merhaba! Sen {name} misin?",
+   "rd": "메르하바! 센 {name} 미신?",
+   "ko": "안녕! 네가 {name}이야?",
+   "note": "sen … misin = 네가 …야?",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Evet, merhaba. Sen Deniz'sin, değil mi?",
+   "rd": "에벳, 메르하바. 센 데니즈신, 데일 미?",
+   "ko": "응, 안녕. 넌 데니즈지, 맞지?",
+   "note": "değil mi = 맞지?",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aynen. Zeynep senden çok bahsediyor.",
+   "rd": "아이넨. 제이넵 센덴 촉 바흐세디요르.",
+   "ko": "맞아. 제이넵이 네 얘기 많이 해.",
+   "note": "bahsetmek = ~ 얘기를 하다",
+   "tags": [
+    "expr:aynen"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Öyle mi? İyi şeyler mi?",
+   "rd": "외일레 미? 이이 셰일레르 미?",
+   "ko": "그래? 좋은 얘기야?",
+   "note": "öyle mi = 그래?",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "İyi şeyler. Bir de çok yemek yiyormuşsun.",
+   "rd": "이이 셰일레르. 비르 데 촉 예멕 이요르무시순.",
+   "ko": "좋은 얘기. 그리고 엄청 많이 먹는다며.",
+   "note": "bir de = 그리고 또",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Yok artık! Zeynep!",
+   "rd": "욕 아르특! 제이넵!",
+   "ko": "말도 안 돼! 제이넵!",
+   "note": "yok artık = 말도 안 돼",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Şaka şaka. Memnun oldum!",
+   "rd": "샤카 샤카. 멤눈 올둠!",
+   "ko": "농담이야. 만나서 반가워!",
+   "note": "memnun oldum = 만나서 반가워",
+   "tags": [
+    "expr:şaka şaka"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ben de. Hadi yemek yiyelim!",
+   "rd": "벤 데. 하디 예멕 이옐림!",
+   "ko": "나도. 자, 밥 먹으러 가자!",
+   "note": "hadi = 자",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

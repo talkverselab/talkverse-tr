@@ -1,0 +1,192 @@
+{
+ "id": "r3_friends_s02",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "빌려준 돈 돌려 달라고 말 꺼내기",
+ "emoji": "💰",
+ "scene": "빌려준 돈 돌려 달라고 말 꺼내기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "빌려준 돈 돌려 달라고 말 꺼내기 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hayırdır",
+  "kusura bakma",
+  "tabii",
+  "bilmiyorum",
+  "dur",
+  "öldüm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Can, seninle bir şey konuşmam lazım.",
+   "rd": "잔, 세닌레 비르 셰이 코누시맘 라즘.",
+   "ko": "잔, 너랑 얘기할 게 있어.",
+   "note": "konuşmam lazım = 얘기해야 해",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hayırdır? Yüzün çok ciddi.",
+   "rd": "하이으르드르? 위쥔 촉 지디.",
+   "ko": "무슨 일이야? 얼굴이 되게 심각한데.",
+   "note": "hayırdır = 무슨 일이야",
+   "tags": [
+    "expr:hayırdır"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Geçen ay sana verdiğim parayı hatırlıyor musun?",
+   "rd": "게첸 아이 사나 베르디임 파라이으 하트를르요르 무순?",
+   "ko": "지난달에 내가 빌려준 돈 기억해?",
+   "note": "verdiğim para = 내가 준 돈",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hangi para? Aa, o iki bin lira mı?",
+   "rd": "한기 파라? 아아, 오 이키 빈 리라 므?",
+   "ko": "무슨 돈? 아, 그 2천 리라?",
+   "note": "hangi = 어느",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Evet. Kusura bakma ama bu ay bana lazım.",
+   "rd": "에벳. 쿠수라 박마 아마 부 아이 바나 라즘.",
+   "ko": "응. 미안한데 이번 달엔 내가 필요해서.",
+   "note": "bana lazım = 나한테 필요해",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tabii, haklısın. Ben tamamen unutmuşum.",
+   "rd": "타비이, 하클르슨. 벤 타마멘 우누트무슘.",
+   "ko": "그럼, 네 말이 맞아. 내가 완전히 잊고 있었네.",
+   "note": "unutmuşum = 잊고 있었네",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Söylemek çok zordu. Üç gündür düşünüyorum.",
+   "rd": "쇠일레멕 촉 조르두. 위치 귄뒤르 뒤쉬뉘요룸.",
+   "ko": "말 꺼내기 진짜 어려웠어. 사흘째 고민했어.",
+   "note": "üç gündür = 사흘째",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Neden zor olsun? Para senin paran.",
+   "rd": "네덴 조르 올순? 파라 세닌 파란.",
+   "ko": "왜 어려워? 네 돈인데.",
+   "note": "senin paran = 네 돈",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bilmiyorum, aramız bozulmasın istedim.",
+   "rd": "빌미요룸, 아라므즈 보줄마슨 이스테딤.",
+   "ko": "모르겠어, 우리 사이 틀어질까 봐.",
+   "note": "aramız = 우리 사이",
+   "tags": [
+    "expr:bilmiyorum"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bozulmaz ya. Dur, hemen gönderiyorum.",
+   "rd": "보줄마즈 야. 두르, 헤멘 괸데리요룸.",
+   "ko": "안 틀어져. 잠깐, 지금 바로 보낼게.",
+   "note": "gönderiyorum = 보낼게",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Geldi. Ama Can, sen üç bin göndermişsin.",
+   "rd": "겔디. 아마 잔, 센 위치 빈 괸데르미시신.",
+   "ko": "들어왔어. 근데 잔, 너 3천 보냈는데.",
+   "note": "göndermişsin = 보냈네",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Bin lirası faiz. Onunla çay ısmarlarsın işte.",
+   "rd": "빈 리라스 파이즈. 오눈라 차이 으스마를라르슨 이시테.",
+   "ko": "천 리라는 이자야. 그걸로 차이나 사.",
+   "note": "faiz = 이자",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Öldüm! Bu parayla sana kahvaltı ısmarlarım!",
+   "rd": "욀뒴! 부 파라일라 사나 카흐발트 으스마를라름!",
+   "ko": "웃겨 죽겠다! 이 돈으로 내가 아침을 살게!",
+   "note": "kahvaltı = 아침 식사",
+   "tags": [
+    "expr:öldüm"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

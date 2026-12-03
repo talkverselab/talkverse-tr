@@ -1,0 +1,124 @@
+{
+ "id": "r1_love_s06",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "우산 하나로 걷기",
+ "emoji": "☔",
+ "scene": "우산 하나로 걷기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "우산 하나로 걷기 — 핵심 표현 1개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "gel"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Şemsiyen yok mu?",
+   "rd": "솀시옌 욕 무?",
+   "ko": "우산 없어?",
+   "note": "şemsiye = 우산",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yok. Evde unuttum.",
+   "rd": "욕. 에브데 우누툼.",
+   "ko": "없어. 집에 두고 왔어.",
+   "note": "unuttum = 잊었어, 두고 왔어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Gel, şemsiyem ikimize yeter.",
+   "rd": "겔, 솀시옘 이키미제 예테르.",
+   "ko": "와, 내 우산이면 우리 둘 다 충분해.",
+   "note": "yetmek = 충분하다",
+   "tags": [
+    "expr:gel"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Küçük ama. İkimiz sığmayız.",
+   "rd": "퀴췩 아마. 이키미즈 스마이으즈.",
+   "ko": "근데 작잖아. 둘이 못 들어가.",
+   "note": "sığmayız = (우리) 못 들어가",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sığarız. Biraz yaklaş.",
+   "rd": "스아르즈. 비라즈 야클라시.",
+   "ko": "들어가. 조금만 가까이 와.",
+   "note": "yaklaş = 가까이 와",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Böyle mi?",
+   "rd": "뵈일레 미?",
+   "ko": "이렇게?",
+   "note": "böyle mi = 이렇게?",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Biraz daha. Omzun ıslanıyor.",
+   "rd": "비라즈 다하. 옴준 으슬라느요르.",
+   "ko": "조금 더. 네 어깨 젖잖아.",
+   "note": "biraz daha = 조금 더",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Senin omzun da ıslak. Bırak, yürüyelim.",
+   "rd": "세닌 옴준 다 으슬락. 브락, 위뤼옐림.",
+   "ko": "네 어깨도 젖었어. 됐어, 그냥 걷자.",
+   "note": "bırak = 됐어, 그냥 둬",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

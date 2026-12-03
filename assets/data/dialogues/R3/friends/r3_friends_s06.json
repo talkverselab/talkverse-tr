@@ -1,0 +1,183 @@
+{
+ "id": "r3_friends_s06",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "운전 험하게 하는 친구 옆자리",
+ "emoji": "🚙",
+ "scene": "운전 험하게 하는 친구 옆자리",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "운전 험하게 하는 친구 옆자리 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "ya",
+  "bak",
+  "özür dilerim"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Emre, biraz yavaş sürer misin?",
+   "rd": "엠레, 비라즈 야바시 쉬레르 미신?",
+   "ko": "에므레, 좀 천천히 몰아 줄래?",
+   "note": "yavaş sürmek = 천천히 몰다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Yavaş sürüyorum ya. Daha seksen bile değil.",
+   "rd": "야바시 쉬뤼요룸 야. 다하 섹센 빌레 데일.",
+   "ko": "천천히 몰고 있어. 아직 80도 안 돼.",
+   "note": "daha = 아직",
+   "tags": [
+    "expr:ya"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Burası şehir içi! Hız sınırı elli.",
+   "rd": "부라스 셰히르 이치! 흐즈 스느르 엘리.",
+   "ko": "여긴 시내야! 제한 속도가 50이야.",
+   "note": "hız sınırı = 제한 속도",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Herkes böyle sürüyor. Bak, kimse elli gitmiyor.",
+   "rd": "헤르케스 뵈일레 쉬뤼요르. 박, 킴세 엘리 기트미요르.",
+   "ko": "다들 이렇게 몰아. 봐, 아무도 50으로 안 가.",
+   "note": "kimse = 아무도",
+   "tags": [
+    "expr:bak"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Herkes yanlış yapıyorsa sen de mi yapacaksın?",
+   "rd": "헤르케스 얀르시 야프요르사 센 데 미 야파작슨?",
+   "ko": "다들 잘못하면 너도 할 거야?",
+   "note": "yanlış yapmak = 잘못하다",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tamam, tamam. Annem gibi uyarıyorsun beni.",
+   "rd": "타맘, 타맘. 안넴 기비 우야르요르순 베니.",
+   "ko": "알았어, 알았어. 우리 엄마처럼 잔소리하네.",
+   "note": "uyarmak = 주의를 주다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Annen haklıymış. Dikkat et, kedi!",
+   "rd": "안넨 하클르이므시. 디캇 엣, 케디!",
+   "ko": "너희 엄마 말씀이 맞네. 조심해, 고양이!",
+   "note": "dikkat et = 조심해",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Gördüm, gördüm! Bak, durdum.",
+   "rd": "괴르뒴, 괴르뒴! 박, 두르둠.",
+   "ko": "봤어, 봤어! 봐, 섰잖아.",
+   "note": "durdum = 멈췄어",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Kalbim duracaktı. Elim hâlâ titriyor, çok gerginim.",
+   "rd": "칼빔 두라작트. 엘림 할라 티트리요르, 촉 게르기님.",
+   "ko": "심장 멎는 줄 알았어. 손이 아직도 떨려, 너무 긴장돼.",
+   "note": "gergin = 긴장한",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Özür dilerim. Gerçekten korktun mu?",
+   "rd": "외쥐르 딜레림. 게르첵텐 코르크툰 무?",
+   "ko": "미안해. 진짜 무서웠어?",
+   "note": "korktun mu = 무서웠어?",
+   "tags": [
+    "expr:özür dilerim"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Çok korktum. Seni kaybetmek istemiyorum, aptal.",
+   "rd": "촉 코르크툼. 세니 카이베트멕 이스테미요룸, 압탈.",
+   "ko": "엄청 무서웠어. 널 잃고 싶지 않단 말이야, 바보야.",
+   "note": "kaybetmek = 잃다",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tamam. Bundan sonra elli. Söz veriyorum.",
+   "rd": "타맘. 분단 손라 엘리. 쇠즈 베리요룸.",
+   "ko": "알았어. 이제부터 50. 약속할게.",
+   "note": "söz veriyorum = 약속할게",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Kırk olsun. Kedi için de on.",
+   "rd": "크르크 올순. 케디 이친 데 온.",
+   "ko": "40으로 해. 고양이 몫으로 10 빼고.",
+   "note": "… için = ~을 위해",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

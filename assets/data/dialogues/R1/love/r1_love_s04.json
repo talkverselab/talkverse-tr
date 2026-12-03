@@ -1,0 +1,127 @@
+{
+ "id": "r1_love_s04",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "집 앞까지 바래다주는 길",
+ "emoji": "🚶",
+ "scene": "집 앞까지 바래다주는 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "집 앞까지 바래다주는 길 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "olur",
+  "hadi ya"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Evim burası. Geldik.",
+   "rd": "에빔 부라스. 겔딕.",
+   "ko": "여기가 우리 집이야. 다 왔어.",
+   "note": "geldik = 다 왔어",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Çok çabuk geldik. Güzel zaman geçirdik.",
+   "rd": "촉 차북 겔딕. 귀젤 자만 게치르딕.",
+   "ko": "너무 빨리 왔네. 좋은 시간이었어.",
+   "note": "zaman geçirmek = 시간을 보내다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Evet… Yol kısaydı.",
+   "rd": "에벳… 욜 크사이드.",
+   "ko": "응… 길이 짧았어.",
+   "note": "kısa = 짧은",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bir tur daha atalım mı?",
+   "rd": "비르 투르 다하 아탈름 므?",
+   "ko": "한 바퀴 더 돌까?",
+   "note": "bir tur daha = 한 바퀴 더",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Olur. Ama bu sefer yavaş yürüyelim.",
+   "rd": "올루르. 아마 부 세페르 야바시 위뤼옐림.",
+   "ko": "좋아. 근데 이번엔 천천히 걷자.",
+   "note": "olur = 좋아",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "En yavaş ben yürürüm.",
+   "rd": "엔 야바시 벤 위뤼륌.",
+   "ko": "내가 제일 천천히 걸어.",
+   "note": "en yavaş = 제일 천천히",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hadi ya! Sen hep koşuyorsun.",
+   "rd": "하디 야! 센 헵 코슈요르순.",
+   "ko": "에이! 넌 맨날 뛰잖아.",
+   "note": "hadi ya = 에이, 설마",
+   "tags": [
+    "expr:hadi ya"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bugün koşmak istemiyorum.",
+   "rd": "부귄 코시막 이스테미요룸.",
+   "ko": "오늘은 뛰고 싶지 않아.",
+   "note": "istemiyorum = 하고 싶지 않아",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

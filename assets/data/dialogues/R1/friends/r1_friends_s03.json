@@ -1,0 +1,131 @@
+{
+ "id": "r1_friends_s03",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "「뭐 해?」 심심해서 보낸 메시지",
+ "emoji": "🍦",
+ "scene": "「뭐 해?」 심심해서 보낸 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "chat",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "「뭐 해?」 심심해서 보낸 메시지 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "naber",
+  "iyidir",
+  "boş ver"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Naber Can? Ne yapıyorsun?",
+   "rd": "나베르 잔? 네 야프요르순?",
+   "ko": "뭐 해 잔? 지금 뭐 하고 있어?",
+   "note": "naber = 뭐 해?(친구끼리 인사)",
+   "tags": [
+    "expr:naber"
+   ],
+   "new": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "İyidir. Yatıyorum. Sen?",
+   "rd": "이이디르. 야트요룸. 센?",
+   "ko": "잘 지내. 누워 있어. 너는?",
+   "note": "iyidir = naber 에 하는 대답",
+   "tags": [
+    "expr:iyidir"
+   ],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ben de. Çok sıkıldım.",
+   "rd": "벤 데. 촉 스클듬.",
+   "ko": "나도. 너무 심심해.",
+   "note": "sıkıldım = 심심해",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hadi dışarı çıkalım.",
+   "rd": "하디 드샤르 츠칼름.",
+   "ko": "나가자.",
+   "note": "hadi = 자(권할 때)",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Şimdi mi? Yağmur yağıyor. Aklın var mı?",
+   "rd": "심디 미? 야무르 야으요르. 아클른 바르 므?",
+   "ko": "지금? 비 오는데. 너 제정신이야?",
+   "note": "aklın var mı = 제정신이야?",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Boş ver. Dondurma yeriz.",
+   "rd": "보시 베르. 돈두르마 예리즈.",
+   "ko": "상관없어. 아이스크림 먹자.",
+   "note": "boş ver = 신경 쓰지 마",
+   "tags": [
+    "expr:boş ver"
+   ],
+   "new": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yağmurda dondurma mı? Tamam, geliyorum!",
+   "rd": "야무르다 돈두르마 므? 타맘, 겔리요룸!",
+   "ko": "비 오는데 아이스크림? 좋아, 갈게!",
+   "note": "geliyorum = 갈게",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:17"
+  }
+ ]
+}

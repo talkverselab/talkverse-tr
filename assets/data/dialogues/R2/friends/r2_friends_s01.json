@@ -1,0 +1,175 @@
+{
+ "id": "r2_friends_s01",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "잠수 탔던 친구에게서 온 연락",
+ "emoji": "👻",
+ "scene": "잠수 탔던 친구에게서 온 연락",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "chat",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "잠수 탔던 친구에게서 온 연락 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "selam",
+  "naber",
+  "kusura bakma",
+  "hiç sorma",
+  "ne oldu"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Selam {name}. Naber?",
+   "rd": "셀람 {name}. 나베르?",
+   "ko": "안녕 {name}. 잘 지내?",
+   "note": "naber = 잘 지내?, 별일 없어?",
+   "tags": [
+    "expr:selam",
+    "expr:naber"
+   ],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Can?! Sen kayıp değil miydin?",
+   "rd": "잔?! 센 카이읍 데일 미이딘?",
+   "ko": "잔?! 너 실종된 거 아니었어?",
+   "note": "kayıp = 실종된, 잃어버린",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yaşıyorum ya. Kusura bakma, yazamadım.",
+   "rd": "야시요룸 야. 쿠수라 박마, 야자마듬.",
+   "ko": "살아 있지. 미안, 연락 못 했어.",
+   "note": "yazamadım = (문자) 못 보냈어",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "İki ay oldu! İki ay!",
+   "rd": "이키 아이 올두! 이키 아이!",
+   "ko": "두 달이야! 두 달!",
+   "note": "iki ay oldu = 두 달 됐어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Biliyorum. Uzun hikâye, hiç sorma.",
+   "rd": "빌리요룸. 우준 히카예, 히치 소르마.",
+   "ko": "알아. 얘기가 길어, 말도 마.",
+   "note": "uzun hikâye = 얘기가 길어",
+   "tags": [
+    "expr:hiç sorma"
+   ],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ne oldu? İyi misin?",
+   "rd": "네 올두? 이이 미신?",
+   "ko": "무슨 일이야? 괜찮아?",
+   "note": "iyi misin = 괜찮아?",
+   "tags": [
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "İyiyim. Telefonum gemiden denize düştü.",
+   "rd": "이이임. 텔레포눔 게미덴 데니제 뒤시튀.",
+   "ko": "괜찮아. 휴대폰이 배에서 바다로 떨어졌어.",
+   "note": "gemi = 배",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Denize mi? İki ay telefonsuz mu kaldın?",
+   "rd": "데니제 미? 이키 아이 텔레폰수즈 무 칼든?",
+   "ko": "바다에? 두 달을 휴대폰 없이 지냈어?",
+   "note": "telefonsuz = 휴대폰 없이",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:19"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Aslında çok güzeldi. Ama seni özledim.",
+   "rd": "아슬른다 촉 귀젤디. 아마 세니 외즐레딤.",
+   "ko": "사실 되게 좋았어. 근데 네가 보고 싶더라.",
+   "note": "özledim = 보고 싶었어",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:21"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ben de. Ama bir çay borcun var!",
+   "rd": "벤 데. 아마 비르 차이 보르준 바르!",
+   "ko": "나도. 근데 너 차이 한 잔 빚졌어!",
+   "note": "borcun var = 너 빚졌어",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:23"
+  }
+ ]
+}

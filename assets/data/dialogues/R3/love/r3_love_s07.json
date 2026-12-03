@@ -1,0 +1,227 @@
+{
+ "id": "r3_love_s07",
+ "region": "R3",
+ "island": "love",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "싸우고 난 뒤 먼저 내미는 말",
+ "emoji": "🕊️",
+ "scene": "싸우고 난 뒤 먼저 내미는 말",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "chat",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "싸우고 난 뒤 먼저 내미는 말 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "özür dilerim",
+  "kusura bakma",
+  "geliyorum",
+  "dur"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Uyudun mu?",
+   "rd": "우유둔 무?",
+   "ko": "자?",
+   "note": "uyudun mu = 자?",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hayır. Sen neden uyumadın?",
+   "rd": "하이으르. 센 네덴 우유마든?",
+   "ko": "아니. 넌 왜 안 잤어?",
+   "note": "neden uyumadın = 왜 안 잤어",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Uyuyamıyorum. Bugünü düşünüyorum.",
+   "rd": "우유야므요룸. 부귀뉘 뒤쉬뉘요룸.",
+   "ko": "잠이 안 와. 오늘 일 생각하고 있어.",
+   "note": "uyuyamıyorum = 잠이 안 와",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ben de. Çok kötü şeyler söyledik.",
+   "rd": "벤 데. 촉 쾨튀 셰일레르 쇠일레딕.",
+   "ko": "나도. 우리 너무 심한 말을 했어.",
+   "note": "kötü şeyler = 심한 말",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "En kötüsünü ben söyledim. Özür dilerim.",
+   "rd": "엔 쾨튀쉬뉘 벤 쇠일레딤. 외쥐르 딜레림.",
+   "ko": "제일 심한 말은 내가 했어. 미안해.",
+   "note": "en kötüsü = 제일 심한 것",
+   "tags": [
+    "expr:özür dilerim"
+   ],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ben de bağırdım. Bağırmamam gerekiyordu, niyetim o değildi.",
+   "rd": "벤 데 바으르듬. 바으르마맘 게레키요르두, 니예팀 오 데일디.",
+   "ko": "나도 소리 질렀어. 그러지 말았어야 했는데, 그럴 생각은 아니었어.",
+   "note": "niyet = 의도",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Haklıydın ama. Yine geç kaldım, yine haber vermedim.",
+   "rd": "하클르이든 아마. 이네 게치 칼듬, 이네 하베르 베르메딤.",
+   "ko": "근데 네 말이 맞았어. 또 늦었고, 또 연락도 안 했어.",
+   "note": "haber vermek = 연락하다",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Kızdığım geç kalman değildi aslında.",
+   "rd": "크즈드음 게치 칼만 데일디 아슬른다.",
+   "ko": "내가 화난 건 사실 네가 늦어서가 아니었어.",
+   "note": "kızdığım = 내가 화난 것",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:19"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Neydi peki? Söyle, bilmek istiyorum.",
+   "rd": "네이디 페키? 쇠일레, 빌멕 이스티요룸.",
+   "ko": "그럼 뭐였어? 말해 줘, 알고 싶어.",
+   "note": "bilmek istiyorum = 알고 싶어",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:21"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Korktum. Sana bir şey oldu sandım.",
+   "rd": "코르크툼. 사나 비르 셰이 올두 산듬.",
+   "ko": "무서웠어. 너한테 무슨 일 생긴 줄 알았어.",
+   "note": "sandım = ~인 줄 알았어",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:23"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bunu hiç düşünmemiştim. Kusura bakma, gerçekten.",
+   "rd": "부누 히치 뒤쉰메미시팀. 쿠수라 박마, 게르첵텐.",
+   "ko": "그건 생각도 못 했어. 미안해, 진심으로.",
+   "note": "düşünmemiştim = 생각 못 했었어",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "21:25"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bir dahaki sefere sadece \"geliyorum\" yaz. Yeter.",
+   "rd": "비르 다하키 세페레 사데제 \"겔리요룸\" 야즈. 예테르.",
+   "ko": "다음부턴 그냥 '가고 있어'라고만 써. 그거면 돼.",
+   "note": "yeter = 그거면 돼",
+   "tags": [
+    "expr:geliyorum"
+   ],
+   "new": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:27"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Yazarım. Şimdi yazayım mı? Kapının önündeyim.",
+   "rd": "야자름. 심디 야자이음 므? 카프는 외뉜데임.",
+   "ko": "쓸게. 지금 써도 돼? 나 문 앞이야.",
+   "note": "kapının önündeyim = 문 앞이야",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:29"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Ne? Gece yarısı mı? Dur, açıyorum!",
+   "rd": "네? 게제 야르스 므? 두르, 아츠요룸!",
+   "ko": "뭐? 이 한밤중에? 잠깐, 열게!",
+   "note": "gece yarısı = 한밤중",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:31"
+  }
+ ]
+}

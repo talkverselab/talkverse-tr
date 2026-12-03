@@ -1,0 +1,161 @@
+{
+ "id": "r2_work_s01",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "work_abroad"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "아르바이트 자리 묻기",
+ "emoji": "📋",
+ "scene": "아르바이트 자리 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Müdür"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "아르바이트 자리 묻기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "hoş geldiniz",
+  "tabii",
+  "şey"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. İş ilanı için geldim.",
+   "rd": "메르하바. 이시 일라느 이친 겔딤.",
+   "ko": "안녕하세요. 구인 공고 보고 왔어요.",
+   "note": "iş ilanı = 구인 공고",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hoş geldiniz. Daha önce kafede çalıştınız mı?",
+   "rd": "호시 겔디니즈. 다하 왼제 카페데 찰르시트느즈 므?",
+   "ko": "어서 오세요. 전에 카페에서 일해 보셨어요?",
+   "note": "daha önce = 전에",
+   "tags": [
+    "expr:hoş geldiniz"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Henüz çalışmadım. Ama çabuk öğrenirim.",
+   "rd": "헤뉘즈 찰르시마듬. 아마 차북 외레니림.",
+   "ko": "아직 안 해 봤어요. 근데 빨리 배워요.",
+   "note": "henüz = 아직",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Güzel. Hafta sonları çalışabilir misiniz?",
+   "rd": "귀젤. 하프타 손라르 찰르샤빌리르 미시니즈?",
+   "ko": "좋아요. 주말에 일할 수 있어요?",
+   "note": "çalışabilir misiniz = 일할 수 있어요?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tabii. Cumartesi, pazar boşum, üniversite yok.",
+   "rd": "타비이. 주마르테시, 파자르 보슘, 위니베르시테 욕.",
+   "ko": "그럼요. 토요일, 일요일은 비어요, 대학 수업이 없어서요.",
+   "note": "üniversite = 대학",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Türkçeniz iyi. Müşterilerle konuşabilirsiniz.",
+   "rd": "튀르크체니즈 이이. 뮈시테릴레를레 코누샤빌리르시니즈.",
+   "ko": "터키어 잘하시네요. 손님하고 말할 수 있겠어요.",
+   "note": "müşteri = 손님",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sağ olun. Ancak bazen yavaş konuşuyorum.",
+   "rd": "사 올룬. 안작 바젠 야바시 코누슈요룸.",
+   "ko": "감사해요. 다만 가끔 느리게 말해요.",
+   "note": "ancak = 다만",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sorun değil. Peki çay demlemeyi biliyor musunuz?",
+   "rd": "소룬 데일. 페키 차이 뎀레메이 빌리요르 무수누즈?",
+   "ko": "괜찮아요. 그런데 차이 우릴 줄 아세요?",
+   "note": "çay demlemek = 차이를 우리다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Şey… Poşet çay yapabilirim.",
+   "rd": "셰이… 포솃 차이 야파빌리림.",
+   "ko": "그게… 티백은 할 수 있어요.",
+   "note": "poşet çay = 티백",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Poşet çay mı? Burası Türkiye!",
+   "rd": "포솃 차이 므? 부라스 튀르키예!",
+   "ko": "티백이요? 여긴 튀르키예예요!",
+   "note": "burası = 여기는",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Öğrenirim! Yarın başlayabilir miyim?",
+   "rd": "외레니림! 야른 바실라야빌리르 미임?",
+   "ko": "배울게요! 내일부터 해도 돼요?",
+   "note": "başlayabilir miyim = 시작해도 돼요?",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

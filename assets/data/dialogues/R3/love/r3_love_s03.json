@@ -1,0 +1,198 @@
+{
+ "id": "r3_love_s03",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "부모님께 소개받는 저녁",
+ "emoji": "👪",
+ "scene": "부모님께 소개받는 저녁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "mixed",
+ "twist": 10,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "부모님께 소개받는 저녁 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bak",
+  "hadi",
+  "bir dakika",
+  "elinize sağlık"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Annem babam içeride. Hazır mısın?",
+   "rd": "안넴 바밤 이체리데. 하즈르 므슨?",
+   "ko": "엄마 아빠 안에 계셔. 준비됐어?",
+   "note": "hazır mısın = 준비됐어?",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hazır değilim. Ellerim terliyor, dizlerim titriyor, bak.",
+   "rd": "하즈르 데일림. 엘레림 테를리요르, 디즐레림 티트리요르, 박.",
+   "ko": "안 됐어. 손에 땀 나고 무릎이 덜덜 떨려, 봐.",
+   "note": "diz = 무릎",
+   "tags": [
+    "expr:bak"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sakin ol. Seni çok sevecekler, hele büyükannem.",
+   "rd": "사킨 올. 세니 촉 세베제클레르, 헬레 뷔위칸넴.",
+   "ko": "진정해. 널 엄청 좋아하실 거야, 특히 우리 할머니가.",
+   "note": "büyükanne = 할머니 · hele = 특히",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ya Türkçem yetmezse? Ya yanlış bir şey dersem?",
+   "rd": "야 튀르크쳄 예트메즈세? 야 얀르시 비르 셰이 데르셈?",
+   "ko": "터키어가 모자라면 어떡해? 말실수하면?",
+   "note": "ya … ise = ~면 어떡해",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yanlış dersen gülerler, o kadar. Kaba insanlar değiller.",
+   "rd": "얀르시 데르센 귈레를레르, 오 카다르. 카바 인산라르 데일레르.",
+   "ko": "말실수하면 웃으시겠지, 그게 다야. 무례한 분들 아니야.",
+   "note": "kaba = 무례한",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Annene ne diyeceğim? \"Teyze\" mi, \"anne\" mi?",
+   "rd": "안네네 네 디예제임? \"테이제\" 미, \"안네\" 미?",
+   "ko": "어머니를 뭐라고 불러? '아주머니'야, '어머니'야?",
+   "note": "ne diyeceğim = 뭐라고 부를까",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Daha \"anne\" deme, babam bayılır.",
+   "rd": "다하 \"안네\" 데메, 바밤 바이을르르.",
+   "ko": "아직 '어머니'라고는 하지 마, 아빠가 기절하셔.",
+   "note": "bayılmak = 기절하다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tamam, teyze. Babana \"amca\". Elini öpüyor muyum?",
+   "rd": "타맘, 테이제. 바바나 \"암자\". 엘리니 외퓌요르 무윰?",
+   "ko": "알았어, 아주머니. 아버지는 '아저씨'. 손에 입 맞춰?",
+   "note": "el öpmek = 손에 입 맞추다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Öpersen çok sevinirler. Ama zorunda değilsin.",
+   "rd": "외페르센 촉 세비니를레르. 아마 조룬다 데일신.",
+   "ko": "해 드리면 정말 좋아하실 거야. 근데 꼭 안 해도 돼.",
+   "note": "zorunda değilsin = 꼭 안 해도 돼",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Öpeceğim. Bütün hafta bunu çalıştım.",
+   "rd": "외페제임. 뷔튄 하프타 부누 찰르시틈.",
+   "ko": "할 거야. 일주일 내내 그거 연습했어.",
+   "note": "bütün hafta = 일주일 내내",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Sen bunun için pratik mi yaptın?",
+   "rd": "센 부눈 이친 프라틱 미 얍튼?",
+   "ko": "너 이거 때문에 연습을 했어?",
+   "note": "pratik yapmak = 연습하다",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Can'ın elini on kere öptüm. Çok güldü.",
+   "rd": "자는 엘리니 온 케레 욉튐. 촉 귈뒤.",
+   "ko": "잔 손에 열 번 입 맞췄어. 걔 엄청 웃더라.",
+   "note": "on kere = 열 번",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Seni şimdi daha çok seviyorum. Hadi girelim.",
+   "rd": "세니 심디 다하 촉 세비요룸. 하디 기렐림.",
+   "ko": "지금 네가 더 좋아졌어. 자, 들어가자.",
+   "note": "girelim = 들어가자",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Bir dakika! \"Elinize sağlık\" yemekten sonra, değil mi?",
+   "rd": "비르 다키카! \"엘리니제 살륵\" 예멕텐 손라, 데일 미?",
+   "ko": "잠깐! '엘리니제 사을륵'은 밥 먹은 다음이지, 맞지?",
+   "note": "yemekten sonra = 밥 먹은 뒤",
+   "tags": [
+    "expr:bir dakika",
+    "expr:elinize sağlık"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

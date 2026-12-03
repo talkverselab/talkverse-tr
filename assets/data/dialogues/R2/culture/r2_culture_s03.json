@@ -1,0 +1,161 @@
+{
+ "id": "r2_culture_s03",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "터키 커피 잔으로 점 봐 주는 친구",
+ "emoji": "☕",
+ "scene": "터키 커피 잔으로 점 봐 주는 친구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "터키 커피 잔으로 점 봐 주는 친구 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bekle",
+  "şey",
+  "neyse"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Kahven bitti mi? Fincanın ağzını kapat, ters çevir.",
+   "rd": "카흐벤 비티 미? 핀자는 아즈느 카팟, 테르스 체비르.",
+   "ko": "커피 다 마셨어? 잔 입구를 덮고 뒤집어.",
+   "note": "ağız = 입, 입구 · ters çevir = 뒤집어",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Neden? Ne yapacaksın?",
+   "rd": "네덴? 네 야파작슨?",
+   "ko": "왜? 뭐 하려고?",
+   "note": "ne yapacaksın = 뭐 할 건데",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Falına bakacağım. Biraz bekle, soğusun.",
+   "rd": "팔르나 바카자음. 비라즈 베클레, 소우순.",
+   "ko": "점 봐 줄게. 좀 기다려, 식어야 해.",
+   "note": "fal = (커피) 점 · soğusun = 식게 두자",
+   "tags": [
+    "expr:bekle"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Fal mı? Sen buna inanıyor musun?",
+   "rd": "팔 므? 센 부나 이나느요르 무순?",
+   "ko": "점? 너 이런 거 믿어?",
+   "note": "inanıyor musun = 믿어?",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "İnanmam ama çok eğlenceli. Aç bakalım.",
+   "rd": "이난맘 아마 촉 엘렌젤리. 아치 바칼름.",
+   "ko": "안 믿는데 재밌잖아. 열어 봐.",
+   "note": "eğlenceli = 재미있는",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam, açtım. Ne görüyorsun?",
+   "rd": "타맘, 아치틈. 네 괴뤼요르순?",
+   "ko": "응, 열었어. 뭐가 보여?",
+   "note": "ne görüyorsun = 뭐가 보여",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bir yol var. Uzun bir yolculuk, başka bir ülke.",
+   "rd": "비르 욜 바르. 우준 비르 욜줄룩, 바시카 비르 윌케.",
+   "ko": "길이 하나 있어. 긴 여행, 다른 나라.",
+   "note": "ülke = 나라",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Doğru! Başka ne tür şeyler var?",
+   "rd": "도루! 바시카 네 튀르 셰일레르 바르?",
+   "ko": "맞아! 또 어떤 것들이 있어?",
+   "note": "ne tür = 어떤 종류",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bir de kalp var. Yani aşk var.",
+   "rd": "비르 데 칼프 바르. 야니 아시크 바르.",
+   "ko": "그리고 하트가 있어. 그러니까 사랑이 있다는 거야.",
+   "note": "aşk = 사랑",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Kim acaba? Adı yazıyor mu?",
+   "rd": "킴 아자바? 아드 야즈요르 무?",
+   "ko": "누굴까? 이름도 써 있어?",
+   "note": "acaba = ~일까",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Şey… Burası biraz karışık. Neyse!",
+   "rd": "셰이… 부라스 비라즈 카르식. 네이세!",
+   "ko": "그게… 여긴 좀 복잡하네. 아무튼!",
+   "note": "karışık = 복잡한 · neyse = 아무튼",
+   "tags": [
+    "expr:şey",
+    "expr:neyse"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

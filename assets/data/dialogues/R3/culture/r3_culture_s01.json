@@ -1,0 +1,190 @@
+{
+ "id": "r3_culture_s01",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "결혼식에 초대받다, 금을 달아 주는 풍습",
+ "emoji": "💍",
+ "scene": "결혼식에 초대받다, 금을 달아 주는 풍습",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "결혼식에 초대받다, 금을 달아 주는 풍습 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "önemli değil",
+  "yani",
+  "tabii",
+  "öldüm",
+  "gel"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cumartesi kuzenimin düğünü var. Sen de davetlisin!",
+   "rd": "주마르테시 쿠제니민 뒤위뉘 바르. 센 데 다베틀리신!",
+   "ko": "토요일에 내 사촌 결혼식이야. 너도 초대됐어!",
+   "note": "düğün = 결혼식 · davetli = 초대받은",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ben mi? Ama onu hiç tanımıyorum ki.",
+   "rd": "벤 미? 아마 오누 히치 타느므요룸 키.",
+   "ko": "내가? 근데 난 그분을 전혀 모르는데.",
+   "note": "tanımıyorum = 몰라",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Önemli değil. Bizde düğüne herkes gelir.",
+   "rd": "외넴리 데일. 비즈데 뒤위네 헤르케스 겔리르.",
+   "ko": "상관없어. 우리는 결혼식에 다 와.",
+   "note": "bizde = 우리 문화에서는",
+   "tags": [
+    "expr:önemli değil"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Peki ne giymem lazım? Ne götürmem lazım?",
+   "rd": "페키 네 기이멤 라즘? 네 괴튀르멤 라즘?",
+   "ko": "그럼 뭘 입어야 해? 뭘 가져가야 해?",
+   "note": "giymek = 입다 · götürmek = 가져가다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Şık giyin. Hediye olarak altın ya da para takılır.",
+   "rd": "식 기인. 헤디예 올라락 알튼 야 다 파라 타클르르.",
+   "ko": "차려입어. 선물로는 금이나 돈을 달아 줘.",
+   "note": "giyinmek = 차려입다 · ya da = 또는",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Altın mı? Gerçek altın mı yani?",
+   "rd": "알튼 므? 게르첵 알튼 므 야니?",
+   "ko": "금? 그러니까 진짜 금?",
+   "note": "gerçek = 진짜",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Evet, küçük bir tane. Gelinin elbisesine iğneyle takıyorsun.",
+   "rd": "에벳, 퀴췩 비르 타네. 겔리닌 엘비세시네 이네일레 타크요르순.",
+   "ko": "응, 작은 거 하나. 신부 드레스에 핀으로 달아 줘.",
+   "note": "elbise = 드레스, 옷",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ben mi takacağım? Herkesin önünde mi?",
+   "rd": "벤 미 타카자음? 헤르케신 외뉜데 미?",
+   "ko": "내가 달아 줘? 사람들 다 보는 앞에서?",
+   "note": "herkesin önünde = 모두 앞에서",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tabii. Törenden sonra sıraya girersin, tebrik edersin, takarsın.",
+   "rd": "타비이. 퇴렌덴 손라 스라야 기레르신, 테브릭 에데르신, 타카르슨.",
+   "ko": "그럼. 식이 끝나면 줄 서서, 축하하고, 달아 주면 돼.",
+   "note": "tören = 식, 예식",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ya iğne batarsa? Gelini yaralarsam ne olur?",
+   "rd": "야 이네 바타르사? 겔리니 야랄라르삼 네 올루르?",
+   "ko": "핀에 찔리면 어떡해? 신부를 다치게 하면?",
+   "note": "batmak = 찔리다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Öldüm ya! Kimse gelini yaralamadı bugüne kadar.",
+   "rd": "욀뒴 야! 킴세 겔리니 야랄라마드 부귀네 카다르.",
+   "ko": "웃겨 죽겠다! 지금까지 신부 다치게 한 사람은 없어.",
+   "note": "bugüne kadar = 지금까지",
+   "tags": [
+    "expr:öldüm"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "İlk ben olabilirim. Pratik yapabilir miyiz?",
+   "rd": "일크 벤 올라빌리림. 프라틱 야파빌리르 미이즈?",
+   "ko": "내가 처음일 수도 있어. 연습해 볼 수 있어?",
+   "note": "pratik yapmak = 연습하다",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tamam, gel. Ama benim kazağıma takma, yeni!",
+   "rd": "타맘, 겔. 아마 베님 카자으마 탁마, 예니!",
+   "ko": "좋아, 와. 근데 내 스웨터엔 달지 마, 새 거야!",
+   "note": "kazak = 스웨터",
+   "tags": [
+    "expr:gel"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

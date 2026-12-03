@@ -1,0 +1,163 @@
+{
+ "id": "r2_love_s04",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "친구에게 「걔 어때?」 떠보기",
+ "emoji": "🕵️",
+ "scene": "친구에게 「걔 어때?」 떠보기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "친구에게 「걔 어때?」 떠보기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "ne oldu",
+  "bilmem",
+  "ciddi misin"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Zeynep, sana bir şey soracağım.",
+   "rd": "제이넵, 사나 비르 셰이 소라자음.",
+   "ko": "제이넵, 뭐 하나 물어볼게.",
+   "note": "soracağım = 물어볼게",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sor bakalım. Ne oldu?",
+   "rd": "소르 바칼름. 네 올두?",
+   "ko": "물어봐. 무슨 일인데?",
+   "note": "sor bakalım = 어디 물어봐",
+   "tags": [
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Emre nasıl biri sence?",
+   "rd": "엠레 나슬 비리 센제?",
+   "ko": "에므레 어떤 사람 같아?",
+   "note": "nasıl biri = 어떤 사람 · sence = 네 생각엔",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "İyi biri. Az konuşur ama asla yalan söylemez.",
+   "rd": "이이 비리. 아즈 코누슈르 아마 아슬라 얄란 쇠일레메즈.",
+   "ko": "좋은 사람이야. 말은 적은데 절대 거짓말은 안 해.",
+   "note": "yalan söylemek = 거짓말하다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Peki sevgilisi var mı, biliyor musun?",
+   "rd": "페키 세브길리시 바르 므, 빌리요르 무순?",
+   "ko": "그럼 애인 있는지 알아?",
+   "note": "sevgili = 애인",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bilmem. Sanki bir sebebi var bu sorunun?",
+   "rd": "빌멤. 산키 비르 세베비 바르 부 소루눈?",
+   "ko": "몰라. 이 질문, 꼭 무슨 이유가 있는 것 같은데?",
+   "note": "sanki = 꼭 ~인 것 같다",
+   "tags": [
+    "expr:bilmem"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hiç! Bir arkadaşım merak ediyor.",
+   "rd": "히치! 비르 아르카다심 메락 에디요르.",
+   "ko": "아니야! 내 친구가 궁금해해서.",
+   "note": "merak ediyor = 궁금해해",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Arkadaşın mı? Adı {name} mi yoksa?",
+   "rd": "아르카다신 므? 아드 {name} 미 욕사?",
+   "ko": "친구? 혹시 이름이 {name}이야?",
+   "note": "yoksa = 혹시",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Zeynep! Lütfen kimseye söyleme.",
+   "rd": "제이넵! 뤼트펜 킴세예 쇠일레메.",
+   "ko": "제이넵! 제발 아무한테도 말하지 마.",
+   "note": "kimseye söyleme = 아무에게도 말하지 마",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Söylemem. Ama o da seni sordu geçen gün.",
+   "rd": "쇠일레멤. 아마 오 다 세니 소르두 게첸 귄.",
+   "ko": "말 안 해. 근데 걔도 며칠 전에 네 얘기 물어봤어.",
+   "note": "geçen gün = 며칠 전에",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ciddi misin? Ne dedi? Anlat!",
+   "rd": "지디 미신? 네 데디? 안랏!",
+   "ko": "진짜야? 뭐래? 얘기해 봐!",
+   "note": "ciddi misin = 진짜야? · anlat = 얘기해",
+   "tags": [
+    "expr:ciddi misin"
+   ],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

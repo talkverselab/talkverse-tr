@@ -1,0 +1,170 @@
+{
+ "id": "r2_friends_s04",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "생일 깜짝 파티 몰래 준비하기",
+ "emoji": "🎂",
+ "scene": "생일 깜짝 파티 몰래 준비하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "chat",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "goal": "생일 깜짝 파티 몰래 준비하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "süper",
+  "galiba",
+  "eyvah"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, yarın Elif'in doğum günü. Unutma!",
+   "rd": "{name}, 야른 엘리핀 도움 귀뉘. 우누트마!",
+   "ko": "{name}, 내일 엘리프 생일이야. 잊지 마!",
+   "note": "unutma = 잊지 마",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Unutmadım. Pasta kimde?",
+   "rd": "우누트마듬. 파스타 킴데?",
+   "ko": "안 잊었어. 케이크는 누가 맡았어?",
+   "note": "kimde = 누구한테 있어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:07"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pasta bende. Sen balonları ve müziği ayarla.",
+   "rd": "파스타 벤데. 센 발론라르 베 뮈지이 아야를라.",
+   "ko": "케이크는 내가. 넌 풍선이랑 음악 맡아.",
+   "note": "ayarlamak = 맡아서 준비하다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tamam. Saat kaçta buluşuyoruz?",
+   "rd": "타맘. 사앗 카치타 불루슈요루즈?",
+   "ko": "알았어. 몇 시에 만나?",
+   "note": "buluşuyoruz = 만나",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:11"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yedide kafede. Elif sekizde gelecek, herkes saklanacak.",
+   "rd": "예디데 카페데. 엘리프 세키즈데 겔레젝, 헤르케스 사클라나작.",
+   "ko": "7시에 카페에서. 엘리프는 8시에 올 거고, 다들 숨을 거야.",
+   "note": "saklanmak = 숨다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "21:13"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Süper. Ona ne diyeceğiz?",
+   "rd": "쉬페르. 오나 네 디예제이즈?",
+   "ko": "좋아. 엘리프한텐 뭐라고 해?",
+   "note": "ne diyeceğiz = 뭐라고 할까",
+   "tags": [
+    "expr:süper"
+   ],
+   "new": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:15"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ders çalışacağız dedim. Hiç şüphe etmedi galiba.",
+   "rd": "데르스 찰르샤자으즈 데딤. 히치 쉽헤 에트메디 갈리바.",
+   "ko": "공부할 거라고 했어. 전혀 의심 안 한 것 같아.",
+   "note": "şüphe etmek = 의심하다",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:17"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Eyvah. Bu mesajı gruba yazıyoruz, değil mi?",
+   "rd": "에이바흐. 부 메사즈 그루바 야즈요루즈, 데일 미?",
+   "ko": "헉. 우리 이 메시지 단체방에 쓰고 있는 거지?",
+   "note": "grup = 단체방",
+   "tags": [
+    "expr:eyvah"
+   ],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:19"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Evet… Elif de bu grupta.",
+   "rd": "에벳… 엘리프 데 부 그룹타.",
+   "ko": "응… 엘리프도 이 방에 있어.",
+   "note": "bu grupta = 이 방에",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:21"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Elif, hiçbir şey görmedin. Tamam mı?",
+   "rd": "엘리프, 히치비르 셰이 괴르메딘. 타맘 므?",
+   "ko": "엘리프, 넌 아무것도 못 본 거야. 알았지?",
+   "note": "hiçbir şey = 아무것도",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "21:23"
+  }
+ ]
+}

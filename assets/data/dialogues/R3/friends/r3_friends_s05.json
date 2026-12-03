@@ -1,0 +1,189 @@
+{
+ "id": "r3_friends_s05",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "「넌 어떤 사람이 좋아?」 늦은 밤 수다",
+ "emoji": "🌃",
+ "scene": "「넌 어떤 사람이 좋아?」 늦은 밤 수다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "「넌 어떤 사람이 좋아?」 늦은 밤 수다 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "tabii",
+  "önemli değil",
+  "yani",
+  "bilmem",
+  "olmaz"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Uyumadın mı hâlâ? Saat iki oldu.",
+   "rd": "우유마든 므 할라? 사앗 이키 올두.",
+   "ko": "아직 안 잤어? 2시야.",
+   "note": "hâlâ = 아직",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Uyku tutmadı. Sana bir şey sorabilir miyim?",
+   "rd": "우이쿠 투트마드. 사나 비르 셰이 소라빌리르 미임?",
+   "ko": "잠이 안 와. 뭐 하나 물어봐도 돼?",
+   "note": "uyku tutmadı = 잠이 안 왔어",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sor tabii. Gece soruları en güzelidir.",
+   "rd": "소르 타비이. 게제 소룰라르 엔 귀젤리디르.",
+   "ko": "물어봐 그럼. 밤에 하는 질문이 제일 좋아.",
+   "note": "en güzeli = 제일 좋은 것",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sen nasıl birinden hoşlanırsın?",
+   "rd": "센 나슬 비린덴 호실라느르슨?",
+   "ko": "넌 어떤 사람을 좋아해?",
+   "note": "hoşlanmak = 좋아하다, 끌리다",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Zor soru. Beni güldüren, zeki biri olsun yeter.",
+   "rd": "조르 소루. 베니 귈뒤렌, 제키 비리 올순 예테르.",
+   "ko": "어려운 질문이네. 날 웃게 하는 똑똑한 사람이면 돼.",
+   "note": "zeki = 똑똑한",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sadece bu mu? Boy, saç, hiçbir şey?",
+   "rd": "사데제 부 무? 보이, 사치, 히치비르 셰이?",
+   "ko": "그게 다야? 키, 머리, 아무것도?",
+   "note": "boy = 키",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Onlar önemli değil. Peki sen?",
+   "rd": "온라르 외넴리 데일. 페키 센?",
+   "ko": "그런 건 안 중요해. 그럼 너는?",
+   "note": "önemli değil = 안 중요해",
+   "tags": [
+    "expr:önemli değil"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ben sessiz, düzgün insanları severim. Az ama doğru konuşan.",
+   "rd": "벤 세시즈, 뒤즈귄 인산라르 세베림. 아즈 아마 도루 코누샨.",
+   "ko": "난 조용하고 반듯한 사람이 좋아. 말은 적어도 맞는 말만 하는.",
+   "note": "düzgün = 반듯한",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yani benim tam tersim. Ben çok konuşurum.",
+   "rd": "야니 베님 탐 테르심. 벤 촉 코누슈룸.",
+   "ko": "그러니까 나랑 정반대네. 난 말 많잖아.",
+   "note": "tam tersi = 정반대",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ama sen konuşunca herkes susuyor, dinliyor.",
+   "rd": "아마 센 코누슌자 헤르케스 수수요르, 딘리요르.",
+   "ko": "근데 네가 말하면 다들 조용히 듣잖아.",
+   "note": "susmak = 입을 다물다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bu iltifat mıydı? Gece gece?",
+   "rd": "부 일티팟 므이드? 게제 게제?",
+   "ko": "방금 칭찬이었어? 이 밤중에?",
+   "note": "iltifat = 칭찬",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bilmem, sen karar ver. Ben uyuyorum.",
+   "rd": "빌멤, 센 카라르 베르. 벤 우유요룸.",
+   "ko": "몰라, 네가 정해. 나 잔다.",
+   "note": "karar vermek = 정하다",
+   "tags": [
+    "expr:bilmem"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Olmaz! Şimdi ben uyuyamam işte.",
+   "rd": "올마즈! 심디 벤 우유야맘 이시테.",
+   "ko": "안 돼! 이제 내가 못 자잖아.",
+   "note": "uyuyamam = 못 자",
+   "tags": [
+    "expr:olmaz"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

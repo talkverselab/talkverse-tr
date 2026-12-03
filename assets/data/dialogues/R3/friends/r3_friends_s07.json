@@ -1,0 +1,194 @@
+{
+ "id": "r3_friends_s07",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "새벽에 온 전화, 차인 친구 달래기",
+ "emoji": "📞",
+ "scene": "새벽에 온 전화, 차인 친구 달래기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "새벽에 온 전화, 차인 친구 달래기 — 핵심 표현 7개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "özür dilerim",
+  "önemli değil",
+  "ne oldu",
+  "ciddi misin",
+  "bilmiyorum ki",
+  "yok artık",
+  "galiba"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, uyandırdım mı? Çok özür dilerim.",
+   "rd": "{name}, 우얀드르듬 므? 촉 외쥐르 딜레림.",
+   "ko": "{name}, 깨웠어? 정말 미안.",
+   "note": "uyandırdım mı = 깨웠어?",
+   "tags": [
+    "expr:özür dilerim"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Önemli değil. Ne oldu, sesin kötü geliyor.",
+   "rd": "외넴리 데일. 네 올두, 세신 쾨튀 겔리요르.",
+   "ko": "괜찮아. 무슨 일이야, 목소리가 안 좋네.",
+   "note": "sesin kötü geliyor = 목소리가 안 좋게 들려",
+   "tags": [
+    "expr:önemli değil",
+    "expr:ne oldu"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ayrıldık. Bu akşam her şey bitti.",
+   "rd": "아이를득. 부 악샴 헤르 셰이 비티.",
+   "ko": "헤어졌어. 오늘 저녁에 다 끝났어.",
+   "note": "ayrıldık = 헤어졌어",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ciddi misin? Ne oldu, anlat bana.",
+   "rd": "지디 미신? 네 올두, 안랏 바나.",
+   "ko": "진짜야? 무슨 일인지 얘기해 봐.",
+   "note": "anlat = 얘기해",
+   "tags": [
+    "expr:ciddi misin"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "\"Sen çok iyisin ama\" dedi. Biliyorsun o cümleyi.",
+   "rd": "\"센 촉 이이신 아마\" 데디. 빌리요르순 오 쥠레이.",
+   "ko": "'넌 참 좋은 사람인데'라고 하더라. 그 말 알잖아.",
+   "note": "cümle = 문장, 말",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Biliyorum. En kötü cümle o.",
+   "rd": "빌리요룸. 엔 쾨튀 쥠레 오.",
+   "ko": "알지. 제일 나쁜 말이야.",
+   "note": "en kötü = 제일 나쁜",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ben ne yanlış yaptım, bilmiyorum ki. Kalbimi kırdı.",
+   "rd": "벤 네 얀르시 얍틈, 빌미요룸 키. 칼비미 크르드.",
+   "ko": "내가 뭘 잘못했는지 모르겠어. 마음에 상처 줬어.",
+   "note": "kalbimi kırdı = 내 마음에 상처 줬어",
+   "tags": [
+    "expr:bilmiyorum ki"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hiçbir şey yapmadın. Sen onu hiç incitmedin ki.",
+   "rd": "히치비르 셰이 얍마든. 센 오누 히치 인지트메딘 키.",
+   "ko": "넌 아무 잘못 없어. 넌 그 사람한테 상처 준 적 없잖아.",
+   "note": "incitmek = 상처 주다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bir de pizzamı yedi giderken. Son dilimi!",
+   "rd": "비르 데 피자므 예디 기데르켄. 손 딜리미!",
+   "ko": "게다가 가면서 내 피자를 먹었어. 마지막 조각을!",
+   "note": "dilim = 조각",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Yok artık! Ayrılıp bir de pizzanı mı yedi?",
+   "rd": "욕 아르특! 아이를릅 비르 데 피자느 므 예디?",
+   "ko": "말도 안 돼! 헤어지면서 피자까지 먹었다고?",
+   "note": "ayrılıp = 헤어지고서",
+   "tags": [
+    "expr:yok artık"
+   ],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Evet! Şimdi en çok buna kızıyorum galiba.",
+   "rd": "에벳! 심디 엔 촉 부나 크즈요룸 갈리바.",
+   "ko": "응! 지금은 그게 제일 화나는 것 같아.",
+   "note": "kızıyorum = 화가 나",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tamam, kalk. Yarım saate oradayım, pizzayla.",
+   "rd": "타맘, 칼크. 야름 사아테 오라다이음, 피자일라.",
+   "ko": "됐어, 일어나. 30분 안에 갈게, 피자 들고.",
+   "note": "yarım saate = 30분 안에",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Gece üçte mi? Sen delisin. Büyük boy olsun.",
+   "rd": "게제 위치테 미? 센 델리신. 뷔윅 보이 올순.",
+   "ko": "새벽 3시에? 너 미쳤다. 큰 걸로 사 와.",
+   "note": "delisin = 너 미쳤다 · büyük boy = 큰 사이즈",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

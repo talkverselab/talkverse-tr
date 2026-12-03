@@ -1,0 +1,164 @@
+{
+ "id": "r2_study_s01",
+ "region": "R2",
+ "island": "study",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "시험 전날 벼락치기",
+ "emoji": "📖",
+ "scene": "시험 전날 벼락치기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "시험 전날 벼락치기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "olur",
+  "dur",
+  "yani",
+  "çok şükür"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Zeynep, yarın sınav var. Hiç çalışmadım.",
+   "rd": "제이넵, 야른 스나브 바르. 히치 찰르시마듬.",
+   "ko": "제이넵, 내일 시험이야. 하나도 안 했어.",
+   "note": "sınav = 시험 · hiç çalışmadım = 하나도 안 했어",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ben de. Bu gece okulun kütüphanesinde çalışalım mı?",
+   "rd": "벤 데. 부 게제 오쿨룬 퀴튑하네신데 찰르샬름 므?",
+   "ko": "나도. 오늘 밤 학교 도서관에서 공부할까?",
+   "note": "okul = 학교",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Olur. Kaç konu var toplam?",
+   "rd": "올루르. 카치 코누 바르 토플람?",
+   "ko": "좋아. 전부 몇 단원이야?",
+   "note": "konu = 단원, 주제 · toplam = 전부",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "On iki. Ama ilk altısı basit.",
+   "rd": "온 이키. 아마 일크 알트스 바싯.",
+   "ko": "열두 개. 근데 앞의 여섯 개는 간단해.",
+   "note": "basit = 간단한",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "On iki mi? Bir gecede bitmez ki!",
+   "rd": "온 이키 미? 비르 게제데 비트메즈 키!",
+   "ko": "열두 개? 하룻밤에 못 끝내지!",
+   "note": "bitmez ki = 못 끝내지",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Biter, biter. Kahve var, çikolata var.",
+   "rd": "비테르, 비테르. 카흐베 바르, 치콜라타 바르.",
+   "ko": "끝나, 끝나. 커피 있고, 초콜릿 있어.",
+   "note": "biter = 끝나",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tamam. Önce hangisinden başlıyoruz?",
+   "rd": "타맘. 왼제 한기신덴 바실르요루즈?",
+   "ko": "알았어. 어느 것부터 시작해?",
+   "note": "hangisinden = 어느 것부터",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dur, bir şey fark ettim. Sınav yarın değil.",
+   "rd": "두르, 비르 셰이 파르크 에팀. 스나브 야른 데일.",
+   "ko": "잠깐, 뭔가 알아챘어. 시험 내일 아니야.",
+   "note": "fark ettim = 알아챘어",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nasıl yani? Ne zaman?",
+   "rd": "나슬 야니? 네 자만?",
+   "ko": "무슨 소리야? 언제인데?",
+   "note": "nasıl yani = 무슨 소리야",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Haftaya. Tarihi yanlış okumuşuz.",
+   "rd": "하프타야. 타리히 얀르시 오쿠무슈즈.",
+   "ko": "다음 주. 날짜를 잘못 봤네.",
+   "note": "haftaya = 다음 주에 · yanlış okumuşuz = 잘못 읽었네",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Çok şükür! O zaman bu gece kutlayalım!",
+   "rd": "촉 쉬퀴르! 오 자만 부 게제 쿠틀라얄름!",
+   "ko": "다행이다! 그럼 오늘 밤은 축하하자!",
+   "note": "kutlamak = 축하하다",
+   "tags": [
+    "expr:çok şükür"
+   ],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "r2_culture_s02",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "media",
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "명절 인사, 손등에 입 맞추는 법 배우기",
+ "emoji": "🙏",
+ "scene": "명절 인사, 손등에 입 맞추는 법 배우기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "명절 인사, 손등에 입 맞추는 법 배우기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bilmiyorum",
+  "yani",
+  "bak",
+  "ya",
+  "olsun"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Yarın bayram. Bizim eve ziyarete geliyorsun, değil mi?",
+   "rd": "야른 바이람. 비짐 에베 지야레테 겔리요르순, 데일 미?",
+   "ko": "내일 명절이야. 우리 집에 인사 오는 거지?",
+   "note": "ziyaret = 방문",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Geliyorum. Ama ne yapacağımı bilmiyorum.",
+   "rd": "겔리요룸. 아마 네 야파자으므 빌미요룸.",
+   "ko": "갈게. 근데 뭘 해야 할지 모르겠어.",
+   "note": "ne yapacağımı bilmiyorum = 뭘 할지 모르겠어",
+   "tags": [
+    "expr:bilmiyorum"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Kolay. Önce büyüklerin elini öpersin. Saygı için.",
+   "rd": "콜라이. 왼제 뷔위클레린 엘리니 외페르신. 사이그 이친.",
+   "ko": "쉬워. 먼저 어른들 손에 입을 맞춰. 공경의 뜻으로.",
+   "note": "saygı = 공경, 존중",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Elini mi? Nasıl yani?",
+   "rd": "엘리니 미? 나슬 야니?",
+   "ko": "손에? 어떻게?",
+   "note": "nasıl yani = 그게 어떻게 하는 건데",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Öpüp alnına koyarsın. Bak, böyle.",
+   "rd": "외퓝 알느나 코야르슨. 박, 뵈일레.",
+   "ko": "입 맞추고 이마에 대. 봐, 이렇게.",
+   "note": "alın = 이마 · böyle = 이렇게",
+   "tags": [
+    "expr:bak"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam. Sonra ne diyorum? Bir örnek ver.",
+   "rd": "타맘. 손라 네 디요룸? 비르 외르넥 베르.",
+   "ko": "알았어. 그다음엔 뭐라고 해? 예를 하나 들어 줘.",
+   "note": "örnek = 예",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "\"İyi bayramlar\" dersin. Bu kadar.",
+   "rd": "\"이이 바이람라르\" 데르신. 부 카다르.",
+   "ko": "'이이 바이람라르'라고 하면 돼. 끝.",
+   "note": "iyi bayramlar = 명절 인사 · bu kadar = 이게 다야",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Şimdi deneyeyim. Elini ver.",
+   "rd": "심디 데네예임. 엘리니 베르.",
+   "ko": "지금 해 볼게. 손 줘 봐.",
+   "note": "deneyeyim = 해 볼게",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bana mı? Ben senden küçüğüm ya!",
+   "rd": "바나 므? 벤 센덴 퀴취윔 야!",
+   "ko": "나한테? 내가 너보다 어린데!",
+   "note": "küçük = 작은, (나이가) 어린",
+   "tags": [
+    "expr:ya"
+   ],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Olsun, pratik yapıyorum. İyi bayramlar!",
+   "rd": "올순, 프라틱 야프요룸. 이이 바이람라르!",
+   "ko": "괜찮아, 연습하는 거야. 이이 바이람라르!",
+   "note": "pratik yapmak = 연습하다",
+   "tags": [
+    "expr:olsun"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dedem seni çok sevecek. Hatta harçlık bile verir!",
+   "rd": "데뎀 세니 촉 세베젝. 하타 하르칠륵 빌레 베리르!",
+   "ko": "우리 할아버지가 널 엄청 좋아하시겠다. 심지어 용돈도 주실걸!",
+   "note": "hatta = 심지어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

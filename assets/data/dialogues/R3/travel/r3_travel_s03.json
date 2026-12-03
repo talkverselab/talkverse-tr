@@ -1,0 +1,181 @@
+{
+ "id": "r3_travel_s03",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "시골 민박 주인 할머니와 아침",
+ "emoji": "🍳",
+ "scene": "시골 민박 주인 할머니와 아침",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teyze"
+ },
+ "register": "mixed",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "시골 민박 주인 할머니와 아침 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "günaydın",
+  "hadi",
+  "elinize sağlık",
+  "afiyet olsun",
+  "çok özledim",
+  "gel"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Günaydın kuzum! İyi uyudun mu?",
+   "rd": "귀나이든 쿠줌! 이이 우유둔 무?",
+   "ko": "좋은 아침이다 얘야! 잘 잤니?",
+   "note": "kuzum = 얘야(귀엽게 부르는 말)",
+   "tags": [
+    "expr:günaydın"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Günaydın. Çok iyi uyudum, yatak çok rahattı.",
+   "rd": "귀나이든. 촉 이이 우유둠, 야탁 촉 라하트.",
+   "ko": "좋은 아침이에요. 정말 잘 잤어요, 침대가 편했어요.",
+   "note": "rahat = 편한",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hadi otur, kahvaltı hazır. Her şey bahçeden, ağaçtan.",
+   "rd": "하디 오투르, 카흐발트 하즈르. 헤르 셰이 바흐체덴, 아아치탄.",
+   "ko": "어서 앉아, 아침 다 됐어. 전부 마당에서, 나무에서 딴 거야.",
+   "note": "ağaç = 나무",
+   "tags": [
+    "expr:hadi"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bu kadar şeyi tek başınıza mı hazırladınız?",
+   "rd": "부 카다르 셰이 텍 바시느자 므 하즈를라드느즈?",
+   "ko": "이 많은 걸 혼자 준비하셨어요?",
+   "note": "tek başınıza = 혼자서",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Elli yıldır hazırlıyorum. Yumurta bizim tavuklardan, bal bizim arılardan.",
+   "rd": "엘리 이을드르 하즈를르요룸. 유무르타 비짐 타부클라르단, 발 비짐 아를라르단.",
+   "ko": "50년째 차리고 있지. 달걀은 우리 닭, 꿀은 우리 벌한테서 난 거야.",
+   "note": "yumurta = 달걀 · bal = 꿀",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Elinize sağlık. Hayatımda yediğim en güzel bal.",
+   "rd": "엘리니제 살륵. 하야틈다 예디임 엔 귀젤 발.",
+   "ko": "잘 먹겠습니다. 살면서 먹어 본 꿀 중에 제일 맛있어요.",
+   "note": "elinize sağlık = 음식 해 준 분께 하는 인사",
+   "tags": [
+    "expr:elinize sağlık"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Afiyet olsun. Sen nereden geliyorsun bu arada?",
+   "rd": "아피옛 올순. 센 네레덴 겔리요르순 부 아라다?",
+   "ko": "맛있게 먹어. 그런데 넌 어디서 왔니?",
+   "note": "bu arada = 그런데",
+   "tags": [
+    "expr:afiyet olsun"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Çok uzaktan. Uçakla on iki saat sürüyor.",
+   "rd": "촉 우작탄. 우차클라 온 이키 사앗 쉬뤼요르.",
+   "ko": "아주 멀리서요. 비행기로 열두 시간 걸려요.",
+   "note": "sürüyor = 걸려요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "On iki saat mi? Annen seni çok özlemiştir.",
+   "rd": "온 이키 사앗 미? 안넨 세니 촉 외즐레미시티르.",
+   "ko": "열두 시간? 엄마가 널 많이 보고 싶어 하시겠다.",
+   "note": "özlemiştir = 보고 싶어 하실 거야",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Evet… Ben de onu çok özledim aslında.",
+   "rd": "에벳… 벤 데 오누 촉 외즐레딤 아슬른다.",
+   "ko": "네… 사실 저도 엄마가 많이 보고 싶어요.",
+   "note": "aslında = 사실",
+   "tags": [
+    "expr:çok özledim"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Gel, bir fotoğraf çekelim. Annene gönder.",
+   "rd": "겔, 비르 포토라프 체켈림. 안네네 괸데르.",
+   "ko": "이리 와, 사진 한 장 찍자. 엄마한테 보내.",
+   "note": "gönder = 보내",
+   "tags": [
+    "expr:gel"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Çok sevinir. \"Türkiye'de bir annem daha var\" yazarım.",
+   "rd": "촉 세비니르. \"튀르키예데 비르 안넴 다하 바르\" 야자름.",
+   "ko": "정말 좋아하실 거예요. '튀르키예에 엄마가 한 분 더 생겼어요'라고 쓸게요.",
+   "note": "sevinir = 기뻐하실 거예요",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

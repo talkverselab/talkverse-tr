@@ -1,0 +1,183 @@
+{
+ "id": "r3_travel_s06",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "혼자 온 여행자끼리 하루 동행",
+ "emoji": "🎒",
+ "scene": "혼자 온 여행자끼리 하루 동행",
+ "speakers": {
+  "A": "{name}",
+  "B": "Yolcu"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "혼자 온 여행자끼리 하루 동행 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "selam",
+  "aynen",
+  "olur"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Selam! Sen de mi yalnız geziyorsun?",
+   "rd": "셀람! 센 데 미 얄느즈 게지요르순?",
+   "ko": "안녕! 너도 혼자 여행해?",
+   "note": "yalnız gezmek = 혼자 여행하다",
+   "tags": [
+    "expr:selam"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Evet, tek başımayım. Sen de öyle mi?",
+   "rd": "에벳, 텍 바시마이음. 센 데 외일레 미?",
+   "ko": "응, 혼자야. 너도 그래?",
+   "note": "tek başıma = 나 혼자",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aynen. Arkadaşım son dakika iptal etti, sinir oldum.",
+   "rd": "아이넨. 아르카다심 손 다키카 입탈 에티, 시니르 올둠.",
+   "ko": "맞아. 친구가 막판에 취소해서 열받았어.",
+   "note": "sinir olmak = 열받다",
+   "tags": [
+    "expr:aynen"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Benim de planım yoktu. Bugün nereye gidiyorsun?",
+   "rd": "베님 데 프라늠 욕투. 부귄 네레예 기디요르순?",
+   "ko": "나도 계획 없었어. 오늘은 어디 가?",
+   "note": "plan = 계획",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eski şehre gideceğim. Beraber dolaşalım mı?",
+   "rd": "에스키 셰흐레 기데제임. 베라베르 돌라샬름 므?",
+   "ko": "구시가지에 가려고. 같이 돌아다닐까?",
+   "note": "dolaşmak = 돌아다니다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Olur, çok iyi olur. Yalnız yemek yemekten sıkıldım.",
+   "rd": "올루르, 촉 이이 올루르. 얄느즈 예멕 예멕텐 스클듬.",
+   "ko": "좋아, 진짜 좋지. 혼자 밥 먹는 거 지겨웠어.",
+   "note": "sıkıldım = 지겨워졌어",
+   "tags": [
+    "expr:olur"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ben de! Garsonlar hep \"bir kişi mi?\" diye soruyor.",
+   "rd": "벤 데! 가르손라르 헵 \"비르 키시 미?\" 디예 소루요르.",
+   "ko": "나도! 직원들이 맨날 '한 분이세요?' 하고 물어.",
+   "note": "diye soruyor = ~라고 물어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Evet ya, sonra en kötü masayı veriyorlar.",
+   "rd": "에벳 야, 손라 엔 쾨튀 마사이으 베리요를라르.",
+   "ko": "맞아, 그러고는 제일 안 좋은 자리를 줘.",
+   "note": "en kötü = 제일 나쁜",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bugün iki kişiyiz. Cam kenarı isteyelim, fırsat bu!",
+   "rd": "부귄 이키 키시이즈. 잠 케나르 이스테옐림, 프르삿 부!",
+   "ko": "오늘은 두 명이야. 창가 자리 달라고 하자, 지금이 기회야!",
+   "note": "fırsat = 기회",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Anlaştık. Bu arada adını sormadım bile.",
+   "rd": "안라시특. 부 아라다 아드느 소르마듬 빌레.",
+   "ko": "좋아. 그런데 네 이름도 안 물어봤네.",
+   "note": "bile = ~조차",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Deniz. Sen de söyleme, akşama kadar tahmin edeyim.",
+   "rd": "데니즈. 센 데 쇠일레메, 악샤마 카다르 타흐민 에데임.",
+   "ko": "데니즈. 넌 말하지 마, 저녁까지 내가 맞혀 볼게.",
+   "note": "tahmin etmek = 맞히다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tamam ama bilemezsen yemek senden.",
+   "rd": "타맘 아마 빌레메즈센 예멕 센덴.",
+   "ko": "좋아, 근데 못 맞히면 밥은 네가 사.",
+   "note": "bilemezsen = 못 맞히면",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Bilirsem de yarın beraber geziyoruz. Söz mü?",
+   "rd": "빌리르셈 데 야른 베라베르 게지요루즈. 쇠즈 뮈?",
+   "ko": "맞히면 내일도 같이 다니는 거다. 약속?",
+   "note": "söz mü = 약속?",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

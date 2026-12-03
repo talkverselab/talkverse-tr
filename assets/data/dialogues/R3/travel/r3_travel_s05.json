@@ -1,0 +1,188 @@
+{
+ "id": "r3_travel_s05",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "현지인만 아는 맛집을 두고 벌어진 논쟁",
+ "emoji": "🥙",
+ "scene": "현지인만 아는 맛집을 두고 벌어진 논쟁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "현지인만 아는 맛집을 두고 벌어진 논쟁 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "ya",
+  "dur",
+  "yani",
+  "ne alaka",
+  "hadi gidelim"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bu şehrin en iyi dönercisi köşedeki dükkân.",
+   "rd": "부 셰흐린 엔 이이 되네르지시 쾨셰데키 뒤칸.",
+   "ko": "이 도시에서 되네르 제일 잘하는 집은 모퉁이 가게야.",
+   "note": "dönerci = 되네르 가게",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ama internette herkes caddedeki yeri öneriyor.",
+   "rd": "아마 인테르네테 헤르케스 자데데키 예리 외네리요르.",
+   "ko": "근데 인터넷에선 다들 큰길에 있는 집을 추천하던데.",
+   "note": "cadde = 큰길 · önermek = 추천하다",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Orası turist için. Biz oraya hiç gitmeyiz.",
+   "rd": "오라스 투리스트 이친. 비즈 오라야 히치 기트메이즈.",
+   "ko": "거긴 관광객용이야. 우린 거기 절대 안 가.",
+   "note": "turist için = 관광객용",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ben de turistim ya! Neden gitmeyeyim?",
+   "rd": "벤 데 투리스팀 야! 네덴 기트메예임?",
+   "ko": "나도 관광객이잖아! 왜 가면 안 돼?",
+   "note": "gitmeyeyim = 내가 가지 말아야 해?",
+   "tags": [
+    "expr:ya"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Çünkü sen benim arkadaşımsın. Gerçek döner yiyeceksin.",
+   "rd": "췬퀴 센 베님 아르카다심슨. 게르첵 되네르 이예젝신.",
+   "ko": "넌 내 친구니까. 진짜 되네르를 먹어야지.",
+   "note": "gerçek = 진짜",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam ama köşedeki yer çok küçük, karanlık görünüyor.",
+   "rd": "타맘 아마 쾨셰데키 예르 촉 퀴췩, 카란륵 괴뤼뉘요르.",
+   "ko": "알았어, 근데 모퉁이 집은 엄청 작고 어두워 보이던데.",
+   "note": "karanlık = 어두운",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Küçük yer iyidir. Usta kırk yıldır orada.",
+   "rd": "퀴췩 예르 이이디르. 우스타 크르크 이을드르 오라다.",
+   "ko": "작은 집이 좋은 거야. 주인이 40년째 거기 있어.",
+   "note": "kırk yıldır = 40년째",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Kırk yıl mı? Peki fiyatlar nasıl?",
+   "rd": "크르크 이을 므? 페키 피야틀라르 나슬?",
+   "ko": "40년? 그럼 값은 어때?",
+   "note": "fiyat = 값",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Caddedekinin yarısı. Üstelik ayran bedava.",
+   "rd": "자데데키닌 야르스. 위스텔릭 아이란 베다바.",
+   "ko": "큰길 집의 절반. 게다가 아이란이 공짜야.",
+   "note": "üstelik = 게다가 · bedava = 공짜",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Bedava mı? Bunu baştan söylesene!",
+   "rd": "베다바 므? 부누 바시탄 쇠일레세네!",
+   "ko": "공짜? 그걸 처음부터 말하지!",
+   "note": "baştan = 처음부터",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dur, bir şey daha var. Usta benim dayım.",
+   "rd": "두르, 비르 셰이 다하 바르. 우스타 베님 다이음.",
+   "ko": "잠깐, 하나 더 있어. 주인이 우리 외삼촌이야.",
+   "note": "dayı = 외삼촌",
+   "tags": [
+    "expr:dur"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Şimdi anladım! Reklam yapıyorsun yani.",
+   "rd": "심디 안라듬! 레클람 야프요르순 야니.",
+   "ko": "이제 알겠네! 그러니까 광고하는 거구나.",
+   "note": "reklam yapmak = 광고하다",
+   "tags": [
+    "expr:yani"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ne alaka! Sadece gerçekleri söylüyorum. Hadi gidelim.",
+   "rd": "네 알라카! 사데제 게르체클레리 쇠일뤼요룸. 하디 기델림.",
+   "ko": "무슨 소리야! 사실만 말하는 거야. 자, 가자.",
+   "note": "gerçekler = 사실",
+   "tags": [
+    "expr:ne alaka",
+    "expr:hadi gidelim"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

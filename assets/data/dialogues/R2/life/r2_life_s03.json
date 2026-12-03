@@ -1,0 +1,148 @@
+{
+ "id": "r2_life_s03",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "옷 사이즈 바꾸러 가기",
+ "emoji": "👕",
+ "scene": "옷 사이즈 바꾸러 가기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Satıcı"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "옷 사이즈 바꾸러 가기 — 핵심 표현 2개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "buyurun",
+  "bilmem ki"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba, bu gömleği dün aldım.",
+   "rd": "메르하바, 부 굄레이 뒨 알듬.",
+   "ko": "안녕하세요, 이 셔츠 어제 샀는데요.",
+   "note": "gömlek = 셔츠",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Buyurun, bir problem mi var?",
+   "rd": "부유룬, 비르 프로블렘 미 바르?",
+   "ko": "네, 무슨 문제 있으세요?",
+   "note": "problem = 문제",
+   "tags": [
+    "expr:buyurun"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Biraz dar geldi. Bir büyük beden var mı?",
+   "rd": "비라즈 다르 겔디. 비르 뷔윅 베덴 바르 므?",
+   "ko": "좀 꽉 껴요. 한 치수 큰 거 있어요?",
+   "note": "dar geldi = 꽉 껴요 · beden = 치수",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bakayım… Maalesef bu renkte kalmamış.",
+   "rd": "바카이음… 마알레세프 부 렌크테 칼마므시.",
+   "ko": "볼게요… 아쉽게도 이 색은 다 나갔네요.",
+   "note": "kalmamış = 안 남았네요",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Öyle mi? Başka renk seçeneği var mı?",
+   "rd": "외일레 미? 바시카 렌크 세체네이 바르 므?",
+   "ko": "그래요? 다른 색으로 고를 수 있어요?",
+   "note": "seçenek = 선택지",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mavi var, bir de pembe.",
+   "rd": "마비 바르, 비르 데 펨베.",
+   "ko": "파란색 있고, 분홍색도 있어요.",
+   "note": "bir de = 그리고 또",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Pembe mi? Bilmem ki… Hiç pembe kıyafet giymedim.",
+   "rd": "펨베 미? 빌멤 키… 히치 펨베 크야펫 기이메딤.",
+   "ko": "분홍이요? 글쎄요… 분홍 옷은 한 번도 안 입어 봤는데.",
+   "note": "kıyafet = 옷",
+   "tags": [
+    "expr:bilmem ki"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bir deneyin. Kesinlikle çok yakışır size.",
+   "rd": "비르 데네인. 케신리클레 촉 야크시르 시제.",
+   "ko": "한번 입어 보세요. 분명 잘 어울리실 거예요.",
+   "note": "kesinlikle = 분명히",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Tamam, deniyorum. Aa, fena değilmiş!",
+   "rd": "타맘, 데니요룸. 아아, 페나 데일미시!",
+   "ko": "네, 입어 볼게요. 어, 나쁘지 않네요!",
+   "note": "fena değil = 나쁘지 않아요",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dedim size! Fişi kasaya verin lütfen.",
+   "rd": "데딤 시제! 피시 카사야 베린 뤼트펜.",
+   "ko": "제가 그랬죠! 영수증은 계산대에 내 주세요.",
+   "note": "kasaya vermek = 계산대에 내다 · fiş = 영수증",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

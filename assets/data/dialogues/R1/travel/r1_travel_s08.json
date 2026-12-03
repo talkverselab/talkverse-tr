@@ -1,0 +1,127 @@
+{
+ "id": "r1_travel_s08",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "기념품 가게에서 「그냥 볼게요」",
+ "emoji": "🧿",
+ "scene": "기념품 가게에서 「그냥 볼게요」",
+ "speakers": {
+  "A": "{name}",
+  "B": "Satıcı"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "기념품 가게에서 「그냥 볼게요」 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "teşekkürler",
+  "tabii",
+  "şey"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldiniz! Buyurun, ne arıyorsunuz?",
+   "rd": "호시 겔디니즈! 부유룬, 네 아르요르수누즈?",
+   "ko": "어서 오세요! 뭐 찾으세요?",
+   "note": "ne arıyorsunuz = 뭐 찾으세요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Teşekkürler, sadece bakıyorum.",
+   "rd": "테셰퀴를레르, 사데제 바크요룸.",
+   "ko": "감사해요, 그냥 볼게요.",
+   "note": "sadece bakıyorum = 가게에서 「그냥 볼게요」",
+   "tags": [
+    "expr:teşekkürler",
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tabii, tabii. Bu çok güzel ama!",
+   "rd": "타비이, 타비이. 부 촉 귀젤 아마!",
+   "ko": "그럼요, 그럼요. 근데 이거 정말 예뻐요!",
+   "note": "tabii = 그럼요",
+   "tags": [
+    "expr:tabii"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Güzel, evet. Ama sadece bakıyorum.",
+   "rd": "귀젤, 에벳. 아마 사데제 바크요룸.",
+   "ko": "예쁘네요, 네. 근데 그냥 보는 거예요.",
+   "note": "ama = 근데",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Size özel fiyat! Diğer müşterilere söylemeyin.",
+   "rd": "시제 외젤 피얏! 디에르 뮈시테릴레레 쇠일레메인.",
+   "ko": "손님한테만 특별가! 다른 손님들한텐 말하지 마세요.",
+   "note": "diğer = 다른",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Özel mi? Şey… ne kadar?",
+   "rd": "외젤 미? 셰이… 네 카다르?",
+   "ko": "특별가요? 저기… 얼마예요?",
+   "note": "şey = 저기…(머뭇거릴 때)",
+   "tags": [
+    "expr:şey"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Gördünüz mü? Bakmak tehlikeli!",
+   "rd": "괴르뒤뉘즈 뮈? 박막 테흘리켈리!",
+   "ko": "보셨죠? 보는 게 위험해요!",
+   "note": "tehlikeli = 위험한",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tamam, tamam. Bir tane alıyorum!",
+   "rd": "타맘, 타맘. 비르 타네 알르요룸!",
+   "ko": "알았어요, 알았어. 하나 살게요!",
+   "note": "bir tane = 한 개",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

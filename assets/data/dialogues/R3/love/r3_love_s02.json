@@ -1,0 +1,190 @@
+{
+ "id": "r3_love_s02",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "연락이 뜸해진 이유 묻기",
+ "emoji": "📵",
+ "scene": "연락이 뜸해진 이유 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emre"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [],
+ "goal": "연락이 뜸해진 이유 묻기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "kusura bakma",
+  "günaydın",
+  "bilmiyorum",
+  "ne demek",
+  "anladım"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Emre, bir şey sorabilir miyim? Kızmak yok.",
+   "rd": "엠레, 비르 셰이 소라빌리르 미임? 크즈막 욕.",
+   "ko": "에므레, 뭐 하나 물어봐도 돼? 화내기 없기.",
+   "note": "kızmak yok = 화내기 없기",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sor. Neden kızayım ki?",
+   "rd": "소르. 네덴 크자이음 키?",
+   "ko": "물어봐. 내가 왜 화를 내?",
+   "note": "neden kızayım = 내가 왜 화내",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Son zamanlarda çok az yazıyorsun bana.",
+   "rd": "손 자만라르다 촉 아즈 야즈요르순 바나.",
+   "ko": "요즘 나한테 연락을 너무 적게 해.",
+   "note": "son zamanlarda = 요즘",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Öyle mi? Fark etmedim, kusura bakma.",
+   "rd": "외일레 미? 파르크 에트메딤, 쿠수라 박마.",
+   "ko": "그래? 몰랐어, 미안.",
+   "note": "fark etmedim = 몰랐어",
+   "tags": [
+    "expr:kusura bakma"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Eskiden her sabah \"günaydın\" derdin.",
+   "rd": "에스키덴 헤르 사바흐 \"귀나이든\" 데르딘.",
+   "ko": "전에는 아침마다 '좋은 아침'이라고 했잖아.",
+   "note": "eskiden = 전에는 · derdin = 말하곤 했어",
+   "tags": [
+    "expr:günaydın"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Haklısın. İşler çok yoğundu, epey yoruldum bu ay.",
+   "rd": "하클르슨. 이실레르 촉 요운두, 에페이 요룰둠 부 아이.",
+   "ko": "맞아. 일이 너무 바빴어, 이번 달에 꽤 지쳤어.",
+   "note": "epey = 꽤",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sadece iş mi? Başka bir şey yok mu?",
+   "rd": "사데제 이시 미? 바시카 비르 셰이 욕 무?",
+   "ko": "일 때문만이야? 다른 건 없어?",
+   "note": "başka bir şey = 다른 것",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ne gibi bir şey? Ne düşünüyorsun?",
+   "rd": "네 기비 비르 셰이? 네 뒤쉬뉘요르순?",
+   "ko": "어떤 거? 무슨 생각 하는데?",
+   "note": "ne gibi = 어떤",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bilmiyorum. Belki sıkıldın benden.",
+   "rd": "빌미요룸. 벨키 스클든 벤덴.",
+   "ko": "모르겠어. 내가 지겨워졌나 싶어서.",
+   "note": "sıkıldın benden = 내가 지겨워졌어",
+   "tags": [
+    "expr:bilmiyorum"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Senden mi? Asla. Tam tersi aslında.",
+   "rd": "센덴 미? 아슬라. 탐 테르시 아슬른다.",
+   "ko": "네가? 절대 아니야. 사실 정반대야.",
+   "note": "asla = 절대 · tam tersi = 정반대",
+   "tags": [
+    "simkung"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tam tersi ne demek? Anlamadım.",
+   "rd": "탐 테르시 네 데멕? 안라마듬.",
+   "ko": "정반대가 무슨 뜻이야? 모르겠어.",
+   "note": "ne demek = 무슨 뜻이야",
+   "tags": [
+    "expr:ne demek",
+    "expr:anladım"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Az yazıyorum çünkü yazınca çalışamıyorum. Hep seni düşünüyorum.",
+   "rd": "아즈 야즈요룸 췬퀴 야즌자 찰르샤므요룸. 헵 세니 뒤쉬뉘요룸.",
+   "ko": "적게 쓰는 건, 쓰기 시작하면 일을 못 해서야. 계속 네 생각만 나서.",
+   "note": "çalışamıyorum = 일을 못 해",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Bu çok saçma bir bahane. Ama hoşuma gitti.",
+   "rd": "부 촉 사치마 비르 바하네. 아마 호슈마 기티.",
+   "ko": "진짜 말도 안 되는 핑계다. 근데 마음에 들어.",
+   "note": "saçma = 말도 안 되는 · bahane = 핑계",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

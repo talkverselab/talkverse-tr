@@ -1,0 +1,128 @@
+{
+ "id": "r1_study_s01",
+ "region": "R1",
+ "island": "study",
+ "kind": "short",
+ "draft": true,
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "어학원 첫날 자리 묻기",
+ "emoji": "🏫",
+ "scene": "어학원 첫날 자리 묻기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 2,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "어학원 첫날 자리 묻기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "galiba",
+  "gel",
+  "sağ ol"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Merhaba. Burası A1 sınıfı mı?",
+   "rd": "메르하바. 부라스 아1 스느프 므?",
+   "ko": "안녕. 여기 A1 반이야?",
+   "note": "burası = 여기",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Yok, burası tasarım sınıfı. Kayboldun mu?",
+   "rd": "욕, 부라스 타사름 스느프. 카이볼둔 무?",
+   "ko": "아니, 여긴 디자인 반이야. 길 잃었어?",
+   "note": "kayboldun mu = 길 잃었어?",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Galiba. İlk günüm.",
+   "rd": "갈리바. 일크 귀뉨.",
+   "ko": "그런 것 같아. 첫날이라.",
+   "note": "galiba = 그런 것 같아",
+   "tags": [
+    "expr:galiba"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "A1 üst katta. Gel, göstereyim.",
+   "rd": "아1 위스트 카타. 겔, 괴스테레임.",
+   "ko": "A1은 위층이야. 와, 알려 줄게.",
+   "note": "gel = 와 · göstereyim = 보여 줄게",
+   "tags": [
+    "expr:gel"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Çok sağ ol! Adın ne?",
+   "rd": "촉 사 올! 아든 네?",
+   "ko": "정말 고마워! 이름이 뭐야?",
+   "note": "sağ ol = 고마워",
+   "tags": [
+    "expr:sağ ol"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Zeynep. Senin?",
+   "rd": "제이넵. 세닌?",
+   "ko": "제이넵. 너는?",
+   "note": "senin = 네 것은?(이름을 되물을 때)",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "{name}. Memnun oldum, Zeynep.",
+   "rd": "{name}. 멤눈 올둠, 제이넵.",
+   "ko": "{name}. 반가워, 제이넵.",
+   "note": "memnun oldum = 반가워",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ben de. Koş, dersin başlıyor!",
+   "rd": "벤 데. 코시, 데르신 바실르요르!",
+   "ko": "나도. 뛰어, 수업 시작해!",
+   "note": "koş = 뛰어",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

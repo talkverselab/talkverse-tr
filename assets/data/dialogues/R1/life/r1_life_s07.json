@@ -1,0 +1,129 @@
+{
+ "id": "r1_life_s07",
+ "region": "R1",
+ "island": "life",
+ "kind": "survival",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "택배 받으며 이름 확인하기",
+ "emoji": "📦",
+ "scene": "택배 받으며 이름 확인하기",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kurye"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "goal": "택배 받으며 이름 확인하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "expressions": [
+  "bir dakika",
+  "tamam",
+  "kolay gelsin"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Merhaba, kargo var. {name} siz misiniz?",
+   "rd": "메르하바, 카르고 바르. {name} 시즈 미시니즈?",
+   "ko": "안녕하세요, 택배입니다. {name} 씨 맞으세요?",
+   "note": "kargo = 택배",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Evet, benim.",
+   "rd": "에벳, 베님.",
+   "ko": "네, 저예요.",
+   "note": "benim = 저예요",
+   "tags": [
+    "dictation"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Kimlik var mı?",
+   "rd": "킴릭 바르 므?",
+   "ko": "신분증 있으세요?",
+   "note": "kimlik = 신분증",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bir dakika… Buyurun.",
+   "rd": "비르 다키카… 부유룬.",
+   "ko": "잠깐만요… 여기요.",
+   "note": "bir dakika = 잠깐만요 · buyurun = (건네며) 여기요",
+   "tags": [
+    "expr:bir dakika"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tamam. Şuraya imza lütfen.",
+   "rd": "타맘. 슈라야 임자 뤼트펜.",
+   "ko": "네. 여기 서명 부탁드려요.",
+   "note": "imza = 서명",
+   "tags": [
+    "expr:tamam"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ama bu çok büyük! Ben kitap aldım.",
+   "rd": "아마 부 촉 뷔윅! 벤 키탑 알듬.",
+   "ko": "근데 이거 너무 큰데요! 저 책 샀는데.",
+   "note": "ama = 근데",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Kutu büyük, kitap küçük. Hep böyle.",
+   "rd": "쿠투 뷔윅, 키탑 퀴췩. 헵 뵈일레.",
+   "ko": "상자는 크고 책은 작죠. 늘 그래요.",
+   "note": "hep böyle = 늘 그래요",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Peki. Kolay gelsin!",
+   "rd": "페키. 콜라이 겔신!",
+   "ko": "그렇군요. 수고하세요!",
+   "note": "peki = 그렇군요/알겠어요",
+   "tags": [
+    "expr:kolay gelsin"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}
