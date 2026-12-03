@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """화면 열람 기록의 화면 목록을 tool/usage_catalog.json 으로 내보낸다(USAGE_LOG.md — 독일어앱 판을 옮김, 2026-12-01).
   python3 tools/usage_catalog_tr.py [빌드 번호]
-앱과 같은 기준: 회화 = 공개 편 id(_release.json)와 옛 이야기 L1_<id>, 무료 = R0·R1·L1(entitlement.dart freeRegion) ·
+앱과 같은 기준: 회화 = 공개 편 id(_release.json)와 옛 이야기 L1_<id>, 무료 = 편 파일의 free 표시와 옛 이야기 L1(entitlement.dart freeEpisode) ·
 언어감각 = sense/<회 id>, 앞에서 freeSenseLevels 급 무료 · 문법 = grammar/lesson<번호>, 앞에서 freeSteps 개 무료.
 내용이나 잠금이 바뀌면 다시 내보내고 uk 세션에 알린다(올리기는 uk)."""
 import glob, json, os, re, sys
@@ -15,7 +15,7 @@ add = lambda page, tier, title: pages.append({'page': page, 'tier': tier, 'title
 for f in sorted(glob.glob(f'{A}/dialogues/R[0-4]/*/*.json')):
     e = J(f)
     if e['id'] in rel:
-        add(e['id'], 'free' if e['region'] in ('R0', 'R1') else 'pro', e.get('title') or e['id'])
+        add(e['id'], 'free' if e.get('free') else 'pro', e.get('title') or e['id'])
 for e in J(f'{A}/dialogues/L1.json')['episodes']:
     add(f"L1_{e['id']}", 'free', e.get('title') or e['id'])
 for i, lv in enumerate(J(f'{A}/grammar/sense_course.json')['levels']):

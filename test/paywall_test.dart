@@ -1,3 +1,6 @@
+import 'package:turkish_universe/services/dialogue_service.dart';
+import 'dart:io';
+import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:turkish_universe/data/entitlement.dart';
 import 'package:turkish_universe/data/purchase.dart';
@@ -15,12 +18,23 @@ void main() {
     expect(CStage.fromJson({'n': 1, 'free': false}).free, isFalse);
   });
 
-  test('회화 — R0·R1·L1 무료, R2 이상 잠김', () {
-    expect(Entitlement.freeRegion('R0'), isTrue);
-    expect(Entitlement.freeRegion('R1'), isTrue);
-    expect(Entitlement.freeRegion('L1'), isTrue);
-    expect(Entitlement.freeRegion('R2'), isFalse);
-    expect(Entitlement.freeRegion('R3'), isFalse);
+  test('회화 — 편 파일의 free 표시와 옛 이야기 L1 만 무료(L1 절반 · L2~L4 다섯 편씩)', () {
+    Dialogue ep(String region, [bool free = false]) => DialogueService.fromEpisode({'id': 'x', 'region': region, if (free) 'free': true});
+    expect(Entitlement.freeEpisode(ep('R0', true)), isTrue);
+    expect(Entitlement.freeEpisode(ep('R1')), isFalse);
+    expect(Entitlement.freeEpisode(ep('R2', true)), isTrue);
+    expect(Entitlement.freeEpisode(ep('R3')), isFalse);
+    expect(Entitlement.freeEpisode(ep('L1')), isTrue);
+  });
+
+  test('무료 편 수 — L1(R0·R1) 18 · L2 5 · L3 5, 목록 파일과 편 파일이 같음', () {
+    final want = (json.decode(File('data/review/free_episodes_tr.json').readAsStringSync()) as Map)..remove('_');
+    expect({for (final e in want.entries) e.key: (e.value as List).length}, {'L1': 18, 'L2': 5, 'L3': 5});
+    final marked = <String>{
+      for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => RegExp(r'/R\d/').hasMatch(f.path) && f.path.endsWith('.json')))
+        if ((json.decode(f.readAsStringSync()) as Map)['free'] == true) '${(json.decode(f.readAsStringSync()) as Map)['id']}',
+    };
+    expect(marked, {for (final v in want.values) ...(v as List).cast<String>()});
   });
 
   test('이용권 — lang_tr_* 또는 all_* 가 유효하면 열림, 다른 언어 것·만료된 것은 아님', () {

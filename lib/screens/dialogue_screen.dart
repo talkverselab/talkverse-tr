@@ -108,7 +108,7 @@ class _TodayCut extends StatelessWidget {
       const SizedBox(height: 10),
       FilledButton.icon(
         onPressed: () async {
-          if (await Entitlement.allow(context, Entitlement.freeRegion(d.region)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
+          if (await Entitlement.allow(context, Entitlement.freeEpisode(d)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
         },
         style: FilledButton.styleFrom(backgroundColor: AppColors.beni, foregroundColor: Colors.white, shape: const StadiumBorder(), visualDensity: VisualDensity.compact),
         icon: const Icon(Icons.menu_book_rounded, size: 18),
@@ -193,13 +193,13 @@ class DialogueListScreen extends StatelessWidget {
               color: Colors.transparent,
               child: ListTile(
                 onTap: () async {
-                  // 회화 R2 이상은 이용권(PAYWALL_SPEC §2) — 목록엔 보이고 자물쇠, 누르면 결제 화면
-                  if (await Entitlement.allow(context, Entitlement.freeRegion(d.region)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
+                  // 무료 표시가 없는 편은 이용권(PAYWALL_SPEC §2 개정 12-03) — 목록엔 보이고 자물쇠, 누르면 결제 화면
+                  if (await Entitlement.allow(context, Entitlement.freeEpisode(d)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
                 },
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
                 title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 subtitle: Text('${d.isChat ? '💬 ' : ''}${d.scene}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
-                trailing: Entitlement.freeRegion(d.region) || Entitlement.premium
+                trailing: Entitlement.freeEpisode(d) || Entitlement.premium
                     ? Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted))
                     : const Icon(Icons.lock_outline, size: 18, color: AppColors.muted, key: ValueKey('locked')),
               ),

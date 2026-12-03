@@ -118,6 +118,8 @@ class Dialogue {
   final List<String> expressions; // 핵심 표현(일본어앱 모델 호환, 지금 데이터엔 없음)
   final List<DialogueTurn> turns;
   final String? art;
+  /// 이용권 없이 열리는 편(편 파일의 `free` — 서버 원고로 바꿀 수 있다). 옛 이야기(L1)는 늘 무료.
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -131,6 +133,7 @@ class Dialogue {
     this.expressions = const [],
     required this.turns,
     this.art,
+    this.free = false,
   });
 
   bool get isChat => kind == 'chat';
@@ -303,6 +306,7 @@ class DialogueService {
         expressions: ((j['expressions'] as List?) ?? const []).map((e) => '$e').toList(),
         turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
         art: j['art'] as String?,
+        free: j['free'] == true,
       );
 
   Dialogue? byId(String id) => _byId[id];

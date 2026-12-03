@@ -60,7 +60,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   /// 단계의 편 — 서버 목록 순서, 앱에 없는(미공개) 편 id 는 건너뜀.
-  List<Dialogue> _pool(CStage x) => [for (final id in x.dialogueIds) ?svc.byId(id)];
+  /// 단계의 편 — 이용권이 없으면 무료 편만(L1 절반 · L2~L4 다섯 편씩, 사용자 12-03). 단계 자체는 잠그지 않는다.
+  List<Dialogue> _all(CStage x) => [for (final id in x.dialogueIds) ?svc.byId(id)];
+  List<Dialogue> _pool(CStage x) => [for (final d in _all(x)) if (Entitlement.premium || Entitlement.freeEpisode(d)) d];
   CStage? _stage(String? key) => stages.where((x) => x.key == key).firstOrNull;
   CStage? get curStage => _stage(s?.level);
   List<Dialogue> get levelPool => curStage == null ? const [] : _pool(curStage!);
@@ -96,10 +98,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
               child: ListTile(
                 leading: CircleAvatar(backgroundColor: AppColors.ai, child: Text(x.key, style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w800))),
                 title: Text('${x.title}${i == 0 && st.level == null ? ' · ${tr('추천')}' : ''}'),
-                subtitle: Text([if (x.desc.isNotEmpty) x.desc, trf('{0}편 · 통과 {1}', [pool.length, done])].join('\n')),
-                trailing: x.free || Entitlement.premium ? const Icon(Icons.chevron_right) : const Icon(Icons.lock_outline, key: ValueKey('cur-locked')), // 2단계부터 이용권(PAYWALL_SPEC §2, 서버 free)
+                subtitle: Text([if (x.desc.isNotEmpty) x.desc, trf('{0}편 · 통과 {1}', [pool.length, done]), if (_all(x).length > pool.length) trf('이용권으로 {0}편 더', [_all(x).length - pool.length])].join('\n')),
+                trailing: const Icon(Icons.chevron_right), // 단계는 열려 있고 편마다 무료·이용권(PAYWALL_SPEC §2 개정 12-03)
                 onTap: () async {
-                  if (!await Entitlement.allow(context, x.free) || !mounted) return;
                   st.level = x.key;
                   st.goals = x.daily;
                   await _save();
@@ -175,7 +176,6 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
               title: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [trf('{0}단계', [st.level ?? '']), trf('{0}단계', [nx])])),
               trailing: const Icon(Icons.arrow_forward),
               onTap: () async {
-                if (!await Entitlement.allow(context, _stage(nx)?.free ?? false) || !mounted) return;
                 st.level = nx;
                 st.goals = _stage(nx)?.daily ?? kDailyGoals;
                 st.course = null;
@@ -261,6 +261,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   Future<void> _practice(CurriculumState st, Dialogue d) async {
+    if (!await Entitlement.allow(context, Entitlement.freeEpisode(d)) || !mounted) return; // 옛 코스에 남은 이용권 편
     Usage.dialogue(d.id);
     final wrong = await Navigator.push<Set<int>>(context, MaterialPageRoute(builder: (_) => _PracticeScreen(d: d, pool: levelPool)));
     if (wrong == null) return;

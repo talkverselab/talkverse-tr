@@ -72,22 +72,22 @@
   },
   {
    "page": "r1_culture_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "발가락의 인사"
   },
   {
    "page": "r1_culture_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "보는 사람 누구야"
   },
   {
    "page": "r1_culture_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "차는 끝나지 않는다"
   },
   {
    "page": "r1_culture_a5",
-   "tier": "free",
+   "tier": "pro",
    "title": "여덟 살의 손"
   },
   {
@@ -97,17 +97,17 @@
   },
   {
    "page": "r1_friends_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "앞자리의 저주"
   },
   {
    "page": "r1_friends_a5",
-   "tier": "free",
+   "tier": "pro",
    "title": "내 아내가 아파요"
   },
   {
    "page": "r1_friends_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "시미트 케이크"
   },
   {
@@ -117,32 +117,32 @@
   },
   {
    "page": "r1_life_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "배가 아니라 아내"
   },
   {
    "page": "r1_life_a5",
-   "tier": "free",
+   "tier": "pro",
    "title": "고양이의 직원"
   },
   {
    "page": "r1_life_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "양말 한 짝이 아니었다"
   },
   {
    "page": "r1_love_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "반쪽 시미트"
   },
   {
    "page": "r1_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "엄마는 벌써 알아"
   },
   {
    "page": "r1_love_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "앞으로 전달"
   },
   {
@@ -152,12 +152,12 @@
   },
   {
    "page": "r1_survival_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "가까운 먼 길"
   },
   {
    "page": "r1_survival_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "약국에서 먹방"
   },
   {
@@ -167,17 +167,17 @@
   },
   {
    "page": "r1_travel_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "아이스크림 장수"
   },
   {
    "page": "r1_travel_a5",
-   "tier": "free",
+   "tier": "pro",
    "title": "이게 살살이에요"
   },
   {
    "page": "r2_culture_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "물처럼 가거라"
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "page": "r2_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "어머니가 출발하셨다"
   },
   {
@@ -207,7 +207,7 @@
   },
   {
    "page": "r2_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "새 층이 생겼다"
   },
   {
@@ -222,7 +222,7 @@
   },
   {
    "page": "r2_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "소금 커피"
   },
   {
@@ -242,7 +242,7 @@
   },
   {
    "page": "r2_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "구조선은 파티 배"
   },
   {
@@ -262,7 +262,7 @@
   },
   {
    "page": "r3_culture_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "리본은 누가 잘랐나"
   },
   {
@@ -272,7 +272,7 @@
   },
   {
    "page": "r3_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "소금 세 스푼"
   },
   {
@@ -282,7 +282,7 @@
   },
   {
    "page": "r3_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "사례금 500리라"
   },
   {
@@ -292,7 +292,7 @@
   },
   {
    "page": "r3_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "아이스크림은 안 준다"
   },
   {
@@ -312,7 +312,7 @@
   },
   {
    "page": "r3_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "다리 위의 여권"
   },
   {
