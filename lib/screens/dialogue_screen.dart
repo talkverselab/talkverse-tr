@@ -226,9 +226,15 @@ class _DialogueScreenState extends State<DialogueScreen> {
   @override
   void initState() {
     super.initState();
+    if (_locked) return; // 잠긴 편은 「마지막으로 연 편」·열람 기록에 남기지 않는다
     DialogueService.instance.setLastOpened(d.id);
-    if (DialogueService.instance.all.any((x) => x.id == d.id)) Usage.dialogue(d.id); // 열람 기록 — 맞춤 회화는 화면 목록에 없다
+    if (_listed) Usage.dialogue(d.id); // 열람 기록 — 맞춤 회화는 화면 목록에 없다
   }
+
+  bool get _listed => DialogueService.instance.all.any((x) => x.id == d.id);
+
+  /// 잠금은 목록이 아니라 편을 여는 이 화면에 건다 — 어느 길로 들어와도 같다(uk 12-03). 맞춤 회화(목록에 없는 편)는 잠그지 않는다.
+  bool get _locked => _listed && !Entitlement.premium && !Entitlement.freeEpisode(d);
 
   @override
   void dispose() {
@@ -241,6 +247,29 @@ class _DialogueScreenState extends State<DialogueScreen> {
   @override
   Widget build(BuildContext context) {
     final wide = isWide(context);
+    if (_locked) {
+      return Scaffold(
+        backgroundColor: AppColors.washi,
+        appBar: AppBar(title: Text(d.title)),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const Icon(Icons.lock_outline, size: 48, color: AppColors.muted, key: ValueKey('episode-locked')),
+              const SizedBox(height: 12),
+              Text(tr('이용권이 있으면 볼 수 있는 편이에요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, color: AppColors.sumi)),
+              const SizedBox(height: 16),
+              FilledButton(
+                onPressed: () async {
+                  if (await Entitlement.allow(context, false) && mounted) setState(() {});
+                },
+                child: Text(tr('이용권 보기')),
+              ),
+            ]),
+          ),
+        ),
+      );
+    }
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

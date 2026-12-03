@@ -159,8 +159,9 @@ class DialogueService {
   DialogueService._();
   static final DialogueService instance = DialogueService._();
 
-  static const islands = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
-  static const islandKo = {
+  // 주제 묶음 표 — 아래가 기본값이고, 서버 원고 `dialogues/_release.json` 의 `topics`([{key, ko, emoji}])가 있으면 그것으로 바꾼다(차례·이름·그림글자, 빌드 없이).
+  static List<String> islands = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
+  static Map<String, String> islandKo = {
     'survival': '서바이벌',
     'friends': '친구',
     'love': '사랑',
@@ -170,7 +171,7 @@ class DialogueService {
     'work': '일',
     'study': '학업',
   };
-  static const islandEmoji = {
+  static Map<String, String> islandEmoji = {
     'survival': '🧭',
     'friends': '🧑‍🤝‍🧑',
     'love': '💕',
@@ -180,6 +181,27 @@ class DialogueService {
     'work': '💼',
     'study': '📚',
   };
+  static final _topicDefaults = (List.of(islands), Map.of(islandKo), Map.of(islandEmoji));
+
+  /// `_release.json` 의 topics 를 적용한다. 없거나 깨졌으면 기본값. 모르는 주제 키도 받아 준다(새 주제를 서버에서 더할 때).
+  static void applyTopics(Object? topics) {
+    final (di, dk, de) = _topicDefaults;
+    final keys = <String>[], ko = Map.of(dk), em = Map.of(de);
+    if (topics is List) {
+      for (final t in topics) {
+        if (t is! Map || '${t['key'] ?? ''}'.isEmpty) continue;
+        final k = '${t['key']}';
+        keys.add(k);
+        if ('${t['ko'] ?? ''}'.isNotEmpty) ko[k] = '${t['ko']}';
+        if ('${t['emoji'] ?? ''}'.isNotEmpty) em[k] = '${t['emoji']}';
+        ko.putIfAbsent(k, () => k);
+        em.putIfAbsent(k, () => '💬');
+      }
+    }
+    islands = keys.isEmpty ? List.of(di) : [...keys, for (final k in di) if (!keys.contains(k)) k];
+    islandKo = ko;
+    islandEmoji = em;
+  }
   static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};
   static const _files = {'L1': 'assets/data/dialogues/L1.json'};
   static const _prefLast = 'dialogue_last';
@@ -261,7 +283,9 @@ class DialogueService {
     // R0~R4 — 보여 줄 편 목록(서버 판으로 늘리고 줄일 수 있다)
     Set<String> release = {};
     try {
-      release = {...((json.decode(await sync.load('dialogues/_release.json')) as Map)['ids'] as List).map((e) => '$e')};
+      final rel = json.decode(await sync.load('dialogues/_release.json')) as Map;
+      applyTopics(rel['topics']);
+      release = {...(rel['ids'] as List).map((e) => '$e')};
     } catch (_) {}
     try {
       final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);

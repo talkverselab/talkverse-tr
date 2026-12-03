@@ -28,4 +28,18 @@ void main() {
     expect(ServerLessonVideo.urlFor('L3-1', 'https://a/b.mp4'), 'https://a/b.mp4');
     expect(ServerLessonVideo.urlFor('x'), isNull);
   });
+
+  test('주제 묶음 표 — 서버 원고의 topics 로 차례·이름을 바꾸고, 없으면 기본값', () {
+    DialogueService.applyTopics([
+      {'key': 'travel', 'ko': '여행', 'emoji': '✈️'},
+      {'key': 'life', 'ko': '생활'},
+      {'key': 'chat', 'ko': '채팅', 'emoji': '💬'},
+    ]);
+    expect(DialogueService.islands.take(3), ['travel', 'life', 'chat']);
+    expect(DialogueService.islands, contains('love')); // 표에 없는 옛 주제도 뒤에 남는다
+    expect(DialogueService.islandKo['chat'], '채팅');
+    DialogueService.applyTopics(null);
+    expect(DialogueService.islands.first, 'survival');
+    expect(DialogueService.islandKo.containsKey('chat'), isFalse);
+  });
 }
