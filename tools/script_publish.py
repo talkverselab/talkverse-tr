@@ -2,7 +2,7 @@
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
 대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 보여 줄 편 목록 `dialogues/_release.json` + 문법(언어감각 과정 `grammar/sense_course.json`·스텝 목록 `grammar/steps.json`·스텝 내용 `grammar/lessonN.json`) + L0 문장 `sentences/` + 주제별 낱말 `vocab/*.json`.
-원본은 `assets/data/` 의 이 파일들이다 — 다른 도구로 만든 옛 판을 덮어써 올리지 말 것. 절벽 단어 빈도표(`freq/`)·동사표는 앱 DB 에 심는 자료라 서버로 갱신되지 않는다(새 빌드 필요).
+원본은 `assets/data/` 의 이 파일들이다 — 다른 도구로 만든 옛 판을 덮어써 올리지 말 것. 절벽 단어표 `cliff/words_tr.json` 도 대상(앱이 받아 단어 DB 를 다시 채움). 동사표는 앱 DB 에 심는 자료라 서버로 갱신되지 않는다(새 빌드 필요).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -36,6 +36,8 @@ def current():
             paths.append(str(DATA / g))
     # 주제별 낱말·표현(여행 단어 등) — 서버에서 고치면 앱을 다시 내지 않고 갱신(2026-12-03, vi 체크리스트 1-3)
     paths += sorted(glob.glob(str(DATA / 'vocab/*.json')))
+    # 절벽 단어표(확정 구간, 원본 = tools/build_cliff_words.py) — 앱이 받아 단어 DB 를 다시 채운다(2026-12-03)
+    paths += sorted(glob.glob(str(DATA / 'cliff/*.json')))
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

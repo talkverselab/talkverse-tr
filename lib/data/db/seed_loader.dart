@@ -1,10 +1,11 @@
 import '../../core/embed_env.dart';
 import 'dart:convert';
 
-import 'package:csv/csv.dart';
+import 'package:crypto/crypto.dart';
 import 'package:drift/drift.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import '../../core/prefs.dart';
+import '../../services/script_sync.dart';
 
 import 'app_database.dart';
 
@@ -23,8 +24,8 @@ class SeedLoader {
   Future<void> seedIfNeeded() async {
     final prefs = await Prefs.getInstance();
     final v = await bundledVersion();
+    await seedWordsIfChanged();
     if (prefs.getInt(_kDbVersion) != v.db) {
-      await _seedWords();
       await db.delete(db.verbs).go();
       await _seedVerbs();
       await prefs.setInt(_kDbVersion, v.db);
@@ -48,39 +49,56 @@ class SeedLoader {
     return t.isEmpty ? null : t;
   }
 
-  /// 빈도표에 있지만 앱에 보이지 않게 할 비속어(12+ 등급). 빈도표 파일은 그대로 둔다(구간·순위 계산용).
+  /// 앱에 보이지 않게 할 비속어(12+ 등급) — 단어표에서는 region x(제외)로 표시돼 있고, 여기는 옛 표를 위한 안전망.
   static const kWordBlocklist = {'sikmek', 'bok', 'orospu', 'piç', 'am', 'göt', 'sürtük', 'kaltak'};
 
-  Future<void> _seedWords() async {
+  static const _kWordsSha = 'cliff_words_sha';
+
+  /// 절벽 단어표가 바뀌었으면(새 빌드·서버 원고) 단어 표를 다시 채운다 — 외운 낱말 기록은 낱말 글자로 따로 저장돼 그대로 남는다.
+  /// 앱 시작 때와 서버 원고를 받은 뒤에 부른다.
+  Future<bool> seedWordsIfChanged() async {
     final String raw;
     try {
-      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_es_top.csv'));
+      raw = await ScriptSync.instance.load('cliff/words_tr.json');
     } catch (_) {
-      return;
+      return false;
     }
-    final rows = const CsvToListConverter(eol: '\n').convert(raw);
+    final sha = sha1.convert(utf8.encode(raw)).toString();
+    final prefs = await Prefs.getInstance();
+    if (prefs.getString(_kWordsSha) == sha && await wordCount() > 0) return false;
+    if (!await _seedWords(raw)) return false;
+    await prefs.setString(_kWordsSha, sha);
+    return true;
+  }
+
+  /// 단어표 `assets/data/cliff/words_tr.json`(원본 = tools/build_cliff_words.py) → words 표.
+  /// region: R1~R5 = L0~L4 · conv = 회화에만 나오는 말 · x = 「○○로 제외」(표에는 두고 앱에는 안 넣음).
+  Future<bool> _seedWords([String? raw]) async {
+    final List rows;
+    try {
+      raw ??= await ScriptSync.instance.load('cliff/words_tr.json');
+      rows = (json.decode(raw) as Map)['words'] as List;
+    } catch (_) {
+      return false;
+    }
     final batch = <Insertable<WordRow>>[];
-    // header: rank,word,pos,gender,ko,freq,cum_pct,region,cefr
-    for (var i = 1; i < rows.length; i++) {
-      final row = rows[i];
-      if (row.length < 9) continue;
-      if (kWordBlocklist.contains('${row[1]}')) continue; // 비속어는 단어 화면·퀴즈에서 뺀다(12+, 심사 점검 11-23)
+    for (final r in rows.whereType<Map>()) {
+      final word = '${r['word'] ?? ''}', region = '${r['region'] ?? ''}';
+      if (word.isEmpty || region == 'x' || kWordBlocklist.contains(word)) continue; // 제외 낱말·비속어는 단어 화면·퀴즈에 안 나온다(12+)
       batch.add(WordsCompanion.insert(
-        rank: Value(int.tryParse('${row[0]}') ?? 0),
-        word: '${row[1]}',
-        pos: Value(_s(row[2])),
-        gender: Value(_s(row[3])),
-        meaningKo: Value(_s(row[4])),
-        freq: Value(double.tryParse('${row[5]}')),
-        cumPct: Value(double.tryParse('${row[6]}')),
-        region: Value(_s(row[7])),
-        cefr: Value(_s(row[8])),
+        rank: Value((r['rank'] as num?)?.toInt() ?? 0),
+        word: word,
+        pos: Value(_s(r['pos'] ?? '')),
+        gender: Value(_s(r['gender'] ?? '')),
+        meaningKo: Value(_s(r['ko'] ?? '')),
+        region: Value(_s(region)),
       ));
     }
-    if (batch.isEmpty) return;
-    // 목록 길이가 바뀌어도(1,525 → 1,034) 옛 줄이 남지 않게 비우고 넣는다
+    if (batch.isEmpty) return false;
+    // 목록 길이가 바뀌어도 옛 줄이 남지 않게 비우고 넣는다
     await db.delete(db.words).go();
     await db.batch((b) => b.insertAllOnConflictUpdate(db.words, batch));
+    return true;
   }
 
   Future<void> _seedVerbs() async {

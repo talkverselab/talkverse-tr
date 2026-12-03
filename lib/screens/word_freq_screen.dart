@@ -39,10 +39,12 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static Map<String, _Region> get _regions => {
         'ALL': _Region(tr('전체'), AppColors.tinta),
-        'R1': const _Region('L0 · 1-157', AppColors.beni), // 옛 R1·R2 를 한 구간으로(사용자 12-03)
-        'R3': const _Region('L1 · 158-282', AppColors.mar),
-        'R4': const _Region('L2 · 283-568', AppColors.matcha),
-        'R5': const _Region('L3 · 569-2000', AppColors.muted),
+        'R1': const _Region('L0 · 1-128', AppColors.beni),
+        'R2': const _Region('L1 · 129-457', AppColors.beniLight),
+        'R3': const _Region('L2 · 458-1317', AppColors.mar),
+        'R4': const _Region('L3 · 1318-1699', AppColors.matcha),
+        'R5': const _Region('L4 · 1700-2308', AppColors.muted),
+        'sfx': _Region(tr('접미사'), AppColors.tinta), // 접미사는 단원에 섞지 않고 따로 묶는다(사용자 12-03)
         'conv': _Region(tr('회화'), AppColors.ai),
       };
 
@@ -86,12 +88,15 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final q = _query.trim().toLowerCase();
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final shown = pool
-        .where((w) => _filter == 'ALL' || w.region == _filter || (_filter == 'R1' && w.region == 'R2'))
+        .where((w) => _filter == 'sfx' ? w.pos == 'suffix' : (w.pos != 'suffix' && (_filter == 'ALL' || w.region == _filter)))
         .where((w) => q.isEmpty || w.word.toLowerCase().contains(q) || (w.meaningKo ?? '').contains(q))
         .toList();
-    final units = [
-      for (var i = 0; i < shown.length; i += kUnit) shown.sublist(i, (i + kUnit).clamp(0, shown.length)),
-    ];
+    // 접미사 묶음은 구간이 바뀌는 자리에서 단원을 끊어, 단원 머리의 구간 표시가 맞게 한다.
+    final units = <List<WordRow>>[];
+    for (final w in shown) {
+      if (units.isEmpty || units.last.length >= kUnit || (_filter == 'sfx' && units.last.first.region != w.region)) units.add([]);
+      units.last.add(w);
+    }
     final regions = _regions;
     final chips = regions.entries.where((e) => e.key != 'conv' || _withConv).toList();
     return Scaffold(
@@ -99,7 +104,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(tr('절벽 단어')),
-          Text(trf('빈도 {0}위 · {1}어 단원 · 탭하면 발음', ['2,000', kUnit]),
+          Text(trf('빈도 {0}위 · {1}어 단원 · 탭하면 발음', ['2,308', kUnit]),
               style: const TextStyle(color: AppColors.tintaLight, fontSize: 10)),
         ]),
       ),
@@ -197,7 +202,7 @@ class _UnitBlock extends StatelessWidget {
   Widget build(BuildContext context) {
     final first = words.first;
     final conv = first.region == 'conv';
-    final region = regions[first.region == 'R2' ? 'R1' : first.region];
+    final region = regions[first.region];
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -227,7 +232,7 @@ class _UnitBlock extends StatelessWidget {
             physics: const NeverScrollableScrollPhysics(),
             gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: cols, mainAxisSpacing: 6, crossAxisSpacing: 6, mainAxisExtent: tileH),
             itemCount: words.length,
-            itemBuilder: (context, i) => _WordTile(w: words[i], color: regions[words[i].region == 'R2' ? 'R1' : words[i].region]?.color ?? AppColors.tinta),
+            itemBuilder: (context, i) => _WordTile(w: words[i], color: regions[words[i].region]?.color ?? AppColors.tinta),
           );
         }),
       ]),

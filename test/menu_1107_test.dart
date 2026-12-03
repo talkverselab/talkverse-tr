@@ -38,12 +38,13 @@ void main() {
     await t.pump(const Duration(milliseconds: 100));
   }
 
-  test('단어표 — 2,000위 + 회화 단어 251개', () async {
+  test('단어표 — 확정 구간 2,308위(제외 66개는 안 넣음) + 회화 단어 206개', () async {
     final all = await appDb.select(appDb.words).get();
-    expect(all.where((w) => w.region != 'conv').length, 2000 - SeedLoader.kWordBlocklist.length); // 비속어 8개 뺌(12+)
-    expect(all.where((w) => w.region == 'R5').length, 1432 - SeedLoader.kWordBlocklist.length); // 8개 모두 R5
+    expect(all.where((w) => w.region != 'conv').length, 2308 - 66); // 「○○로 제외」 66개(비속어 8개 포함)는 표에만 두고 앱에는 안 넣는다
+    expect({for (final r in ['R1', 'R2', 'R3', 'R4', 'R5']) r: all.where((w) => w.region == r).length}, {'R1': 128, 'R2': 329, 'R3': 846, 'R4': 353, 'R5': 586}); // L0~L4 학습 낱말
+    expect(all.where((w) => w.pos == 'suffix').length, 263);
     expect(all.any((w) => SeedLoader.kWordBlocklist.contains(w.word)), isFalse);
-    expect(all.where((w) => w.region == 'conv').length, 251); // L1 baklava·metro + Grok 회화 레마 240개(uk 11-23)
+    expect(all.where((w) => w.region == 'conv').length, 206); // 회화에만 나오는 말(옛 251개 중 46개는 새 구간 안으로 들어옴)
     final words = {for (final w in all) w.word};
     for (final d in DialogueService.instance.all) {
       for (final turn in d.turns) {
@@ -63,22 +64,24 @@ void main() {
     testWidgets('절벽 단어 ${size.width.toInt()}폭 — 단원·구간·회화 단어, 넘침 없음', (t) async {
       await pumpAt(t, const WordFreqScreen(), size);
       expect(find.text('1단원'), findsOneWidget);
-      expect(find.text('#1-20'), findsOneWidget);
-      await t.tap(find.textContaining('회화 단어 포함 (+251)'));
+      expect(find.textContaining(RegExp(r'^#3-\d+$')), findsOneWidget); // 접미사(1·2위)는 따로 묶음이라 첫 단원은 3위 bir 부터
+      expect(find.text('bir'), findsOneWidget);
+      await t.tap(find.textContaining('회화 단어 포함 (+206)'));
       await t.pump();
       await t.dragUntilVisible(find.text('회화'), find.byType(ListView).first, const Offset(-120, 0));
       await t.pump();
       await t.tap(find.text('회화').first);
       await t.pump();
       await t.pump(const Duration(milliseconds: 100));
-      expect(find.text('ısmarlamak'), findsOneWidget);
+      expect(find.text('1단원'), findsOneWidget); // 회화 구간만 골라도 단원이 나온다
+      expect(find.text('bir'), findsNothing);
     });
 
     testWidgets('앱 소개 ${size.width.toInt()}폭 — 구간표, 넘침 없음', (t) async {
       await pumpAt(t, const AboutScreen(), size);
-      expect(find.text('1-157'), findsOneWidget); // L0 는 하나(옛 L0A·L0B 합침)
-      expect(find.text('283-568'), findsOneWidget);
-      expect(find.text('569-2000'), findsOneWidget);
+      expect(find.text('1-128'), findsOneWidget);
+      expect(find.text('458-1317'), findsOneWidget);
+      expect(find.text('1700-2308'), findsOneWidget);
     });
   }
 

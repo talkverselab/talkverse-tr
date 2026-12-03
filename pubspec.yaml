@@ -91,6 +91,7 @@ flutter:
     - assets/data/script_rev.json
     - assets/curriculum_tr.json
     - assets/data/freq/
+    - assets/data/cliff/
     - assets/data/grammar/
     - assets/data/sentences/
     - assets/data/vocab/
