@@ -186,7 +186,9 @@
 "grammar/lesson1.json": "4264b17bada2",
 "grammar/sense_course.json": "022a77067515",
 "grammar/steps.json": "dd3414feaedf",
-"sentences/tr_l0_sentences.json": "2eba9ea312cc"
+"sentences/tr_l0_sentences.json": "2eba9ea312cc",
+"vocab/travel_expressions.json": "69b2de568474",
+"vocab/travel_words.json": "fb8edf6044eb"
 },
-"rev": 9
+"rev": 10
 }

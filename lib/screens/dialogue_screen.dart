@@ -1,3 +1,4 @@
+import '../services/dialogue_audio.dart';
 import 'package:flutter/material.dart';
 
 import '../services/ko_reading.dart';
@@ -12,7 +13,6 @@ import '../data/entitlement.dart';
 import '../services/dialogue_service.dart';
 import '../services/usage.dart';
 import '../services/learner_prefs.dart';
-import '../services/tts_service.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/tr_decor.dart';
 import 'dialogue_card_screen.dart';
@@ -232,7 +232,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -339,7 +339,7 @@ class _Bubble extends StatelessWidget {
                   Text('$name${t.at != null ? ' · ${t.at}' : ''}', style: const TextStyle(fontSize: 10, color: AppColors.muted)),
                   const SizedBox(width: 6),
                   InkWell(
-                    onTap: () => TtsService.instance.speakAs(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'[（(][^)）]*[)）]'), ''), gender: d.voiceGender(t.speaker)),
+                    onTap: () => speakTurn(d, t),
                     child: const Icon(Icons.volume_up, size: 16, color: AppColors.beni),
                   ),
                   const SizedBox(width: 4),

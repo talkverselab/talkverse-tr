@@ -1,3 +1,4 @@
+import '../services/dialogue_audio.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -9,7 +10,6 @@ import '../data/entitlement.dart';
 import '../services/curriculum.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
-import '../services/tts_service.dart';
 import '../services/usage.dart';
 
 /// 토크버스 커리큘럼 — 레벨 고르기 → 코스(고른 다이얼로그) → 편마다 연습·확인 문제 → 복습 → 코스 시험(80%).
@@ -441,12 +441,11 @@ class _PracticeScreenState extends State<_PracticeScreen> {
   @override
   void dispose() {
     session++;
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
-  Future<void> _say(DialogueTurn t) =>
-      TtsService.instance.speakAs(LearnerPrefs.fill(t.tl), gender: widget.d.voiceGender(t.speaker));
+  Future<void> _say(DialogueTurn t) => speakTurn(widget.d, t);
 
   Future<void> _playAll() async {
     final my = ++session;
@@ -461,7 +460,7 @@ class _PracticeScreenState extends State<_PracticeScreen> {
 
   Future<void> _quiz() async {
     session++;
-    await TtsService.instance.stop();
+    await DialogueAudio.instance.stop();
     if (!mounted) return;
     final qs = makeQuestions(widget.d, widget.pool);
     final res = await Navigator.push<List<(CQuestion, bool)>>(context, MaterialPageRoute(builder: (_) => _QuizScreen(title: widget.d.title, qs: qs)));

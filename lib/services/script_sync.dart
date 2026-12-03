@@ -19,6 +19,10 @@ import '../core/embed_env.dart';
 /// - 전부 받아 확인(sha·JSON)한 뒤에만 바꾼다. 실패하면 지금 것 그대로. 서버가 없어도(404·오프라인) 앱 안 원고로 돈다.
 /// - 회화: 서버 목록에 없는 편은 숨기고(`removed`), 앱에 없는 새 편은 더한다(`added`).
 /// 규격 = `docs/CONTENT_SYNC.md` §6.
+/// 자료 한 파일 — `assets/data/` 아래면 서버 원고가 먼저(없으면 앱 안 것), 그 밖은 앱 안 것.
+Future<String> loadData(String asset) =>
+    asset.startsWith('assets/data/') ? ScriptSync.instance.load(asset.substring('assets/data/'.length)) : rootBundle.loadString(assetPath(asset));
+
 class ScriptSync {
   ScriptSync._();
   static ScriptSync instance = ScriptSync._();
