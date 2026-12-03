@@ -189,14 +189,14 @@
 "grammar/sense_course.json": "022a77067515",
 "grammar/steps.json": "dd3414feaedf",
 "i18n/de.json": "b544d4252989",
-"i18n/en.json": "520ea7c4895e",
+"i18n/en.json": "208d9fafa46f",
 "i18n/es.json": "0650349ba60b",
 "i18n/fil.json": "31cc120f8422",
 "i18n/fr.json": "3b47b449a29f",
 "i18n/hi.json": "733909b17357",
 "i18n/id.json": "e44c1a37c209",
 "i18n/it.json": "556bb4e5d200",
-"i18n/ja.json": "40e47ac133fa",
+"i18n/ja.json": "e734b994a397",
 "i18n/kk.json": "548fadb3f7fa",
 "i18n/km.json": "d190b999ef97",
 "i18n/lo.json": "1af711d3711a",
@@ -213,5 +213,5 @@
 "vocab/travel_expressions.json": "69b2de568474",
 "vocab/travel_words.json": "fb8edf6044eb"
 },
-"rev": 16
+"rev": 17
 }
