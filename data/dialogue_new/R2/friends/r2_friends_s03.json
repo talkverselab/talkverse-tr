@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Olsun, bir takım seç. Sarı mı, kırmızı mı?",
-   "rd": "올순, 비르 타큼 세치. 사르 므, 크르므즈 므?",
-   "ko": "괜찮아, 한 팀 골라. 노랑이야, 빨강이야?",
-   "note": "takım = 팀 · seç = 골라",
+   "tl": "Olsun, bir takım seç. Sarı mı, siyah mı?",
+   "rd": "올순, 비르 타큼 세치. 사르 므, 시야흐 므?",
+   "ko": "괜찮아, 한 팀 골라. 노랑이야, 검정이야?",
+   "note": "siyah = 검정",
    "tags": [
     "expr:olsun"
    ],
@@ -72,9 +72,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Kırmızı olsun. Rengi güzel.",
-   "rd": "크르므즈 올순. 렌기 귀젤.",
-   "ko": "빨강으로 할게. 색이 예뻐.",
+   "tl": "Siyah olsun. Rengi güzel.",
+   "rd": "시야흐 올순. 렌기 귀젤.",
+   "ko": "검정으로 할게. 색이 예뻐.",
    "note": "rengi güzel = 색이 예뻐",
    "tags": [],
    "new": [],
@@ -118,9 +118,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dur, bir şey sorayım. Kırmızılar iyi mi?",
-   "rd": "두르, 비르 셰이 소라이음. 크르므즐라르 이이 미?",
-   "ko": "잠깐, 하나만 물어볼게. 빨강 팀 잘해?",
+   "tl": "Dur, bir şey sorayım. Siyahlar iyi mi?",
+   "rd": "두르, 비르 셰이 소라이음. 시야흘라르 이이 미?",
+   "ko": "잠깐, 하나만 물어볼게. 검정 팀 잘해?",
    "note": "sorayım = 물어볼게",
    "tags": [
     "expr:dur"

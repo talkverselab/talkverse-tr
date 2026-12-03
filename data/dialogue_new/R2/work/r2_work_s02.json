@@ -69,10 +69,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Biliyorum. Dün gece ben bitirdim.",
-   "rd": "빌리요룸. 뒨 게제 벤 비티르딤.",
-   "ko": "알아. 어젯밤에 내가 끝냈어.",
-   "note": "bitirdim = 끝냈어",
+   "tl": "Biliyorum. Dün gece ben uğraştım, bitirdim.",
+   "rd": "빌리요룸. 뒨 게제 벤 우라시틈, 비티르딤.",
+   "ko": "알아. 어젯밤에 내가 붙들고 끝냈어.",
+   "note": "uğraşmak = 붙들고 애쓰다",
    "tags": [],
    "new": [],
    "emotion": "gentle"

@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Üç günlüğüne Ankara'ya gidiyorum. Kedim yalnız kalacak.",
-   "rd": "위치 귄뤼위네 안카라야 기디요룸. 케딤 얄느즈 칼라작.",
-   "ko": "사흘 동안 앙카라에 가요. 고양이가 혼자 남아요.",
-   "note": "yalnız kalmak = 혼자 남다",
+   "tl": "Üç günlüğüne Ankara'ya gidiyorum. Kedim yalnız kalacak, endişem bu.",
+   "rd": "위치 귄뤼위네 안카라야 기디요룸. 케딤 얄느즈 칼라작, 엔디솀 부.",
+   "ko": "사흘 동안 앙카라에 가요. 고양이가 혼자 남는 게 걱정이에요.",
+   "note": "endişe = 걱정",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -94,10 +94,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tamam. Başka dikkat etmem gereken bir şey var mı?",
-   "rd": "타맘. 바시카 디캇 에트멤 게레켄 비르 셰이 바르 므?",
-   "ko": "네. 또 조심해야 할 게 있어요?",
-   "note": "dikkat etmek = 조심하다",
+   "tl": "Tamam. Başka dikkat etmem gereken bir nokta var mı?",
+   "rd": "타맘. 바시카 디캇 에트멤 게레켄 비르 녹타 바르 므?",
+   "ko": "네. 또 조심해야 할 점이 있어요?",
+   "note": "nokta = 점",
    "tags": [],
    "new": [],
    "emotion": "polite"

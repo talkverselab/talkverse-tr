@@ -126,10 +126,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Saç uzar, merak etmeyin. İki aya eski hâline gelir.",
-   "rd": "사치 우자르, 메락 에트메인. 이키 아야 에스키 할리네 겔리르.",
-   "ko": "머리는 자라요, 걱정 마세요. 두 달이면 원래대로 돼요.",
-   "note": "uzar = 자라요 · eski hâli = 원래 모습",
+   "tl": "Saç uzar, merak etmeyin. Yaklaşık iki aya eski hâline gelir.",
+   "rd": "사치 우자르, 메락 에트메인. 야클라식 이키 아야 에스키 할리네 겔리르.",
+   "ko": "머리는 자라요, 걱정 마세요. 두 달쯤이면 원래대로 돼요.",
+   "note": "yaklaşık = 대략",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -148,10 +148,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "O zaman çok iyi oldu. Bu saç ciddi gösteriyor.",
-   "rd": "오 자만 촉 이이 올두. 부 사치 지디 괴스테리요르.",
-   "ko": "그럼 아주 잘됐네요. 이 머리는 진지해 보여요.",
-   "note": "ciddi = 진지한",
+   "tl": "O zaman çok iyi oldu. Bu tarz ciddi gösteriyor.",
+   "rd": "오 자만 촉 이이 올두. 부 타르즈 지디 괴스테리요르.",
+   "ko": "그럼 아주 잘됐네요. 이 스타일은 진지해 보여요.",
+   "note": "tarz = 스타일",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

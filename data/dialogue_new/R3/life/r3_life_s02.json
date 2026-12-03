@@ -97,10 +97,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tamam, sökelim. Alet var mı yanınızda?",
-   "rd": "타맘, 쇠켈림. 알렛 바르 므 야느느즈다?",
-   "ko": "좋아요, 뺍시다. 연장 갖고 계세요?",
-   "note": "alet = 연장",
+   "tl": "Tamam, sökelim. Alet var mı yanınızda? Dikkatli olalım.",
+   "rd": "타맘, 쇠켈림. 알렛 바르 므 야느느즈다? 디카틀리 올랄름.",
+   "ko": "좋아요, 뺍시다. 연장 갖고 계세요? 조심합시다.",
+   "note": "dikkatli = 조심스러운",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -108,10 +108,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Var tabii. Siz şu ucundan tutun.",
-   "rd": "바르 타비이. 시즈 슈 우준단 투툰.",
-   "ko": "있죠 그럼. 그쪽 끝을 잡으세요.",
-   "note": "ucundan tutun = 끝을 잡으세요",
+   "tl": "Var tabii. Siz şu ucundan sıkı tutun.",
+   "rd": "바르 타비이. 시즈 슈 우준단 스크 투툰.",
+   "ko": "있죠 그럼. 그쪽 끝을 꽉 잡으세요.",
+   "note": "sıkı tutun = 꽉 잡으세요",
    "tags": [
     "expr:tabii"
    ],

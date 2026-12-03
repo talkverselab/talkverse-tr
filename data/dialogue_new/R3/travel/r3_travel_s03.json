@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hadi otur, kahvaltı hazır. Her şey bahçeden.",
-   "rd": "하디 오투르, 카흐발트 하즈르. 헤르 셰이 바흐체덴.",
-   "ko": "어서 앉아, 아침 다 됐어. 전부 마당에서 딴 거야.",
-   "note": "bahçeden = 마당에서 난",
+   "tl": "Hadi otur, kahvaltı hazır. Her şey bahçeden, ağaçtan.",
+   "rd": "하디 오투르, 카흐발트 하즈르. 헤르 셰이 바흐체덴, 아아치탄.",
+   "ko": "어서 앉아, 아침 다 됐어. 전부 마당에서, 나무에서 딴 거야.",
+   "note": "ağaç = 나무",
    "tags": [
     "expr:hadi"
    ],

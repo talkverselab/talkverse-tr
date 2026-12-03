@@ -72,10 +72,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "On iki. Ama ilk altısı kolay.",
-   "rd": "온 이키. 아마 일크 알트스 콜라이.",
-   "ko": "열두 개. 근데 앞의 여섯 개는 쉬워.",
-   "note": "ilk altısı = 앞의 여섯 개",
+   "tl": "On iki. Ama ilk altısı basit.",
+   "rd": "온 이키. 아마 일크 알트스 바싯.",
+   "ko": "열두 개. 근데 앞의 여섯 개는 간단해.",
+   "note": "basit = 간단한",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -153,10 +153,10 @@
   {
    "num": 11,
    "speaker": "A",
-   "tl": "Çok şükür! O zaman bu gece film izleyelim.",
-   "rd": "촉 쉬퀴르! 오 자만 부 게제 필름 이즐레옐림.",
-   "ko": "다행이다! 그럼 오늘 밤은 영화 보자.",
-   "note": "çok şükür = 다행이다",
+   "tl": "Çok şükür! O zaman bu gece kutlayalım!",
+   "rd": "촉 쉬퀴르! 오 자만 부 게제 쿠틀라얄름!",
+   "ko": "다행이다! 그럼 오늘 밤은 축하하자!",
+   "note": "kutlamak = 축하하다",
    "tags": [
     "expr:çok şükür"
    ],

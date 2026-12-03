@@ -97,10 +97,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Çünkü iş Ankara'da. Taşınmam gerekiyor.",
-   "rd": "췬퀴 이시 안카라다. 타신맘 게레키요르.",
-   "ko": "일자리가 앙카라에 있거든. 이사 가야 해.",
-   "note": "taşınmak = 이사 가다",
+   "tl": "Çünkü iş Ankara'da. Oraya yerleşmem gerekiyor.",
+   "rd": "췬퀴 이시 안카라다. 오라야 예를레시멤 게레키요르.",
+   "ko": "일자리가 앙카라에 있거든. 거기 가서 살아야 해.",
+   "note": "yerleşmek = 자리 잡고 살다",
    "tags": [],
    "new": [],
    "emotion": "sad"

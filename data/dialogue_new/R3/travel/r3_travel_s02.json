@@ -81,10 +81,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ne güzel! Yalnız mı gidiyorsun? Annen izin verdi mi?",
-   "rd": "네 귀젤! 얄느즈 므 기디요르순? 안넨 이진 베르디 미?",
-   "ko": "좋겠다! 혼자 가니? 엄마가 허락하셨니?",
-   "note": "izin vermek = 허락하다",
+   "tl": "Ne güzel! Yalnız mı gidiyorsun? Evli misin, annen izin verdi mi?",
+   "rd": "네 귀젤! 얄느즈 므 기디요르순? 에블리 미신, 안넨 이진 베르디 미?",
+   "ko": "좋겠다! 혼자 가니? 결혼은 했니, 엄마가 허락하셨니?",
+   "note": "evli = 결혼한",
    "tags": [],
    "new": [],
    "emotion": "worried"

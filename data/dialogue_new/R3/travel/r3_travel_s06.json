@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Eski şehre gideceğim. Beraber gezelim mi?",
-   "rd": "에스키 셰흐레 기데제임. 베라베르 게젤림 미?",
-   "ko": "구시가지에 가려고. 같이 다닐까?",
-   "note": "beraber gezelim mi = 같이 다닐까?",
+   "tl": "Eski şehre gideceğim. Beraber dolaşalım mı?",
+   "rd": "에스키 셰흐레 기데제임. 베라베르 돌라샬름 므?",
+   "ko": "구시가지에 가려고. 같이 돌아다닐까?",
+   "note": "dolaşmak = 돌아다니다",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -130,10 +130,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Bugün iki kişiyiz. Cam kenarı isteyelim!",
-   "rd": "부귄 이키 키시이즈. 잠 케나르 이스테옐림!",
-   "ko": "오늘은 두 명이야. 창가 자리 달라고 하자!",
-   "note": "cam kenarı = 창가",
+   "tl": "Bugün iki kişiyiz. Cam kenarı isteyelim, fırsat bu!",
+   "rd": "부귄 이키 키시이즈. 잠 케나르 이스테옐림, 프르삿 부!",
+   "ko": "오늘은 두 명이야. 창가 자리 달라고 하자, 지금이 기회야!",
+   "note": "fırsat = 기회",
    "tags": [],
    "new": [],
    "emotion": "excited"

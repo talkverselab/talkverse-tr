@@ -35,10 +35,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Sana söylediğim diziyi izledin mi?",
-   "rd": "사나 쇠일레디임 디지이 이즐레딘 미?",
-   "ko": "내가 말한 드라마 봤어?",
-   "note": "dizi = 드라마",
+   "tl": "Sana söylediğim diziyi izledin mi? Özellikle sonunu?",
+   "rd": "사나 쇠일레디임 디지이 이즐레딘 미? 외젤리클레 소누누?",
+   "ko": "내가 말한 드라마 봤어? 특히 끝부분?",
+   "note": "özellikle = 특히",
    "tags": [],
    "new": [],
    "emotion": "excited"
@@ -142,10 +142,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Kusura bakma. Bu akşam beraber izleyelim mi?",
-   "rd": "쿠수라 박마. 부 악샴 베라베르 이즐레옐림 미?",
-   "ko": "미안. 오늘 저녁에 같이 볼까?",
-   "note": "beraber = 같이",
+   "tl": "Kusura bakma. Bu akşam beraber izleyelim, vazgeçmek yok.",
+   "rd": "쿠수라 박마. 부 악샴 베라베르 이즐레옐림, 바즈게치멕 욕.",
+   "ko": "미안. 오늘 저녁에 같이 보자, 중간에 포기 없기.",
+   "note": "vazgeçmek = 포기하다",
    "tags": [
     "expr:kusura bakma"
    ],

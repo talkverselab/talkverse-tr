@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Tamam, levrek olsun. Yanında ne var?",
-   "rd": "타맘, 레브렉 올순. 야는다 네 바르?",
-   "ko": "네, 농어로 할게요. 곁들이는 건 뭐 있어요?",
-   "note": "yanında = 곁들여서",
+   "tl": "Tamam, levrek olsun. Yanında ne çeşit salata var?",
+   "rd": "타맘, 레브렉 올순. 야는다 네 체싯 살라타 바르?",
+   "ko": "네, 농어로 할게요. 곁들이는 샐러드는 어떤 게 있어요?",
+   "note": "ne çeşit = 어떤 종류",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -141,10 +141,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Herkes öyle diyor. Sonra balığı yiyemiyor!",
-   "rd": "헤르케스 외일레 디요르. 손라 발르으 이예미요르!",
-   "ko": "다들 그러세요. 그러고는 생선을 못 드세요!",
-   "note": "herkes öyle diyor = 다들 그렇게 말해요",
+   "tl": "Herkes öyle diyor. Sonra balığa yer kalmıyor, yazık!",
+   "rd": "헤르케스 외일레 디요르. 손라 발르아 예르 칼므요르, 야즉!",
+   "ko": "다들 그러세요. 그러고는 생선 들어갈 자리가 없죠, 아깝게!",
+   "note": "yazık = 아깝다, 안됐다",
    "tags": [],
    "new": [],
    "emotion": "teasing"

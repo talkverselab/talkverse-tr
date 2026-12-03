@@ -181,10 +181,10 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Bu çok kötü bir bahane. Ama hoşuma gitti.",
-   "rd": "부 촉 쾨튀 비르 바하네. 아마 호슈마 기티.",
-   "ko": "진짜 형편없는 핑계다. 근데 마음에 들어.",
-   "note": "bahane = 핑계 · hoşuma gitti = 마음에 들었어",
+   "tl": "Bu çok saçma bir bahane. Ama hoşuma gitti.",
+   "rd": "부 촉 사치마 비르 바하네. 아마 호슈마 기티.",
+   "ko": "진짜 말도 안 되는 핑계다. 근데 마음에 들어.",
+   "note": "saçma = 말도 안 되는 · bahane = 핑계",
    "tags": [],
    "new": [],
    "emotion": "shy"

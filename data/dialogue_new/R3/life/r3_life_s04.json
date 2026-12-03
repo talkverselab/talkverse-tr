@@ -48,10 +48,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Bir saattir göğsüm ağrıyor, nefes alamıyorum.",
-   "rd": "비르 사아티르 괴쉼 아르요르, 네페스 알라므요룸.",
-   "ko": "한 시간째 가슴이 아프고 숨을 못 쉬겠어요.",
-   "note": "göğsüm = 가슴 · nefes almak = 숨 쉬다",
+   "tl": "Bir saattir göğsüm ağrıyor, nefes alamıyorum, bütün vücudum titriyor.",
+   "rd": "비르 사아티르 괴쉼 아르요르, 네페스 알라므요룸, 뷔튄 뷔주둠 티트리요르.",
+   "ko": "한 시간째 가슴이 아프고 숨을 못 쉬겠어요, 온몸이 떨려요.",
+   "note": "vücut = 몸",
    "tags": [
     "dictation"
    ],
@@ -94,10 +94,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Hayır, ilk defa oluyor. Çok korkuyorum.",
-   "rd": "하이으르, 일크 데파 올루요르. 촉 코르쿠요룸.",
-   "ko": "아뇨, 처음이에요. 너무 무서워요.",
-   "note": "korkuyorum = 무서워요",
+   "tl": "Hayır, ilk defa oluyor. Korkunç bir his.",
+   "rd": "하이으르, 일크 데파 올루요르. 코르쿤치 비르 히스.",
+   "ko": "아뇨, 처음이에요. 끔찍한 느낌이에요.",
+   "note": "korkunç = 끔찍한 · his = 느낌",
    "tags": [],
    "new": [],
    "emotion": "worried"

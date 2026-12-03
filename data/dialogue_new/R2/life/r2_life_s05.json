@@ -64,10 +64,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Pasaportum var. Bu yeterli mi?",
-   "rd": "파사포르툼 바르. 부 예테를리 미?",
-   "ko": "여권 있어요. 이걸로 돼요?",
-   "note": "yeterli mi = 충분해요?",
+   "tl": "Pasaportum var. Bu belge uygun mu?",
+   "rd": "파사포르툼 바르. 부 벨게 우이군 무?",
+   "ko": "여권 있어요. 이 서류면 될까요?",
+   "note": "uygun = 알맞은",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -122,10 +122,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Olur, ben yardım edeyim. Telefonu verin.",
-   "rd": "올루르, 벤 야르듬 에데임. 텔레포누 베린.",
-   "ko": "그럼요, 제가 도와드릴게요. 휴대폰 주세요.",
-   "note": "yardım edeyim = 도와드릴게요",
+   "tl": "Olur, ben hallederim. Telefonu verin.",
+   "rd": "올루르, 벤 할레데림. 텔레포누 베린.",
+   "ko": "그럼요, 제가 처리할게요. 휴대폰 주세요.",
+   "note": "halletmek = 처리하다",
    "tags": [
     "expr:olur"
    ],
@@ -148,10 +148,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Önemli değil. Benimki daha kötü!",
-   "rd": "외넴리 데일. 베님키 다하 쾨튀!",
-   "ko": "괜찮아요. 제 건 더 심해요!",
-   "note": "önemli değil = 괜찮아요",
+   "tl": "Önemli değil. Benimki daha berbat!",
+   "rd": "외넴리 데일. 베님키 다하 베르밧!",
+   "ko": "괜찮아요. 제 건 더 엉망이에요!",
+   "note": "berbat = 엉망인",
    "tags": [
     "expr:önemli değil"
    ],

@@ -45,10 +45,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ben de. Bugün hiç oturmadım.",
-   "rd": "벤 데. 부귄 히치 오투르마듬.",
-   "ko": "나도. 오늘 한 번도 못 앉았어.",
-   "note": "hiç oturmadım = 한 번도 못 앉았어",
+   "tl": "Ben de. Bugün hiç oturmadım, bacaklarım ağrıyor.",
+   "rd": "벤 데. 부귄 히치 오투르마듬, 바자클라름 아르요르.",
+   "ko": "나도. 오늘 한 번도 못 앉았어, 다리가 아파.",
+   "note": "bacak = 다리",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -106,10 +106,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Yarım saat, söz. Çay benden.",
-   "rd": "야름 사앗, 쇠즈. 차이 벤덴.",
-   "ko": "30분만, 약속. 차이는 내가 살게.",
-   "note": "söz = 약속 · benden = 내가 낼게",
+   "tl": "Yarım saat, söz. Çay benden, keyfimiz yerine gelsin.",
+   "rd": "야름 사앗, 쇠즈. 차이 벤덴, 케이피미즈 예리네 겔신.",
+   "ko": "30분만, 약속. 차이는 내가 살게, 기분 좀 풀자.",
+   "note": "keyif = 기분",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

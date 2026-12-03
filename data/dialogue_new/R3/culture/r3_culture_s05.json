@@ -173,10 +173,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "tl": "Söyleseydim gidecektin. Seninle konuşmak çok güzel.",
-   "rd": "쇠일레세이딤 기데젝틴. 세닌레 코누시막 촉 귀젤.",
-   "ko": "말했으면 갔을 거잖아. 너랑 얘기하는 게 참 좋아서.",
-   "note": "seninle konuşmak = 너랑 얘기하는 것",
+   "tl": "Söyleseydim gidecektin. Seninle konuşmak çok güzel, huzur veriyor.",
+   "rd": "쇠일레세이딤 기데젝틴. 세닌레 코누시막 촉 귀젤, 후주르 베리요르.",
+   "ko": "말했으면 갔을 거잖아. 너랑 얘기하는 게 참 좋아, 마음이 편해져.",
+   "note": "huzur = 마음의 평안",
    "tags": [
     "expr:çok güzel"
    ],

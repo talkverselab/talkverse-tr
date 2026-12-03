@@ -93,10 +93,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tamam ama köşedeki yer çok küçük görünüyor.",
-   "rd": "타맘 아마 쾨셰데키 예르 촉 퀴췩 괴뤼뉘요르.",
-   "ko": "알았어, 근데 모퉁이 집은 엄청 작아 보이던데.",
-   "note": "görünüyor = 보여",
+   "tl": "Tamam ama köşedeki yer çok küçük, karanlık görünüyor.",
+   "rd": "타맘 아마 쾨셰데키 예르 촉 퀴췩, 카란륵 괴뤼뉘요르.",
+   "ko": "알았어, 근데 모퉁이 집은 엄청 작고 어두워 보이던데.",
+   "note": "karanlık = 어두운",
    "tags": [
     "dictation"
    ],

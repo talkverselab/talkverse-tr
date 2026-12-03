@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Sunum için görev dağıtalım. Kim ne yapıyor?",
-   "rd": "수눔 이친 괴레브 다으탈름. 킴 네 야프요르?",
-   "ko": "발표 역할 나누자. 누가 뭐 할래?",
-   "note": "görev dağıtmak = 역할을 나누다 · sunum = 발표",
+   "tl": "Sunum için görev dağıtalım. Kim neyle ilgilenecek?",
+   "rd": "수눔 이친 괴레브 다으탈름. 킴 네일레 일길레네젝?",
+   "ko": "발표 역할 나누자. 누가 뭘 맡을래?",
+   "note": "ilgilenmek = 맡아서 챙기다",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -80,10 +80,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yok ya, yeter. Çok güzel konuşuyorsun.",
-   "rd": "욕 야, 예테르. 촉 귀젤 코누슈요르순.",
-   "ko": "아니야, 충분해. 너 말 잘해.",
-   "note": "yeter = 충분해",
+   "tl": "Yok ya, yeter. Yeterince güzel konuşuyorsun.",
+   "rd": "욕 야, 예테르. 예테린제 귀젤 코누슈요르순.",
+   "ko": "아니야, 충분해. 넌 충분히 말 잘해.",
+   "note": "yeterince = 충분히",
    "tags": [
     "expr:yok ya"
    ],

@@ -99,10 +99,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Yok. Ama sadece arka koltuk kaldı.",
-   "rd": "욕. 아마 사데제 아르카 콜툭 칼드.",
-   "ko": "없어요. 근데 맨 뒷자리만 남았어요.",
-   "note": "arka koltuk = 뒷자리",
+   "tl": "Yok. Ama yalnızca arka koltuk kaldı.",
+   "rd": "욕. 아마 얄느즈자 아르카 콜툭 칼드.",
+   "ko": "없어요. 근데 맨 뒷자리밖에 안 남았어요.",
+   "note": "yalnızca = ~만",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -110,10 +110,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Sorun yok. Cam kenarı mı?",
-   "rd": "소룬 욕. 잠 케나르 므?",
-   "ko": "괜찮아요. 창가예요?",
-   "note": "cam kenarı = 창가",
+   "tl": "Sorun yok. Cam kenarı mı? Tercihim o.",
+   "rd": "소룬 욕. 잠 케나르 므? 테르지힘 오.",
+   "ko": "괜찮아요. 창가예요? 전 그쪽이 좋아서요.",
+   "note": "tercih = 선호",
    "tags": [
     "expr:sorun yok"
    ],

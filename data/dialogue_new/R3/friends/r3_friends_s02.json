@@ -133,10 +133,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Bilmiyorum, aramız bozulmasın istedim.",
-   "rd": "빌미요룸, 아라므즈 보줄마슨 이스테딤.",
+   "tl": "Bilmiyorum, ilişkimiz bozulmasın istedim.",
+   "rd": "빌미요룸, 일리시키미즈 보줄마슨 이스테딤.",
    "ko": "모르겠어, 우리 사이 틀어질까 봐.",
-   "note": "aramız bozulmasın = 우리 사이가 틀어지지 않게",
+   "note": "ilişki = 관계, 사이",
    "tags": [
     "expr:bilmiyorum"
    ],

@@ -72,10 +72,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Belki bir sorunu vardır. Soralım mı?",
-   "rd": "벨키 비르 소루누 바르드르. 소랄름 므?",
-   "ko": "무슨 사정이 있을지도 몰라. 물어볼까?",
-   "note": "sorun = 문제, 사정",
+   "tl": "Belki bir sorunu vardır, hastalık falan. Soralım mı?",
+   "rd": "벨키 비르 소루누 바르드르, 하스탈륵 팔란. 소랄름 므?",
+   "ko": "무슨 사정이 있을지도 몰라, 아프다거나. 물어볼까?",
+   "note": "hastalık = 병",
    "tags": [],
    "new": [],
    "emotion": "gentle"

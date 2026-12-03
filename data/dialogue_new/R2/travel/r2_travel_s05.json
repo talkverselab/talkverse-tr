@@ -35,10 +35,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Alo, merhaba. Bu sabah otelinizden ayrıldım.",
-   "rd": "알로, 메르하바. 부 사바흐 오텔리니즈덴 아이를듬.",
-   "ko": "여보세요. 오늘 아침에 호텔에서 나왔는데요.",
-   "note": "ayrıldım = 떠났어요, 체크아웃했어요",
+   "tl": "Alo, merhaba. Bu sabah otelinizden çıkış yaptım.",
+   "rd": "알로, 메르하바. 부 사바흐 오텔리니즈덴 츠크시 얍틈.",
+   "ko": "여보세요. 오늘 아침에 호텔에서 체크아웃했는데요.",
+   "note": "çıkış yapmak = 체크아웃하다",
    "tags": [],
    "new": [],
    "emotion": "polite"

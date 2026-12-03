@@ -91,10 +91,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Az mı? Çok zayıfsın, ye biraz!",
-   "rd": "아즈 므? 촉 자이으프슨, 예 비라즈!",
-   "ko": "조금? 너 너무 말랐어, 좀 먹어!",
-   "note": "zayıf = 마른",
+   "tl": "Az mı? Çok zayıfsın, ye biraz, güç olsun!",
+   "rd": "아즈 므? 촉 자이으프슨, 예 비라즈, 귀치 올순!",
+   "ko": "조금? 너 너무 말랐어, 좀 먹어, 힘 나게!",
+   "note": "güç = 힘",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"
@@ -113,10 +113,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Beğendin mi? Dur, biraz daha koyayım.",
-   "rd": "베엔딘 미? 두르, 비라즈 다하 코야이음.",
-   "ko": "맛있어? 잠깐, 조금 더 줄게.",
-   "note": "koyayım = 담아 줄게",
+   "tl": "Beğendin mi? Dur, bir parça daha koyayım.",
+   "rd": "베엔딘 미? 두르, 비르 파르차 다하 코야이음.",
+   "ko": "맛있어? 잠깐, 한 조각 더 줄게.",
+   "note": "parça = 조각",
    "tags": [
     "expr:dur"
    ],

@@ -97,10 +97,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Doğru. Yeni projeyi de sen yürütüyorsun.",
-   "rd": "도루. 예니 프로제이 데 센 위뤼튀요르순.",
-   "ko": "맞아요. 새 프로젝트도 당신이 맡고 있죠.",
-   "note": "yürütmek = 이끌다, 맡다",
+   "tl": "Doğru. Yeni projeyi de sen yönetiyorsun.",
+   "rd": "도루. 예니 프로제이 데 센 외네티요르순.",
+   "ko": "맞아요. 새 프로젝트도 당신이 이끌고 있죠.",
+   "note": "yönetmek = 이끌다",
    "tags": [],
    "new": [],
    "emotion": "neutral"

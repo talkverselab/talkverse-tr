@@ -88,10 +88,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yedide kafede. Elif sekizde gelecek.",
-   "rd": "예디데 카페데. 엘리프 세키즈데 겔레젝.",
-   "ko": "7시에 카페에서. 엘리프는 8시에 올 거야.",
-   "note": "gelecek = 올 거야",
+   "tl": "Yedide kafede. Elif sekizde gelecek, herkes saklanacak.",
+   "rd": "예디데 카페데. 엘리프 세키즈데 겔레젝, 헤르케스 사클라나작.",
+   "ko": "7시에 카페에서. 엘리프는 8시에 올 거고, 다들 숨을 거야.",
+   "note": "saklanmak = 숨다",
    "tags": [],
    "new": [],
    "emotion": "neutral",
@@ -116,10 +116,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ders çalışacağız dedim. İnandı galiba.",
-   "rd": "데르스 찰르샤자으즈 데딤. 이난드 갈리바.",
-   "ko": "공부할 거라고 했어. 믿은 것 같아.",
-   "note": "inandı = 믿었어",
+   "tl": "Ders çalışacağız dedim. Hiç şüphe etmedi galiba.",
+   "rd": "데르스 찰르샤자으즈 데딤. 히치 쉽헤 에트메디 갈리바.",
+   "ko": "공부할 거라고 했어. 전혀 의심 안 한 것 같아.",
+   "note": "şüphe etmek = 의심하다",
    "tags": [
     "expr:galiba"
    ],

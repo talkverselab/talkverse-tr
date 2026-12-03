@@ -161,10 +161,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Biliyorum. Ben de senin şarkını hâlâ dinliyorum.",
-   "rd": "빌리요룸. 벤 데 세닌 샤르크느 할라 딘리요룸.",
-   "ko": "알아. 나도 네가 좋아하던 노래 아직 들어.",
-   "note": "şarkı = 노래",
+   "tl": "Biliyorum. Ben de senin şarkını hâlâ dinliyorum, anılar var.",
+   "rd": "빌리요룸. 벤 데 세닌 샤르크느 할라 딘리요룸, 아늘라르 바르.",
+   "ko": "알아. 나도 네가 좋아하던 노래 아직 들어, 추억이 있어서.",
+   "note": "anı = 추억",
    "tags": [],
    "new": [],
    "emotion": "sad"

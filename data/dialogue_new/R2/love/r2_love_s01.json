@@ -93,10 +93,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Hangi arkadaş? Ben tanıyor muyum?",
-   "rd": "한기 아르카다시? 벤 타느요르 무윰?",
-   "ko": "어떤 친구? 내가 아는 사람이야?",
-   "note": "tanıyor muyum = 내가 알아?",
+   "tl": "Hangi arkadaş? İsmi ne, ben tanıyor muyum?",
+   "rd": "한기 아르카다시? 이스미 네, 벤 타느요르 무윰?",
+   "ko": "어떤 친구? 이름이 뭔데, 내가 아는 사람이야?",
+   "note": "isim = 이름",
    "tags": [],
    "new": [],
    "emotion": "teasing"
@@ -130,10 +130,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Hayır! Yani evet. Belli oluyor mu?",
-   "rd": "하이으르! 야니 에벳. 벨리 올루요르 무?",
-   "ko": "아니! 그러니까 응. 티 나?",
-   "note": "belli oluyor mu = 티 나?",
+   "tl": "Hayır! Yani evet. İtiraf ediyorum. Belli oluyor mu?",
+   "rd": "하이으르! 야니 에벳. 이티라프 에디요룸. 벨리 올루요르 무?",
+   "ko": "아니! 그러니까 응. 인정할게. 티 나?",
+   "note": "itiraf etmek = 털어놓다",
    "tags": [],
    "new": [],
    "emotion": "shy"

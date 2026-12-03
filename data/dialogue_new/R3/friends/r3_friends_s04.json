@@ -33,10 +33,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Son koli de bu. Her şey bitti artık.",
-   "rd": "손 콜리 데 부. 헤르 셰이 비티 아르특.",
-   "ko": "이게 마지막 상자야. 이제 다 끝났다.",
-   "note": "koli = 상자",
+   "tl": "Son koli de bu. Bütün eşyalar toplandı artık.",
+   "rd": "손 콜리 데 부. 뷔튄 에시얄라르 토플란드 아르특.",
+   "ko": "이게 마지막 상자야. 이제 짐을 다 쌌다.",
+   "note": "eşya = 짐 · toplamak = 싸다, 모으다",
    "tags": [],
    "new": [],
    "emotion": "sad"

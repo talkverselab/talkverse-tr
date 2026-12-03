@@ -82,10 +82,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Tabii. Cumartesi, pazar boşum.",
-   "rd": "타비이. 주마르테시, 파자르 보슘.",
-   "ko": "그럼요. 토요일, 일요일 비어요.",
-   "note": "boşum = 한가해요, 비어요",
+   "tl": "Tabii. Cumartesi, pazar boşum, üniversite yok.",
+   "rd": "타비이. 주마르테시, 파자르 보슘, 위니베르시테 욕.",
+   "ko": "그럼요. 토요일, 일요일은 비어요, 대학 수업이 없어서요.",
+   "note": "üniversite = 대학",
    "tags": [
     "expr:tabii"
    ],
@@ -106,10 +106,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Sağ olun. Bazen yavaş konuşuyorum ama.",
-   "rd": "사 올룬. 바젠 야바시 코누슈요룸 아마.",
-   "ko": "감사해요. 근데 가끔 느리게 말해요.",
-   "note": "bazen = 가끔",
+   "tl": "Sağ olun. Ancak bazen yavaş konuşuyorum.",
+   "rd": "사 올룬. 안작 바젠 야바시 코누슈요룸.",
+   "ko": "감사해요. 다만 가끔 느리게 말해요.",
+   "note": "ancak = 다만",
    "tags": [],
    "new": [],
    "emotion": "shy"

@@ -127,10 +127,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Bilmiyorum ki. Çok mutlu görünüyor.",
-   "rd": "빌미요룸 키. 촉 무틀루 괴뤼뉘요르.",
-   "ko": "모르겠어. 엄청 행복해 보여서.",
-   "note": "mutlu = 행복한",
+   "tl": "Bilmiyorum ki. Çok mutlu görünüyor, âşık olmuş.",
+   "rd": "빌미요룸 키. 촉 무틀루 괴뤼뉘요르, 아식 올무시.",
+   "ko": "모르겠어. 엄청 행복해 보여, 사랑에 빠졌어.",
+   "note": "âşık olmak = 사랑에 빠지다",
    "tags": [
     "expr:bilmiyorum ki"
    ],

@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Var, buyurun. Uluslararası ehliyet bu.",
-   "rd": "바르, 부유룬. 울루슬라라라스 에흘리옛 부.",
-   "ko": "있어요, 여기요. 국제 면허증이에요.",
-   "note": "uluslararası = 국제",
+   "tl": "Var, buyurun. Uluslararası ehliyet bu, resmî belge.",
+   "rd": "바르, 부유룬. 울루슬라라라스 에흘리옛 부, 레스미 벨게.",
+   "ko": "있어요, 여기요. 국제 면허증이에요, 공식 서류예요.",
+   "note": "resmî = 공식적인",
    "tags": [
     "expr:buyurun"
    ],
@@ -83,10 +83,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Küçük olsun. Yollar dar, değil mi?",
-   "rd": "퀴췩 올순. 욜라르 다르, 데일 미?",
-   "ko": "작은 걸로요. 길이 좁잖아요, 그렇죠?",
-   "note": "dar = 좁은 · değil mi = 그렇죠?",
+   "tl": "Küçük olsun. Köy yolları dar, değil mi?",
+   "rd": "퀴췩 올순. 쾨이 욜라르 다르, 데일 미?",
+   "ko": "작은 걸로요. 시골길이 좁잖아요, 그렇죠?",
+   "note": "köy = 시골 마을",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

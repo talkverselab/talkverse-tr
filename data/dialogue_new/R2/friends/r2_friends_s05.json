@@ -33,10 +33,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Hafta sonu ne yapalım? Çok sıkıldım.",
-   "rd": "하프타 소누 네 야팔름? 촉 스클듬.",
-   "ko": "주말에 뭐 할까? 너무 심심해.",
-   "note": "hafta sonu = 주말 · sıkıldım = 심심해",
+   "tl": "Hafta sonu ne yapalım? Tatil gibi olsun.",
+   "rd": "하프타 소누 네 야팔름? 타틸 기비 올순.",
+   "ko": "주말에 뭐 할까? 휴가처럼 보내자.",
+   "note": "tatil = 휴가",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -138,10 +138,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Anlaştık. Ama dağda beni sen taşırsın!",
-   "rd": "안라시특. 아마 다다 베니 센 타시르슨!",
-   "ko": "약속. 근데 산에선 네가 날 업어야 해!",
-   "note": "taşırsın = 네가 업어, 들어",
+   "tl": "Anlaştık. Ama dağda sırt çantamı sen taşırsın!",
+   "rd": "안라시특. 아마 다다 스르트 찬타므 센 타시르슨!",
+   "ko": "약속. 근데 산에선 내 배낭은 네가 들어!",
+   "note": "sırt çantası = 배낭",
    "tags": [],
    "new": [],
    "emotion": "teasing"

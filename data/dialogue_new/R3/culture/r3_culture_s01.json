@@ -109,10 +109,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Evet, küçük bir tane. Geline iğneyle takıyorsun.",
-   "rd": "에벳, 퀴췩 비르 타네. 겔리네 이네일레 타크요르순.",
-   "ko": "응, 작은 거 하나. 신부한테 핀으로 달아 줘.",
-   "note": "gelin = 신부 · iğne = 핀",
+   "tl": "Evet, küçük bir tane. Gelinin elbisesine iğneyle takıyorsun.",
+   "rd": "에벳, 퀴췩 비르 타네. 겔리닌 엘비세시네 이네일레 타크요르순.",
+   "ko": "응, 작은 거 하나. 신부 드레스에 핀으로 달아 줘.",
+   "note": "elbise = 드레스, 옷",
    "tags": [],
    "new": [],
    "emotion": "neutral"

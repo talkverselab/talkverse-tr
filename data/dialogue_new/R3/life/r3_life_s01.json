@@ -74,10 +74,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Önce eve bir bakmam lazım. Hasar var mı?",
-   "rd": "왼제 에베 비르 박맘 라즘. 하사르 바르 므?",
+   "tl": "Önce eve bir bakmam lazım. Zarar var mı?",
+   "rd": "왼제 에베 비르 박맘 라즘. 자라르 바르 므?",
    "ko": "먼저 집을 한번 봐야 해요. 망가진 데 있어요?",
-   "note": "hasar = 손상, 망가진 곳",
+   "note": "zarar = 손해, 망가진 곳",
    "tags": [],
    "new": [],
    "emotion": "stiff"

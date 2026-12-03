@@ -37,10 +37,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Merhaba, ilandaki fotoğraf makinesi için yazmıştım.",
-   "rd": "메르하바, 일란다키 포토라프 마키네시 이친 야즈므시틈.",
+   "tl": "Merhaba, ilandaki kamera için yazmıştım.",
+   "rd": "메르하바, 일란다키 카메라 이친 야즈므시틈.",
    "ko": "안녕하세요, 광고에 올리신 카메라 때문에 연락드렸었어요.",
-   "note": "ilan = 광고 · fotoğraf makinesi = 카메라",
+   "note": "kamera = 카메라",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -48,8 +48,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Evet, hoş geldiniz. Buyurun, makine bu.",
-   "rd": "에벳, 호시 겔디니즈. 부유룬, 마키네 부.",
+   "tl": "Evet, hoş geldiniz. Buyurun, kamera bu.",
+   "rd": "에벳, 호시 겔디니즈. 부유룬, 카메라 부.",
    "ko": "네, 어서 오세요. 여기, 이 카메라예요.",
    "note": "buyurun = 여기요",
    "tags": [
@@ -107,10 +107,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Olabilir ama fiyat çiziksiz fiyatıydı.",
-   "rd": "올라빌리르 아마 피얏 치직시즈 피야트이드.",
-   "ko": "그럴 수 있죠, 근데 값은 흠집 없는 값이었잖아요.",
-   "note": "çiziksiz = 흠집 없는",
+   "tl": "Olabilir ama fiyat çiziksiz fiyatıydı, değeri bu değil.",
+   "rd": "올라빌리르 아마 피얏 치직시즈 피야트이드, 데에리 부 데일.",
+   "ko": "그럴 수 있죠, 근데 값은 흠집 없는 값이었잖아요, 이건 그만한 값어치가 아니에요.",
+   "note": "değer = 값어치",
    "tags": [],
    "new": [],
    "emotion": "stiff"

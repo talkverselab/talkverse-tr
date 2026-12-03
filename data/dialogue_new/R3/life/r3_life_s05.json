@@ -46,10 +46,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Buyurun. Pasaport, fotoğraflar ve kira sözleşmesi.",
-   "rd": "부유룬. 파사포르트, 포토라플라르 베 키라 쇠즐레시메시.",
-   "ko": "여기요. 여권, 사진, 임대 계약서예요.",
-   "note": "kira sözleşmesi = 임대 계약서",
+   "tl": "Buyurun. Pasaport, fotoğraflar, kira sözleşmesi ve diğer dosyalar.",
+   "rd": "부유룬. 파사포르트, 포토라플라르, 키라 쇠즐레시메시 베 디에르 도스얄라르.",
+   "ko": "여기요. 여권, 사진, 임대 계약서, 그리고 나머지 서류예요.",
+   "note": "dosya = 서류철",
    "tags": [
     "expr:buyurun"
    ],
@@ -127,10 +127,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Karşıda bir sigorta ofisi var. On dakikada veriyorlar.",
-   "rd": "카르시다 비르 시고르타 오피시 바르. 온 다키카다 베리요를라르.",
-   "ko": "건너편에 보험 사무실이 있어요. 10분이면 해 줘요.",
-   "note": "karşıda = 건너편에",
+   "tl": "Karşıda bir sigorta şirketi var. On dakikada veriyorlar.",
+   "rd": "카르시다 비르 시고르타 시르케티 바르. 온 다키카다 베리요를라르.",
+   "ko": "건너편에 보험 회사가 있어요. 10분이면 해 줘요.",
+   "note": "şirket = 회사",
    "tags": [],
    "new": [],
    "emotion": "gentle"

@@ -173,10 +173,10 @@
   {
    "num": 13,
    "speaker": "B",
-   "tl": "Bir dahaki sefere düşünme, direkt söyle.",
-   "rd": "비르 다하키 세페레 뒤쉰메, 디렉트 쇠일레.",
-   "ko": "다음엔 고민하지 말고 바로 말해.",
-   "note": "direkt = 바로",
+   "tl": "Bir dahaki sefere düşünme, direkt söyle. Düşüncen değerli.",
+   "rd": "비르 다하키 세페레 뒤쉰메, 디렉트 쇠일레. 뒤쉰젠 데에를리.",
+   "ko": "다음엔 고민하지 말고 바로 말해. 네 생각은 소중해.",
+   "note": "değerli = 소중한",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

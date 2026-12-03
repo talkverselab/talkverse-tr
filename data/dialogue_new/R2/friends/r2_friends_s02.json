@@ -21,9 +21,8 @@
  "twist": 7,
  "twist_type": "reveal",
  "flags": [],
- "goal": "친구에게 돈 조금 빌려주기 — 핵심 표현 6개를 소리와 함께 따라 말한다",
+ "goal": "친구에게 돈 조금 빌려주기 — 핵심 표현 5개를 소리와 함께 따라 말한다",
  "expressions": [
-  "utanıyorum",
   "ne oldu",
   "tabii ki",
   "ne kadar",
@@ -37,13 +36,11 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "{name}, bir şey isteyeceğim ama utanıyorum.",
-   "rd": "{name}, 비르 셰이 이스테예제임 아마 우타느요룸.",
-   "ko": "{name}, 부탁이 있는데 민망하다.",
-   "note": "utanıyorum = 민망해, 부끄러워",
-   "tags": [
-    "expr:utanıyorum"
-   ],
+   "tl": "{name}, bir şey isteyeceğim ama söylemeye cesaretim yok.",
+   "rd": "{name}, 비르 셰이 이스테예제임 아마 쇠일레메예 제사레팀 욕.",
+   "ko": "{name}, 부탁이 있는데 말할 용기가 안 나.",
+   "note": "cesaret = 용기",
+   "tags": [],
    "new": [],
    "emotion": "shy"
   },
@@ -136,10 +133,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Yarın geri veriyorum ama! Sürpriz bozuldu.",
-   "rd": "야른 게리 베리요룸 아마! 쉬르프리즈 보줄두.",
-   "ko": "내일 갚는다니까! 깜짝 선물 망했네.",
-   "note": "sürpriz bozuldu = 깜짝 선물이 들통났어",
+   "tl": "Yarın geri veriyorum ama! Sürprizi bozdum.",
+   "rd": "야른 게리 베리요룸 아마! 쉬르프리지 보즈둠.",
+   "ko": "내일 갚는다니까! 깜짝 선물을 내가 망쳤네.",
+   "note": "bozmak = 망치다",
    "tags": [],
    "new": [],
    "emotion": "flustered"

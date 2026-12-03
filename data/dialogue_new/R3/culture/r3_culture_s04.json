@@ -133,10 +133,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "En iyisi! Sen bilmiyorum diyorsun ama oynuyorsun.",
-   "rd": "엔 이이시! 센 빌미요룸 디요르순 아마 오이누요르순.",
-   "ko": "제일 좋은 거지! 모른다면서 잘만 두네.",
-   "note": "en iyisi = 제일 좋은 것",
+   "tl": "En iyisi! Bilmiyorum diyorsun ama yetenek var sende.",
+   "rd": "엔 이이시! 빌미요룸 디요르순 아마 예테넥 바르 센데.",
+   "ko": "제일 좋은 거지! 모른다면서 너 소질 있구나.",
+   "note": "yetenek = 소질",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

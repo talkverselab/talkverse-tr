@@ -37,10 +37,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Yarın bayram. Bizim eve geliyorsun, değil mi?",
-   "rd": "야른 바이람. 비짐 에베 겔리요르순, 데일 미?",
-   "ko": "내일 명절이야. 우리 집 오는 거지?",
-   "note": "bayram = 명절",
+   "tl": "Yarın bayram. Bizim eve ziyarete geliyorsun, değil mi?",
+   "rd": "야른 바이람. 비짐 에베 지야레테 겔리요르순, 데일 미?",
+   "ko": "내일 명절이야. 우리 집에 인사 오는 거지?",
+   "note": "ziyaret = 방문",
    "tags": [],
    "new": [],
    "emotion": "excited"
@@ -98,10 +98,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tamam. Sonra ne diyorum?",
-   "rd": "타맘. 손라 네 디요룸?",
-   "ko": "알았어. 그다음엔 뭐라고 해?",
-   "note": "ne diyorum = 뭐라고 해",
+   "tl": "Tamam. Sonra ne diyorum? Bir örnek ver.",
+   "rd": "타맘. 손라 네 디요룸? 비르 외르넥 베르.",
+   "ko": "알았어. 그다음엔 뭐라고 해? 예를 하나 들어 줘.",
+   "note": "örnek = 예",
    "tags": [],
    "new": [],
    "emotion": "neutral"

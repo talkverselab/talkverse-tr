@@ -96,10 +96,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Cüzdanın içinde ne vardı? Tek tek söyleyin.",
-   "rd": "쥐즈다는 이친데 네 바르드? 텍 텍 쇠일레인.",
-   "ko": "지갑 안에 뭐가 있었어요? 하나씩 말씀하세요.",
-   "note": "tek tek = 하나씩",
+   "tl": "Cüzdanın içinde ne vardı? Değerli eşya var mıydı?",
+   "rd": "쥐즈다는 이친데 네 바르드? 데에를리 에시야 바르 므이드?",
+   "ko": "지갑 안에 뭐가 있었어요? 귀중품이 있었나요?",
+   "note": "değerli eşya = 귀중품",
    "tags": [],
    "new": [],
    "emotion": "neutral"

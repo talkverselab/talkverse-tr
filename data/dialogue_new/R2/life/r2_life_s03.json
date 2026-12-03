@@ -82,10 +82,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Öyle mi? Başka renk var mı?",
-   "rd": "외일레 미? 바시카 렌크 바르 므?",
-   "ko": "그래요? 다른 색은 있어요?",
-   "note": "başka renk = 다른 색",
+   "tl": "Öyle mi? Başka renk seçeneği var mı?",
+   "rd": "외일레 미? 바시카 렌크 세체네이 바르 므?",
+   "ko": "그래요? 다른 색으로 고를 수 있어요?",
+   "note": "seçenek = 선택지",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -139,10 +139,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Dedim size! Değişim için fiş lazım.",
-   "rd": "데딤 시제! 데이심 이친 피시 라즘.",
-   "ko": "제가 그랬죠! 교환하려면 영수증이 필요해요.",
-   "note": "fiş = 영수증 · değişim = 교환",
+   "tl": "Dedim size! Fişi kasaya teslim edin lütfen.",
+   "rd": "데딤 시제! 피시 카사야 테슬림 에딘 뤼트펜.",
+   "ko": "제가 그랬죠! 영수증은 계산대에 내 주세요.",
+   "note": "teslim etmek = 내다, 넘기다 · fiş = 영수증",
    "tags": [],
    "new": [],
    "emotion": "cheerful"

@@ -95,10 +95,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tamam, tamam. Annem gibi konuşuyorsun.",
-   "rd": "타맘, 타맘. 안넴 기비 코누슈요르순.",
-   "ko": "알았어, 알았어. 우리 엄마처럼 말하네.",
-   "note": "annem gibi = 우리 엄마처럼",
+   "tl": "Tamam, tamam. Annem gibi uyarıyorsun beni.",
+   "rd": "타맘, 타맘. 안넴 기비 우야르요르순 베니.",
+   "ko": "알았어, 알았어. 우리 엄마처럼 잔소리하네.",
+   "note": "uyarmak = 주의를 주다",
    "tags": [],
    "new": [],
    "emotion": "teasing"

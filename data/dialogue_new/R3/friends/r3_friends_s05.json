@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Zor soru. Beni güldüren biri olsun yeter.",
-   "rd": "조르 소루. 베니 귈뒤렌 비리 올순 예테르.",
-   "ko": "어려운 질문이네. 날 웃게 하는 사람이면 돼.",
-   "note": "güldürmek = 웃게 하다 · yeter = 충분해",
+   "tl": "Zor soru. Beni güldüren, zeki biri olsun yeter.",
+   "rd": "조르 소루. 베니 귈뒤렌, 제키 비리 올순 예테르.",
+   "ko": "어려운 질문이네. 날 웃게 하는 똑똑한 사람이면 돼.",
+   "note": "zeki = 똑똑한",
    "tags": [],
    "new": [],
    "emotion": "neutral"

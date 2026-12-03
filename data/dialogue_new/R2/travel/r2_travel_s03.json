@@ -72,10 +72,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Olamaz! Bunun için sabah dörtte kalktım.",
-   "rd": "올라마즈! 부눈 이친 사바흐 되르테 칼크틈.",
-   "ko": "안 돼요! 이것 때문에 새벽 4시에 일어났는데요.",
-   "note": "olamaz = 안 돼요, 그럴 수가",
+   "tl": "Olamaz! Bunun için sabah dörtte kalktım, hayalimdi bu!",
+   "rd": "올라마즈! 부눈 이친 사바흐 되르테 칼크틈, 하얄림디 부!",
+   "ko": "안 돼요! 이것 때문에 새벽 4시에 일어났는데, 제 꿈이었다고요!",
+   "note": "hayal = 꿈",
    "tags": [
     "dictation"
    ],
@@ -122,10 +122,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Peki, yarın bir daha dörtte kalkarım.",
-   "rd": "페키, 야른 비르 다하 되르테 칼카름.",
-   "ko": "알겠어요, 내일 또 4시에 일어날게요.",
-   "note": "bir daha = 한 번 더",
+   "tl": "Peki, yarın bir kez daha dörtte kalkarım.",
+   "rd": "페키, 야른 비르 케즈 다하 되르테 칼카름.",
+   "ko": "알겠어요, 내일 한 번 더 4시에 일어날게요.",
+   "note": "bir kez daha = 한 번 더",
    "tags": [],
    "new": [],
    "emotion": "sad"

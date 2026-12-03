@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Geçmiş olsun. Şikâyetiniz nedir?",
-   "rd": "게치미시 올순. 시카예티니즈 네디르?",
-   "ko": "빨리 나으세요. 어디가 불편하세요?",
-   "note": "şikâyetiniz nedir = 어디가 불편하세요",
+   "tl": "Geçmiş olsun. Şikâyetiniz nedir? Açıklar mısınız?",
+   "rd": "게치미시 올순. 시카예티니즈 네디르? 아츠클라르 므스느즈?",
+   "ko": "빨리 나으세요. 어디가 불편하세요? 설명해 주시겠어요?",
+   "note": "açıklamak = 설명하다",
    "tags": [
     "expr:geçmiş olsun"
    ],
@@ -134,10 +134,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Anladım. İki numaralı odaya geçin lütfen.",
-   "rd": "안라듬. 이키 누마랄르 오다야 게친 뤼트펜.",
-   "ko": "알겠습니다. 2번 방으로 가세요.",
-   "note": "geçin = (그쪽으로) 가세요",
+   "tl": "Anladım. İki numaralı odaya geçin, tedavi orada.",
+   "rd": "안라듬. 이키 누마랄르 오다야 게친, 테다비 오라다.",
+   "ko": "알겠습니다. 2번 방으로 가세요, 치료는 거기서 해요.",
+   "note": "tedavi = 치료",
    "tags": [
     "expr:anladım"
    ],

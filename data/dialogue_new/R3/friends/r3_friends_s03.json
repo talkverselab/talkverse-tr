@@ -61,10 +61,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Kimse kızgın değil ki. Nereden çıkardın bunu?",
-   "rd": "킴세 크즈근 데일 키. 네레덴 츠카르든 부누?",
+   "tl": "Kimse kızgın değil ki. Bu düşünce nereden çıktı?",
+   "rd": "킴세 크즈근 데일 키. 부 뒤쉰제 네레덴 측트?",
    "ko": "아무도 화 안 났어. 그런 생각이 어디서 나왔어?",
-   "note": "nereden çıkardın = 어디서 나온 생각이야",
+   "note": "düşünce = 생각",
    "tags": [
     "dictation"
    ],

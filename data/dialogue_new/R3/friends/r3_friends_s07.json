@@ -113,10 +113,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ben ne yanlış yaptım, bilmiyorum ki.",
-   "rd": "벤 네 얀르시 얍틈, 빌미요룸 키.",
-   "ko": "내가 뭘 잘못했는지 모르겠어.",
-   "note": "yanlış yapmak = 잘못하다",
+   "tl": "Ben ne yanlış yaptım, bilmiyorum ki. Kalbimi kırdı.",
+   "rd": "벤 네 얀르시 얍틈, 빌미요룸 키. 칼비미 크르드.",
+   "ko": "내가 뭘 잘못했는지 모르겠어. 마음에 상처 줬어.",
+   "note": "kalbimi kırdı = 내 마음에 상처 줬어",
    "tags": [
     "expr:bilmiyorum ki"
    ],

@@ -46,10 +46,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Hazır değilim. Ellerim terliyor, bak.",
-   "rd": "하즈르 데일림. 엘레림 테를리요르, 박.",
-   "ko": "안 됐어. 손에 땀 나, 봐.",
-   "note": "terlemek = 땀이 나다",
+   "tl": "Hazır değilim. Ellerim terliyor, dişlerim titriyor, bak.",
+   "rd": "하즈르 데일림. 엘레림 테를리요르, 디실레림 티트리요르, 박.",
+   "ko": "안 됐어. 손에 땀 나고 이가 덜덜 떨려, 봐.",
+   "note": "diş = 이",
    "tags": [
     "expr:bak"
    ],

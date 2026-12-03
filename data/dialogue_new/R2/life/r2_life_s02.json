@@ -63,10 +63,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Su geliyor ama makine dönmüyor.",
-   "rd": "수 겔리요르 아마 마키네 된뮈요르.",
-   "ko": "물은 들어오는데 기계가 안 돌아요.",
-   "note": "dönmüyor = 안 돌아요",
+   "tl": "Su geliyor ama makine dönmüyor. Çözemedim.",
+   "rd": "수 겔리요르 아마 마키네 된뮈요르. 최제메딤.",
+   "ko": "물은 들어오는데 기계가 안 돌아요. 제가 못 고쳤어요.",
+   "note": "çözmek = 풀다, 해결하다",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -96,10 +96,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Anladım. Yarın sabah gelebilirim.",
-   "rd": "안라듬. 야른 사바흐 겔레빌리림.",
-   "ko": "알겠어요. 내일 아침에 갈 수 있어요.",
-   "note": "gelebilirim = 갈 수 있어요",
+   "tl": "Anladım. Yarın sabah uğrayabilirim.",
+   "rd": "안라듬. 야른 사바흐 우라야빌리림.",
+   "ko": "알겠어요. 내일 아침에 들를 수 있어요.",
+   "note": "uğramak = 들르다",
    "tags": [
     "expr:anladım"
    ],

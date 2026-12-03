@@ -74,10 +74,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Bakıyorum hemen. Ek paket almışsınız görünüyor.",
-   "rd": "바크요룸 헤멘. 엑 파켓 알므시스느즈 괴뤼뉘요르.",
-   "ko": "바로 확인할게요. 추가 패키지를 사신 걸로 나오네요.",
-   "note": "ek paket = 추가 패키지",
+   "tl": "Bakıyorum hemen. Kayıtlarda ek paket almışsınız görünüyor.",
+   "rd": "바크요룸 헤멘. 카이으틀라르다 엑 파켓 알므시스느즈 괴뤼뉘요르.",
+   "ko": "바로 확인할게요. 기록에는 추가 패키지를 사신 걸로 나오네요.",
+   "note": "kayıt = 기록",
    "tags": [],
    "new": [],
    "emotion": "neutral"

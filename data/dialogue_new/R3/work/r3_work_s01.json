@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Hoş geldiniz {name}. Özgeçmişinizi okudum, çok ilginç.",
-   "rd": "호시 겔디니즈 {name}. 외즈게치미시니지 오쿠둠, 촉 일긴치.",
-   "ko": "어서 오세요 {name}. 이력서 읽었어요, 아주 흥미롭네요.",
-   "note": "özgeçmiş = 이력서 · ilginç = 흥미로운",
+   "tl": "Hoş geldiniz {name}. Özgeçmişinizi okudum, eğitiminiz çok ilginç.",
+   "rd": "호시 겔디니즈 {name}. 외즈게치미시니지 오쿠둠, 에이티미니즈 촉 일긴치.",
+   "ko": "어서 오세요 {name}. 이력서 읽었어요, 공부하신 내용이 아주 흥미롭네요.",
+   "note": "eğitim = 교육, 학력",
    "tags": [
     "expr:hoş geldiniz"
    ],

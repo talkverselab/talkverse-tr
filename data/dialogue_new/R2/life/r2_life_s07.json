@@ -117,10 +117,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "İyiyim, sağ olun. İki dakikaya kapıdayım.",
-   "rd": "이이임, 사 올룬. 이키 다키카야 카프다이음.",
-   "ko": "괜찮아요, 감사합니다. 2분이면 문 앞이에요.",
-   "note": "iki dakikaya = 2분이면",
+   "tl": "İyiyim, sağ olun. İki dakikaya kapıdayım, adres doğru mu?",
+   "rd": "이이임, 사 올룬. 이키 다키카야 카프다이음, 아드레스 도루 무?",
+   "ko": "괜찮아요, 감사합니다. 2분이면 문 앞이에요, 주소 맞죠?",
+   "note": "adres = 주소",
    "tags": [
     "expr:iyiyim"
    ],

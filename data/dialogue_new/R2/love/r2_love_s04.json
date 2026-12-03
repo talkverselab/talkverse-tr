@@ -93,10 +93,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bilmem. Neden sordun ki?",
-   "rd": "빌멤. 네덴 소르둔 키?",
-   "ko": "몰라. 근데 왜 물어?",
-   "note": "neden sordun ki = 왜 묻는데",
+   "tl": "Bilmem. Sanki bir sebebi var bu sorunun?",
+   "rd": "빌멤. 산키 비르 세베비 바르 부 소루눈?",
+   "ko": "몰라. 이 질문, 꼭 무슨 이유가 있는 것 같은데?",
+   "note": "sanki = 꼭 ~인 것 같다",
    "tags": [
     "expr:bilmem"
    ],

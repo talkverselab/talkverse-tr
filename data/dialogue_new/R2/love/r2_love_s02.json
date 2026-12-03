@@ -106,10 +106,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Çiçekçi mi? Neden çiçekçi?",
-   "rd": "치첵치 미? 네덴 치첵치?",
-   "ko": "꽃집? 왜 꽃집이야?",
-   "note": "neden = 왜",
+   "tl": "Çiçekçi mi? Niçin çiçekçi?",
+   "rd": "치첵치 미? 니친 치첵치?",
+   "ko": "꽃집? 어째서 꽃집이야?",
+   "note": "niçin = 어째서",
    "tags": [],
    "new": [],
    "emotion": "surprised"

@@ -22,11 +22,10 @@
  "twist": 9,
  "twist_type": "reveal",
  "flags": [],
- "goal": "집 보러 가서 월세 흥정하기 — 핵심 표현 4개를 소리와 함께 따라 말한다",
+ "goal": "집 보러 가서 월세 흥정하기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
  "expressions": [
   "hoş geldiniz",
   "ne kadar",
-  "olur",
   "bir dakika"
  ],
  "review": {
@@ -85,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Yirmi bin lira. Aidat dahil.",
-   "rd": "이르미 빈 리라. 아이닷 다힐.",
-   "ko": "2만 리라요. 관리비 포함이에요.",
-   "note": "aidat dahil = 관리비 포함",
+   "tl": "Yirmi bin lira. Aidat dahil, bölge çok güvenli.",
+   "rd": "이르미 빈 리라. 아이닷 다힐, 뵐게 촉 귀벤리.",
+   "ko": "2만 리라요. 관리비 포함이고, 동네가 아주 안전해요.",
+   "note": "bölge = 동네, 지역 · aidat dahil = 관리비 포함",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -96,13 +95,11 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Bana biraz pahalı geldi. On sekiz olur mu?",
-   "rd": "바나 비라즈 파할르 겔디. 온 세키즈 올루르 무?",
-   "ko": "저한테는 좀 비싸네요. 1만 8천 될까요?",
-   "note": "pahalı geldi = 비싸게 느껴져요 · olur mu = 될까요",
-   "tags": [
-    "expr:olur"
-   ],
+   "tl": "Bana biraz pahalı geldi. On sekiz mümkün mü?",
+   "rd": "바나 비라즈 파할르 겔디. 온 세키즈 뮘퀸 뮈?",
+   "ko": "저한테는 좀 비싸네요. 1만 8천 가능할까요?",
+   "note": "mümkün mü = 가능해요?",
+   "tags": [],
    "new": [],
    "emotion": "worried"
   },

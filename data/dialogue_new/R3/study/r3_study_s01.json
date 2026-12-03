@@ -132,10 +132,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Evet hocam. Çok mu kötü olmuş?",
-   "rd": "에벳 호잠. 촉 무 쾨튀 올무시?",
-   "ko": "네 교수님. 많이 못 썼나요?",
-   "note": "kötü olmuş = 못 됐네요",
+   "tl": "Evet hocam. Çok mu kötü olmuş? Düzeltebilirim.",
+   "rd": "에벳 호잠. 촉 무 쾨튀 올무시? 뒤젤테빌리림.",
+   "ko": "네 교수님. 많이 못 썼나요? 고칠 수 있어요.",
+   "note": "düzeltmek = 고치다",
    "tags": [],
    "new": [],
    "emotion": "worried"

@@ -165,10 +165,10 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Evet, yirmi dakika sonra kalkıyor. Koşarsanız yetişirsiniz!",
-   "rd": "에벳, 이르미 다키카 손라 칼크요르. 코샤르사느즈 예티시르시니즈!",
-   "ko": "네, 20분 뒤에 떠요. 뛰면 탈 수 있어요!",
-   "note": "yetişmek = 시간 안에 닿다",
+   "tl": "Evet, yirmi dakika sonra kalkıyor. Koşarsanız ulaşırsınız!",
+   "rd": "에벳, 이르미 다키카 손라 칼크요르. 코샤르사느즈 울라시르스느즈!",
+   "ko": "네, 20분 뒤에 떠요. 뛰면 닿을 수 있어요!",
+   "note": "ulaşmak = 닿다",
    "tags": [],
    "new": [],
    "emotion": "excited"

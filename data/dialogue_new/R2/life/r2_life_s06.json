@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Sağ olun, rahatsız etmeyeyim. Küçük bir şey söyleyeceğim.",
-   "rd": "사 올룬, 라하트스즈 에트메예임. 퀴췩 비르 셰이 쇠일레예제임.",
-   "ko": "감사해요, 폐 끼치지 않을게요. 작은 얘기 하나만 할게요.",
-   "note": "rahatsız etmeyeyim = 폐 끼치지 않을게요",
+   "tl": "Sağ olun, rahatsız etmeyeyim. Ufak bir mesele var.",
+   "rd": "사 올룬, 라하트스즈 에트메예임. 우팍 비르 메셀레 바르.",
+   "ko": "감사해요, 폐 끼치지 않을게요. 작은 일이 하나 있어서요.",
+   "note": "ufak = 작은 · mesele = 일, 문제",
    "tags": [],
    "new": [],
    "emotion": "shy"
@@ -109,10 +109,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Davul mu? Ben televizyon sanıyordum!",
-   "rd": "다불 무? 벤 텔레비즈욘 사느요르둠!",
-   "ko": "드럼이요? 전 텔레비전인 줄 알았어요!",
-   "note": "sanıyordum = ~인 줄 알았어요",
+   "tl": "Davul mu? Ben televizyon sanıyordum, şaşırdım!",
+   "rd": "다불 무? 벤 텔레비즈욘 사느요르둠, 샤시르듬!",
+   "ko": "드럼이요? 전 텔레비전인 줄 알았어요, 놀랐네요!",
+   "note": "şaşırmak = 놀라다",
    "tags": [],
    "new": [],
    "emotion": "surprised"
