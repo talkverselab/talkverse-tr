@@ -1,5 +1,7 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **공용 번역표 + 뜻풀이 20개 언어(NOTICES 12-04, uk 전달 사용자 지시) — 진행 중**. ① 메뉴 표 반영 끝(`3f4eeea`, 서버 rev 22, `MENU_DONE.tsv`): `tools/i18n/apply_menu.py`(KEEP = 「한국어와 비교」「한국어」, 일부 언어의 「{0}회」). 표의 이상한 값은 uk 에 알림. 일요일은 `achievement_desk.dart` 의 `_sunday`. ② 뜻풀이: 원문 9,261문장(`content_chunks` c01~c31, 영어는 빠진 2,379 = `content_chunks_missing/en` m01~m08) — Sonnet 에이전트 2개씩, 한 에이전트 조각 8개 안팎, 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md`. **번역이 끝날 때까지 `extract_content.py`·`chunks_content.py`(전체) 다시 돌리지 말 것.** 언어 하나가 끝날 때마다 `assemble_content.py` → 원고 커밋 → `pack_content.py --upload`. 차례 en → ja → zh-Hant → vi → 나머지. 전부 끝나면 빌드·Zealot → `~/talkverse/TR_DONE.tsv` 한 줄 + uk 에 한 줄.
+
 - **모자란 회화 110편 채우기 — 진행 중(12-03, uk 전달 사용자 지시 「모자란 회화는 클로드가 작성하고 GB10 젬마 31B에 패러프레이징 요청해서 받아서 검토하고 일단 저장」「그록작성 무시하고 진행」「문장은 젬마모델에서 나온걸 쓸걸(조금 수정 괜찮아)」)**. 「Grok 대기」는 이 일에서는 풀림.
   - ① 밑글: Claude 가 L1 40 · L2 30 · L3 40 = 110편 씀(`a86e336`). 원문 `data/dialogue_new/src/l*.txt`(줄 형식) → `python3 tools/build_new_dialogues.py` → `data/dialogue_new/R<n>/<주제>/<id>.json` → `python3 tools/check_dialogues.py --fix-rd data/dialogue_new/R*/*/*.json`(오류 0).
   - ② 젬마: `GEMMA_URL=<GB10 주소>/api/chat python3 tools/paraphrase_gemma.py`(한 편씩, 받은 편은 건너뜀) → `data/dialogue_new/para_raw/<id>.json`. 다른 세션과 한 줄로 서서 한 편 2~4분. 주소는 저장소에 적지 않음(NOTICES 12-03).
