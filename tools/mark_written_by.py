@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""자료마다 누가 썼는지 표시한다(uk 12-03, 학습자 화면에는 안 보임) — 파일 맨 위 `written_by` 칸.
+"""자료마다 누가 썼는지 적는다(uk 12-03). 앱에 실리는 자료(assets)·서버 원고에는 칸을 넣지 않고 목록(tsv)에만, 새 회화(data/dialogue_new)는 파일의 `written_by` 칸에도.
   c = Claude 밑글 그대로 · cg = Claude 밑글 + 바꿔쓰기 모델 · x = 다른 모델이 쓴 옛 회화 · h = 사람이 씀/고쳐 씀 · ? = 모름(추측하지 않음)
   python3 tools/mark_written_by.py [목록.tsv]   # 목록을 주면 편 목록(id·구간·줄 수·written_by·앱)도 쓴다 — 저장소 밖에 둘 것
 근거(HANDOFF): 앱 회화 181편 = 다른 모델이 대사를 전부 새로 씀(11-19 · 11-22 · 11-23) · 새 회화 110편·L0 문장·언어감각 대화·문법 한 장 = Claude."""
@@ -11,6 +11,7 @@ rows = []
 
 def mark(p, by):
     d = json.loads(p.read_text(encoding='utf-8'))
+    if 'assets' in p.parts: return d  # 앱에 실리는 자료·서버 원고에는 칸을 넣지 않는다(uk 12-03, 공개 주소로 열림) — 목록(tsv)에만 적는다
     if d.get('written_by') != by:
         d = {k: v for k, v in d.items() if k != 'written_by'}
         out, done = {}, False

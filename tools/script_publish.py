@@ -7,6 +7,7 @@
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
   python3 tools/script_publish.py --publish   # 턴 번호 잠금 검사 → 바뀐 파일을 R2 에 → index.json → 기준표 rev+1 (기준표는 커밋할 것)
+  python3 tools/script_publish.py --reput [앞머리…]  # rev 는 그대로 두고 지금 파일을 다시 올린다(잘못 올라간 판 덮기)
   python3 tools/script_publish.py --init      # 처음 한 번: 지금 상태를 rev 1 기준표로 찍고 index.json 만 올림
 
 서버: R2 `talkverse-art` 의 `script/tr/<경로>` · 앱이 읽는 주소 `https://auth.talkverse.uk/art/script/tr/<경로>`.
@@ -44,6 +45,8 @@ def current():
     for p in paths:
         b = Path(p).read_bytes()
         json.loads(b)  # 깨진 JSON 은 올리지 않는다
+        if b'"written_by"' in b or b'"review"' in b and b'claude' in b:
+            sys.exit(f'작업 기록 칸(written_by 등)이 든 파일은 올리지 않는다 — {p} (앱·서버 원고는 공개 주소로 열린다. 글쓴이 표시는 저장소 밖 목록에만)')
         out[str(Path(p).relative_to(DATA))] = hashlib.sha1(b).hexdigest()[:12]
     return out
 
@@ -74,6 +77,14 @@ def main():
         write_base(1, now)
         put_index(1, now)
         print(f'기준표 rev 1 — 파일 {len(now)} · index.json 올림')
+        return
+    if '--reput' in sys.argv:  # 기준표·rev 는 그대로 두고 지금 파일을 다시 올린다(잘못 올라간 판을 덮을 때). 뒤에 경로 앞머리를 주면 그것만
+        from concurrent.futures import ThreadPoolExecutor
+        pre = tuple(sys.argv[sys.argv.index('--reput') + 1:]) or ('',)
+        todo = [p for p in now if p.startswith(pre)]
+        with ThreadPoolExecutor(6) as ex:
+            list(ex.map(lambda p: put(p, DATA / p), todo))
+        print(f'다시 올림 {len(todo)}개')
         return
     base = json.loads(BASE.read_text(encoding='utf-8'))
     old = base['files']
