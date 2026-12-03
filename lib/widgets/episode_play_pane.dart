@@ -1,7 +1,8 @@
 import '../services/dialogue_audio.dart';
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../services/ko_reading.dart';
 import 'lemma_text.dart';

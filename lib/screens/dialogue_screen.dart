@@ -1,5 +1,6 @@
 import '../services/dialogue_audio.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../services/ko_reading.dart';
 import '../widgets/episode_intro.dart';

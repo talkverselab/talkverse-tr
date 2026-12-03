@@ -38,6 +38,8 @@ def current():
     paths += sorted(glob.glob(str(DATA / 'vocab/*.json')))
     # 절벽 단어표(확정 구간, 원본 = tools/build_cliff_words.py) — 앱이 받아 단어 DB 를 다시 채운다(2026-12-03)
     paths += sorted(glob.glob(str(DATA / 'cliff/*.json')))
+    # 화면 문구 번역 묶음(원본 = data/i18n/tr/<코드>.json → tools/i18n/pack_ui.py) — 빌드 없이 고친다(2026-12-03)
+    paths += sorted(glob.glob(str(DATA / 'i18n/*.json')))
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

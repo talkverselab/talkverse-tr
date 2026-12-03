@@ -1,4 +1,6 @@
-import 'package:flutter/material.dart';
+import 'ui_lang_select_screen.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/pane.dart';
 import '../services/ko_reading.dart';
@@ -47,8 +49,8 @@ class ProfileScreen extends StatelessWidget {
                 _SettingItem(
                   icon: Icons.language,
                   title: tr('언어 / Language'),
-                  subtitle: '${AppLangPrefs.lang.value.label}  →  ${AppLangPrefs.peekNext().label}',
-                  onTap: AppLangPrefs.next,
+                  subtitle: UiLang.nameOf(UiLang.code),
+                  onTap: () => openFull(context, (_) => const UiLangSelectScreen()),
                 ),
                 _SettingItem(
                   icon: Icons.text_fields,

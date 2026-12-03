@@ -8,6 +8,7 @@ import 'data/account.dart';
 import 'data/db/app_database.dart';
 import 'data/db/seed_loader.dart';
 import 'data/purchase.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
@@ -39,7 +40,7 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
+  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   DialogueAudio.instance.load().ignore(); // 회화 녹음 목록(서버) — 없거나 실패하면 기기 음성으로 읽는다
@@ -83,10 +84,10 @@ class TurkishUniverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
-        key: ValueKey(lang),
+        key: ValueKey('app-$lang'),
         title: tr('터키어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -101,8 +102,21 @@ class TurkishUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        home: syncFirst ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );
   }
+}
+
+/// 처음 켰을 때 한 번 화면 언어를 고르게 하고 홈으로(사용자 2026-12-03, 베트남어앱과 같게). 이미 고른 사람은 바로 홈.
+class _FirstLang extends StatefulWidget {
+  const _FirstLang();
+
+  @override
+  State<_FirstLang> createState() => _FirstLangState();
+}
+
+class _FirstLangState extends State<_FirstLang> {
+  @override
+  Widget build(BuildContext context) => UiLang.chosen ? const MainScreen() : UiLangSelectScreen(onDone: () => setState(() {}));
 }
