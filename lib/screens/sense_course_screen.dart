@@ -328,9 +328,10 @@ const _kMarkColors = [
 final _kMark = RegExp(r'\{([^|}]+)\|(\d+)\}');
 
 /// 표시 없앤 본문(듣기용).
-String plainMarked(String s) => s.replaceAllMapped(_kMark, (m) => m.group(1)!);
+String plainMarked(String s) => UiLang.tr(s).replaceAllMapped(_kMark, (m) => m.group(1)!);
 
 List<InlineSpan> markedSpans(String s, TextStyle base) {
+  s = UiLang.tr(s); // 한국어 뜻풀이는 표시째 옮긴 문장으로(터키어 문장은 그대로 돌아온다)
   final out = <InlineSpan>[];
   var i = 0;
   for (final m in _kMark.allMatches(s)) {

@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'package:flutter/foundation.dart';
 import '../core/prefs.dart';
 
@@ -45,6 +46,11 @@ class LearnerPrefs {
   /// 이름은 프로필 이름, 없으면 성별 기본 이름(남 Aleks · 여 Emma). 한국어 뜻은 이름 뒤 조사를 맞춘다.
   static String fill(String text, [String field = 'tl']) {
     if (!text.contains('{')) return text;
+    // 다른 화면 언어: 한국어 뜻은 이름을 채우기 전에 옮기고(자리표째 번역돼 있다), 이름·도시는 한글 대신 터키어 표기로 채운다.
+    if (field == 'ko' && UiLang.code != 'ko') {
+      final t = UiLang.tr(text);
+      if (t != text) return fill(t);
+    }
     final i = field == 'rd' ? 1 : (field == 'ko' ? 2 : 0);
     String value(String key) {
       if (key == '{name}' && name.value.isNotEmpty) return name.value;

@@ -85,3 +85,6 @@ __pycache__/
 data/i18n/work/
 data/i18n/parts/
 data/i18n/parts_missing/
+data/i18n/content_work/
+data/i18n/content_chunks/
+data/i18n/content_chunks_missing/

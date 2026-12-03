@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:turkish_universe/core/l10n.dart';
+import 'package:turkish_universe/services/learner_prefs.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -44,5 +45,14 @@ void main() {
     expect(tr('Merhaba'), 'Merhaba');
     await UiLang.set('ko');
     expect(tr('설정'), '설정');
+  });
+
+  test('이름 자리표가 든 뜻은 옮긴 뒤에 채운다 — 한국어 화면은 조사까지 맞춰 채움', () async {
+    SharedPreferences.setMockInitialValues({});
+    await UiLang.init();
+    expect(LearnerPrefs.fill('저는 {name}이에요.', 'ko'), '저는 알렉스예요.');
+    await UiLang.set('en');
+    expect(LearnerPrefs.fill('번역 묶음에 없는 {name}이에요.', 'ko'), contains('알렉스')); // 묶음에 없으면 한국어 그대로
+    await UiLang.set('ko');
   });
 }
