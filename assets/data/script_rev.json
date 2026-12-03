@@ -185,11 +185,12 @@
 "dialogues/R3/work/r3_work_b6.json": "b2dfc9e310a3",
 "dialogues/_release.json": "3b25c071c315",
 "grammar/lesson1.json": "4264b17bada2",
+"grammar/points_tr.json": "4913d29a889a",
 "grammar/sense_course.json": "022a77067515",
 "grammar/steps.json": "dd3414feaedf",
 "sentences/tr_l0_sentences.json": "2eba9ea312cc",
 "vocab/travel_expressions.json": "69b2de568474",
 "vocab/travel_words.json": "fb8edf6044eb"
 },
-"rev": 13
+"rev": 14
 }

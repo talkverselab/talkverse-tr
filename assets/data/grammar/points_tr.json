@@ -1,0 +1,221 @@
+{
+ "note": "외우지 마세요. 이 편에 이런 꼴이 나온다는 것만 보고 넘어가세요. 편마다 되풀이해 나오니 저절로 익습니다.",
+ "points": [
+  {
+   "id": "iyor",
+   "title": "-iyor · 지금 하는 일",
+   "ko": "지금 하고 있는 일이나 요즘 하는 일. 모음에 따라 -ıyor · -iyor · -uyor · -üyor 로 바뀌고 뒤에 사람 꼴(-um · -sun · -uz)이 붙어요.",
+   "re": "(ıyor|iyor|uyor|üyor)(um|sun|uz|sunuz|lar)?$"
+  },
+  {
+   "id": "neg",
+   "title": "-me- · 안 ~",
+   "ko": "동사 뿌리 바로 뒤에 -me/-ma 가 들어가면 「안 ~」. 지금 꼴에서는 -mıyor · -miyor 로 보여요.",
+   "re": "(mıyor|miyor|muyor|müyor)(um|sun|uz|sunuz|lar)?$|(madı|medi)(m|n|k|nız|niz)?$"
+  },
+  {
+   "id": "past",
+   "title": "-dı · 지난 일",
+   "ko": "직접 겪은 지난 일. -dım(내가) · -dın(네가) · -dık(우리가). 앞소리에 따라 d 가 t 로, 모음도 ı·i·u·ü 로 바뀌어요.",
+   "re": "[^aeıioöuü ]?[aeıioöuü][^aeıioöuü]*(dım|dim|dum|düm|tım|tim|tum|tüm|dın|din|dun|dün|tın|tin|tun|tün|dık|dik|duk|dük|tık|tik|tuk|tük|dınız|diniz|dunuz|dünüz|tınız|tiniz|tunuz|tünüz)$",
+   "not": [
+    "bütün",
+    "kadın",
+    "altın",
+    "yakın",
+    "aydın",
+    "satın",
+    "metin",
+    "üstün",
+    "tatlım",
+    "kadim",
+    "artık",
+    "katık",
+    "açtık",
+    "balık",
+    "karışık",
+    "ışık",
+    "çıktık",
+    "günaydın"
+   ]
+  },
+  {
+   "id": "mis",
+   "title": "-miş · 들은 일 · 이제 안 일",
+   "ko": "남에게 들었거나 방금 알게 된 일. 「~했대」 「~했네」 느낌이에요.",
+   "re": "(mış|miş|muş|müş)(ım|im|um|üm|sın|sin|sun|sün|ız|iz|uz|üz)?$",
+   "not": [
+    "geçmiş",
+    "yemiş",
+    "dolmuş",
+    "gümüş",
+    "kumaş",
+    "yemişler"
+   ]
+  },
+  {
+   "id": "ecek",
+   "title": "-ecek · 앞일",
+   "ko": "앞으로 할 일. -eceğim(내가 ~할 거야) · -ecek(그가 ~할 거야). 모음에 따라 -acak 으로도 써요.",
+   "re": "(acak|ecek)(sın|sin|sınız|siniz|lar|ler)?$|(acağ|eceğ)(ım|im|ız|iz)$"
+  },
+  {
+   "id": "mi",
+   "title": "mı · ~니? ~예요?",
+   "ko": "물음을 만드는 말. 앞말과 띄어 쓰고 모음에 따라 mı · mi · mu · mü. 사람 꼴은 여기에 붙어요(misin · musunuz).",
+   "words": [
+    "mı",
+    "mi",
+    "mu",
+    "mü",
+    "mısın",
+    "misin",
+    "musun",
+    "müsün",
+    "mısınız",
+    "misiniz",
+    "musunuz",
+    "müsünüz",
+    "mıyım",
+    "miyim",
+    "muyum",
+    "müyüm",
+    "mıyız",
+    "miyiz",
+    "muyuz",
+    "müyüz",
+    "mıydı",
+    "miydi",
+    "muydu",
+    "müydü"
+   ]
+  },
+  {
+   "id": "degil",
+   "title": "değil · ~이 아니다",
+   "ko": "명사·형용사 뒤에 놓아 「~이 아니에요」. 동사는 -me- 로 부정해요.",
+   "words": [
+    "değil",
+    "değilim",
+    "değilsin",
+    "değiliz",
+    "değilsiniz",
+    "değildi"
+   ]
+  },
+  {
+   "id": "varyok",
+   "title": "var · yok · 있다 · 없다",
+   "ko": "있고 없음은 동사가 아니라 var · yok 으로. 「나 ~ 있어」는 「내 ~가 있다」 꼴(param var)이에요.",
+   "words": [
+    "var",
+    "yok",
+    "vardı",
+    "yoktu",
+    "varmış",
+    "yokmuş"
+   ]
+  },
+  {
+   "id": "mek",
+   "title": "-mek · ~하기",
+   "ko": "동사 원형(-mek · -mak). istiyorum(원해요) · lazım(필요해요) 앞에서 「~하고 싶어요」 「~해야 해요」가 돼요.",
+   "re": "..(mak|mek)$",
+   "not": [
+    "ekmek",
+    "yemek",
+    "parmak",
+    "çakmak",
+    "ırmak",
+    "kaymak",
+    "çocukmak"
+   ]
+  },
+  {
+   "id": "ebil",
+   "title": "-ebil- · 할 수 있다",
+   "ko": "동사 뿌리에 -ebil/-abil 이 붙으면 「~할 수 있다」. olabilir(그럴 수 있어) · alabilir miyim(받을 수 있을까요).",
+   "re": "(abil|ebil)(ir|iyor|ecek|di|mek|se)"
+  },
+  {
+   "id": "meli",
+   "title": "-meli · ~해야 한다",
+   "ko": "「~해야 해」. -meliyim(내가) · -melisin(네가). 모음에 따라 -malı.",
+   "re": "(malı|meli)(yım|yim|sın|sin|yız|yiz|sınız|siniz)?$",
+   "not": [
+    "gecikmeli",
+    "temelli"
+   ]
+  },
+  {
+   "id": "elim",
+   "title": "-elim · ~하자",
+   "ko": "같이 하자고 할 때. gidelim(가자) · bakalım(보자). 모음에 따라 -alım.",
+   "re": "...(alım|elim)$"
+  },
+  {
+   "id": "se",
+   "title": "-se · ~하면",
+   "ko": "조건. gelirsen(네가 오면) · istersen(원하면). eğer(만약)는 앞에 덧붙이는 말이에요.",
+   "re": "(ırsa|irse|ursa|ürse|arsa|erse)(m|n|k|nız|niz)?$|...(sam|sem|sanız|seniz)$",
+   "words": [
+    "eğer"
+   ]
+  },
+  {
+   "id": "le",
+   "title": "ile · -(y)le · ~와 · ~로",
+   "ko": "함께하는 사람이나 쓰는 도구. 따로 쓰면 ile, 붙이면 -le/-la(모음 뒤 -yle/-yla).",
+   "re": "..(yla|yle)$",
+   "words": [
+    "ile",
+    "benimle",
+    "seninle",
+    "onunla",
+    "bizimle",
+    "sizinle",
+    "bununla"
+   ],
+   "not": [
+    "söyle",
+    "böyle",
+    "şöyle",
+    "öyle"
+   ]
+  },
+  {
+   "id": "post",
+   "title": "için · gibi · kadar · 뒤에 놓는 말",
+   "ko": "한국어 조사처럼 명사 뒤에 놓여요. için(~을 위해 · ~ 때문에) · gibi(~처럼) · kadar(~만큼 · ~까지) · önce(~ 전에) · sonra(~ 뒤에).",
+   "words": [
+    "için",
+    "gibi",
+    "kadar",
+    "önce",
+    "sonra",
+    "beri"
+   ]
+  },
+  {
+   "id": "ken",
+   "title": "-ken · ~하는 동안",
+   "ko": "「~하면서」 「~할 때」. giderken(가는 길에) · beklerken(기다리면서).",
+   "re": "....(ken)$",
+   "not": [
+    "erken"
+   ]
+  },
+  {
+   "id": "siz",
+   "title": "siz · 높임",
+   "ko": "처음 만난 사람·어른에게는 sen 대신 siz. 동사 끝도 -siniz · -sınız 으로 바뀌어요.",
+   "re": "...(sınız|siniz|sunuz|sünüz)$",
+   "words": [
+    "siz",
+    "sizin",
+    "size",
+    "sizi"
+   ]
+  }
+ ]
+}

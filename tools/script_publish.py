@@ -31,7 +31,7 @@ PREFIX = 'script/tr'
 def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + [str(DATA / 'dialogues/_release.json'), str(DATA / 'dialogues/L1.json'), str(DATA / 'sentences/tr_l0_sentences.json')]
     # 문법(언어감각 과정 + 스텝 목록 + 스텝 내용 lessonN) — 서버에서 고치면 앱을 다시 내지 않고 갱신(2026-11-23)
-    for g in ['grammar/sense_course.json', 'grammar/steps.json'] + sorted(str(Path(x).relative_to(DATA)) for x in glob.glob(str(DATA / 'grammar/lesson*.json'))):
+    for g in ['grammar/sense_course.json', 'grammar/steps.json', 'grammar/points_tr.json'] + sorted(str(Path(x).relative_to(DATA)) for x in glob.glob(str(DATA / 'grammar/lesson*.json'))):
         if (DATA / g).exists():
             paths.append(str(DATA / g))
     # 주제별 낱말·표현(여행 단어 등) — 서버에서 고치면 앱을 다시 내지 않고 갱신(2026-12-03, vi 체크리스트 1-3)

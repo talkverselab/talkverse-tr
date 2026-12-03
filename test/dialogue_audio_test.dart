@@ -1,3 +1,5 @@
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:turkish_universe/widgets/episode_intro.dart';
 import 'package:turkish_universe/widgets/lemma_text.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:turkish_universe/screens/sense_course_screen.dart';
@@ -51,5 +53,29 @@ void main() {
     expect(LemmaText.isNew('R4', 'R3'), isTrue); // L3 낱말, L3 편
     expect(LemmaText.isNew('conv', 'R3'), isTrue); // 회화에만 나오는 말
     expect(LemmaText.isNew('R1', null), isTrue); // 단계를 안 주면 옛 동작(전부 밑줄)
+  });
+
+  test('문법 한 장 — 편 대사에서 문법 사항을 뽑는다(많이 나온 것부터, 다섯 개까지)', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    SharedPreferences.setMockInitialValues({});
+    final points = await EpisodeGrammarIntro.points();
+    expect(points.length, greaterThan(10));
+    GrammarPoint p(String id) => points.firstWhere((x) => x.id == id);
+    expect(p('iyor').matches('gidiyorum'), isTrue);
+    expect(p('neg').matches('bilmiyorum'), isTrue);
+    expect(p('past').matches('günaydın'), isFalse); // 꼴만 닮은 낱말은 뺀다
+    expect(p('le').matches('söyle'), isFalse);
+    expect(p('mi').matches('misiniz'), isTrue);
+    await DialogueService.instance.ensureLoaded();
+    var some = 0;
+    for (final d in DialogueService.instance.all) {
+      final hits = EpisodeGrammarIntro.hitsOf(d, points);
+      expect(hits.length, lessThanOrEqualTo(EpisodeGrammarIntro.max));
+      for (var i = 1; i < hits.length; i++) {
+        expect(hits[i - 1].count, greaterThanOrEqualTo(hits[i].count));
+      }
+      if (hits.isNotEmpty) some++;
+    }
+    expect(some, greaterThan(DialogueService.instance.all.length * 0.9)); // 거의 모든 편에 문법 한 장이 나온다
   });
 }

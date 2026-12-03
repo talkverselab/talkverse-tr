@@ -2,6 +2,7 @@ import '../services/dialogue_audio.dart';
 import 'package:flutter/material.dart';
 
 import '../services/ko_reading.dart';
+import '../widgets/episode_intro.dart';
 import '../widgets/lemma_text.dart';
 
 import '../core/l10n.dart';
@@ -223,9 +224,13 @@ class DialogueScreen extends StatefulWidget {
 class _DialogueScreenState extends State<DialogueScreen> {
   Dialogue get d => widget.dialogue;
 
+  /// 0 새 단어 → 1 문법 한 장 → 2 회화(사용자 12-03 「새 단어 + 문법 한 장」). 맞춤 회화는 바로 회화.
+  int _stage = 2;
+
   @override
   void initState() {
     super.initState();
+    if (_listed && !_locked) _stage = 0;
     if (_locked) return; // 잠긴 편은 「마지막으로 연 편」·열람 기록에 남기지 않는다
     DialogueService.instance.setLastOpened(d.id);
     if (_listed) Usage.dialogue(d.id); // 열람 기록 — 맞춤 회화는 화면 목록에 없다
@@ -288,7 +293,11 @@ class _DialogueScreenState extends State<DialogueScreen> {
           ),
         ],
       ),
-      body: wide
+      body: _stage == 0
+          ? EpisodeWordIntro(key: const ValueKey('ep-words'), dialogue: d, onDone: () => setState(() => _stage = 1))
+          : _stage == 1
+          ? EpisodeGrammarIntro(key: const ValueKey('ep-grammar'), dialogue: d, onDone: () => setState(() => _stage = 2))
+          : wide
           ? EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false)
           : Column(children: [
               Padding(
