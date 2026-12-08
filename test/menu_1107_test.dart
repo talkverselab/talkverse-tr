@@ -38,10 +38,10 @@ void main() {
     await t.pump(const Duration(milliseconds: 100));
   }
 
-  test('단어표 — 확정 구간 2,308위(제외 69개는 안 넣음) + 회화 단어 206개', () async {
+  test('단어표 — 확정 구간 2,308위(제외 71개는 안 넣음) + 회화 단어 206개', () async {
     final all = await appDb.select(appDb.words).get();
-    expect(all.where((w) => w.region != 'conv').length, 2308 - 69); // 「○○로 제외」 69개(비속어 9개·12세 등급 3개 포함)는 표에만 두고 앱에는 안 넣는다
-    expect({for (final r in ['R1', 'R2', 'R3', 'R4', 'R5']) r: all.where((w) => w.region == r).length}, {'R1': 128, 'R2': 329, 'R3': 844, 'R4': 352, 'R5': 586}); // L0~L4 학습 낱말
+    expect(all.where((w) => w.region != 'conv').length, 2308 - 71); // 「○○로 제외」 71개(비속어 9개·12세 등급 5개 포함)는 표에만 두고 앱에는 안 넣는다
+    expect({for (final r in ['R1', 'R2', 'R3', 'R4', 'R5']) r: all.where((w) => w.region == r).length}, {'R1': 128, 'R2': 329, 'R3': 844, 'R4': 351, 'R5': 585}); // L0~L4 학습 낱말
     expect(all.where((w) => w.pos == 'suffix').length, 263);
     expect(all.any((w) => SeedLoader.kWordBlocklist.contains(w.word)), isFalse);
     expect(all.where((w) => w.region == 'conv').length, 206); // 회화에만 나오는 말(옛 251개 중 46개는 새 구간 안으로 들어옴)

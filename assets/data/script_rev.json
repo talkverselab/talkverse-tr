@@ -1,6 +1,6 @@
 {
 "files": {
-"cliff/words_tr.json": "5343d5097ef0",
+"cliff/words_tr.json": "4ef912b99f58",
 "dialogues/L1.json": "c344973107a1",
 "dialogues/R0/culture/r0_culture_a1.json": "63d0c703650f",
 "dialogues/R0/culture/r0_culture_c1.json": "f032d8c77e6a",
@@ -323,5 +323,5 @@
 "vocab/travel_expressions.json": "69b2de568474",
 "vocab/travel_words.json": "fb8edf6044eb"
 },
-"rev": 24
+"rev": 25
 }
