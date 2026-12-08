@@ -180,7 +180,7 @@ class _WordCard extends StatelessWidget {
                 ),
                 Text(w.word, textAlign: TextAlign.center, style: const TextStyle(color: AppColors.sumi, fontSize: 34, fontWeight: FontWeight.w800, height: 1.2)),
                 const SizedBox(height: 12),
-                Text(w.meaningKo ?? '', textAlign: TextAlign.center, style: const TextStyle(color: AppColors.sumiLight, fontSize: 18, fontWeight: FontWeight.w700, height: 1.35)),
+                Text(UiLang.trWord(w.meaningKo ?? ''), textAlign: TextAlign.center, style: const TextStyle(color: AppColors.sumiLight, fontSize: 18, fontWeight: FontWeight.w700, height: 1.35)),
                 const SizedBox(height: 14),
                 Row(mainAxisSize: MainAxisSize.min, children: [
                   const Icon(Icons.touch_app_rounded, size: 14, color: AppColors.muted),

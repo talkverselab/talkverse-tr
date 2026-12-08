@@ -75,7 +75,7 @@ class LemmaChips extends StatelessWidget {
               ),
             ]),
             if ((w.meaningKo ?? '').isNotEmpty)
-              Text(w.meaningKo!, style: const TextStyle(fontSize: 17, color: AppColors.sumiLight, height: 1.4)),
+              Text(UiLang.trWord(w.meaningKo!), style: const TextStyle(fontSize: 17, color: AppColors.sumiLight, height: 1.4)),
             const SizedBox(height: 10),
             Wrap(spacing: 8, children: [
               if ((w.region ?? '').isNotEmpty && w.region != 'conv') _tag(cliffLabel(w.region!)),

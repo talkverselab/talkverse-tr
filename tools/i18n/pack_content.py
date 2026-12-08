@@ -28,15 +28,18 @@ def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     # 「○○로 제외」 낱말(비속어 등)의 뜻풀이는 앱에 안 나오므로 묶음에도 싣지 않는다
     cw = json.loads((ROOT / 'assets/data/cliff/words_tr.json').read_text(encoding='utf-8'))['words']
-    ui |= {w['ko'] for w in cw if w['region'] == 'x'} - {w['ko'] for w in cw if w['region'] != 'x'}
+    words = {w['ko'] for w in cw if w['region'] != 'x'}  # 화면 문구와 겹치는 낱말 뜻은 "c" 칸에 따로 싣는다(「나」= Me / I)
+    ui |= {w['ko'] for w in cw if w['region'] == 'x'} - words
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
         if not d.is_dir(): continue
-        s, t, empty, han, ph = {}, [], 0, 0, 0
+        s, t, c, empty, han, ph = {}, [], {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
-                if ko in ui: continue
+                if ko in ui:
+                    if ko in words and tr and not HAN.search(tr): c[ko] = tr
+                    continue
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
@@ -45,8 +48,8 @@ def main():
                 else:
                     s[ko] = tr
         f = out_dir / f'{d.name}.json'
-        f.write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-        print(f'{d.name}: 문장 {len(s)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')
+        f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')
         if '--upload' in sys.argv:
             r = subprocess.run(['npx', '-y', 'wrangler@4', 'r2', 'object', 'put', f'talkverse-art/script/tr/i18n_content/{d.name}.json', '--file', str(f),
                                 '--content-type', 'application/json; charset=utf-8', '--remote'], cwd=ROOT, capture_output=True, text=True)

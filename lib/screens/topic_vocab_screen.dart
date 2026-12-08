@@ -130,7 +130,7 @@ class _TopicVocabScreenState extends State<TopicVocabScreen> {
                   builder: (_) => WordQuizScreen(words: [
                         for (final th in themes)
                           for (final s in th.sections)
-                            for (final w in s.words) WQWord(w.tx, w.rd, w.ko),
+                            for (final w in s.words) WQWord(w.tx, w.rd, UiLang.trWord(w.ko)),
                       ]))),
             ),
         ],

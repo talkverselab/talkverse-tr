@@ -56,6 +56,8 @@ class UiLang {
   static List<(RegExp, String)> _t = const [];
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
+  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「목」= Thu / neck)
 
   static String nameOf(String c) =>
       langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
@@ -92,6 +94,7 @@ class UiLang {
 
   static Future<void> _load0({bool fetch = true}) async {
     _memo.clear();
+    _c = const {};
     _s = const {};
     _t = const [];
     _dict = switch (code) {
@@ -110,6 +113,7 @@ class UiLang {
     } catch (_) {}
     // 뜻풀이는 영어 묶음을 밑에 깔고 고른 언어 것을 덮는다 — 아직 그 언어 뜻풀이가 없으면 영어로 보인다.
     final content = <String, String>{};
+    final cw = <String, String>{};
     for (final c in {'en', code}) {
       try {
         final f = await _contentFile(c);
@@ -118,9 +122,13 @@ class UiLang {
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) content[k] = v;
         });
+        (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+          if (v is String && v.isNotEmpty) cw[k] = v;
+        });
       } catch (_) {}
     }
     s.addAll(content);
+    _c = cw;
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -190,6 +198,9 @@ class UiLang {
     }
   }
 
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
+  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
+
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
     if (code == 'ko' || ko.isEmpty || !_hangul.hasMatch(ko)) return ko;
@@ -213,6 +224,14 @@ class UiLang {
           (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''),
         );
         break;
+      }
+      // 「💡 kelime = 낱말」「☕ 수업 끝나고」처럼 앞에 그림 글자·기호가 붙은 내용 — 앞을 떼고 뒤만 옮긴다
+      if (identical(out, ko)) {
+        final pm = _lead.firstMatch(trimmed);
+        if (pm != null) {
+          final rest = tr(pm[2]!);
+          if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+        }
       }
     }
     if (_memo.length > 4000) _memo.clear();
