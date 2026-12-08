@@ -22,7 +22,6 @@ import 'sentence_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
 import 'progress_screen.dart';
 import 'topic_vocab_screen.dart';
-import 'verb_screen.dart';
 import 'word_flashcard_screen.dart';
 import 'word_freq_screen.dart';
 import '../core/l10n.dart';
@@ -394,8 +393,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const GrammarHubScreen()),
         _MenuItem(label: tr('접사'), sub: 'Ekler', badge: '-ler', color: AppColors.ai,
           builder: (_) => const AffixDictionaryScreen()),
-        _MenuItem(label: tr('동사 활용'), sub: 'Çekim', badge: 'V', color: AppColors.irregular,
-          builder: (_) => const VerbScreen()),
+        // 「동사 활용」은 튀르키예어 자료(verbs_core.json)가 비어 있어 숨김 — 자료를 채우면 VerbScreen 을 다시 건다(2026-12-08).
       ]),
       (tr('회화'), [
         _MenuItem(label: tr('회화'), sub: 'Konuşma', badge: 'Ch', color: AppColors.rojo,

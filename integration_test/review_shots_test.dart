@@ -110,7 +110,6 @@ void main() {
     await menu(t, '12', '언어감각 익히기');
     await menu(t, '13', '문법');
     await menu(t, '14', '접사');
-    await menu(t, '15', '동사 활용');
     await menu(t, '16', '문장 말하기');
     await menu(t, '17', '에피소드');
 
