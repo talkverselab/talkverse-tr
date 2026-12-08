@@ -80,6 +80,7 @@ class DialogueAudio {
       final b = '${j['base'] ?? ''}';
       if (b.startsWith('http')) _base = b.endsWith('/') ? b : '$b/';
       _idx = idx;
+      _full.clear();
       return true;
     } catch (e) {
       debugPrint('DialogueAudio: 목록 파싱 실패 $e');
@@ -113,6 +114,12 @@ class DialogueAudio {
     final l = v[LearnerPrefs.isFemale ? 'f' : 'm'] ?? v['m'] ?? v['f'];
     return l != null && sameText(l.text, text) ? l : null;
   }
+
+  final Map<String, bool> _full = {};
+
+  /// 편의 모든 줄에 녹음이 있는지(지금 학습자 성별 판 기준). 한 줄이라도 빠지면 그 편은 전부 기기 음성으로 읽는다 —
+  /// 한 편 안에서 녹음 목소리와 기기 음성이 섞이지 않게(uk 판정 12-08).
+  bool fullyRecorded(Dialogue d) => _full.putIfAbsent('${d.id}/${LearnerPrefs.isFemale}', () => d.turns.every((t) => line(d.id, t) != null));
 
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 기기 음성으로 넘긴다).
   Future<bool> play(String episode, DialogueTurn t, {double rate = 1.0}) => playAt(episode, t.num, t.tl, rate: rate);
@@ -161,7 +168,8 @@ class DialogueAudio {
 /// 대사 한 줄 읽기: 서버에 그 턴의 녹음이 있고 문장이 같으면 그것, 아니면 기기 음성. [ttsRate] 는 기기 음성 속도(0.45 = 보통).
 Future<void> speakTurn(Dialogue d, DialogueTurn t, {double? ttsRate}) async {
   final rate = ((ttsRate ?? 0.45) / 0.45).clamp(0.5, 2.0).toDouble();
-  if (await DialogueAudio.instance.play(d.id, t, rate: rate)) return;
+  final a = DialogueAudio.instance;
+  if (a.fullyRecorded(d) && await a.play(d.id, t, rate: rate)) return;
   await TtsService.instance.speakAs(LearnerPrefs.fill(t.tl).replaceAll(RegExp(r'[（(][^)）]*[)）]'), ''), gender: d.voiceGender(t.speaker), rate: ttsRate);
 }
 
