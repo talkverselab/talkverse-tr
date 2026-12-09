@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text;
 
 import '../core/theme.dart';
 import '../core/tr_text.dart';
@@ -49,6 +50,7 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
               child: ListView(
                 padding: const EdgeInsets.symmetric(horizontal: 18),
                 children: [
+                  // 언어 이름은 각 언어 제 글자로 고정 — 번역 감싸개(Text)를 거치지 않게 m.Text(NOTICES 12-09 12:20 ①)
                   for (final (code, name, _) in UiLang.langs)
                     Card(
                       elevation: 0,
@@ -58,7 +60,7 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
                         side: BorderSide(color: code == _pick ? AppColors.sumi : Colors.black12, width: code == _pick ? 2 : 1),
                       ),
                       child: ListTile(
-                        title: Text(name, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                        title: m.Text(name, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
                         trailing: code == _pick ? const Icon(Icons.check_circle_rounded, color: AppColors.sumi) : null,
                         onTap: () => setState(() => _pick = code),
                       ),
@@ -73,7 +75,7 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
                 height: 52,
                 child: FilledButton(
                   onPressed: _busy ? null : _confirm,
-                  child: Text(_busy ? '…' : 'OK · ${UiLang.nameOf(_pick)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+                  child: m.Text(_busy ? '…' : 'OK · ${UiLang.nameOf(_pick)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
                 ),
               ),
             ),

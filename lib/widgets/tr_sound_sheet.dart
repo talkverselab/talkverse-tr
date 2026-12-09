@@ -260,14 +260,23 @@ class _TrSoundBodyState extends State<TrSoundBody> {
             ),
           ],
         ],
-        const SizedBox(height: 14),
-        _section(
-          tr('🇰🇷 한국어와 비교'),
-          trf('비슷한 소리: {0}\n\n{1}', [tr(l.korSim), tr(l.korDiff)]),
-          color,
-        ),
+        // 한국어 화면이 아니면 한글 소리 예시(ㅏ·ㅂ 등)는 읽을 수 없으니 뺀다 — 옮긴 설명만(NOTICES 12-08 22:50 ②).
+        if (_korBody(l) != null) ...[
+          const SizedBox(height: 14),
+          _section(tr('🇰🇷 한국어와 비교'), _korBody(l)!, color),
+        ],
       ],
     );
+  }
+
+  static final _hangul = RegExp(r'[\u3131-\u318E\uAC00-\uD7A3]');
+
+  String? _korBody(TrLetter l) {
+    if (UiLang.code == 'ko') return trf('비슷한 소리: {0}\n\n{1}', [l.korSim, l.korDiff]);
+    final diff = tr(l.korDiff);
+    if (_hangul.hasMatch(diff)) return null;
+    final sim = tr(l.korSim);
+    return _hangul.hasMatch(sim) ? diff : trf('비슷한 소리: {0}\n\n{1}', [sim, diff]);
   }
 
   Widget _section(String title, String body, Color color) => _box(

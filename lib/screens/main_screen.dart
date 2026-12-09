@@ -52,7 +52,11 @@ class _MainScreenState extends State<MainScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final stack = IndexedStack(index: _index, children: _screens);
+    // 같은 const 탭 화면을 다시 쓰므로, 뜻풀이 묶음이 늦게 오면 KeyedSubtree 로 새로 그린다(th fc24dfa).
+    final stack = ValueListenableBuilder<int>(
+      valueListenable: UiLang.contentRev,
+      builder: (_, rev, _) => KeyedSubtree(key: ValueKey('${UiLang.code}/$rev'), child: IndexedStack(index: _index, children: _screens)),
+    );
     // 폰(한 화면): 하단 탭 + 내용 전체 화면
     if (!isWide(context)) {
       return Scaffold(

@@ -26,6 +26,18 @@ void main() {
     await wait(t, 2200);
   }
 
+  /// 맨 아래까지 굴린다.
+  Future<void> down(WidgetTester t) async {
+    final sc = find.byType(Scrollable);
+    if (sc.evaluate().isEmpty) return;
+    for (var i = 0; i < 4; i++) {
+      try {
+        await t.drag(sc.last, const Offset(0, -700), warnIfMissed: false);
+      } catch (_) {}
+      await wait(t, 400);
+    }
+  }
+
   Future<void> home(WidgetTester t) async {
     for (var i = 0; i < 6; i++) {
       final navs = find.byType(Navigator);
@@ -122,7 +134,11 @@ void main() {
     if (await tapText(t, '언어 / Language')) await shot(t, '19_화면언어고르기_ko');
     await home(t);
     await tapText(t, '프로필');
-    if (await tapText(t, '1개월 · 3개월 · 1년 · 평생', contains: true)) await shot(t, '20_이용권_ko');
+    if (await tapText(t, '1개월 · 3개월 · 1년 · 평생', contains: true)) {
+      await shot(t, '20_이용권_ko');
+      await down(t);
+      await shot(t, '20b_이용권아래_ko');
+    }
     await home(t);
     await tapText(t, '프로필');
     if (await tapText(t, 'Talkverse 계정 하나로', contains: true)) await shot(t, '21_로그인_ko');
@@ -142,7 +158,14 @@ void main() {
     await menu(t, '34', '절벽 단어');
     await home(t);
     await tapText(t, UiLang.tr('프로필'));
-    if (await tapText(t, UiLang.tr('1개월 · 3개월 · 1년 · 평생'), contains: true)) await shot(t, '35_이용권_en');
+    if (await tapText(t, UiLang.tr('1개월 · 3개월 · 1년 · 평생'), contains: true)) {
+      await shot(t, '35_이용권_en');
+      await down(t);
+      await shot(t, '35b_이용권아래_en');
+    }
+    await menu(t, '36', '단어 카드');
+    await menu(t, '37', '문법');
+    await menu(t, '38', 'L0 자주 쓰는 문장');
     await UiLang.set('ko');
   });
 }

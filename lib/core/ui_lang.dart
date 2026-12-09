@@ -57,7 +57,8 @@ class UiLang {
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
-  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「목」= Thu / neck)
+  static Map<String, String> _c = const {};
+  static final _firstGap = RegExp(r'^(\S+\s+)(\S[\s\S]*)$'); // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「목」= Thu / neck)
 
   static String nameOf(String c) =>
       langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
@@ -162,8 +163,14 @@ class UiLang {
     if (fetch) {
       _fetchContent(code).ignore();
       if (code != 'en') _fetchContent('en').ignore();
+    } else {
+      contentRev.value++;
     }
   }
+
+  /// 뜻풀이 묶음을 새로 받아 바꿔 끼울 때마다 1씩 오른다 — 이미 그려진 탭 화면이 듣고 다시 그린다
+  /// (묶음이 늦게 도착하면 홈 카드가 한국어로 남는 문제, th fc24dfa · NOTICES 12-09 10:30).
+  static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
 
   /// 학습 자료 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 고른 언어 것만, 서버 자리
   /// `script/<앱>/i18n_content/<코드>.json` 에서 받는다. 서버 파일이 바뀌면(ETag) 다시 받아 다음 화면부터 쓴다.
@@ -231,6 +238,14 @@ class UiLang {
         if (pm != null) {
           final rest = tr(pm[2]!);
           if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+        }
+      }
+      // 「💡 -mış = …」처럼 뒤가 기호(-)로 시작하는 메모는 위에서 「-」까지 떼여 못 찾는다 — 첫 빈칸에서 잘라 다시(NOTICES 12-09 06:20 ②)
+      if (identical(out, ko)) {
+        final sm = _firstGap.firstMatch(trimmed);
+        if (sm != null && !RegExp(r'^\p{L}', unicode: true).hasMatch(trimmed)) {
+          final rest = tr(sm[2]!);
+          if (rest != sm[2]) out = ko.replaceFirst(trimmed, '${sm[1]}$rest');
         }
       }
     }
