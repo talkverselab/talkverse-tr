@@ -208,6 +208,10 @@ void main() {
       await down(t);
       await shot(t, '35b_이용권아래_en');
     }
+    await home(t);
+    await tapText(t, UiLang.tr('프로필'));
+    await top(t);
+    if (await tapText(t, UiLang.tr('Talkverse 계정 하나로 모든 앱에서 (선택)'), contains: true)) await shot(t, '39_로그인_en');
     await menu(t, '36', '단어 카드');
     await menu(t, '37', '문법');
     await menu(t, '38', 'L0 자주 쓰는 문장');

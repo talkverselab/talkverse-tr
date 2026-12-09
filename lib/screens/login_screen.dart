@@ -5,6 +5,7 @@ import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../data/account.dart';
+import '../widgets/legal_links.dart';
 
 /// 로그인 — Talkverse 공용 계정(auth.talkverse.uk). 한자 앱 login_screen 을 옮긴 것(2026-11-02).
 /// 네 버튼은 늘 같은 순서, 서버 `/providers` 에 아직 없는 제공자는 누르면 '준비 중'. 아래 작게 이메일(심사·테스트용 데모 계정) 로그인.
@@ -129,6 +130,9 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 10),
                     FilledButton(onPressed: busy != null ? null : _goEmail, child: Text(tr('로그인'))),
                   ],
+                  const SizedBox(height: 18),
+                  // 동의 문구 + 이용약관·개인정보처리방침(NOTICES 12-10 00:00, uk 리뷰 12-10 ③)
+                  LegalLinks(lead: tr('로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.')),
                 ],
               ),
             ),

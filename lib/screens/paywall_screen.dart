@@ -76,17 +76,17 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text('Talkverse', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
+                    Text(tr('터키어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                     _row(Icons.check_circle, tr('회화 2단계 이상(중급·고급) 편')),
-                    _row(Icons.check_circle, tr('문법 3스텝부터')),
+                    _row(Icons.check_circle, tr('문법 3단계부터')),
                     _row(Icons.check_circle, tr('언어감각 익히기 S6부터')),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 여러 기기에서 어디서나')),
                     const SizedBox(height: 10),
-                    Text('Talkverse', style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+                    Text(tr('터키어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),
                     if (Purchase.loadState.value == 'failed' && Purchase.products.value.isEmpty) ...[
                       // 스토어 연결 실패 — 끝없이 돌지 않게 안내 + 다시 시도·닫기(PAYWALL_SPEC §3)

@@ -329,7 +329,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'BAŞLANGIÇ 1' : meta.level, // 배우는 말(터키어)로 — 스페인어앱에서 옮겨 온 PRINCIPIANTE 가 남아 있었다
+              meta.level == 'L1' ? '${tr('초보')} 1' : meta.level, // 화면 언어로(uk 리뷰 12-10 ②) — 스페인어앱에서 옮겨 온 PRINCIPIANTE 가 남아 있었다
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,

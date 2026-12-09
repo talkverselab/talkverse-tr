@@ -3,6 +3,7 @@ import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
 import '../core/theme.dart';
+import '../services/memorized_store.dart';
 import '../embed.dart';
 import '../widgets/spanish_decor.dart';
 import '../core/l10n.dart';
@@ -21,6 +22,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
   int _verbsTotal = 0;
   int _verbsKnown = 0;
   int _wordsTotal = 0;
+  int _wordsKnown = 0;
   bool _loading = true;
 
   @override
@@ -34,7 +36,11 @@ class _ProgressScreenState extends State<ProgressScreen> {
     final progress = await appDb.select(appDb.userProgress).get();
     final verbsTotal = await appDb.verbs.count().getSingle();
     final vp = await appDb.select(appDb.verbProgress).get();
-    final wordsTotal = await appDb.words.count(where: (w) => w.region.equals('conv').not()).getSingle();
+    final words = await (appDb.select(appDb.words)..where((w) => w.region.equals('conv').not())).get();
+    final wordsTotal = words.length;
+    // 익힌 수 = 「외웠어요」 기록(MemorizedStore) — 예전에는 전체 수를 그대로 넣어 새 앱에서도 100% 로 보였다(uk 리뷰 12-10 ①)
+    await MemorizedStore.load();
+    final wordsKnown = words.where((w) => MemorizedStore.contains(w.word)).length;
     if (!mounted) return;
     setState(() {
       _turnsTotal = turnsTotal;
@@ -42,6 +48,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
       _verbsTotal = verbsTotal;
       _verbsKnown = vp.where((p) => p.known).length;
       _wordsTotal = wordsTotal;
+      _wordsKnown = wordsKnown;
       _loading = false;
     });
   }
@@ -80,7 +87,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                 _StatCard(
                   label: tr('절벽 단어'),
                   badge: 'W',
-                  done: _wordsTotal,
+                  done: _wordsKnown,
                   total: _wordsTotal,
                   color: AppColors.oliva,
                 ),
