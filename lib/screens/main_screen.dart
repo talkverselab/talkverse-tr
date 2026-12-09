@@ -329,7 +329,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'PRINCIPIANTE 1' : meta.level,
+              meta.level == 'L1' ? 'BAŞLANGIÇ 1' : meta.level, // 배우는 말(터키어)로 — 스페인어앱에서 옮겨 온 PRINCIPIANTE 가 남아 있었다
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,
@@ -339,7 +339,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.level} · ${meta.title}',
+              '${meta.level} · ${tr(meta.title)}',
               style: const TextStyle(
                 color: AppColors.cal,
                 fontSize: 19,
@@ -363,7 +363,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '$_learned / $_total turn',
+              '$_learned / $_total',
               style: const TextStyle(color: AppColors.cal, fontSize: 11, fontWeight: FontWeight.w600),
             ),
           ],
@@ -497,21 +497,29 @@ class _MenuTile extends StatelessWidget {
             children: [
               TileBadge(text: item.badge, size: 44, color: item.color),
               const SizedBox(height: 8),
-              Text(
-                item.label,
-                style: const TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w600,
-                  color: AppColors.tinta,
+              // 다른 화면 언어에서 이름이 두 줄이 되면 칸(고정 150)을 넘쳤다(영어 화면 11px) — 둘 다 Flexible 로 줄여 넣는다
+              Flexible(
+                child: Text(
+                  item.label,
+                  style: const TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w600,
+                    color: AppColors.tinta,
+                  ),
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
                 ),
               ),
               const SizedBox(height: 2),
-              Text(
-                item.sub,
-                style: const TextStyle(fontSize: 10, color: AppColors.tintaLight),
-                textAlign: TextAlign.center,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
+              Flexible(
+                child: Text(
+                  item.sub,
+                  style: const TextStyle(fontSize: 10, color: AppColors.tintaLight),
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
             ],
           ),

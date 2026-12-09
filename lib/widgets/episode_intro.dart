@@ -323,7 +323,7 @@ class _EpisodeGrammarIntroState extends State<EpisodeGrammarIntro> {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(children: [
                   Expanded(child: Text(h.point.title, style: const TextStyle(color: AppColors.ai, fontSize: 15, fontWeight: FontWeight.w800))),
-                  Text(trf('이 편에 {0}번', [h.count]), style: const TextStyle(color: AppColors.muted, fontSize: 11)),
+                  Text(h.count == 1 && UiLang.code != 'ko' ? tr('이 편에 한 번') : trf('이 편에 {0}번', [h.count]), /* 「1 times」 방지 */ style: const TextStyle(color: AppColors.muted, fontSize: 11)),
                 ]),
                 const SizedBox(height: 6),
                 Text(h.point.ko, style: const TextStyle(color: AppColors.sumiLight, fontSize: 13, height: 1.5)),

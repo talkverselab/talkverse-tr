@@ -26,6 +26,37 @@ void main() {
     await wait(t, 2200);
   }
 
+  /// 첫 실행 화면(그림 내려받기 → 화면 언어 고르기)을 지나 홈으로.
+  Future<void> pastFirstRun(WidgetTester t) async {
+    for (var i = 0; i < 3; i++) {
+      final later = find.textContaining(UiLang.tr('나중에'));
+      if (later.evaluate().isNotEmpty) {
+        await t.tap(later.first, warnIfMissed: false);
+        await wait(t, 2500);
+        continue;
+      }
+      final ok = find.textContaining('OK · ');
+      if (ok.evaluate().isNotEmpty) {
+        await t.tap(ok.first, warnIfMissed: false);
+        await wait(t, 3000);
+        continue;
+      }
+      break;
+    }
+  }
+
+  /// 맨 위로 굴린다(앞 단계에서 내려가 있으면 위쪽 칸을 못 찾는다).
+  Future<void> top(WidgetTester t) async {
+    final sc = find.byType(Scrollable);
+    if (sc.evaluate().isEmpty) return;
+    for (var i = 0; i < 4; i++) {
+      try {
+        await t.drag(sc.first, const Offset(0, 700), warnIfMissed: false);
+      } catch (_) {}
+      await wait(t, 400);
+    }
+  }
+
   /// 맨 아래까지 굴린다.
   Future<void> down(WidgetTester t) async {
     final sc = find.byType(Scrollable);
@@ -104,6 +135,8 @@ void main() {
     await wait(t, 4000);
 
     await shot(t, '01_첫화면_ko');
+    await pastFirstRun(t);
+    await shot(t, '01b_홈_ko');
     await tapText(t, '진행');
     await shot(t, '02_진행탭_ko');
     await tapText(t, '프로필');
@@ -114,8 +147,8 @@ void main() {
     await menu(t, '04', 'L0 자주 쓰는 문장');
     await menu(t, '05', '토크버스 커리큘럼');
     await menu(t, '06', '회화');
-    await menu(t, '07', '회화', then: ['문화', '커피 점']); // 옛 회화(녹음 있음)
-    await menu(t, '08', '회화', then: ['친구', '언어교류앱 첫 메시지']); // 12-03 새 회화
+    await menu(t, '07', '회화', then: ['문화', '프로필 사진을 보지 마']); // 옛 회화(녹음 있음, 무료)
+    await menu(t, '08', '회화', then: ['서바이벌', '「네」만 했을 뿐인데']); // 12-03 새 회화(무료)
     await menu(t, '09', '절벽 단어');
     await menu(t, '10', '단어 카드');
     await menu(t, '11', '알파벳과 발음');
@@ -131,9 +164,13 @@ void main() {
     await shot(t, '18_설정_ko');
     await home(t);
     await tapText(t, '프로필');
-    if (await tapText(t, '언어 / Language')) await shot(t, '19_화면언어고르기_ko');
+    if (await tapText(t, '언어 / Language')) {
+      await shot(t, '19_화면언어고르기_ko');
+      await pastFirstRun(t); // 「OK · 한국어」로 닫기(home() 으로는 안 닫힘)
+    }
     await home(t);
     await tapText(t, '프로필');
+    await top(t);
     if (await tapText(t, '1개월 · 3개월 · 1년 · 평생', contains: true)) {
       await shot(t, '20_이용권_ko');
       await down(t);
@@ -141,20 +178,28 @@ void main() {
     }
     await home(t);
     await tapText(t, '프로필');
+    await top(t);
     if (await tapText(t, 'Talkverse 계정 하나로', contains: true)) await shot(t, '21_로그인_ko');
     // 잠긴 편: 이용권 없이 유료 편을 누름
-    await menu(t, '22', '회화', then: ['여행']);
-    await menu(t, '23', '회화', then: ['여행', '🔒']);
+    await home(t);
+    await tapText(t, '홈');
+    if (await tapText(t, '회화') && await tapText(t, '초보')) {
+      if (await tapText(t, '문화', last: true)) {
+        await shot(t, '22_회화목록_잠긴편_ko');
+        if (await tapText(t, '내 뒤에 150명')) await shot(t, '23_잠긴편_ko');
+      }
+    }
 
     // 영어 화면
     await home(t);
     await UiLang.set('en');
     await t.pumpWidget(embedApp());
     await wait(t, 4000);
+    await pastFirstRun(t);
     await home(t);
     await shot(t, '31_첫화면_en');
     await menu(t, '32', '회화');
-    await menu(t, '33', '회화', then: ['문화', '커피 점']);
+    await menu(t, '33', '회화', then: ['문화', '프로필 사진을 보지 마']);
     await menu(t, '34', '절벽 단어');
     await home(t);
     await tapText(t, UiLang.tr('프로필'));

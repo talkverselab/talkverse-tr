@@ -51,7 +51,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text(tr('진행 · Progreso')),
+        title: Text(tr('진행')),
         actions: [
           IconButton(icon: const Icon(Icons.refresh), onPressed: _load),
         ],
@@ -89,7 +89,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                 const SizedBox(height: 12),
                 Center(
                   child: Text(
-                    'Poco a poco se va lejos',
+                    'Damlaya damlaya göl olur', // 터키어 속담(방울방울 모여 호수가 된다) — 스페인어앱 문구가 남아 있었다
                     style: TextStyle(color: AppColors.tintaLight, fontSize: 12, letterSpacing: 2),
                   ),
                 ),
