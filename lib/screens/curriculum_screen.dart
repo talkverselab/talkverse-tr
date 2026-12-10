@@ -98,8 +98,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
               key: ValueKey('cur-level-${x.key}'),
               child: ListTile(
                 leading: CircleAvatar(backgroundColor: AppColors.ai, child: Text(x.key, style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w800))),
-                title: Text('${x.title}${i == 0 && st.level == null ? ' · ${tr('추천')}' : ''}'),
-                subtitle: Text([if (x.desc.isNotEmpty) x.desc, trf('{0}편 · 통과 {1}', [pool.length, done]), if (_all(x).length > pool.length) trf('이용권으로 {0}편 더', [_all(x).length - pool.length])].join('\n')),
+                title: Text('${tr(x.title)}${i == 0 && st.level == null ? ' · ${tr('추천')}' : ''}'),
+                subtitle: Text([if (x.desc.isNotEmpty) tr(x.desc), trf('{0}편 · 통과 {1}', [pool.length, done]), if (_all(x).length > pool.length) trf('이용권으로 {0}편 더', [_all(x).length - pool.length])].join('\n')),
                 trailing: const Icon(Icons.chevron_right), // 단계는 열려 있고 편마다 무료·이용권(PAYWALL_SPEC §2 개정 12-03)
                 onTap: () async {
                   st.level = x.key;
@@ -125,7 +125,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
       children: [
         Row(children: [
-          Text(curStage?.title ?? trf('{0}단계', [st.level ?? '']), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+          Text(curStage != null ? tr(curStage!.title) : trf('{0}단계', [st.level ?? '']), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           const Spacer(),
           TextButton(key: const ValueKey('cur-change-level'), onPressed: () => setState(() => pickingLevel = true), child: Text(tr('단계 바꾸기'))),
         ]),
