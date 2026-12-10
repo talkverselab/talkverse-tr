@@ -1,7 +1,7 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
 - **12-10 세션 닫음(uk 전달 사용자 지시 — 화면 리뷰가 끝난 세션은 닫는다). 다시 열면 여기부터.**
-  - **최종 빌드 67**(`1bcf9c9`) https://apps.talkverse.uk/7cKdr/1235 — Zealot·PC 백업·BUILD_DONE 끝. iOS 는 올리지 않음(지금은 Zealot 만). 화면 문구 서버 원고 **rev 31**. 뜻풀이 묶음 21개 언어 모두 빈 값 0·검사(짝 수·표제어·한글·줄바꿈·말줄임표) 0, 서버 반영(`510da17`), TR_DONE 적음.
+  - **최종 빌드 68**(`7106934`) https://apps.talkverse.uk/7cKdr/1241 — 67(`1bcf9c9`) 뒤에 커리큘럼 단계 설명 3줄 번역(`content_tr/<언어>/curriculum.json` — 서버 커리큘럼의 설명을 바꾸면 여기도)·낱말 「네(Evet)」 가름(`word_split.json`)을 더함. 아래 67 설명은 그대로 유효 — Zealot·PC 백업·BUILD_DONE 끝. iOS 는 올리지 않음(지금은 Zealot 만). 화면 문구 서버 원고 **rev 32**. 뜻풀이 묶음 21개 언어 모두 빈 값 0·검사(짝 수·표제어·한글·줄바꿈·말줄임표) 0, 서버 반영(`510da17`), TR_DONE 적음.
   - 화면 리뷰: uk 2차 통과(빌드 66). 빌드 67 은 그 뒤 공지 공통 지적(홈 인사말 「한국 학습자」 뺌·앱 버전 alpha 뺌·언어 바꿀 때 내려받기 화면 안 나옴·홈 메뉴 이름 낱말 안 끊김·「다리」 bacak/köprü 가름)만 더함. `READY/shots/tr` 는 빌드 66 묶음 + 홈(ko·en)·설정 3장만 67 로 바꿈.
   - 찍기: `tools/review_shots.sh <빈 폴더>`(미리 빌드 → wait_turn → 켜기 → 찍기 25분 → 끄기 → done). 찍기 테스트가 가끔 메뉴를 못 엶(한국어 옛 편 07, 12-10 마지막 회차의 34·38·39) — 다시 찍을 때 `integration_test/review_shots_test.dart` 의 누르기를 손볼 것. JPG·모아보기 만드는 스크립트는 저장소에 없음(sips -Z 1600, ffmpeg xstack 10장씩).
   - 낱말 뜻 가르기: 한국어 뜻이 같은 다른 낱말은 `data/i18n/content_tr/<언어>/word_split.json` 에 「낱말|뜻」 열쇠(지금 `köprü|다리` 하나) → 묶음 `c` 칸 → `UiLang.trWord(ko, word)`.
