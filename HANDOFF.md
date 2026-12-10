@@ -1,5 +1,6 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **12-10 15:45 영어 화면 네 곳 확인(uk EN_SCREEN_CHECK, 다시 열어 처리) — 최종 빌드 69**(`ee37e7f`) https://apps.talkverse.uk/7cKdr/1299, 화면 문구 rev 33. PC 백업은 미룸(PC 이전 중, NOTICES 14:05) — 다시 열면 `talkverse-tr-latest.apk`·`-69.apk` 올릴 것. 고친 것: 접사 뜻 알약·설명 시트(뜻·규칙)·접사 카드 뜻, 언어감각 묶음·회차 제목·💡·각주·보기 뜻이 tr() 를 안 거치던 것, 한글 보조 표기는 한국어 화면만, 언어감각 「Lesson 1」 칸 끊김, 영어 「1 episode」 단수(`trf` 뒤처리), 홈 커리큘럼 칸 설명 Level→Stage. 찍기 `SHOTS_TEST=integration_test/en_check_test.dart tools/review_shots.sh <빈 폴더>`, 컷 `READY/shots/tr/en_check/`. 글자 시트의 입 단면 그림 칸은 찍기에서 그림 내려받기를 「나중에」로 넘겨 비어 보임(그림 문제 아님 — 확인은 안 함).
 - **12-10 세션 닫음(uk 전달 사용자 지시 — 화면 리뷰가 끝난 세션은 닫는다). 다시 열면 여기부터.**
   - **최종 빌드 68**(`7106934`) https://apps.talkverse.uk/7cKdr/1241 — 67(`1bcf9c9`) 뒤에 커리큘럼 단계 설명 3줄 번역(`content_tr/<언어>/curriculum.json` — 서버 커리큘럼의 설명을 바꾸면 여기도)·낱말 「네(Evet)」 가름(`word_split.json`)을 더함. 아래 67 설명은 그대로 유효 — Zealot·PC 백업·BUILD_DONE 끝. iOS 는 올리지 않음(지금은 Zealot 만). 화면 문구 서버 원고 **rev 32**. 뜻풀이 묶음 21개 언어 모두 빈 값 0·검사(짝 수·표제어·한글·줄바꿈·말줄임표) 0, 서버 반영(`510da17`), TR_DONE 적음.
   - 화면 리뷰: uk 2차 통과(빌드 66). 빌드 67 은 그 뒤 공지 공통 지적(홈 인사말 「한국 학습자」 뺌·앱 버전 alpha 뺌·언어 바꿀 때 내려받기 화면 안 나옴·홈 메뉴 이름 낱말 안 끊김·「다리」 bacak/köprü 가름)만 더함. `READY/shots/tr` 는 빌드 66 묶음 + 홈(ko·en)·설정 3장만 67 로 바꿈.
