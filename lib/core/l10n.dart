@@ -12,5 +12,11 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
+  // 영어 화면 「1 episodes」 → 「1 episode」(uk 12-10 영어 네 곳 확인 — 단수)
+  if (UiLang.code == 'en') {
+    s = s.replaceAllMapped(_enOne, (m) => '${m[1]}1 ${m[2]}');
+  }
   return s;
 }
+
+final _enOne = RegExp(r'(^|[^\d.,/])1 (episode|sentence|item|time|word|day|point|pattern|example|lesson|card|expression|stage|minute|more episode)s\b');

@@ -113,7 +113,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${tr(lv['title'] as String)}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -153,10 +153,15 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
+                  // 영어 「Lesson 1」「Reference」가 44 칸에서 낱말 중간에 끊겼다(12-10 영어 화면 확인) — 넓히고 한 줄로 줄여 넣는다
                   SizedBox(
-                    width: 44,
-                    child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    width: UiLang.code == 'ko' ? 44 : 72,
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.centerLeft,
+                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                          maxLines: 1, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    ),
                   ),
                   Expanded(
                     child: Text(ls['title'] as String,
@@ -247,7 +252,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -284,13 +289,13 @@ class _Point extends StatelessWidget {
       ),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(point['head'] as String,
+        Text(tr(point['head'] as String),
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.ai)),
         const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${tr('${point['tip']}')}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -302,7 +307,7 @@ class _Point extends StatelessWidget {
                   SelectableText(s['tl'] as String,
                       style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                   if (s['rd'] != null) KoReadingText(s['rd'] as String, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
-                  Text(s['ko'] as String,
+                  Text(tr(s['ko'] as String),
                       style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 ]),
               ),
@@ -363,7 +368,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
+        child: Text('💡 ${tr('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -398,7 +403,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f).replaceFirst(RegExp(r'^[·•]\s*'), '')}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
     ]);

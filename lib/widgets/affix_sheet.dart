@@ -51,7 +51,7 @@ class AffixBlock extends StatelessWidget {
             margin: const EdgeInsets.only(top: 3),
             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
             decoration: BoxDecoration(border: Border.all(color: c, width: 1.2), borderRadius: BorderRadius.circular(8)),
-            child: Text(a.ko.split(' / ').first, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: c)),
+            child: Text(UiLang.tr(a.ko).split(' / ').first, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: c)),
           ),
       ]),
     );
@@ -96,10 +96,10 @@ class AffixSheet extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
               decoration: BoxDecoration(border: Border.all(color: c, width: 1.4), borderRadius: BorderRadius.circular(10)),
-              child: Text(trf('한국어로는 {0}', [affix.ko]), style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: c)),
+              child: Text(trf('한국어로는 {0}', [tr(affix.ko)]), style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: c)),
             ),
             const SizedBox(height: 8),
-            Text(affix.rule, style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight, height: 1.45)),
+            Text(tr(affix.rule), style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight, height: 1.45)),
             const SizedBox(height: 16),
             Text(tr('모음조화로 형태 고르기'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
             const SizedBox(height: 8),

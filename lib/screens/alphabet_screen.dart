@@ -19,7 +19,7 @@ class AlphabetScreen extends StatefulWidget {
 
 class _AlphabetScreenState extends State<AlphabetScreen> {
   int _set = 0; // 0 전체 · 1 모음 · 2 터키어 고유 글자 · 3 한국어 화자 주의 · 4 모음조화
-  bool _showHint = true;
+  bool _showHint = UiLang.code == 'ko'; // 한글 보조 표기는 한국어 화면 전용 — 다른 화면 언어에서는 끄고 단추도 숨긴다(NOTICES 12-10 10:45)
   TrLetter _sel = trLetters.first; // 글자 띠에서 고른 글자 — 아래 설명이 바뀐다
 
   static Color colorOf(TrLetter l) => l.vowel ? (l.front ? AppColors.beni : AppColors.rojo) : (l.special ? AppColors.sakuraDeep : AppColors.tinta);
@@ -50,7 +50,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           Text(tr('글자를 고르면 아래에 발음 설명'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
         ]),
         actions: [
-          IconButton(
+          if (UiLang.code == 'ko') IconButton(
             tooltip: tr('한글 보조 표기'),
             icon: Text('가',
                 style: TextStyle(fontWeight: FontWeight.w900, fontSize: 18, color: _showHint ? AppColors.beni : AppColors.sumiLight)),
