@@ -102,7 +102,7 @@ class TurkishUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
+        home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );
   }

@@ -283,7 +283,7 @@ class _WordTile extends StatelessWidget {
                   child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.tinta)),
                 ),
                 if ((w.meaningKo ?? '').isNotEmpty)
-                  Text(UiLang.trWord(w.meaningKo!), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
+                  Text(UiLang.trWord(w.meaningKo!, w.word), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 10, color: AppColors.tintaLight)),
               ]),
             ),

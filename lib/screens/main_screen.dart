@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text;
 import '../core/tr_text.dart';
 
 import '../core/pane.dart';
@@ -199,7 +200,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            tr('한국 학습자, 오늘도 시작해요'),
+                            tr('오늘도 시작해요'),
                             style: TextStyle(
                               fontSize: 13,
                               color: AppColors.tintaLight,
@@ -475,6 +476,30 @@ class _MenuTile extends StatelessWidget {
   final _MenuItem item;
   const _MenuTile({required this.item});
 
+  static const _labelStyle = TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.tinta);
+  static final _spaced = RegExp(r'^[\u0000-\u024F\u0400-\u04FF]+$'); // 띄어 쓰는 글자(라틴·키릴)
+
+  /// 칸보다 긴 낱말(Alphabet & pronunciation, Talkverse-Lehrplan)이 낱말 중간에서 끊기지 않게,
+  /// 두 줄로 나눈 뒤 통째로 줄여 넣는다(NOTICES 12-10 00:40). 띄어 쓰지 않는 글자는 그대로 두 줄.
+  static Widget _label(String raw) {
+    final label = UiLang.tr(raw);
+    final words = label.split(' ');
+    final long = words.fold<int>(0, (m, w) => w.length > m ? w.length : m);
+    if (long < 11 || !_spaced.hasMatch(label)) {
+      return Text(raw, style: _labelStyle, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis);
+    }
+    var best = 1, diff = 1 << 30;
+    for (var i = 1; i < words.length; i++) {
+      final d = (words.sublist(0, i).join(' ').length - words.sublist(i).join(' ').length).abs();
+      if (d < diff) {
+        diff = d;
+        best = i;
+      }
+    }
+    final two = words.length < 2 ? label : '${words.sublist(0, best).join(' ')}\n${words.sublist(best).join(' ')}';
+    return FittedBox(fit: BoxFit.scaleDown, child: m.Text(two, style: _labelStyle, textAlign: TextAlign.center));
+  }
+
   @override
   Widget build(BuildContext context) {
     return InkWell(
@@ -498,19 +523,7 @@ class _MenuTile extends StatelessWidget {
               TileBadge(text: item.badge, size: 44, color: item.color),
               const SizedBox(height: 8),
               // 다른 화면 언어에서 이름이 두 줄이 되면 칸(고정 150)을 넘쳤다(영어 화면 11px) — 둘 다 Flexible 로 줄여 넣는다
-              Flexible(
-                child: Text(
-                  item.label,
-                  style: const TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
-                    color: AppColors.tinta,
-                  ),
-                  textAlign: TextAlign.center,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                ),
-              ),
+              Flexible(child: _label(item.label)),
               const SizedBox(height: 2),
               Flexible(
                 child: Text(

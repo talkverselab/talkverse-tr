@@ -37,6 +37,9 @@ def main():
         s, t, c, empty, han, ph = {}, [], {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+                if p.name == 'word_split.json':  # 「낱말|뜻」 열쇠 — 한국어 뜻이 같은 다른 낱말(다리 = bacak·köprü)을 따로 싣는다
+                    if tr: c[ko] = tr
+                    continue
                 if ko in ui:
                     if ko in words and tr and not HAN.search(tr): c[ko] = tr
                     continue
