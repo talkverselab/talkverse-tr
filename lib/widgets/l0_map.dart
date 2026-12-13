@@ -52,7 +52,7 @@ class L0Place {
 
   static Future<List<L0Place>> load() => _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
 
-  /// 그림 지도 파일 — 앱에 있을 때만 쓴다(읽히면 그림 + ix·iy, 못 읽으면 코드 지도 + x·y). 지금 tr 빌드에는 없다.
+  /// 그림 지도 파일 — 앱에 있을 때만 쓴다(읽히면 그림 + ix·iy, 못 읽으면 코드 지도 + x·y). 12-13 uk 가 깃발 지운 서버 그림을 넣음.
   static const townAsset = 'assets/images/map/l0_town.jpg';
 }
 
@@ -140,7 +140,7 @@ const _labelPadH = 6.0, _labelPadV = 2.0;
 const _labelStyle = TextStyle(fontSize: 11.5, height: 1.15, fontWeight: FontWeight.w800, color: AppColors.sumi);
 
 /// L0 상황 지도 — 장소 핀(끝낸 묶음/묶음 수). 핀이나 이름표를 누르면 [onTap].
-/// 바탕: [image] 를 주지 않으면 그림 지도 파일을 읽어 보고, 읽히면 그림, 아니면(지금 tr) 코드로 그린 동네.
+/// 바탕: [image] 를 주지 않으면 그림 지도 파일을 읽어 보고, 읽히면 그림, 아니면 코드로 그린 동네.
 class L0PlaceMap extends StatefulWidget {
   final List<L0Place> places;
   final Map<String, int> done; // 장소별 끝낸 묶음 수
