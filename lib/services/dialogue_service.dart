@@ -120,6 +120,9 @@ class Dialogue {
   final String? art;
   /// 이용권 없이 열리는 편(편 파일의 `free` — 서버 원고로 바꿀 수 있다). 옛 이야기(L1)는 늘 무료.
   final bool free;
+  /// 묶음 태그(편 파일의 `series`, 예 「토크버스 필수 회화」) — 있으면 회화 목록 맨 위 묶음 줄에 모이고 「★ 필수」 뱃지가 붙는다.
+  /// 서버 원고의 태그만 보고 붙으므로 새 빌드 없이 편을 더하거나 뺄 수 있다(사용자 2026-12-14, 편 id 를 코드에 박지 않는다).
+  final String? series;
   const Dialogue({
     required this.id,
     required this.region,
@@ -134,6 +137,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.free = false,
+    this.series,
   });
 
   bool get isChat => kind == 'chat';
@@ -331,7 +335,14 @@ class DialogueService {
         turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
         art: j['art'] as String?,
         free: j['free'] == true,
+        series: seriesOf(j['series']),
       );
+
+  /// 빈 값·공백은 태그 없음.
+  static String? seriesOf(Object? v) {
+    final t = v is String ? v.trim() : '';
+    return t.isEmpty ? null : t;
+  }
 
   Dialogue? byId(String id) => _byId[id];
   List<Dialogue> get all => _byId.values.toList()..sort((a, b) => a.orderKey.compareTo(b.orderKey));
@@ -340,8 +351,18 @@ class DialogueService {
       .where((d) => (region == null || d.region == region) && (island == null || d.island == island))
       .toList();
 
+  /// 레벨 안 주제 줄(묶음 태그가 붙은 편은 맨 위 묶음 줄로 가므로 주제 줄에서 뺀다).
   List<String> islandsOf(String region) =>
-      islands.where((i) => _byId.values.any((d) => d.region == region && d.island == i)).toList();
+      islands.where((i) => _byId.values.any((d) => d.region == region && d.island == i && d.series == null)).toList();
 
-  int count(String region) => _byId.values.where((d) => d.region == region).length;
+  /// 주제 줄의 편(묶음 편 뺌).
+  List<Dialogue> topicList(String region, String island) => [for (final d in list(region: region, island: island)) if (d.series == null) d];
+
+  int count(String region) => _byId.values.where((d) => d.region == region && d.series == null).length;
+
+  /// 묶음 태그 목록(편 차례대로 처음 나온 순서) — 회화 목록 맨 위에 줄 하나씩.
+  List<String> get seriesNames => {for (final d in all) ?d.series}.toList();
+
+  /// 그 묶음의 편(편 차례대로, 레벨을 가리지 않음).
+  List<Dialogue> seriesList(String series) => [for (final d in all) if (d.series == series) d];
 }

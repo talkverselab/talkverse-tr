@@ -1,0 +1,189 @@
+{
+ "id": "tv_02",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "시간 필수 다이얼로그 · 배는 여섯 시 반",
+ "emoji": "⛴️",
+ "scene": "이스탄불 선착장. 6시 반 배를 타려고 친구 잔을 기다리며 메시지를 주고받는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "시간 읽기: 정각·buçuk(반)·çeyrek(15분)·geçiyor(지났다)·var(남았다)",
+ "expressions": [
+  "saat kaç",
+  "buçuk",
+  "çeyrek",
+  "geçiyor",
+  "var"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Can, saat kaç, biliyor musun?",
+   "rd": "잔, 사앗 카치, 빌리요르 무순?",
+   "ko": "잔, 지금 몇 시인지 알아?",
+   "note": "Saat kaç? = 몇 시야?",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Biliyorum. Saat altı.",
+   "rd": "빌리요룸. 사앗 알트.",
+   "ko": "알지. 여섯 시.",
+   "note": "saat altı = 6시(정각)",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hayır! Saat altıyı on geçiyor.",
+   "rd": "하이으르! 사앗 알트이으 온 게치요르.",
+   "ko": "아니거든! 6시 10분이야.",
+   "note": "altıyı on geçiyor = 6시를 10분 지났다 = 6시 10분",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tamam, tamam. Beş dakikada oradayım.",
+   "rd": "타맘, 타맘. 베시 다키카다 오라다이음.",
+   "ko": "알았어, 알았어. 5분이면 거기 가.",
+   "note": "beş dakikada = 5분 안에",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vapur altı buçukta kalkıyor.",
+   "rd": "바푸르 알트 부축타 칼크요르.",
+   "ko": "배는 6시 반에 떠나.",
+   "note": "buçuk = 반 · altı buçukta = 6시 반에. 이스탄불 배는 시간을 정확히 지킨다.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Biliyorum. Daha yirmi dakika var.",
+   "rd": "빌리요룸. 다하 이르미 다키카 바르.",
+   "ko": "알아. 아직 20분 남았잖아.",
+   "note": "var = 있다(남았다)",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Can! Saat altıyı çeyrek geçiyor. Neredesin?",
+   "rd": "잔! 사앗 알트이으 체이렉 게치요르. 네레데신?",
+   "ko": "잔! 6시 15분이야. 어디야?",
+   "note": "çeyrek = 15분(4분의 1) · altıyı çeyrek geçiyor = 6시 15분",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Yoldayım. Beş dakika!",
+   "rd": "욜다이음. 베시 다키카!",
+   "ko": "가는 중이야. 5분!",
+   "note": "Yoldayım = 가는 중이야",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Altı buçuğa beş var!",
+   "rd": "알트 부추아 베시 바르!",
+   "ko": "6시 반까지 5분 남았어!",
+   "note": "altı buçuğa beş var = 6시 반에 5분 전 = 6시 25분",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Koşuyorum işte!",
+   "rd": "코슈요룸 이시테!",
+   "ko": "뛰고 있다니까!",
+   "note": "işte = (강조) ~라니까",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Saat tam altı buçuk. Vapur kalkıyor!",
+   "rd": "사앗 탐 알트 부축. 바푸르 칼크요르!",
+   "ko": "정확히 6시 반. 배 떠난다!",
+   "note": "tam = 정확히",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Neredesin? Seni göremiyorum.",
+   "rd": "네레데신? 세니 괴레미요룸.",
+   "ko": "어디야? 안 보여.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Tabii ki vapurdayım! Sen neredesin?",
+   "rd": "타비이 키 바푸르다이음! 센 네레데신?",
+   "ko": "당연히 배 안이지! 넌 어딘데?",
+   "note": "Tabii ki = 당연히",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Ben de vapurdayım! Karşıdan gelen vapura bak. El sallayan benim!",
+   "rd": "벤 데 바푸르다이음! 카르시단 겔렌 바푸라 박. 엘 살라얀 베님!",
+   "ko": "나도 배 안이야! 맞은편에서 오는 배 봐. 손 흔드는 사람이 나야!",
+   "note": "karşıdan gelen = 맞은편에서 오는 · el sallamak = 손을 흔들다",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

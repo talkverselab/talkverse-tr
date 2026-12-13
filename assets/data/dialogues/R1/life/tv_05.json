@@ -1,0 +1,188 @@
+{
+ "id": "tv_05",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "큰 숫자 필수 다이얼로그 · 바다가 보이는 집",
+ "emoji": "🏢",
+ "scene": "이스탄불 부동산. 방을 구하러 온 '나'와 중개인 무라트 씨.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Murat Bey"
+ },
+ "register": "polite",
+ "twist": 14,
+ "twist_type": "reveal",
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "큰 숫자: bin(천)·on bin·yüz bin·milyon, 월세(kira)·보증금(depozito)·중개 수수료(komisyon)",
+ "expressions": [
+  "kirası ne kadar",
+  "bin",
+  "milyon",
+  "toplam"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldiniz! Bu daire çok güzel, hem de deniz manzaralı!",
+   "rd": "호시 겔디니즈! 부 다이레 촉 귀젤, 헴 데 데니즈 만자랄르!",
+   "ko": "어서 오세요! 이 집 정말 좋아요. 바다가 보여요!",
+   "note": "daire = 아파트 한 채 · deniz manzaralı = 바다 전망",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Kirası ne kadar?",
+   "rd": "키라스 네 카다르?",
+   "ko": "월세가 얼마예요?",
+   "note": "kira = 월세",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aylığı kırk beş bin lira.",
+   "rd": "아일르으 크르크 베시 빈 리라.",
+   "ko": "한 달에 4만 5천 리라요.",
+   "note": "bin = 천(1,000) · kırk beş bin = 45,000 · aylığı = 한 달치",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Kırk beş bin mi? Çok pahalı!",
+   "rd": "크르크 베시 빈 미? 촉 파할르!",
+   "ko": "4만 5천이요? 너무 비싸요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "İstanbul'da normal. Depozito iki kira, yani doksan bin lira.",
+   "rd": "이스탄불다 노르말. 데포지토 이키 키라, 야니 독산 빈 리라.",
+   "ko": "이스탄불에선 보통이에요. 보증금은 월세 두 달치, 그러니까 9만 리라.",
+   "note": "depozito = 보증금 · doksan bin = 90,000",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Doksan bin...",
+   "rd": "독산 빈...",
+   "ko": "9만…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bir de komisyon var, bir kira. Toplam yüz otuz beş bin lira.",
+   "rd": "비르 데 코미스욘 바르, 비르 키라. 토플람 위즈 오투즈 베시 빈 리라.",
+   "ko": "중개 수수료도 있어요, 월세 한 달치. 합계 13만 5천 리라.",
+   "note": "komisyon = 중개 수수료 · yüz otuz beş bin = 135,000 · toplam = 합계",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yüz otuz beş bin! Peki satın almak istesem kaç lira?",
+   "rd": "위즈 오투즈 베시 빈! 페키 사튼 알막 이스테셈 카치 리라?",
+   "ko": "13만 5천! 그럼 사려면 몇 리라예요?",
+   "note": "satın almak = 사다 · istesem = 원한다면",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Satılık fiyatı on iki milyon lira.",
+   "rd": "사틀륵 피야트 온 이키 밀욘 리라.",
+   "ko": "매매가는 1,200만 리라예요.",
+   "note": "milyon = 백만 · on iki milyon = 12,000,000",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "On iki milyon mu! Ben bunu ancak yüz yılda öderim.",
+   "rd": "온 이키 밀욘 무! 벤 부누 안작 위즈 이을다 외데림.",
+   "ko": "1,200만! 나는 백 년은 걸려야 갚겠네요.",
+   "note": "yüz yıl = 백 년",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Merak etmeyin, size daha ucuz bir daire göstereyim. Ayda on bin lira.",
+   "rd": "메락 에트메인, 시제 다하 우주즈 비르 다이레 괴스테레임. 아이다 온 빈 리라.",
+   "ko": "걱정 마세요, 더 싼 집 보여 드릴게요. 한 달에 1만 리라.",
+   "note": "on bin = 10,000",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "On bin mi? Deniz manzarası var mı?",
+   "rd": "온 빈 미? 데니즈 만자라스 바르 므?",
+   "ko": "1만이요? 바다 보여요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tabii, bodrum katta ama deniz manzarası var.",
+   "rd": "타비이, 보드룸 카타 아마 데니즈 만자라스 바르.",
+   "ko": "물론이죠! 지하층이지만 바다가 보여요.",
+   "note": "bodrum kat = 지하층",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Bu deniz manzarası değil, duvardaki deniz fotoğrafı!",
+   "rd": "부 데니즈 만자라스 데일, 두바르다키 데니즈 포토라프!",
+   "ko": "이건 바다 전망이 아니라 벽에 붙은 바다 사진이잖아요!",
+   "note": "duvar = 벽 · fotoğraf = 사진",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

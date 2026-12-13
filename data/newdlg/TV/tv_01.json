@@ -1,0 +1,187 @@
+{
+ "id": "tv_01",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "숫자 필수 다이얼로그 · 전화번호 좀 줘요",
+ "emoji": "🔢",
+ "scene": "새로 이사 온 '나'에게 옆집 아이셰 아주머니가 뵤렉을 들고 와서 전화번호를 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayşe Teyze"
+ },
+ "register": "mixed",
+ "twist": 14,
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "숫자 0~10과 전화번호 읽기(세 자리·두 자리씩 묶어 읽음), 112",
+ "expressions": [
+  "kaç numara",
+  "telefon numaran kaç",
+  "şaka yaptım"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hoş geldin komşu! Sana börek getirdim.",
+   "rd": "호시 겔딘 콤슈! 사나 뵈렉 게티르딤.",
+   "ko": "어서 와요, 이웃! 뵤렉 가져왔어요.",
+   "note": "komşu = 이웃. 튀르키예에서는 새 이웃에게 음식을 가져가는 일이 흔하다.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Çok teşekkür ederim! Siz kaç numarada oturuyorsunuz?",
+   "rd": "촉 테셰퀴르 에데림! 시즈 카치 누마라다 오투루요르수누즈?",
+   "ko": "정말 고맙습니다! 아주머니는 몇 호에 사세요?",
+   "note": "kaç numara = 몇 번(몇 호)",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ben yedi numaradayım. Sen sekiz numaradasın, değil mi?",
+   "rd": "벤 예디 누마라다이음. 센 세키즈 누마라다슨, 데일 미?",
+   "ko": "난 7호야. 너는 8호지?",
+   "note": "yedi = 7, sekiz = 8",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Evet, sekiz numaradayım.",
+   "rd": "에벳, 세키즈 누마라다이음.",
+   "ko": "네, 8호에 살아요.",
+   "note": "-dayım = ~에 있어요(살아요)",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Telefon numaran kaç? Bir şey olursa ararım.",
+   "rd": "텔레폰 누마란 카치? 비르 셰이 올루르사 아라름.",
+   "ko": "전화번호가 몇 번이야? 무슨 일 있으면 전화할게.",
+   "note": "telefon numaran kaç = 네 전화번호 몇 번이야",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sıfır, beş, üç, iki...",
+   "rd": "스프르, 베시, 위치, 이키...",
+   "ko": "영, 오, 삼, 이…",
+   "note": "sıfır = 0, beş = 5, üç = 3, iki = 2",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Öyle tek tek değil! Beş yüz otuz iki de.",
+   "rd": "외일레 텍 텍 데일! 베시 위즈 오투즈 이키 데.",
+   "ko": "그렇게 한 자리씩 말고! 「오백삼십이」라고 해.",
+   "note": "튀르키예 사람은 전화번호를 한 자리씩이 아니라 묶어서 읽는다: 532 = beş yüz otuz iki(오백삼십이).",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tamam. Beş yüz otuz iki, dört yüz elli altı, yetmiş sekiz, doksan.",
+   "rd": "타맘. 베시 위즈 오투즈 이키, 되르트 위즈 엘리 알트, 예트미시 세키즈, 독산.",
+   "ko": "알겠어요. 오백삼십이, 사백오십육, 칠십팔, 구십.",
+   "note": "532 456 78 90 — 세 자리, 세 자리, 두 자리, 두 자리로 끊어 읽는다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Aferin! Hemen kaydettim.",
+   "rd": "아페린! 헤멘 카이데팀.",
+   "ko": "잘했어! 바로 저장했어.",
+   "note": "Aferin = 잘했어",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Sizin numaranız ne?",
+   "rd": "시진 누마라느즈 네?",
+   "ko": "아주머니 번호는요?",
+   "note": "sizin numaranız ne? = 당신 번호는 뭐예요?(높임)",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Benim numaram çok kolay, yüz on iki.",
+   "rd": "베님 누마람 촉 콜라이, 위즈 온 이키.",
+   "ko": "내 번호는 아주 쉬워. 백십이.",
+   "note": "yüz on iki = 112",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Yüz on iki mi? O ambulans numarası!",
+   "rd": "위즈 온 이키 미? 오 암불란스 누마라스!",
+   "ko": "112요? 그건 구급차 번호잖아요!",
+   "note": "112 = 튀르키예의 긴급 전화(구급·경찰·소방 공통).",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Şaka yaptım, şaka! Ama numaran bana lazım.",
+   "rd": "샤카 얍틈, 샤카! 아마 누마란 바나 라즘.",
+   "ko": "농담이야, 농담! 그런데 네 번호는 나한테 꼭 필요해.",
+   "note": "Şaka yaptım = 농담했어 · lazım = 필요해",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Oğlum da bekâr, kızım da bekâr. Hangisi arasın?",
+   "rd": "올룸 다 베카르, 크즘 다 베카르. 한기시 아라슨?",
+   "ko": "우리 아들도 미혼, 딸도 미혼이야. 둘 중 누가 전화하면 좋겠어?",
+   "note": "bekâr = 미혼. 동네 아주머니의 중매는 튀르키예 드라마 단골 장면.",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

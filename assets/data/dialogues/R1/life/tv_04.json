@@ -1,0 +1,188 @@
+{
+ "id": "tv_04",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "돈 필수 다이얼로그 · 흥정은 쉬워요",
+ "emoji": "🍅",
+ "scene": "동네 장터(pazar). 튀르키예 돈이 아직 낯선 '나'가 채소 장수 하산 아저씨와 흥정한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hasan Abi"
+ },
+ "register": "mixed",
+ "twist": 14,
+ "twist_type": "slip",
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "shopping"
+ ],
+ "goal": "돈: lira·kuruş, kaç lira / ne kadar, para üstü(거스름돈), 흥정(pazarlık)",
+ "expressions": [
+  "kaç lira",
+  "ne kadar",
+  "para üstü",
+  "pazarlık"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buyurun, buyurun! Domates, biber, hepsi taze!",
+   "rd": "부유룬, 부유룬! 도마테스, 비베르, 헵시 타제!",
+   "ko": "어서 오세요, 어서 와요! 토마토, 고추, 다 싱싱해요!",
+   "note": "Buyurun = 어서 오세요 / 여기 있어요",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Domatesin kilosu ne kadar?",
+   "rd": "도마테신 킬로수 네 카다르?",
+   "ko": "토마토 1킬로에 얼마예요?",
+   "note": "ne kadar = 얼마 · lira = 튀르키예 돈, 1 lira = 100 kuruş",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Altmış lira.",
+   "rd": "알트므시 리라.",
+   "ko": "60리라요.",
+   "note": "altmış = 60",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Altmış lira mı? Çok pahalı!",
+   "rd": "알트므시 리라 므? 촉 파할르!",
+   "ko": "60리라요? 너무 비싸요!",
+   "note": "pahalı = 비싼",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pahalı mı? Bu gerçek köy domatesi!",
+   "rd": "파할르 므? 부 게르첵 쾨이 도마테시!",
+   "ko": "비싸다고요? 이거 시골 토마토예요!",
+   "note": "köy = 시골, 마을",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pazarlık yapalım, yetmiş lira olur mu?",
+   "rd": "파자를륵 야팔름, 예트미시 리라 올루르 무?",
+   "ko": "흥정해요, 70리라 어때요?",
+   "note": "pazarlık = 흥정 · yetmiş = 70 · olur mu? = 돼요?",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Yetmiş mi? ...Olur, olur! Tabii olur!",
+   "rd": "예트미시 미? ...올루르, 올루르! 타비이 올루르!",
+   "ko": "70이요? …되죠, 되죠! 물론 되죠!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bir kilo verin lütfen. Buyurun, yüz lira.",
+   "rd": "비르 킬로 베린 뤼트펜. 부유룬, 위즈 리라.",
+   "ko": "1킬로 주세요. 여기 100리라요.",
+   "note": "yüz = 100",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Otuz lira para üstünüz. Elmalara da bakın!",
+   "rd": "오투즈 리라 파라 위스튀뉘즈. 엘말라라 다 바큰!",
+   "ko": "거스름돈 30리라요. 사과도 보세요!",
+   "note": "para üstü = 거스름돈",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Elmalar ne kadar?",
+   "rd": "엘말라르 네 카다르?",
+   "ko": "사과는 얼마예요?",
+   "note": "ne kadar = 얼마",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Elmanın kilosu elli lira ama size elli beş!",
+   "rd": "엘마는 킬로수 엘리 리라 아마 시제 엘리 베시!",
+   "ko": "사과는 1킬로 50리라인데 손님한텐 55!",
+   "note": "elli = 50, elli beş = 55",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Elli beş mi? Bu nasıl indirim?",
+   "rd": "엘리 베시 미? 부 나슬 인디림?",
+   "ko": "55요? 이게 무슨 할인이에요?",
+   "note": "indirim = 할인",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Size özel indirim! Sadece sizin için.",
+   "rd": "시제 외젤 인디림! 사데제 시진 이친.",
+   "ko": "손님 특별 할인! 손님한테만.",
+   "note": "özel = 특별한",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Pazarlık çok kolaymış, altmış liralık domatesi yetmiş liraya aldım!",
+   "rd": "파자를륵 촉 콜라이므시, 알트므시 리랄륵 도마테시 예트미시 리라야 알듬!",
+   "ko": "흥정 정말 쉽네요, 60리라짜리 토마토를 70리라에 샀어요!",
+   "note": "altmış liralık = 60리라짜리",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

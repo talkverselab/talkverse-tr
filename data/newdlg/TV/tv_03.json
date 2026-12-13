@@ -1,0 +1,187 @@
+{
+ "id": "tv_03",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "요일 필수 다이얼로그 · 다이어트는 월요일부터",
+ "emoji": "🗓️",
+ "scene": "빵집 카페. 바클라바를 세 번째 먹는 '나'에게 친구 셀린이 다이어트는 언제 하냐고 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Selin"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "food"
+ ],
+ "goal": "요일 일곱 개: pazartesi·salı·çarşamba·perşembe·cuma·cumartesi·pazar",
+ "expressions": [
+  "pazartesi başlıyorum",
+  "hafta sonu",
+  "o zaman"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bu ne? Üçüncü baklava bu!",
+   "rd": "부 네? 위췬쥐 바클라바 부!",
+   "ko": "이게 뭐야? 바클라바 세 번째잖아!",
+   "note": "üçüncü = 세 번째",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Merak etme, diyete pazartesi başlıyorum.",
+   "rd": "메락 에트메, 디예테 파자르테시 바실르요룸.",
+   "ko": "걱정 마. 다이어트는 월요일에 시작해.",
+   "note": "pazartesi = 월요일. 「월요일부터 시작」은 튀르키예에서도 유명한 농담.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ama bugün pazartesi!",
+   "rd": "아마 부귄 파자르테시!",
+   "ko": "근데 오늘 월요일이거든!",
+   "note": "Ama = 그런데",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "O zaman salı olsun, salı daha iyi.",
+   "rd": "오 자만 살르 올순, 살르 다하 이이.",
+   "ko": "그럼 화요일로 하자, 화요일이 더 좋아.",
+   "note": "salı = 화요일 · O zaman = 그럼",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Salı benim doğum günüm. Pasta var.",
+   "rd": "살르 베님 도움 귀뉨. 파스타 바르.",
+   "ko": "화요일은 내 생일이야. 케이크 있어.",
+   "note": "doğum günü = 생일",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tamam, çarşamba.",
+   "rd": "타맘, 차르샴바.",
+   "ko": "좋아, 수요일.",
+   "note": "çarşamba = 수요일",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Çarşamba annem mantı yapacak, sen de geliyorsun.",
+   "rd": "차르샴바 안넴 만트 야파작, 센 데 겔리요르순.",
+   "ko": "수요일엔 우리 엄마가 만트 만들어. 너도 오는 거야.",
+   "note": "mantı = 튀르키예식 작은 만두",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Perşembe?",
+   "rd": "페르솀베?",
+   "ko": "목요일은?",
+   "note": "perşembe = 목요일",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Perşembe akşam kuzenimin düğünü var.",
+   "rd": "페르솀베 악샴 쿠제니민 뒤위뉘 바르.",
+   "ko": "목요일 저녁엔 사촌 결혼식이 있어.",
+   "note": "düğün = 결혼식",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Cuma?",
+   "rd": "주마?",
+   "ko": "금요일은?",
+   "note": "cuma = 금요일",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Cuma ofiste pasta var, Ali'nin doğum günü.",
+   "rd": "주마 오피스테 파스타 바르, 알리닌 도움 귀뉘.",
+   "ko": "금요일엔 회사에 케이크가 있어, 알리 생일이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Cumartesi? Pazar?",
+   "rd": "주마르테시? 파자르?",
+   "ko": "토요일? 일요일?",
+   "note": "cumartesi = 토요일 · pazar = 일요일",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Hafta sonu kahvaltı var, pazar kahvaltısı olmadan olmaz!",
+   "rd": "하프타 소누 카흐발트 바르, 파자르 카흐발트스 올마단 올마즈!",
+   "ko": "주말엔 아침 모임이 있지! 일요일 아침 모임은 빠질 수 없어.",
+   "note": "hafta sonu = 주말. 튀르키예의 주말 아침 식사(kahvaltı)는 몇 시간씩 이어지는 큰 모임.",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Tamam, ben de pazartesi başlıyorum. Garson, iki baklava daha lütfen!",
+   "rd": "타맘, 벤 데 파자르테시 바실르요룸. 가르손, 이키 바클라바 다하 뤼트펜!",
+   "ko": "좋아, 나도 월요일부터 시작할래. 저기요, 바클라바 두 개 더요!",
+   "note": "Garson = (식당·카페에서) 저기요, 웨이터",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

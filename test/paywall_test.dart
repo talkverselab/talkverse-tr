@@ -32,9 +32,19 @@ void main() {
     expect({for (final e in want.entries) e.key: (e.value as List).length}, {'L1': 18, 'L2': 5, 'L3': 5});
     final marked = <String>{
       for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => RegExp(r'/R\d/').hasMatch(f.path) && f.path.endsWith('.json')))
-        if ((json.decode(f.readAsStringSync()) as Map)['free'] == true) '${(json.decode(f.readAsStringSync()) as Map)['id']}',
+        // 묶음 태그 편(토크버스 필수 회화 tv_01~05, 12-14)은 묶음째 무료라 레벨별 무료 목록과 따로 센다
+        if ((json.decode(f.readAsStringSync()) as Map)['free'] == true && (json.decode(f.readAsStringSync()) as Map)['series'] == null) '${(json.decode(f.readAsStringSync()) as Map)['id']}',
     };
     expect(marked, {for (final v in want.values) ...(v as List).cast<String>()});
+  });
+
+  test('토크버스 필수 회화 — 묶음 편은 모두 무료', () {
+    final tv = [
+      for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json')))
+        if (f.path.contains('/R') && (json.decode(f.readAsStringSync()) as Map)['series'] != null) json.decode(f.readAsStringSync()) as Map,
+    ];
+    expect(tv.length, greaterThanOrEqualTo(5));
+    expect(tv.every((d) => d['free'] == true), isTrue);
   });
 
   test('이용권 — lang_tr_* 또는 all_* 가 유효하면 열림, 다른 언어 것·만료된 것은 아님', () {
