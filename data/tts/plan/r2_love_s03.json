@@ -1,0 +1,88 @@
+{
+"ep": "r2_love_s03",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"stiff",
+"Bugün kiminle yemek yedin?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"İş arkadaşımla. Neden sordun?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"stiff",
+"Hiç. Fotoğrafı gördüm de."
+]
+]
+},
+"4": {
+"segs": [
+[
+"teasing",
+"Kıskandın mı yoksa?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Ben mi? Ne alaka! Sadece merak ettim."
+]
+]
+},
+"6": {
+"segs": [
+[
+"amused",
+"Tamam, tamam. Kıskanmadın, yanılmışım."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Kıskanmadım. Ama çok mu güldünüz?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Elif, o benim müdürüm. Elli yaşında."
+]
+]
+},
+"9": {
+"segs": [
+[
+"flustered",
+"Öyle mi? Fotoğrafta genç duruyordu."
+]
+]
+},
+"10": {
+"segs": [
+[
+"gentle",
+"Yarın seninle yiyelim. Sen de gül ama!"
+]
+]
+}
+}
+}

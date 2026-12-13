@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s12",
+"cast": {
+"B": "teyze"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba teyze. Bu kedi sizin mi?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Yok, sokak kedisi. Ama dostum gibi."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Çok tatlı! Adı ne?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Pamuk. Her sabah kapıda bekleyen o."
+]
+]
+},
+"5": {
+"segs": [
+[
+"shy",
+"Ben de mama verebilir miyim?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Tabii! Bak, seni sevdi."
+]
+]
+},
+"7": {
+"segs": [
+[
+"excited",
+"Aa, kucağıma geldi! Bayıldım!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Maşallah. Artık bir dostu daha var."
+]
+]
+}
+}
+}

@@ -1,0 +1,112 @@
+{
+"ep": "r3_work_s03",
+"cast": {
+"B": "boss"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Müsaitseniz sizinle özel bir konu konuşmak istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Tabii, kapıyı kapat. Bir sorun mu var?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Sorun yok. Sadece maaşımı konuşmak istiyorum."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Anlıyorum. Devam et, dinliyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Bir yıldır buradayım, sorumluluğum iki katına çıktı."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Doğru. Yeni projeyi de sen yönetiyorsun."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Evet. Ama maaşım ilk günkü gibi."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Ne kadar bir artış düşünüyorsun?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"polite",
+"Yüzde yirmi. Bence adil bir rakam."
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Yüzde yirmi mi? Ben sana otuz teklif edecektim."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Ciddi misiniz? O zaman otuz diyorum!"
+]
+]
+},
+"12": {
+"segs": [
+[
+"teasing",
+"Geç kaldın, yirmi dedin bir kere. Şaka şaka!"
+]
+]
+},
+"13": {
+"segs": [
+[
+"flustered",
+"Kalbim durdu! Bir daha böyle şaka yapmayın lütfen."
+]
+]
+}
+}
+}

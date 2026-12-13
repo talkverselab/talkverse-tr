@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s11",
+"cast": {
+"B": "vendor"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Kolay gelsin! Çilek ne kadar?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Kilosu yüz lira. Tüm çilekler taze!"
+]
+]
+},
+"3": {
+"segs": [
+[
+"surprised",
+"Çok pahalı! Seksen olur mu?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"amused",
+"Olmaz, olmaz. Doksan olsun."
+]
+]
+},
+"5": {
+"segs": [
+[
+"teasing",
+"Seksen beş? Lütfen!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Tamam, tamam. Türkçeniz çok güzel!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Sağ olun. Bir kilo lütfen."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Buyurun. Afiyet olsun!"
+]
+]
+}
+}
+}

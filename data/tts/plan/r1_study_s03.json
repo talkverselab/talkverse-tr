@@ -1,0 +1,64 @@
+{
+"ep": "r1_study_s03",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Evet, sıra sizde. Okuyun lütfen."
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Hocam, anlamadım. Tekrar eder misiniz?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Tabii. Sayfa on, ikinci cümle."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Yavaş lütfen. Sayfa kaç?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"On. Bir, sıfır diye yazılır."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Tamam, buldum! Okuyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Aferin! Gördüğünüz gibi çok kolay."
+]
+]
+}
+}
+}

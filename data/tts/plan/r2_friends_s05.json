@@ -1,0 +1,88 @@
+{
+"ep": "r2_friends_s05",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"Hafta sonu ne yapalım? Tatil gibi olsun."
+]
+]
+},
+"2": {
+"segs": [
+[
+"excited",
+"Denize gidelim mi? Hava çok sıcak."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Deniz mi? Bence dağa gidelim. Orman serin olur."
+]
+]
+},
+"4": {
+"segs": [
+[
+"tsukkomi",
+"Dağda ne yapacağız ki?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Yürürüz, piknik yaparız. Hem de çok eğleniriz."
+]
+]
+},
+"6": {
+"segs": [
+[
+"annoyed",
+"Ben yürümeyi sevmem. Yüzmek istiyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"tsukkomi",
+"Sen yüzme bilmiyorsun ki!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Şey… Kumda yatmayı biliyorum ama."
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"Tamam, sabah dağ, öğleden sonra deniz."
+]
+]
+},
+"10": {
+"segs": [
+[
+"teasing",
+"Anlaştık. Ama dağda sırt çantamı sen taşırsın!"
+]
+]
+}
+}
+}

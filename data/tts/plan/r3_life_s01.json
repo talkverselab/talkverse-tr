@@ -1,0 +1,112 @@
+{
+"ep": "r3_life_s01",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba, depozitoyu konuşmak için aradım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Buyurun {name}. Evi ne zaman boşaltıyorsunuz?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Ayın sonunda çıkıyorum. Depozitoyu o gün alabilir miyim?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"stiff",
+"Önce eve bir bakmam lazım. Zarar var mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Hiçbir şey yok. Banyo, mutfak, her şey ilk günkü gibi."
+]
+]
+},
+"6": {
+"segs": [
+[
+"stiff",
+"Duvarlar nasıl? Boya gerekiyor mu?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Duvarlar temiz. İsterseniz önceden fotoğraf göndereyim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"stiff",
+"Fotoğraf yetmez. Bir de mutfak dolabı vardı."
+]
+]
+},
+"9": {
+"segs": [
+[
+"annoyed",
+"O dolap ben gelmeden önce kırıktı. Sözleşmede yazıyor."
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"Öyle mi? Bir dakika, sözleşmeye bakayım."
+]
+]
+},
+"11": {
+"segs": [
+[
+"stiff",
+"Üçüncü sayfada, sizin imzanızla. Bekliyorum."
+]
+]
+},
+"12": {
+"segs": [
+[
+"flustered",
+"Haklısınız, yazıyormuş. Kusura bakmayın, unutmuşum."
+]
+]
+},
+"13": {
+"segs": [
+[
+"cheerful",
+"Önemli değil. O zaman ayın sonunda görüşürüz!"
+]
+]
+}
+}
+}

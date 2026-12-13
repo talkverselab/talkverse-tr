@@ -1,0 +1,112 @@
+{
+"ep": "r3_friends_s04",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"Son koli de bu. Bütün eşyalar toplandı artık."
+]
+]
+},
+"2": {
+"segs": [
+[
+"sad",
+"İnanamıyorum. Gerçekten gidiyorsun demek."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"İzmir çok uzak değil ya. Otobüsle altı saat."
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Altı saat çok uzak. Kim bana çay yapacak şimdi?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"teasing",
+"Kendin yaparsın. Sana öğrettim ya."
+]
+]
+},
+"6": {
+"segs": [
+[
+"sad",
+"Seninki gibi olmuyor ama. Hep acı oluyor."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Çünkü çok bekletiyorsun. On beş dakika yeter."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Tamam, on beş dakika. Başka tavsiyen var mı?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Var. Her hafta ara beni, unutma."
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"Unutmam. Sen de kendine iyi bak, tamam mı?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"sad",
+"Ağlama ya! Ben de ağlayacağım şimdi."
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"Ağlamıyorum. Gözüme toz kaçtı sadece."
+]
+]
+},
+"13": {
+"segs": [
+[
+"sad",
+"Benim gözüme de kaçtı. Çok tozlu bir gün."
+]
+]
+}
+}
+}

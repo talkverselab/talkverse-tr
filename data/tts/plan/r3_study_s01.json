@@ -1,0 +1,120 @@
+{
+"ep": "r3_study_s01",
+"cast": {
+"B": "hoca"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Hocam, müsait misiniz? İki dakikanızı alabilir miyim?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Gel {name}, otur. Seni dinliyorum."
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Ödevin son günü yarın ama bitiremedim."
+]
+]
+},
+"4": {
+"segs": [
+[
+"stiff",
+"Neden bitiremedin? Dört hafta süre vermiştim."
+]
+]
+},
+"5": {
+"segs": [
+[
+"shy",
+"Haklısınız. Ama kaynakların hepsi Türkçe, genelde çok yavaş okuyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Anlıyorum. Şimdiye kadar ne kadarını yazdın?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Yarısından fazlasını. İsterseniz göstereyim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Göster bakayım. Hmm… Bunu sen mi yazdın?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"worried",
+"Evet hocam. Çok mu kötü olmuş? Düzeltebilirim."
+]
+]
+},
+"10": {
+"segs": [
+[
+"cheerful",
+"Tam tersine, sınıfın en iyi girişi bu."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Gerçekten mi? Ben çok hata var sanıyordum."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Hata var ama fikir çok güzel. Bir hafta daha veriyorum."
+]
+]
+},
+"13": {
+"segs": [
+[
+"excited",
+"Çok teşekkür ederim! Bu sefer erken bitireceğim."
+]
+]
+},
+"14": {
+"segs": [
+[
+"amused",
+"Öyle diyorsunuz hep. Hadi, git çalış!"
+]
+]
+}
+}
+}

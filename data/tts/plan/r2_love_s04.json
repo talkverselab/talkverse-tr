@@ -1,0 +1,96 @@
+{
+"ep": "r2_love_s04",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"shy",
+"Zeynep, sana bir şey soracağım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Sor bakalım. Ne oldu?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Emre nasıl biri sence?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"İyi biri. Az konuşur ama asla yalan söylemez."
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Peki sevgilisi var mı, biliyor musun?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"Bilmem. Sanki bir sebebi var bu sorunun?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"flustered",
+"Hiç! Bir arkadaşım merak ediyor."
+]
+]
+},
+"8": {
+"segs": [
+[
+"teasing",
+"Arkadaşın mı? Adı {name} mi yoksa?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Zeynep! Lütfen kimseye söyleme."
+]
+]
+},
+"10": {
+"segs": [
+[
+"gentle",
+"Söylemem. Ama o da seni sordu geçen gün."
+]
+]
+},
+"11": {
+"segs": [
+[
+"excited",
+"Ciddi misin? Ne dedi? Anlat!"
+]
+]
+}
+}
+}

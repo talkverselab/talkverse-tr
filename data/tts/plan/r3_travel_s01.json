@@ -1,0 +1,112 @@
+{
+"ep": "r3_travel_s01",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Affedersiniz, İzmir uçağını kaçırdım galiba."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Biletinizi görebilir miyim? Evet, kapı kapanmış."
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Güvenlikte sıra çok uzundu. Ne yapabilirim şimdi?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Bir sonraki uçuş akşam yedide. Yer var."
+]
+]
+},
+"5": {
+"segs": [
+[
+"sad",
+"Akşam yedide mi? Daha erken bir şey yok mu?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"stiff",
+"Maalesef yok. Değişiklik ücreti de var ayrıca."
+]
+]
+},
+"7": {
+"segs": [
+[
+"worried",
+"Ne kadar? Biletim zaten pahalıydı."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Bin iki yüz lira. Kartla ödeyebilirsiniz."
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"Tamam, başka çarem yok. Buyurun kartım."
+]
+]
+},
+"10": {
+"segs": [
+[
+"surprised",
+"Bir saniye… Sizin uçak da rötar yapmış."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Nasıl yani? Hâlâ burada mı?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"excited",
+"Evet, yirmi dakika sonra kalkıyor. Koşarsanız yetişirsiniz!"
+]
+]
+},
+"13": {
+"segs": [
+[
+"shout",
+"Koşuyorum! Kartımı geri verin lütfen!"
+]
+]
+}
+}
+}

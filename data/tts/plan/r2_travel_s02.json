@@ -1,0 +1,96 @@
+{
+"ep": "r2_travel_s02",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Üç günlüğüne araba kiralamak istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz. Ehliyetiniz var mı?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Var, buyurun. Uluslararası ehliyet bu, resmî belge."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Tamam. Küçük araba mı, büyük mü?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Küçük olsun. Köy yolları dar, değil mi?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Aynen öyle. Sigorta da ister misiniz?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"worried",
+"Sigorta ne kadar? Gerekli mi sizce?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"teasing",
+"Günlük iki yüz. Bence alın. Buranın şoförleri…"
+]
+]
+},
+"9": {
+"segs": [
+[
+"worried",
+"Ne olmuş buranın şoförlerine?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Çok hızlılar diyelim. Kaza riski yüksek."
+]
+]
+},
+"11": {
+"segs": [
+[
+"flustered",
+"Tamam, tamam. Tam sigorta olsun o zaman!"
+]
+]
+}
+}
+}

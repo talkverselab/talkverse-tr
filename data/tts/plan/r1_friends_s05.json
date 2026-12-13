@@ -1,0 +1,72 @@
+{
+"ep": "r1_friends_s05",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"annoyed",
+"Emre, neredesin?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Yoldayım. Az kaldı."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"On dakika önce de öyle dedin."
+]
+]
+},
+"4": {
+"segs": [
+[
+"flustered",
+"Şu an gerçekten az kaldı."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Peki, çay söylüyorum. Ama artık gelmelisin!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Sağ ol. Şey… iki tane söyle."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Neden iki?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"flustered",
+"Daha evdeyim. Kusura bakma!"
+]
+]
+}
+}
+}

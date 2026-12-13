@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s05",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Merhaba! Yeni komşu siz misiniz?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Evet, merhaba. Ben {name}."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Hoş geldiniz! Kaçıncı kat?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"polite",
+"Hoş bulduk. Üçüncü kat."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Aa, biz de üçteyiz! Evlerimiz yan yana."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Gerçekten mi? Ne güzel!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Kapımız hep açık. Çekinmeyin!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Siz de gelin. Çayım hazır!"
+]
+]
+}
+}
+}

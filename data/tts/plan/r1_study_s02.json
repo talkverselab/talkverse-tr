@@ -1,0 +1,64 @@
+{
+"ep": "r1_study_s02",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Zeynep, ödev neydi?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Hangi ödev?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Türkçe dersiyle ilgili. Yarın için."
+]
+]
+},
+"4": {
+"segs": [
+[
+"tsukkomi",
+"Ben tasarım okuyorum, unuttun mu?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Eyvah, yanlış kişiye yazdım!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Ama yardım ederim. Konu ne hakkında?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"excited",
+"Canımsın! Şimdi atıyorum, bekle."
+]
+]
+}
+}
+}

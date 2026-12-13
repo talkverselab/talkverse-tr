@@ -1,0 +1,120 @@
+{
+"ep": "r3_love_s05",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"surprised",
+"{name}? Sen misin gerçekten?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Elif… Merhaba. Hiç beklemiyordum seni burada."
+]
+]
+},
+"3": {
+"segs": [
+[
+"stiff",
+"Ben de. Bir yıl oldu, değil mi?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Bir yıl iki ay. Yani… öyle bir şey."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Nasılsın? Çok iyi görünüyorsun."
+]
+]
+},
+"6": {
+"segs": [
+[
+"stiff",
+"İyiyim, sağ ol. Sen nasılsın? İşler nasıl?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"İyi. Hâlâ aynı yerde çalışıyorum."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Hâlâ sade kahve mi içiyorsun?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Hatırlıyorsun demek. Evet, hâlâ sade."
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"Bazı şeyler unutulmuyor işte."
+]
+]
+},
+"11": {
+"segs": [
+[
+"sad",
+"Biliyorum. Ben de senin şarkını hâlâ dinliyorum, anılar var."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Sıra sana geldi galiba. Kahveni alacaksın."
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Evet. Belki bir gün beraber içeriz yine."
+]
+]
+},
+"14": {
+"segs": [
+[
+"sad",
+"Belki. Kendine iyi bak, Elif."
+]
+]
+}
+}
+}

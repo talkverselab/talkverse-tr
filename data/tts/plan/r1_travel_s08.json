@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s08",
+"cast": {
+"B": "vendor"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Hoş geldiniz! Buyurun, ne arıyorsunuz?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Teşekkürler, sadece bakıyorum."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Tabii, tabii. Bu çok güzel ama!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"stiff",
+"Güzel, evet. Ama sadece bakıyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"excited",
+"Size özel fiyat! Diğer müşterilere söylemeyin."
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Özel mi? Şey… ne kadar?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"teasing",
+"Gördünüz mü? Bakmak tehlikeli!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Tamam, tamam. Bir tane alıyorum!"
+]
+]
+}
+}
+}

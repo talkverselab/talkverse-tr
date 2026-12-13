@@ -1,0 +1,112 @@
+{
+"ep": "r3_travel_s05",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Bu şehrin en iyi dönercisi köşedeki dükkân."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Ama internette herkes caddedeki yeri öneriyor."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"Orası turist için. Biz oraya hiç gitmeyiz."
+]
+]
+},
+"4": {
+"segs": [
+[
+"amused",
+"Ben de turistim ya! Neden gitmeyeyim?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Çünkü sen benim arkadaşımsın. Gerçek döner yiyeceksin."
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Tamam ama köşedeki yer çok küçük, karanlık görünüyor."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Küçük yer iyidir. Usta kırk yıldır orada."
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Kırk yıl mı? Peki fiyatlar nasıl?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"excited",
+"Caddedekinin yarısı. Üstelik ayran bedava."
+]
+]
+},
+"10": {
+"segs": [
+[
+"tsukkomi",
+"Bedava mı? Bunu baştan söylesene!"
+]
+]
+},
+"11": {
+"segs": [
+[
+"shy",
+"Dur, bir şey daha var. Usta benim dayım."
+]
+]
+},
+"12": {
+"segs": [
+[
+"amused",
+"Şimdi anladım! Reklam yapıyorsun yani."
+]
+]
+},
+"13": {
+"segs": [
+[
+"flustered",
+"Ne alaka! Sadece gerçekleri söylüyorum. Hadi gidelim."
+]
+]
+}
+}
+}

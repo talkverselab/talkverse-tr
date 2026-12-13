@@ -1,0 +1,112 @@
+{
+"ep": "r3_life_s03",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Faturamda bir yanlışlık var galiba."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Merhaba, yardımcı olayım. Adınızı alabilir miyim?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"annoyed",
+"{name}. Bu ay fatura iki katı gelmiş."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Bakıyorum hemen. Kayıtlarda ek paket almış görünüyorsunuz."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Ben hiçbir paket almadım ki!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"stiff",
+"Sistemde ayın beşinde onay verilmiş."
+]
+]
+},
+"7": {
+"segs": [
+[
+"annoyed",
+"Ayın beşinde ben uçaktaydım. Telefonum kapalıydı."
+]
+]
+},
+"8": {
+"segs": [
+[
+"polite",
+"Anlıyorum. O zaman bir inceleme başlatalım."
+]
+]
+},
+"9": {
+"segs": [
+[
+"worried",
+"İnceleme ne kadar sürer? Ödeme günü yarın."
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"Bir dakika… Aa, hata bizdeymiş. Özür dilerim."
+]
+]
+},
+"11": {
+"segs": [
+[
+"cheerful",
+"Çok şükür! Peki fazla para geri gelecek mi?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"polite",
+"Tabii, üç gün içinde hesabınıza yatar."
+]
+]
+},
+"13": {
+"segs": [
+[
+"tsukkomi",
+"Tamam. Bir de o paketi derhal iptal edin lütfen!"
+]
+]
+}
+}
+}

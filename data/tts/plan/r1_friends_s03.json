@@ -1,0 +1,64 @@
+{
+"ep": "r1_friends_s03",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Naber Can? Ne yapıyorsun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"İyidir. Yatıyorum. Sen?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Ben de. Çok sıkıldım."
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Hadi dışarı çıkalım."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Şimdi mi? Yağmur yağıyor. Aklın var mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"Boş ver. Dondurma yeriz."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Yağmurda dondurma mı? Tamam, geliyorum!"
+]
+]
+}
+}
+}

@@ -1,0 +1,120 @@
+{
+"ep": "r3_culture_s02",
+"cast": {
+"B": "teyze"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"Hoş geldin evladım. Ezana on dakika var."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Hoş bulduk. Masa çok güzel olmuş."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Otur şöyle. Ama daha başlamıyoruz, bekliyoruz."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Biliyorum teyze. Bugün ben de sizinle oruç tuttum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Sen mi? Bütün gün hiçbir şey yemedin mi?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Hiçbir şey. Su bile içmedim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Aferin sana! Zor oldu mu peki?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Öğlene kadar iyiydi. Sonra sık sık saate bakmaya başladım."
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"Herkes öyle yapar. Son on dakika en uzunudur."
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"Şu çorbaya bakıyorum, o da bana bakıyor."
+]
+]
+},
+"11": {
+"segs": [
+[
+"excited",
+"Dur, sabret biraz. Bak, ezan okunuyor!"
+]
+]
+},
+"12": {
+"segs": [
+[
+"excited",
+"Sonunda! Önce ne yapıyoruz, teyze?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"gentle",
+"Önce bir hurma, sonra su. Yavaş yavaş, kuzum."
+]
+]
+},
+"14": {
+"segs": [
+[
+"gentle",
+"Hayatımda içtiğim en güzel su bu."
+]
+]
+}
+}
+}

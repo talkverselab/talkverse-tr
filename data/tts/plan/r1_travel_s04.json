@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s04",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Affedersiniz, Galata Kulesi nerede?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Kule mi? Çok yakın."
+]
+]
+},
+"3": {
+"segs": [
+[
+"flustered",
+"Pardon, yavaş lütfen."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Çok yakın. Anladınız mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Anladım! Sağa mı, sola mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"amused",
+"Yok, arkanızda. Kafanızı çevirin!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Aa! Çok büyükmüş. Görmedim!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Olur öyle. İyi gezmeler!"
+]
+]
+}
+}
+}

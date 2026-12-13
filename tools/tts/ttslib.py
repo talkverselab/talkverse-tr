@@ -22,6 +22,12 @@ def _josa(word, j):
 
 
 LANG = 'Turkish'
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')   # vox = 문장도 2060 VoxCPM2(참고 음성 복제, 언어 칸 없음) — 12-13 pt 503f922·ar 2042a69 이식
+
+
+def lang():
+    """문장 작업의 언어 칸 — MOSS 는 'Turkish', VoxCPM2(TTS_ENGINE=vox)는 없음."""
+    return {} if ENGINE == 'vox' else {'language': LANG}
 
 
 def spoken(s):
@@ -101,8 +107,8 @@ def seg_files(ep):
 
 
 def job(ep, name, voice, emo, text, out=None):
-    """조각 하나의 PC 작업(MOSS)."""
-    return {'out': out or f'tr/{ep}/{name}', 'text': text, 'language': LANG, 'reference': f'out/ref_tr/{voice}_{emo}.wav'}
+    """조각 하나의 PC 작업(MOSS, TTS_ENGINE=vox 면 언어 칸 없이 VoxCPM2)."""
+    return {'out': out or f'tr/{ep}/{name}', 'text': text, **lang(), 'reference': f'out/ref_tr/{voice}_{emo}.wav'}
 
 
 def planned():

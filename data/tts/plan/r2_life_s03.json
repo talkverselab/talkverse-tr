@@ -1,0 +1,88 @@
+{
+"ep": "r2_life_s03",
+"cast": {
+"B": "vendor"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba, bu gömleği dün aldım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Buyurun, bir problem mi var?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Biraz dar geldi. Bir büyük beden var mı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Bakayım… Maalesef bu renkte kalmamış."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Öyle mi? Başka renk seçeneği var mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Mavi var, bir de pembe."
+]
+]
+},
+"7": {
+"segs": [
+[
+"flustered",
+"Pembe mi? Bilmem ki… Hiç pembe kıyafet giymedim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Bir deneyin. Kesinlikle çok yakışır size."
+]
+]
+},
+"9": {
+"segs": [
+[
+"surprised",
+"Tamam, deniyorum. Aa, fena değilmiş!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"cheerful",
+"Dedim size! Fişi kasaya verin lütfen."
+]
+]
+}
+}
+}

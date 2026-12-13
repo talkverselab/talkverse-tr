@@ -1,0 +1,88 @@
+{
+"ep": "r2_travel_s03",
+"cast": {
+"B": "man_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"Günaydın. Maalesef kötü bir haberim var."
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Hayırdır? Balon turu mu?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Evet. Rüzgâr çok güçlü. Bugün uçmak tehlikeli."
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Olamaz! Bunun için sabah dörtte kalktım, hayalimdi bu!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Çok üzgünüm. Yarın sabah deneyebiliriz."
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Yarın akşam gidiyorum. Sabah olur mu?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"İnşallah. Hava durumu normal görünüyor."
+]
+]
+},
+"8": {
+"segs": [
+[
+"sad",
+"Peki, yarın bir kez daha dörtte kalkarım."
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Bugün için size kahvaltı ikram edelim."
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Kahvaltı mı? O zaman biraz affettim!"
+]
+]
+}
+}
+}

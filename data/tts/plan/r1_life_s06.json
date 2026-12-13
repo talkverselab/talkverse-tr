@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s06",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba, ben {name}. Kiracınız."
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Efendim {name}? Hayırdır?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Sıcak su yok. Dünden beri."
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Allah Allah! Kombi açık mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Kombi mi? O ne demek?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Mutfaktaki beyaz kutu. Düğmeye basmalısınız."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Bastım… Aa, sıcak su geldi!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Gördünüz mü? Bazen sadece basmak gerek."
+]
+]
+}
+}
+}

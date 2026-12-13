@@ -1,0 +1,120 @@
+{
+"ep": "r3_culture_s03",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Otur bakalım. Nasıl kesiyoruz bugün?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Yanlar kısa, üstü biraz uzun kalsın."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Tamamdır. Sen buralı değilsin galiba?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Değilim ama iki yıldır burada yaşıyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"excited",
+"Maşallah, Türkçen çok iyi. Peki hangi takımı tutuyorsun?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Futbolu pek takip etmiyorum aslında."
+]
+]
+},
+"7": {
+"segs": [
+[
+"tsukkomi",
+"Olmaz öyle şey! Burada herkesin bir takımı vardır."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"O zaman… sarı kırmızı olan takım güzel."
+]
+]
+},
+"9": {
+"segs": [
+[
+"shout",
+"Ne dedin sen? Makas elimde, dikkat et!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"Şaka şaka! Yani… sizin takım hangisiydi?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"stiff",
+"Duvara bak. Otuz yıldır o forma orada asılı, kutsal."
+]
+]
+},
+"12": {
+"segs": [
+[
+"flustered",
+"Lacivert! En sevdiğim renk zaten lacivert."
+]
+]
+},
+"13": {
+"segs": [
+[
+"cheerful",
+"Aferin, şimdi oldu. Çay ister misin?"
+]
+]
+},
+"14": {
+"segs": [
+[
+"amused",
+"İsterim. Saçım da bugün güvende yani."
+]
+]
+}
+}
+}

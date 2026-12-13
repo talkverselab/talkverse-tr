@@ -1,0 +1,112 @@
+{
+"ep": "r3_travel_s06",
+"cast": {
+"B": "woman_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Selam! Sen de mi yalnız geziyorsun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Evet, tek başımayım. Sen de öyle mi?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Aynen. Arkadaşım son dakika iptal etti, sinir oldum."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Benim de planım yoktu. Bugün nereye gidiyorsun?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Eski şehre gideceğim. Beraber dolaşalım mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Olur, çok iyi olur. Yalnız yemek yemekten sıkıldım."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Ben de! Garsonlar hep \"bir kişi mi?\" diye soruyor."
+]
+]
+},
+"8": {
+"segs": [
+[
+"tsukkomi",
+"Evet ya, sonra en kötü masayı veriyorlar."
+]
+]
+},
+"9": {
+"segs": [
+[
+"excited",
+"Bugün iki kişiyiz. Cam kenarı isteyelim, fırsat bu!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Anlaştık. Bu arada adını sormadım bile."
+]
+]
+},
+"11": {
+"segs": [
+[
+"teasing",
+"Deniz. Sen de söyleme, akşama kadar tahmin edeyim."
+]
+]
+},
+"12": {
+"segs": [
+[
+"teasing",
+"Tamam ama bilemezsen yemek senden."
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Bilirsem de yarın beraber geziyoruz. Söz mü?"
+]
+]
+}
+}
+}

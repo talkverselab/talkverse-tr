@@ -1,0 +1,120 @@
+{
+"ep": "r3_work_s04",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Emre, doğru mu? İstifa ediyormuşsun."
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Kimden duydun? Daha kimseye söylemedim."
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Masanda kutu gördüm. Anlamak zor değil."
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Evet, doğru. Ay sonunda gidiyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"worried",
+"Neden ama? Müdürle mi tartıştın?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"sad",
+"Yok, kimseyle sorunum yok. Sadece yoruldum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Yorulduysan izin al. Gitmek zorunda değilsin."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"İzin yetmez. Başka bir şey yapmak istiyorum."
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"Ne mesela? Hiç anlatmadın bana."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Küçük bir kafe açmak. Yıllardır hayalim, kariyer falan istemiyorum."
+]
+]
+},
+"11": {
+"segs": [
+[
+"tsukkomi",
+"Kafe mi? Sen çay bile yapamazsın ki!"
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"O yüzden sana ihtiyacım var. Ortak olur musun?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"surprised",
+"Bir dakika, beni de mi istifa ettiriyorsun?"
+]
+]
+},
+"14": {
+"segs": [
+[
+"gentle",
+"Düşün sadece. Cevabı yarın çay içerken ver."
+]
+]
+}
+}
+}

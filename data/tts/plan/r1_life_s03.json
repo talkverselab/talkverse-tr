@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s03",
+"cast": {
+"B": "woman_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz. Poşet ister misiniz?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Pardon, anlamadım."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Poşet. Poşet lazım mı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Ha, poşet! Evet, bir tane."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Tamam. Kart mı, nakit mi?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"polite",
+"Kart lütfen."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Buyurun. İyi günler!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Size de, kolay gelsin!"
+]
+]
+}
+}
+}

@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s06",
+"cast": {
+"B": "woman_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Pardon, burası boş mu?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Boş, buyurun oturun."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Sağ olun. Dünyanın en güzel manzarası!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Evet. İlk defa mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"excited",
+"Evet, ilk defa. Martılar çok yakın!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"Dikkat edin, gelip simidinizi alırlar!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"shout",
+"Eyvah, aldı bile! Polis yok mu?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Hoş geldiniz İstanbul'a!"
+]
+]
+}
+}
+}

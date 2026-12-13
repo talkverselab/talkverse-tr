@@ -1,0 +1,88 @@
+{
+"ep": "r2_life_s06",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"İyi akşamlar. Ben alt kattaki komşunuzum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Aa, hoş geldiniz! Buyurun, içeri girin."
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Sağ olun, rahatsız etmeyeyim. Ufak bir mesele var."
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Tabii, buyurun. Bir sorun mu var?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"shy",
+"Geceleri ses geliyor. Ses yüzünden uyuyamıyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Eyvah! Çok özür dilerim. Oğlum davul çalıyor."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Davul mu? Ben televizyon sanıyordum, şaşırdım!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"sad",
+"Keşke öyle olsa… Saat ondan sonra çalmasın."
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"Çok sevinirim. Aslında oldukça iyi çalıyor!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"tsukkomi",
+"Ona söylemeyin, daha çok çalar!"
+]
+]
+}
+}
+}

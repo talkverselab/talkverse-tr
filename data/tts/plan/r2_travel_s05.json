@@ -1,0 +1,88 @@
+{
+"ep": "r2_travel_s05",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Alo, merhaba. Bu sabah otelinizden çıkış yaptım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Buyurun, nasıl yardımcı olabilirim?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Odada bir şey unuttum galiba."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Oda numaranız kaçtı? Ne unuttunuz?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Üç yüz beş. Mavi bir şarj aleti."
+]
+]
+},
+"6": {
+"segs": [
+[
+"polite",
+"Bir dakika, kat görevlisini çağırıyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Çok sağ olun. Bekliyorum."
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Şarj aleti yok. Ama bir çanta bulmuşlar."
+]
+]
+},
+"9": {
+"segs": [
+[
+"shout",
+"Çanta mı? Eyvah, pasaportum onun içinde!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Evet, sizin. Şarj aleti de çantadaymış!"
+]
+]
+}
+}
+}

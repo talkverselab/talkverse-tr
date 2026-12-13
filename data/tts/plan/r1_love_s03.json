@@ -1,0 +1,72 @@
+{
+"ep": "r1_love_s03",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"{name}! Bugün çok iyi görünüyorsun."
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Ben mi? Şey…"
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Evet, sen. Bu renk sana yakışmış."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Teşekkürler. Sen de…"
+]
+]
+},
+"5": {
+"segs": [
+[
+"teasing",
+"Ben de ne?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Sen de… Yani… çok…"
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Tamam, anladım. Yüzün kıpkırmızı!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Utanıyorum! Bakma öyle!"
+]
+]
+}
+}
+}

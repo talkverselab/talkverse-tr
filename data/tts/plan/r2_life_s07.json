@@ -1,0 +1,80 @@
+{
+"ep": "r2_life_s07",
+"cast": {
+"B": "man_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"annoyed",
+"Alo, merhaba. Siparişim bir saattir gelmedi."
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Çok özür dilerim. Yoldayım, az kaldı."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"Yarım saat önce de öyle dediniz."
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Haklısınız. Ama motor bozuldu, yürüyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Yürüyor musunuz? Bu soğukta, bu yağmurda mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Evet. Ama pideniz sıcak, merak etmeyin."
+]
+]
+},
+"7": {
+"segs": [
+[
+"worried",
+"Boş verin pideyi! Siz iyi misiniz? Endişelendim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"İyiyim, sağ olun. İki dakikaya kapıdayım, adres doğru mu?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Tamam. Size de sıcak bir çay koyuyorum."
+]
+]
+}
+}
+}

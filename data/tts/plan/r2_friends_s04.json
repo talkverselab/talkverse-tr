@@ -1,0 +1,88 @@
+{
+"ep": "r2_friends_s04",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"{name}, yarın Elif'in doğum günü. Unutma!"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Unutmadım. Pasta kimde?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Pasta bende. Sen balonları ve müziği ayarla."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Tamam. Saat kaçta buluşuyoruz?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Yedide kafede. Elif sekizde gelecek, herkes saklanacak."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Süper. Ona ne diyeceğiz?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Ders çalışacağız dedim. Hiç şüphe etmedi galiba."
+]
+]
+},
+"8": {
+"segs": [
+[
+"flustered",
+"Eyvah. Bu mesajı gruba yazıyoruz, değil mi?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"flustered",
+"Evet… Elif de bu grupta."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shout",
+"Elif, hiçbir şey görmedin. Tamam mı?"
+]
+]
+}
+}
+}

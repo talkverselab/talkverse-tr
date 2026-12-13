@@ -1,0 +1,112 @@
+{
+"ep": "r3_study_s02",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"annoyed",
+"Yine sadece ikimiz varız. Mert nerede?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Bilmiyorum. Mesaj attım, cevap vermedi."
+]
+]
+},
+"3": {
+"segs": [
+[
+"annoyed",
+"Bu üçüncü toplantı. Bir kere bile gelmedi."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Belki bir sorunu vardır, hastalık falan. Soralım mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"tsukkomi",
+"Ne sorunu? Dün gece parti fotoğrafı paylaştı."
+]
+]
+},
+"6": {
+"segs": [
+[
+"annoyed",
+"Öyle mi? O zaman durum değişti."
+]
+]
+},
+"7": {
+"segs": [
+[
+"stiff",
+"Hocaya söyleyelim mi? Notu bizimle aynı olmasın."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Önce bir daha konuşalım bence. Son bir şans."
+]
+]
+},
+"9": {
+"segs": [
+[
+"surprised",
+"Sen çok iyi kalplisin. Dur, Mert yazıyor."
+]
+]
+},
+"10": {
+"segs": [
+[
+"surprised",
+"Ne diyor? \"Sunumu ben bitirdim\" mi?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Evet! Bütün slaytları tek başına tamamlamış. Kırk sayfa."
+]
+]
+},
+"12": {
+"segs": [
+[
+"flustered",
+"Yok artık! Biz burada onu kötülüyorduk."
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Bu konuşma hiç olmadı, tamam mı?"
+]
+]
+}
+}
+}

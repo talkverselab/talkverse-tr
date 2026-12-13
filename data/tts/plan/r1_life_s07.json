@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s07",
+"cast": {
+"B": "man_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba, kargo var. {name} siz misiniz?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Evet, benim."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Kimlik var mı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"polite",
+"Bir dakika… Buyurun."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Tamam. Şuraya imza lütfen."
+]
+]
+},
+"6": {
+"segs": [
+[
+"surprised",
+"Ama bu çok büyük! Ben kitap aldım."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Kutu büyük, kitap küçük. Hep böyle."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Peki. Kolay gelsin!"
+]
+]
+}
+}
+}

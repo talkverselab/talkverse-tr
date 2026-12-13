@@ -1,0 +1,64 @@
+{
+"ep": "r1_travel_s01",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Affedersiniz, merkeze otobüs var mı?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Var. On iki numaralı kapıdan kalkıyor."
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Ne zaman kalkıyor?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"shout",
+"Beş dakika sonra. Koşun!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Eyvah! Bilet nereden alıyorum?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"excited",
+"Otobüste kart ile ödeyin. Haydi, koşun!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"excited",
+"Koşuyorum! Otobüsü yakalamam lazım!"
+]
+]
+}
+}
+}

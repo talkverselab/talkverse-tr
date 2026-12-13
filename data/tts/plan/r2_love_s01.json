@@ -1,0 +1,88 @@
+{
+"ep": "r2_love_s01",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"shy",
+"Elif, cumartesi boş musun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Boşum. Niye sordun?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"flustered",
+"Şey… İki tane konser bileti var."
+]
+]
+},
+"4": {
+"segs": [
+[
+"teasing",
+"Güzelmiş. Kiminle gidiyorsun?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"stiff",
+"Bir arkadaş gelemiyor. Bilet boşa gitmesin."
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"Hangi arkadaş? İsmi ne, ben tanıyor muyum?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"flustered",
+"Tanımıyorsun. Yani… Uzakta oturuyor."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"{name}, sen iki bileti benim için mi aldın?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Hayır! Yani evet. İtiraf ediyorum. Belli oluyor mu?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"cheerful",
+"Çok belli. Ama gelirim, tabii ki."
+]
+]
+}
+}
+}

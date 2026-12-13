@@ -1,0 +1,120 @@
+{
+"ep": "r3_love_s06",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"Elif, bu kaçıncı mağaza? Ayaklarım çok ağrıyor."
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Dördüncü. Yok, beşinci galiba. Son bir tane kaldı."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"Bunu üç mağaza önce de söyledin."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Bu sefer gerçekten son. Söz veriyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"annoyed",
+"Ne arıyoruz zaten? Hâlâ bilmiyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Mavi bir ceket, belki bir de pantolon. Ama doğru maviyi bulamadım."
+]
+]
+},
+"7": {
+"segs": [
+[
+"tsukkomi",
+"İlk mağazadaki maviydi. Gayet güzeldi."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"O çok koyuydu. Biraz daha açık, hafif bir mavi olmalı."
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"Tamam, pes ediyorum. Alışveriş bitene kadar şu bankta bekliyorum."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Ama ceket senin için. Doğum günün için."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Benim için mi? Beş mağazadır benim için mi yürüyoruz?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"Evet. Gözlerinin rengiyle aynı olsun istedim."
+]
+]
+},
+"13": {
+"segs": [
+[
+"excited",
+"Ayaklarım birden iyileşti. Hadi, altıncı mağazaya!"
+]
+]
+},
+"14": {
+"segs": [
+[
+"teasing",
+"Yedinci de olabilir ama. Hazır mısın?"
+]
+]
+}
+}
+}

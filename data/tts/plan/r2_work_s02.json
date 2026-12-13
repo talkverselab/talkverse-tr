@@ -1,0 +1,96 @@
+{
+"ep": "r2_work_s02",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Emre, patron raporu sordu mu?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Sordu. Ben \"hazır\" dedim."
+]
+]
+},
+"3": {
+"segs": [
+[
+"flustered",
+"Ama hazır değil ki! Sonuç kısmı eksik."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Biliyorum. Dün gece ben uğraştım, bitirdim."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Sen mi bitirdin? Neden?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Çok yorgundun. Uyandırmak istemedim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Emre… Ne diyeceğimi bilmiyorum."
+]
+]
+},
+"8": {
+"segs": [
+[
+"teasing",
+"Bir şey deme. Ama üçüncü sayfaya bak."
+]
+]
+},
+"9": {
+"segs": [
+[
+"worried",
+"Neden? Yanlış bir şey mi var?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Yok. Adını ben yazdım, soyadını bilemedim."
+]
+]
+},
+"11": {
+"segs": [
+[
+"tsukkomi",
+"Üç aydır beraber çalışıyoruz! Yok artık!"
+]
+]
+}
+}
+}

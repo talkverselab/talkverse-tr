@@ -1,0 +1,120 @@
+{
+"ep": "r3_travel_s02",
+"cast": {
+"B": "teyze"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"Evladım, sen uyumuyor musun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"sad",
+"Uyuyamıyorum teyze. Otobüste hiç uyuyamam."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Ben de. Nereye seyahat ediyorsun böyle gece gece?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Kapadokya'ya gidiyorum. Balonları görmek istiyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"worried",
+"Ne güzel! Yalnız mı gidiyorsun? Evli misin, annen izin verdi mi?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"amused",
+"Verdi teyze. Ben yirmi beş yaşındayım."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Maşallah, hiç göstermiyorsun. Aç mısın? Börek var, ekmek var."
+]
+]
+},
+"8": {
+"segs": [
+[
+"polite",
+"Yok, sağ olun, tokum. Az önce yedim."
+]
+]
+},
+"9": {
+"segs": [
+[
+"tsukkomi",
+"Olmaz öyle şey. Al bakalım, bir tane."
+]
+]
+},
+"10": {
+"segs": [
+[
+"surprised",
+"Tamam, bir tane… Mmm, bunu siz mi yaptınız?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"cheerful",
+"Tabii ki ben yaptım. Bir de torunumun fotoğrafına bak."
+]
+]
+},
+"12": {
+"segs": [
+[
+"cheerful",
+"Çok tatlı. Kaç yaşında?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"teasing",
+"Otuz iki, bekâr, yakışıklı. Numaranı versene bana!"
+]
+]
+},
+"14": {
+"segs": [
+[
+"flustered",
+"Teyze! Uyuyorum ben, iyi geceler!"
+]
+]
+}
+}
+}

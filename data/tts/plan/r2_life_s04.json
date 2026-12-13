@@ -1,0 +1,88 @@
+{
+"ep": "r2_life_s04",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Buyurun, sıradaki. Randevunuz var mı?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Yok, randevum yok. Çok acil ama."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Geçmiş olsun. Şikâyetiniz nedir? Açıklar mısınız?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Midem çok ağrıyor. Dünden beri böyle."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Dün ne yediniz? Sebep o olabilir."
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Sokakta midye yedim. Belki yirmi tane."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Yirmi tane mi? Tek başınıza mı?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Şey… Çok güzeldi. Duramadım yani."
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"Anladım. İki numaralı odaya geçin, tedavi orada."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Tamam. Doktora midye demesem olur mu?"
+]
+]
+}
+}
+}

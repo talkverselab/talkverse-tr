@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s03",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Kartıma para yüklemek istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Makine şurada. Türkçe mi, İngilizce mi?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"excited",
+"Türkçe olsun. Deniyorum!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Helal olsun! Kartı buraya koyun."
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Koydum. Şimdi ne yapıyorum?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Parayı buraya. Yüz lira mı?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Evet. Aa, oldu galiba!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Oldu. İyi yolculuklar!"
+]
+]
+}
+}
+}

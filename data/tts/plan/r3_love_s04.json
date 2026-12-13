@@ -1,0 +1,120 @@
+{
+"ep": "r3_love_s04",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Alo? Beni duyabiliyor musun? Ses kesiliyor."
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Duyuyorum şimdi. Orada saat kaç?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Gece üç. Ama uyumadım, seni bekledim."
+]
+]
+},
+"4": {
+"segs": [
+[
+"tsukkomi",
+"Deli misin? Yarın sınavın var senin."
+]
+]
+},
+"5": {
+"segs": [
+[
+"shy",
+"Olsun. Sesini duymadan uyuyamıyorum zaten."
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Ben de bütün gün bu saati bekledim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Bugün nasıl geçti? Anlat, her şeyi anlat."
+]
+]
+},
+"8": {
+"segs": [
+[
+"sad",
+"Sıradan bir gün. Senin sevdiğin kafenin önünden geçtim."
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"Bizim masa hâlâ orada mı?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"Orada. Ama oturamadım, tek başıma garip geldi."
+]
+]
+},
+"11": {
+"segs": [
+[
+"gentle",
+"Kırk iki gün kaldı. Sayıyorum her gün."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Kırk bir. Orada gece yarısını geçti."
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Bak, bir gün daha yaklaştık. Çok özledim seni."
+]
+]
+},
+"14": {
+"segs": [
+[
+"gentle",
+"Ben de. Hadi şimdi uyu, sınavını geçmen lazım."
+]
+]
+}
+}
+}

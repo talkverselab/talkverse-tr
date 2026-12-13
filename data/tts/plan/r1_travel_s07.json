@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s07",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Bir bilet lütfen."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Öğrenci misiniz?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Evet, öğrenciyim. Kartım var."
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"O zaman yarı fiyat. Elli lira."
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Harika! Kaçta kapanıyor?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Beşte. Yani yarım saatiniz var."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Yarım saat mi? Öyleyse yarın geleyim!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Bence de. Yarın görüşürüz!"
+]
+]
+}
+}
+}

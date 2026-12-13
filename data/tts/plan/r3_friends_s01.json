@@ -1,0 +1,112 @@
+{
+"ep": "r3_friends_s01",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"stiff",
+"{name}, sana bir şey soracağım. Dürüst ol."
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Tamam, sor. Ama korkuttun beni şimdi."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Elif'in yeni sevgilisini nasıl buldun?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"flustered",
+"Şey… İyi birine benziyor. Bayağı konuşkan."
+]
+]
+},
+"5": {
+"segs": [
+[
+"tsukkomi",
+"Konuşkan mı? İki saat sadece kendini anlattı!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"amused",
+"Evet, biraz fazlaydı. Arabasını da üç kere anlattı."
+]
+]
+},
+"7": {
+"segs": [
+[
+"stiff",
+"Dört kere. Ben saydım."
+]
+]
+},
+"8": {
+"segs": [
+[
+"worried",
+"Peki Elif'e söyleyecek miyiz bunu?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"Bilmiyorum ki. Çok mutlu görünüyor, âşık olmuş."
+]
+]
+},
+"10": {
+"segs": [
+[
+"gentle",
+"Bence karışmayalım. Elif'i üzmek istemem."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Dur, Elif yazıyor. \"Sizi sevmemiş\" diyor!"
+]
+]
+},
+"12": {
+"segs": [
+[
+"shout",
+"Bizi mi sevmemiş? Biz hiç konuşamadık ki!"
+]
+]
+},
+"13": {
+"segs": [
+[
+"annoyed",
+"Tamam, şimdi söylüyorum. Her şeyi söylüyorum!"
+]
+]
+}
+}
+}

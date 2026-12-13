@@ -1,0 +1,112 @@
+{
+"ep": "r3_friends_s07",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"{name}, uyandırdım mı? Çok özür dilerim."
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Önemli değil. Ne oldu, sesin kötü geliyor."
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Ayrıldık. Bu akşam her şey bitti."
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Ciddi misin? Ne oldu, anlat bana."
+]
+]
+},
+"5": {
+"segs": [
+[
+"sad",
+"\"Sen çok iyisin ama\" dedi. Biliyorsun o cümleyi."
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Biliyorum. En kötü cümle o."
+]
+]
+},
+"7": {
+"segs": [
+[
+"sad",
+"Ben ne yanlış yaptım, bilmiyorum ki. Kalbimi kırdı."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Hiçbir şey yapmadın. Sen onu hiç incitmedin ki."
+]
+]
+},
+"9": {
+"segs": [
+[
+"annoyed",
+"Bir de pizzamı yedi giderken. Son dilimi!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"tsukkomi",
+"Yok artık! Ayrılıp bir de pizzanı mı yedi?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Evet! Şimdi en çok buna kızıyorum galiba."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Tamam, kalk. Yarım saate oradayım, pizzayla."
+]
+]
+},
+"13": {
+"segs": [
+[
+"amused",
+"Gece üçte mi? Sen delisin. Büyük boy olsun."
+]
+]
+}
+}
+}

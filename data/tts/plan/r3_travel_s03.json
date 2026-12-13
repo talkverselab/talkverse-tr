@@ -1,0 +1,104 @@
+{
+"ep": "r3_travel_s03",
+"cast": {
+"B": "teyze"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Günaydın kuzum! İyi uyudun mu?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Günaydın. Çok iyi uyudum, yatak çok rahattı."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Hadi otur, kahvaltı hazır. Her şey bahçeden, ağaçtan."
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Bu kadar şeyi tek başınıza mı hazırladınız?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Elli yıldır hazırlıyorum. Yumurta bizim tavuklardan, bal bizim arılardan."
+]
+]
+},
+"6": {
+"segs": [
+[
+"excited",
+"Elinize sağlık. Hayatımda yediğim en güzel bal."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Afiyet olsun. Sen nereden geliyorsun bu arada?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Çok uzaktan. Uçakla on iki saat sürüyor."
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"On iki saat mi? Annen seni çok özlemiştir."
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"Evet… Ben de onu çok özledim aslında."
+]
+]
+},
+"11": {
+"segs": [
+[
+"gentle",
+"Gel, bir fotoğraf çekelim. Annene gönder."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Çok sevinir. \"Türkiye'de bir annem daha var\" yazarım."
+]
+]
+}
+}
+}

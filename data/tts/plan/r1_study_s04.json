@@ -1,0 +1,72 @@
+{
+"ep": "r1_study_s04",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"neutral",
+"Zeynep, burası boş mu?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Boş. Gel, otur."
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Bir su alacağım. Yerime bakar mısın?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Olur. Ama çabuk gel."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Beş dakika. Sana da alayım mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Kahve olsun. Şekersiz."
+]
+]
+},
+"7": {
+"segs": [
+[
+"excited",
+"Tamam. Bekle, hemen geliyorum!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"tsukkomi",
+"Hey! Burası kütüphane, sessiz ol!"
+]
+]
+}
+}
+}

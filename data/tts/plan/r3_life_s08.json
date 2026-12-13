@@ -1,0 +1,104 @@
+{
+"ep": "r3_life_s08",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"{name}, bir ricam olacak. Müsait misiniz?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Tabii, buyurun. Bir şey mi oldu?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Üç günlüğüne Ankara'ya gidiyorum. Kedim yalnız kalacak, endişem bu."
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Ben bakarım, hiç merak etmeyin."
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Çok sağ olun! İşte anahtar. Günde iki kere mama, bir kere süt."
+]
+]
+},
+"6": {
+"segs": [
+[
+"polite",
+"Tamam. Başka dikkat etmem gereken bir nokta var mı?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"worried",
+"Kapıyı kilitlemeyi unutmayın, hemen kaçar."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Anladım. Adı neydi bu arada?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"Paşa. Ama sadece \"Paşam\" derseniz gelir."
+]
+]
+},
+"10": {
+"segs": [
+[
+"surprised",
+"Paşam mı? Kedinize böyle mi diyorsunuz?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Evin sahibi o. Ben sadece kirayı ödüyorum."
+]
+]
+},
+"12": {
+"segs": [
+[
+"amused",
+"Öldüm! Tamam, Paşa'ya iyi bakacağım."
+]
+]
+}
+}
+}

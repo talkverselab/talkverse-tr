@@ -1,0 +1,112 @@
+{
+"ep": "r3_travel_s04",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"İyi günler. Cüzdanımı kaybettim, ne yapmam lazım?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Geçmiş olsun. Nerede kaybettiniz, biliyor musunuz?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Tramvayda galiba. İndiğimde cebimde yoktu."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Saat kaçta oldu bu? Hangi durakta indiniz?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Bir saat önce, Sultanahmet'te indim."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Cüzdanın içinde ne vardı? Değerli eşya var mıydı?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"sad",
+"Biraz para, bir banka kartı ve öğrenci kimliğim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Pasaportunuz da içinde miydi?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Hayır, çok şükür o otelde."
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Cüzdan kahverengi mi? İçinde bir kedi fotoğrafı var mı?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Evet! Siz nereden biliyorsunuz?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"cheerful",
+"Yarım saat önce bir teyze getirdi. Buyurun."
+]
+]
+},
+"13": {
+"segs": [
+[
+"excited",
+"İnanamıyorum! Parası bile duruyor. Minnettarım, o teyzeyi bulmam lazım!"
+]
+]
+}
+}
+}

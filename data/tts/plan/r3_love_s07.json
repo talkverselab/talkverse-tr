@@ -1,0 +1,120 @@
+{
+"ep": "r3_love_s07",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"shy",
+"Uyudun mu?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"stiff",
+"Hayır. Sen neden uyumadın?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Uyuyamıyorum. Bugünü düşünüyorum."
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Ben de. Çok kötü şeyler söyledik."
+]
+]
+},
+"5": {
+"segs": [
+[
+"sad",
+"En kötüsünü ben söyledim. Özür dilerim."
+]
+]
+},
+"6": {
+"segs": [
+[
+"sad",
+"Ben de bağırdım. Bağırmamam gerekiyordu, niyetim o değildi."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Haklıydın ama. Yine geç kaldım, yine haber vermedim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Kızdığım geç kalman değildi aslında."
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Neydi peki? Söyle, bilmek istiyorum."
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"Korktum. Sana bir şey oldu sandım."
+]
+]
+},
+"11": {
+"segs": [
+[
+"sad",
+"Bunu hiç düşünmemiştim. Kusura bakma, gerçekten."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Bir dahaki sefere sadece \"geliyorum\" yaz. Yeter."
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Yazarım. Şimdi yazayım mı? Kapının önündeyim."
+]
+]
+},
+"14": {
+"segs": [
+[
+"surprised",
+"Ne? Gece yarısı mı? Dur, açıyorum!"
+]
+]
+}
+}
+}

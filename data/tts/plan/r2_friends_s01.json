@@ -1,0 +1,88 @@
+{
+"ep": "r2_friends_s01",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"shy",
+"Selam {name}. Naber?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Can?! Sen kayıp değil miydin?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"flustered",
+"Yaşıyorum ya. Kusura bakma, yazamadım."
+]
+]
+},
+"4": {
+"segs": [
+[
+"annoyed",
+"İki ay oldu! İki ay!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"sad",
+"Biliyorum. Uzun hikâye, hiç sorma."
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Ne oldu? İyi misin?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"flustered",
+"İyiyim. Telefonum gemiden denize düştü."
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Denize mi? İki ay telefonsuz mu kaldın?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Aslında çok güzeldi. Ama seni özledim."
+]
+]
+},
+"10": {
+"segs": [
+[
+"teasing",
+"Ben de. Ama bir çay borcun var!"
+]
+]
+}
+}
+}

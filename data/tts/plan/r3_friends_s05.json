@@ -1,0 +1,112 @@
+{
+"ep": "r3_friends_s05",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"Uyumadın mı hâlâ? Saat iki oldu."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Uyku tutmadı. Sana bir şey sorabilir miyim?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Sor tabii. Gece soruları en güzelidir."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Sen nasıl birinden hoşlanırsın?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Zor soru. Beni güldüren, zeki biri olsun yeter."
+]
+]
+},
+"6": {
+"segs": [
+[
+"surprised",
+"Sadece bu mu? Boy, saç, hiçbir şey?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Onlar önemli değil. Peki sen?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Ben sessiz, düzgün insanları severim. Az ama doğru konuşan."
+]
+]
+},
+"9": {
+"segs": [
+[
+"teasing",
+"Yani benim tam tersim. Ben çok konuşurum."
+]
+]
+},
+"10": {
+"segs": [
+[
+"gentle",
+"Ama sen konuşunca herkes susuyor, dinliyor."
+]
+]
+},
+"11": {
+"segs": [
+[
+"shy",
+"Bu iltifat mıydı? Gece gece?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"Bilmem, sen karar ver. Ben uyuyorum."
+]
+]
+},
+"13": {
+"segs": [
+[
+"flustered",
+"Olmaz! Şimdi ben uyuyamam işte."
+]
+]
+}
+}
+}

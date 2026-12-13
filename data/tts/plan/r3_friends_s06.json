@@ -1,0 +1,112 @@
+{
+"ep": "r3_friends_s06",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Emre, biraz yavaş sürer misin?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Yavaş sürüyorum ya. Daha seksen bile değil."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"Burası şehir içi! Hız sınırı elli."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Herkes böyle sürüyor. Bak, kimse elli gitmiyor."
+]
+]
+},
+"5": {
+"segs": [
+[
+"annoyed",
+"Herkes yanlış yapıyorsa sen de mi yapacaksın?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"Tamam, tamam. Annem gibi uyarıyorsun beni."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shout",
+"Annen haklıymış. Dikkat et, kedi!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"flustered",
+"Gördüm, gördüm! Bak, durdum."
+]
+]
+},
+"9": {
+"segs": [
+[
+"worried",
+"Kalbim duracaktı. Elim hâlâ titriyor, çok gerginim."
+]
+]
+},
+"10": {
+"segs": [
+[
+"gentle",
+"Özür dilerim. Gerçekten korktun mu?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"sad",
+"Çok korktum. Seni kaybetmek istemiyorum, aptal."
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Tamam. Bundan sonra elli. Söz veriyorum."
+]
+]
+},
+"13": {
+"segs": [
+[
+"teasing",
+"Kırk olsun. Kedi için de on."
+]
+]
+}
+}
+}

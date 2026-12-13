@@ -1,0 +1,72 @@
+{
+"ep": "r1_work_s01",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Günaydın! Yeni gelen sen misin?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Günaydın. Evet, ben {name}."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Ben Emre. Hoş geldin!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"polite",
+"Hoş bulduk. Masam hangisi?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Şu, pencerenin yanı. En güzel yer."
+]
+]
+},
+"6": {
+"segs": [
+[
+"excited",
+"Gerçekten mi? Çok şanslıyım!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"teasing",
+"Kahve makinesi de yanında. Yani herkes gelir."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Olsun. Oturup herkesle tanışırım!"
+]
+]
+}
+}
+}

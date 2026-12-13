@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s09",
+"cast": {
+"B": "waiter"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Buyurun, mercimek çorbanız."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Pardon, ben tavuk istedim."
+]
+]
+},
+"3": {
+"segs": [
+[
+"surprised",
+"Öyle mi? Bir dakika, kontrol edeyim."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Tamam, sorun yok."
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Haklısınız, kusura bakmayın. Hemen getiriyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Önemli değil. Çorba da güzel kokuyor!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"O zaman çorba bizden olsun."
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Vay! O zaman hep yanlış getirin!"
+]
+]
+}
+}
+}

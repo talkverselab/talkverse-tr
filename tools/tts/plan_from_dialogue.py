@@ -9,7 +9,12 @@ ONES = ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'do
 TENS = ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan']
 EMOJI = re.compile(r'[\U0001F000-\U0001FFFF☀-➿️‍]')
 CAST = {'Elif': 'elif', 'Can': 'can', 'Zeynep': 'zeynep', 'Emre': 'emre', 'Garson': 'waiter', 'Satıcı': 'vendor', 'Simitçi': 'vendor', 'Bakkal': 'vendor',
-        'Taksici': 'taxi', 'Teyze': 'teyze', 'Müdür': 'boss', 'Hoca': 'hoca', 'Resepsiyon': 'staff', 'Anne': 'mom', 'Baba': 'dad', 'Anons': 'announce'}
+        'Taksici': 'taxi', 'Teyze': 'teyze', 'Müdür': 'boss', 'Hoca': 'hoca', 'Resepsiyon': 'staff', 'Anne': 'mom', 'Baba': 'dad', 'Anons': 'announce',
+        # 12-13 새 회화 110편의 이름표(문법 세션 VoxCPM2 준비) — 성별 단서가 없는 직업명은 흔한 쪽으로, 편마다 다르면 계획의 cast 를 고친다
+        'Deniz': 'woman_y', 'Fırıncı': 'man_m', 'Kasiyer': 'woman_y', 'Eczacı': 'woman_m', 'Komşu': 'woman_m', 'Ev sahibi': 'man_m', 'Kurye': 'man_y',
+        'Kuaför': 'woman_m', 'Pazarcı': 'vendor', 'Öğretmen': 'woman_m', 'Görevli': 'staff', 'Yoldan geçen': 'man_m', 'Resepsiyonist': 'staff', 'Yolcu': 'woman_y',
+        'Gişe görevlisi': 'staff', 'Emlakçı': 'man_m', 'Usta': 'man_m', 'Sekreter': 'staff', 'Memur': 'man_m', 'Rehber': 'man_y', 'Berber': 'man_m', 'Amca': 'man_o',
+        'Nakliyeci': 'man_m', 'Müşteri temsilcisi': 'staff', 'Doktor': 'woman_m', 'Polis': 'man_m'}
 
 
 def num(n):

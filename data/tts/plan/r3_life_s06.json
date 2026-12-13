@@ -1,0 +1,104 @@
+{
+"ep": "r3_life_s06",
+"cast": {
+"B": "vendor"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba, ilandaki kamera için yazmıştım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Evet, hoş geldiniz. Buyurun, kamera bu."
+]
+]
+},
+"3": {
+"segs": [
+[
+"stiff",
+"Ama bu, ilandaki görüntüden çok farklı."
+]
+]
+},
+"4": {
+"segs": [
+[
+"flustered",
+"Nasıl farklı? Aynı model, aynı renk."
+]
+]
+},
+"5": {
+"segs": [
+[
+"annoyed",
+"İlanda çizik yoktu. Burada üç tane var."
+]
+]
+},
+"6": {
+"segs": [
+[
+"stiff",
+"Onlar çok küçük. Çalışmasına engel değil."
+]
+]
+},
+"7": {
+"segs": [
+[
+"stiff",
+"Olabilir ama fiyat çiziksiz fiyatıydı, değeri bu değil."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Şey… O fotoğraf geçen seneden kalmıştı."
+]
+]
+},
+"9": {
+"segs": [
+[
+"teasing",
+"Anladım. O zaman fiyatı da geçen seneye göre konuşalım."
+]
+]
+},
+"10": {
+"segs": [
+[
+"surprised",
+"Nasıl yani? İndirim mi istiyorsunuz?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Çizik başına beş yüz lira. Bence adil."
+]
+]
+},
+"12": {
+"segs": [
+[
+"amused",
+"Tamam, anlaştık. Bir dahaki ilana yeni fotoğraf koyarım."
+]
+]
+}
+}
+}

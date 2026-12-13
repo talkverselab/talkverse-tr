@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s08",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz. Nasıl keselim?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Az lütfen. Sadece uçlardan."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Tamam, az. İki parmak mı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Yok, bir parmak. Çok az."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Anladım. Siz rahat olun."
+]
+]
+},
+"6": {
+"segs": [
+[
+"shout",
+"Bir dakika! Çok oldu!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Merak etmeyin, çok güzel olacak."
+]
+]
+},
+"8": {
+"segs": [
+[
+"worried",
+"İnşallah…"
+]
+]
+}
+}
+}

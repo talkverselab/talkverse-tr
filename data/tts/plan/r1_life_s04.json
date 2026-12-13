@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s04",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Merhaba. Biraz hastayım galiba."
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Geçmiş olsun. Neyiniz var?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Başım ağrıyor. Boğazım da."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Ateşiniz var mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"worried",
+"Bilmiyorum. Ama çok üşüyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Bu ilaç iyi gelir. Bunu suyla için."
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Tamam, anladım. Ne kadar?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Seksen lira. Umarım çabuk iyileşirsiniz!"
+]
+]
+}
+}
+}

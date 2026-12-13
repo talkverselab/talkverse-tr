@@ -1,0 +1,88 @@
+{
+"ep": "r2_life_s02",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Merhaba usta, çamaşır makinem bozuldu."
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"Geçmiş olsun. Ne oldu tam olarak?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Su geliyor ama makine dönmüyor. Çözemedim."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Ses var mı? Tuhaf bir ses?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Evet, \"tak tak\" diye bir ses."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Anladım. Yarın sabah uğrayabilirim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Yarın mı? İçinde ıslak çamaşır var!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"worried",
+"O zaman kapağı açmayın, su akar."
+]
+]
+},
+"9": {
+"segs": [
+[
+"flustered",
+"Eyvah! Ben az önce açtım. Her yer su içinde!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Tamam, bir saate oradayım. Sakın dokunmayın!"
+]
+]
+}
+}
+}

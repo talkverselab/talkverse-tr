@@ -1,0 +1,88 @@
+{
+"ep": "r2_life_s05",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"İyi günler. Hesap açmak istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Tabii. Kimliğiniz yanınızda mı?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Pasaportum var. Bu belge uygun mu?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Pasaport tamam. Bir de vergi numarası lazım."
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Pardon, anlamadım. Vergi ne demek?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Devlete ödenen para. Bilgileri internetten alabilirsiniz."
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Şimdi telefondan alabilir miyim?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Olur, ben hallederim. Telefonu verin."
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Çok naziksiniz. Ekran kırık, kusura bakmayın."
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Önemli değil. Benimki daha berbat!"
+]
+]
+}
+}
+}

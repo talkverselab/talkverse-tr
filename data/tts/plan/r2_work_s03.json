@@ -1,0 +1,88 @@
+{
+"ep": "r2_work_s03",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"Mesai bitti sonunda. Bugün çok yoğunduk."
+]
+]
+},
+"2": {
+"segs": [
+[
+"sad",
+"Ben de. Bugün hiç oturmadım, bacaklarım ağrıyor."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Bir çay içelim mi? Köşede güzel bir yer var."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Olur ama uzun kalamam."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Neden? Bir planın mı var?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Yok, sadece erken yatıp dinleneceğim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Yarım saat, söz. Çay benden, keyfimiz yerine gelsin."
+]
+]
+},
+"8": {
+"segs": [
+[
+"teasing",
+"Senden mi? Hayırdır, bir şey mi oldu?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Yarın izin alacağım. Yerime sen bakar mısın?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Biliyordum! Tamam ama tatlı da ısmarla."
+]
+]
+}
+}
+}

@@ -1,0 +1,88 @@
+{
+"ep": "r2_love_s02",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"annoyed",
+"Emre, yine yirmi dakika geç kaldın."
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Biliyorum, kusura bakma. Trafik vardı."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"Her seferinde trafik var zaten."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Haklısın. Bu sefer başka bir şey oldu."
+]
+]
+},
+"5": {
+"segs": [
+[
+"stiff",
+"Ne oldu? Dinliyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Çiçekçide bekledim. Sıra çok uzundu."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Çiçekçi mi? Niçin çiçekçi?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Bunlar senin için. Bugün tanışalı altı ay oldu."
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Sen bunu hatırladın mı? Ben unutmuşum, çok üzüldüm."
+]
+]
+},
+"10": {
+"segs": [
+[
+"teasing",
+"Olsun. O zaman bir dahaki sefere sen geç kal."
+]
+]
+}
+}
+}

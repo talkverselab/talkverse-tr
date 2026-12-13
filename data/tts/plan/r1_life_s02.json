@@ -1,0 +1,64 @@
+{
+"ep": "r1_life_s02",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Günaydın! İki simit lütfen."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Günaydın. Sıcak mı olsun?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Evet, sıcak olsun lütfen."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Buyurun. Başka bir şey?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Yok, sağ olun. İki yüz lira mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"amused",
+"Yok artık! Yirmi lira."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Oh, çok şükür!"
+]
+]
+}
+}
+}

@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s02",
+"cast": {
+"B": "taxi"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Taksim'e gider misiniz?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Tabii, buyurun. Aceleniz var mı?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Yok, yavaş gidelim lütfen."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Tamam. Ama yolumuz uzun, trafik var."
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Ne kadar tutar, sizce?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Üç yüz lira falan. Taksimetre açık."
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Tamam. Şurada inebilir miyim?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Daha gelmedik! Birkaç dakika daha."
+]
+]
+}
+}
+}

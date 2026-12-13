@@ -1,0 +1,88 @@
+{
+"ep": "r2_friends_s03",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Bu akşam maç var. Kim kazanır sence?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Bilmem ki. Futbola pek ilgim yok."
+]
+]
+},
+"3": {
+"segs": [
+[
+"teasing",
+"Olsun, bir takım seç. Sarı mı, siyah mı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Siyah olsun. Rengi güzel."
+]
+]
+},
+"5": {
+"segs": [
+[
+"excited",
+"Tamam, ben sarıyım. İddiaya var mısın?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"excited",
+"Varım! Kaybeden yemek ısmarlar."
+]
+]
+},
+"7": {
+"segs": [
+[
+"teasing",
+"Anlaştık. Hazırlan, cüzdanını getir."
+]
+]
+},
+"8": {
+"segs": [
+[
+"worried",
+"Dur, bir şey sorayım. Siyahlar iyi mi?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"On maçtır kazanamıyorlar. Başarılar sana!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"shout",
+"Yok artık! Bana neden söylemedin?"
+]
+]
+}
+}
+}

@@ -1,0 +1,72 @@
+{
+"ep": "r1_love_s01",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"{name}, ne yapıyorsun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Türkçe çalışıyorum. Sen?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Hiç. Seni düşünüyorum."
+]
+]
+},
+"4": {
+"segs": [
+[
+"flustered",
+"Şey… Ne dedin?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"shy",
+"Yok bir şey. Sesini duymak istiyorum."
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Şimdi mi? Türkçem kötü ama."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Olsun. Sadece \"merhaba\" de."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Tamam… Arıyorum."
+]
+]
+}
+}
+}

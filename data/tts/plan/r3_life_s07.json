@@ -1,0 +1,104 @@
+{
+"ep": "r3_life_s07",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Evet, bitti! Aynaya bakabilirsiniz artık."
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Bu… Bu benim istediğim saç değil ki."
+]
+]
+},
+"3": {
+"segs": [
+[
+"flustered",
+"Nasıl değil? Fotoğraftakinin aynısını yaptım."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shout",
+"Fotoğrafta saç omuza geliyordu. Bu kulağımda!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"stiff",
+"Yüzünüze böylesi daha çok yakışıyor, daha çekici."
+]
+]
+},
+"6": {
+"segs": [
+[
+"annoyed",
+"Ben sadece uçlarından alın demiştim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"flustered",
+"Uçları çok yıpranmıştı. Almak zorunda kaldım."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shout",
+"On beş santim mi yıpranmıştı? Yok artık!"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Saç uzar, merak etmeyin. Yaklaşık iki aya eski hâline gelir."
+]
+]
+},
+"10": {
+"segs": [
+[
+"sad",
+"İki ay mı? Yarın iş görüşmem var benim!"
+]
+]
+},
+"11": {
+"segs": [
+[
+"cheerful",
+"O zaman çok iyi oldu. Bu tarz ciddi gösteriyor."
+]
+]
+},
+"12": {
+"segs": [
+[
+"sad",
+"Neyse, olan oldu. Alışırım ama önce biraz ağlayacağım."
+]
+]
+}
+}
+}

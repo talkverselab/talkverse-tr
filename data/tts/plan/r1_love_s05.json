@@ -1,0 +1,72 @@
+{
+"ep": "r1_love_s05",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"Geç oldu. İyi geceler, Elif."
+]
+]
+},
+"2": {
+"segs": [
+[
+"gentle",
+"İyi geceler! Tatlı rüyalar."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Sana da. Artık uyumalıyım."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Tamam. Dur, bir şey soracağım."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Buyur?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Yok, yarın sorarım. İyi geceler."
+]
+]
+},
+"7": {
+"segs": [
+[
+"tsukkomi",
+"Olmaz! Meraktan uyuyamam şimdi."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Ben de uyuyamıyorum zaten."
+]
+]
+}
+}
+}

@@ -1,0 +1,72 @@
+{
+"ep": "r1_friends_s02",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"surprised",
+"{name}? Sen misin?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"excited",
+"Evet, benim! Elif?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"excited",
+"Evet! Vay, sonunda tanıştık!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Fotoğraftan farklısın."
+]
+]
+},
+"5": {
+"segs": [
+[
+"teasing",
+"Nasıl yani? İyi mi, kötü mü?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"İyi, iyi! Daha güzelsin."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Hadi ya! Türkçen çok iyi olmuş."
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Bunu dün ezberledim."
+]
+]
+}
+}
+}

@@ -1,0 +1,120 @@
+{
+"ep": "r3_culture_s05",
+"cast": {
+"B": "teyze"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Çayın bitmiş evladım. Dur, tazeleyeyim."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Çok sağ olun teyze, bu kadar yeter."
+]
+]
+},
+"3": {
+"segs": [
+[
+"tsukkomi",
+"Yeter mi? Daha iki bardak içtin."
+]
+]
+},
+"4": {
+"segs": [
+[
+"amused",
+"Aslında dört oldu. Ben saydım."
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Dört bardak çay mı olur? Hani çayı severdin?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"Tamam, son bir bardak. Ama gerçekten son."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Tabii tabii, son. Yanına kurabiye de al."
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Teyze, bardağım yine doldu. Ne zaman doldurdunuz?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"teasing",
+"Ben bir şey yapmadım. Çaydanlık kendi kendine doldurdu."
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"Bunu nasıl durduracağım? Bir işaret var mı?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"gentle",
+"Kaşığı bardağın üstüne koyarsan anlarım."
+]
+]
+},
+"12": {
+"segs": [
+[
+"tsukkomi",
+"Bunu iki saat önce söyleseydiniz keşke!"
+]
+]
+},
+"13": {
+"segs": [
+[
+"gentle",
+"Söyleseydim gidecektin. Seninle konuşmak çok güzel, huzur veriyor."
+]
+]
+},
+"14": {
+"segs": [
+[
+"gentle",
+"O zaman kaşık biraz daha beklesin."
+]
+]
+}
+}
+}

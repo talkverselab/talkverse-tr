@@ -1,0 +1,72 @@
+{
+"ep": "r1_love_s04",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"sad",
+"Evim burası. Geldik."
+]
+]
+},
+"2": {
+"segs": [
+[
+"sad",
+"Çok çabuk geldik. Güzel zaman geçirdik."
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Evet… Yol kısaydı."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Bir tur daha atalım mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Olur. Ama bu sefer yavaş yürüyelim."
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"En yavaş ben yürürüm."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Hadi ya! Sen hep koşuyorsun."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Bugün koşmak istemiyorum."
+]
+]
+}
+}
+}

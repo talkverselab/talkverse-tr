@@ -1,0 +1,72 @@
+{
+"ep": "r1_love_s06",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"Şemsiyen yok mu?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"sad",
+"Yok. Evde unuttum."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Gel, şemsiyem ikimize yeter."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Küçük ama. İkimiz sığmayız."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Sığarız. Biraz yaklaş."
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Böyle mi?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Biraz daha. Omzun ıslanıyor."
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Senin omzun da ıslak. Bırak, yürüyelim."
+]
+]
+}
+}
+}

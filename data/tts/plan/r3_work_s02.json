@@ -1,0 +1,112 @@
+{
+"ep": "r3_work_s02",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"neutral",
+"Bence bu planı olduğu gibi onaylayalım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Affedersiniz, bir şey ekleyebilir miyim?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Tabii {name}, buyur. Seni dinliyoruz."
+]
+]
+},
+"4": {
+"segs": [
+[
+"polite",
+"Plan güzel ama tarih bana biraz erken geliyor."
+]
+]
+},
+"5": {
+"segs": [
+[
+"stiff",
+"Neden öyle düşünüyorsun? Üç haftamız var."
+]
+]
+},
+"6": {
+"segs": [
+[
+"polite",
+"Geçen sefer de üç hafta demiştik. Beş hafta sürdü."
+]
+]
+},
+"7": {
+"segs": [
+[
+"stiff",
+"O başkaydı. Müşteri sürekli fikir değiştirdi."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Bu müşteri de aynı müşteri ama."
+]
+]
+},
+"9": {
+"segs": [
+[
+"flustered",
+"Haklısın… Bunu ben nasıl unuttum?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"polite",
+"O yüzden bir hafta ekleyelim diyorum. Sadece bir hafta."
+]
+]
+},
+"11": {
+"segs": [
+[
+"gentle",
+"Tamam, dört hafta yapalım. İyi ki söyledin."
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"Sağ olun. Söylemeden önce çok düşündüm aslında."
+]
+]
+},
+"13": {
+"segs": [
+[
+"cheerful",
+"Bir dahaki sefere düşünme, direkt söyle. Düşüncen değerli."
+]
+]
+}
+}
+}

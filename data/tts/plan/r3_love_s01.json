@@ -1,0 +1,120 @@
+{
+"ep": "r3_love_s01",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"shy",
+"Elif, sana bir şey söylemek istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Dur, önce ben söyleyeyim. Çok önemli."
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Tamam, sen söyle. Ben beklerim."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Geçen hafta bana bir iş teklifi geldi."
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Bu harika bir haber! Neden üzgünsün?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"sad",
+"Çünkü iş Ankara'da. Oraya yerleşmem gerekiyor."
+]
+]
+},
+"7": {
+"segs": [
+[
+"sad",
+"Anladım… Peki ne cevap verdin?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Daha vermedim. Önce seninle konuşmak istedim."
+]
+]
+},
+"9": {
+"segs": [
+[
+"surprised",
+"Benimle mi? Neden benimle?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Çünkü gidersem en çok seni özleyeceğim."
+]
+]
+},
+"11": {
+"segs": [
+[
+"shy",
+"Ben de tam bunu söyleyecektim sana."
+]
+]
+},
+"12": {
+"segs": [
+[
+"teasing",
+"Hangisini? Özlemek kısmını mı?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Gitme kısmını. Yani… gitme demek istiyordum."
+]
+]
+},
+"14": {
+"segs": [
+[
+"gentle",
+"O zaman cevabım belli oldu galiba."
+]
+]
+}
+}
+}

@@ -1,0 +1,72 @@
+{
+"ep": "r1_friends_s01",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Merhaba! Ben {name}. Türkçe öğreniyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Selam {name}! Hoş geldin."
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Hoş bulduk! Yavaş yazıyorum, kusura bakma."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"Sorun yok ya. Ben de {lang} öğreniyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"surprised",
+"Gerçekten mi? Neden?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"shy",
+"Dizi izliyorum. Çok izliyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"excited",
+"O zaman birlikte çalışalım!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Anlaştık! Yarın da yaz, tamam mı?"
+]
+]
+}
+}
+}

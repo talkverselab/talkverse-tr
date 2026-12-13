@@ -1,0 +1,96 @@
+{
+"ep": "r2_study_s02",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"neutral",
+"Sunum için görev dağıtalım. Kim neyle ilgilenecek?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Ben slaytları ve resimleri hazırlayabilirim."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Güzel. Peki kim konuşacak?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Sen konuş. Türkçem yetmez benim."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Yok ya, yeter. Yeterince güzel konuşuyorsun."
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Herkesin önünde heyecan yapıyorum ama."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Ben de heyecanlanıyorum. Yarı yarıya yapalım mı?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Olur. Ben ilk iki dakikayı alayım."
+]
+]
+},
+"9": {
+"segs": [
+[
+"teasing",
+"Anlaştık. Bu arada hoca seni seçti zaten."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shout",
+"Ne? Neden şimdi söylüyorsun?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Kaçmayasın diye. Hadi, çalışalım!"
+]
+]
+}
+}
+}

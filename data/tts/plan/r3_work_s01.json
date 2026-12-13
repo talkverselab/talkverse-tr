@@ -1,0 +1,112 @@
+{
+"ep": "r3_work_s01",
+"cast": {
+"B": "boss"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz {name}. Özgeçmişinizi okudum, eğitiminiz çok ilginç."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Teşekkür ederim. Burada olmak benim için çok önemli."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Size ilk sorum şu: Neden Türkiye?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"İlk geldiğimde sadece üç ay kalacaktım."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Peki ne oldu? Neden kaldınız?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"gentle",
+"İnsanlar çok sıcaktı. Çevrem genişledi, kendimi yabancı gibi hissetmedim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"Güzel. Peki Türkçe toplantılarda zorlanır mısınız?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"polite",
+"Bazen hızlı konuşulunca kaçırıyorum. Ama hemen soruyorum."
+]
+]
+},
+"9": {
+"segs": [
+[
+"neutral",
+"Sormak iyidir. En büyük zayıf yönünüz nedir?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Dürüst olayım mı? Çayı hâlâ şekerli içiyorum."
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Bu ciddi bir sorun! Ekip sizi affetmez."
+]
+]
+},
+"12": {
+"segs": [
+[
+"cheerful",
+"Değiştirmeye hazırım. Ne zaman başlayabilirim?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"cheerful",
+"Pazartesi gelin. İlk çay benden, şekersiz."
+]
+]
+}
+}
+}

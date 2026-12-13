@@ -1,0 +1,72 @@
+{
+"ep": "r1_life_s10",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Can, şarjım bitiyor. Prizi kullanabilir miyim?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Tabii. Şu masanın altında."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Süper! Şarj aletin de var mı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"teasing",
+"Ee, senin yok mu?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"flustered",
+"Evde kaldı. Kurtar beni, lütfen!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"teasing",
+"Tamam ama bir şartım var."
+]
+]
+},
+"7": {
+"segs": [
+[
+"worried",
+"Ne? Hayırdır?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Bir çay daha iç. Şaka şaka!"
+]
+]
+}
+}
+}

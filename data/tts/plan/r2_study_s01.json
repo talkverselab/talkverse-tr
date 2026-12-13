@@ -1,0 +1,96 @@
+{
+"ep": "r2_study_s01",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Zeynep, yarın sınav var. Hiç çalışmadım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Ben de. Bu gece okulun kütüphanesinde çalışalım mı?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Olur. Kaç konu var toplam?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"On iki. Ama ilk altısı basit."
+]
+]
+},
+"5": {
+"segs": [
+[
+"shout",
+"On iki mi? Bir gecede bitmez ki!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Biter, biter. Kahve var, çikolata var."
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"Tamam. Önce hangisinden başlıyoruz?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Dur, bir şey fark ettim. Sınav yarın değil."
+]
+]
+},
+"9": {
+"segs": [
+[
+"surprised",
+"Nasıl yani? Ne zaman?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Haftaya. Tarihi yanlış okumuşuz."
+]
+]
+},
+"11": {
+"segs": [
+[
+"excited",
+"Çok şükür! O zaman bu gece kutlayalım!"
+]
+]
+}
+}
+}

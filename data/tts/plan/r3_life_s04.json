@@ -1,0 +1,112 @@
+{
+"ep": "r3_life_s04",
+"cast": {
+"B": "woman_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"gentle",
+"Geçmiş olsun. Şikâyetinizi anlatır mısınız?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Bir saattir göğsüm ağrıyor, nefes alamıyorum, bütün vücudum titriyor."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Ağrı nerede tam olarak? Gösterir misiniz?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Tam burada, sol tarafta. Koluma da vuruyor."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Daha önce böyle bir şey oldu mu?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Hayır, ilk defa oluyor. Korkunç bir his."
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Sakin olun, birazdan bakıyoruz. Bugün ne yaptınız?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Hiçbir şey. Sadece arkadaşımın taşınmasına yardım ettim."
+]
+]
+},
+"9": {
+"segs": [
+[
+"neutral",
+"Ağır bir şey kaldırdınız mı peki?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Şey… Bir buzdolabını üç kat taşıdım."
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Tek başınıza mı? Kalbiniz sağlam, kaslarınız ağrıyor."
+]
+]
+},
+"12": {
+"segs": [
+[
+"surprised",
+"Gerçekten mi? Yani ölmüyor muyum?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"tsukkomi",
+"Ölmüyorsunuz. Ama bir daha buzdolabı taşımayın!"
+]
+]
+}
+}
+}

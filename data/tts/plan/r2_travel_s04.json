@@ -1,0 +1,88 @@
+{
+"ep": "r2_travel_s04",
+"cast": {
+"B": "waiter"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"İyi akşamlar. Buranın en güzel yemeği ne?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Hoş geldiniz! Balık taze, bugün geldi."
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Hangi balığı tavsiye edersiniz?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"cheerful",
+"Bence levrek. Izgarada muhteşem olur."
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Tamam, levrek olsun. Yanında ne çeşit salata var?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Yeşil salata, bir de patates. Meze de ister misiniz?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"flustered",
+"Meze ne demek? İlk defa duyuyorum."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Küçük tabaklar. Gelin, dolaptan seçin!"
+]
+]
+},
+"9": {
+"segs": [
+[
+"excited",
+"Vay! Hepsi inanılmaz görünüyor."
+]
+]
+},
+"10": {
+"segs": [
+[
+"teasing",
+"Herkes öyle diyor. Sonra balığa yer kalmıyor, yazık!"
+]
+]
+}
+}
+}

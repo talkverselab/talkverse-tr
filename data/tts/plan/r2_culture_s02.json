@@ -1,0 +1,96 @@
+{
+"ep": "r2_culture_s02",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Yarın bayram. Bizim eve ziyarete geliyorsun, değil mi?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Geliyorum. Ama ne yapacağımı bilmiyorum."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Kolay. Önce büyüklerin elini öpersin. Saygı için."
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Elini mi? Nasıl yani?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Öpüp alnına koyarsın. Bak, böyle."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Tamam. Sonra ne diyorum? Bir örnek ver."
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"\"İyi bayramlar\" dersin. Bu kadar."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Şimdi deneyeyim. Elini ver."
+]
+]
+},
+"9": {
+"segs": [
+[
+"tsukkomi",
+"Bana mı? Ben senden küçüğüm ya!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Olsun, pratik yapıyorum. İyi bayramlar!"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Dedem seni çok sevecek. Hatta harçlık bile verir!"
+]
+]
+}
+}
+}

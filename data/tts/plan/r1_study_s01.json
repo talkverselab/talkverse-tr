@@ -1,0 +1,74 @@
+{
+"ep": "r1_study_s01",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Burası A1 sınıfı mı?",
+"Merhaba. Burası Abir sınıfı mı?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"amused",
+"Yok, burası tasarım sınıfı. Kayboldun mu?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"flustered",
+"Galiba. İlk günüm."
+]
+]
+},
+"4": {
+"segs": [
+[
+"gentle",
+"A1 üst katta. Gel, göstereyim.",
+"Abir üst katta. Gel, göstereyim."
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Çok sağ ol! Adın ne?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Zeynep. Senin?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"{name}. Memnun oldum, Zeynep."
+]
+]
+},
+"8": {
+"segs": [
+[
+"excited",
+"Ben de. Koş, dersin başlıyor!"
+]
+]
+}
+}
+}

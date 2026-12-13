@@ -1,0 +1,72 @@
+{
+"ep": "r1_work_s02",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"{name}, yemeğe gidiyoruz. Geliyor musun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Olur! Nereye gidiyoruz?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Köşedeki lokantaya. Ev yemeği var."
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Harika. Acı var mı? Acı yiyemem."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Merak etme, ben söylerim."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Sağ ol. Bugün ben ısmarlıyorum!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"gentle",
+"Olmaz! İlk gün misafirsin."
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Pekâlâ, o zaman tatlılar benden!"
+]
+]
+}
+}
+}

@@ -1,0 +1,120 @@
+{
+"ep": "r3_culture_s04",
+"cast": {
+"B": "man_o"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Gel bakalım genç, tavla biliyor musun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"shy",
+"Biraz biliyorum amca. Ama çok yavaş oynarım."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Olsun, öğrenirsin. Otur şu sandalyeye, zarları al."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Tamam. Kaybeden ne yapıyor burada?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"amused",
+"Kaybeden çayları ısmarlar. Kural bu."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Anlaştık. İlk zarı ben atıyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"At bakalım. Oo, düşeş! Şanslısın."
+]
+]
+},
+"8": {
+"segs": [
+[
+"flustered",
+"Bu iyi bir şey mi? Bilmiyorum ki."
+]
+]
+},
+"9": {
+"segs": [
+[
+"tsukkomi",
+"En iyisi! Bilmiyorum diyorsun ama yetenek var sende."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Şey… Aslında büyükbabam bana çocukken öğretmişti."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Senin dede nereli? Tavlayı nereden biliyor?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"gentle",
+"Gençken bir Türk arkadaşı varmış. Ondan öğrenmiş."
+]
+]
+},
+"13": {
+"segs": [
+[
+"excited",
+"Vay be! Müthiş! O zaman bu oyun dedeler için."
+]
+]
+},
+"14": {
+"segs": [
+[
+"teasing",
+"Dedeler için! Ama çayları yine siz ısmarlayacaksınız."
+]
+]
+}
+}
+}

@@ -1,0 +1,88 @@
+{
+"ep": "r2_life_s01",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz, buyurun. Daire üçüncü katta."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Teşekkürler. Bu binada asansör var mı?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Maalesef yok. Ama manzara mükemmel!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"polite",
+"Güzelmiş, evet. Kira ne kadar?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Yirmi bin lira. Aidat dahil, bölge çok güvenli."
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Bana biraz pahalı geldi. On sekiz mümkün mü?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Ev sahibine sorayım. Bir dakika bekleyin."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Elbette, bekliyorum. Vaktim var."
+]
+]
+},
+"9": {
+"segs": [
+[
+"neutral",
+"On dokuz diyor. Ama depozito iki kira."
+]
+]
+},
+"10": {
+"segs": [
+[
+"amused",
+"Tamam ama mutfağa yeniden bakayım."
+]
+]
+}
+}
+}

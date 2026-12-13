@@ -1,0 +1,104 @@
+{
+"ep": "r3_life_s05",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"stiff",
+"Sıradaki! Randevu kâğıdınız ve belgeleriniz lütfen."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Buyurun. Pasaport, fotoğraflar, kira sözleşmesi ve diğer dosyalar."
+]
+]
+},
+"3": {
+"segs": [
+[
+"stiff",
+"Sağlık sigortası nerede? Onu göremiyorum."
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Sigorta mı? Listede yazmıyordu ki!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Yeni listede var. Yasa geçen ay değişti."
+]
+]
+},
+"6": {
+"segs": [
+[
+"worried",
+"Peki şimdi ne yapabilirim? Randevuyu üç ay bekledim."
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"Bugün saat beşe kadar getirirseniz kabul ederim."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shout",
+"Beşe kadar mı? Şu an saat üç buçuk!"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Karşıda bir sigorta şirketi var. On dakikada veriyorlar."
+]
+]
+},
+"10": {
+"segs": [
+[
+"tsukkomi",
+"Gerçekten mi? Neden daha önce söylemediniz?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Sormadınız ki. Hadi koşun, sıranız duruyor."
+]
+]
+},
+"12": {
+"segs": [
+[
+"shout",
+"Hemen dönüyorum! Lütfen çaya çıkmayın, gecikmem!"
+]
+]
+}
+}
+}

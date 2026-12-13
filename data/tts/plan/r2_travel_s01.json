@@ -1,0 +1,88 @@
+{
+"ep": "r2_travel_s01",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. Biletimi değiştirmek istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Tabii. Hangi sefer, nereye?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"worried",
+"Saat üçte İzmir'e. Ama yetişemiyorum."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Bir sonraki otobüs beşte. Olur mu?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"cheerful",
+"Olur, harika. Fark var mı?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Yok. Ama yalnızca arka koltuk kaldı."
+]
+]
+},
+"7": {
+"segs": [
+[
+"polite",
+"Sorun yok. Cam kenarı mı? Tercihim o."
+]
+]
+},
+"8": {
+"segs": [
+[
+"amused",
+"Maalesef ortada. İki bebekli ailenin arasında."
+]
+]
+},
+"9": {
+"segs": [
+[
+"shout",
+"Yok artık! Altı saat boyunca böyle mi?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"teasing",
+"Kulaklık da satıyoruz. Muhtemelen lazım olacak!"
+]
+]
+}
+}
+}

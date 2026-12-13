@@ -1,0 +1,64 @@
+{
+"ep": "r1_life_s01",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba, kolay gelsin."
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Sağ olun! Buyurun, ne istersiniz?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"Bir çay lütfen. Şekersiz."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Tamam. Büyük mü, küçük mü?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Küçük olsun. Ne kadar?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"İlk çay bizden. Hoş geldiniz!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"surprised",
+"Gerçekten mi? Artık hep buraya gelirim!"
+]
+]
+}
+}
+}

@@ -1,0 +1,112 @@
+{
+"ep": "r3_love_s02",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"shy",
+"Emre, bir şey sorabilir miyim? Kızmak yok."
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Sor. Neden kızayım ki?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"sad",
+"Son zamanlarda çok az yazıyorsun bana."
+]
+]
+},
+"4": {
+"segs": [
+[
+"flustered",
+"Öyle mi? Fark etmedim, kusura bakma."
+]
+]
+},
+"5": {
+"segs": [
+[
+"sad",
+"Eskiden her sabah \"günaydın\" derdin."
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Haklısın. İşler çok yoğundu, epey yoruldum bu ay."
+]
+]
+},
+"7": {
+"segs": [
+[
+"worried",
+"Sadece iş mi? Başka bir şey yok mu?"
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Ne gibi bir şey? Ne düşünüyorsun?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"sad",
+"Bilmiyorum. Belki sıkıldın benden."
+]
+]
+},
+"10": {
+"segs": [
+[
+"gentle",
+"Senden mi? Asla. Tam tersi aslında."
+]
+]
+},
+"11": {
+"segs": [
+[
+"flustered",
+"Tam tersi ne demek? Anlamadım."
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"Az yazıyorum çünkü yazınca çalışamıyorum. Hep seni düşünüyorum."
+]
+]
+},
+"13": {
+"segs": [
+[
+"shy",
+"Bu çok saçma bir bahane. Ama hoşuma gitti."
+]
+]
+}
+}
+}

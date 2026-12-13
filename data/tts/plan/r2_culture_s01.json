@@ -1,0 +1,96 @@
+{
+"ep": "r2_culture_s01",
+"cast": {
+"B": "teyze"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Hoş geldin evladım! Geç, otur şöyle."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Hoş bulduk teyze. Elinize sağlık, çok güzel kokuyor."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Afiyet olsun. Hadi, tabağını ver."
+]
+]
+},
+"4": {
+"segs": [
+[
+"polite",
+"Az olsun lütfen. Çok yiyemem."
+]
+]
+},
+"5": {
+"segs": [
+[
+"tsukkomi",
+"Az mı? Çok zayıfsın, ye biraz, güçlen!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"excited",
+"Tamam teyze. Mmm, tadı harika!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"cheerful",
+"Beğendin mi? Dur, bir parça daha koyayım."
+]
+]
+},
+"8": {
+"segs": [
+[
+"flustered",
+"Yok, doydum, çok sağ olun!"
+]
+]
+},
+"9": {
+"segs": [
+[
+"teasing",
+"Doymadın, doymadın. Bak, dolma da var."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Dolma mı? Tamam, sadece bir tane…"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Bir tane olmaz! Beş tane koydum."
+]
+]
+}
+}
+}

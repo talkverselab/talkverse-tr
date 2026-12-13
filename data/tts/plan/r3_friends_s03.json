@@ -1,0 +1,104 @@
+{
+"ep": "r3_friends_s03",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Elif, grupta neden cevap vermiyorsun?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"sad",
+"Vermiyorum çünkü herkes bana kızgın."
+]
+]
+},
+"3": {
+"segs": [
+[
+"surprised",
+"Kimse kızgın değil ki. Bu düşünce nereden çıktı?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Dün yazdım, kimse bir şey demedi."
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Ne yazmıştın? Ben görmedim galiba."
+]
+]
+},
+"6": {
+"segs": [
+[
+"sad",
+"\"Cumartesi pikniğe gidelim mi\" diye sordum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Bir dakika, bakıyorum. Elif, o mesaj gitmemiş."
+]
+]
+},
+"8": {
+"segs": [
+[
+"surprised",
+"Nasıl gitmemiş? Ben yazdım, eminim."
+]
+]
+},
+"9": {
+"segs": [
+[
+"amused",
+"Yanında kırmızı işaret var. İnternetin yokmuş."
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"Yok artık! Ben bir gündür herkese küsüm, resmen!"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Kimsenin haberi yok. Hadi şimdi tekrar yaz."
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"Yazdım. Lütfen ilk sen cevap ver, tamam mı?"
+]
+]
+}
+}
+}

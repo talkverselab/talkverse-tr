@@ -1,0 +1,112 @@
+{
+"ep": "r3_study_s03",
+"cast": {
+"B": "zeynep"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Sonunda bitti! Sınav nasıl geçti sence?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"neutral",
+"Fena değildi. Üçüncü soruya ne yazdın?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"B şıkkını işaretledim. Sen ne yaptın?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"surprised",
+"Ben C dedim. B olamaz ki!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"annoyed",
+"Neden olamasın? Kitapta aynen öyle yazıyordu."
+]
+]
+},
+"6": {
+"segs": [
+[
+"stiff",
+"Hayır, kitapta C yazıyordu. Ben dün okudum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"tsukkomi",
+"Ben de bu sabah okudum! Daha yeni."
+]
+]
+},
+"8": {
+"segs": [
+[
+"annoyed",
+"Tamam, kitaba bakalım. Kim haklı görelim."
+]
+]
+},
+"9": {
+"segs": [
+[
+"surprised",
+"Bak, sayfa yüz on iki. Cevap… D mi?"
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"D mi? İkimiz de yanlış yapmışız."
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Yarım saat boşuna kavga ettik yani. Sırf bir soru için."
+]
+]
+},
+"12": {
+"segs": [
+[
+"amused",
+"En azından beraber yanlış yaptık. Bu da bir şey."
+]
+]
+},
+"13": {
+"segs": [
+[
+"teasing",
+"Hadi, dördüncü soruya hiç bakmayalım."
+]
+]
+}
+}
+}

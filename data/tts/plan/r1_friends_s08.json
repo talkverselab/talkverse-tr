@@ -1,0 +1,64 @@
+{
+"ep": "r1_friends_s08",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"{name}, Türkçen çok iyi ya!"
+]
+]
+},
+"2": {
+"segs": [
+[
+"shy",
+"Yok ya, daha çok az biliyorum."
+]
+]
+},
+"3": {
+"segs": [
+[
+"surprised",
+"Ciddi misin? Aksanın bile yok."
+]
+]
+},
+"4": {
+"segs": [
+[
+"shy",
+"Estağfurullah. Sadece çay söylemeyi biliyorum."
+]
+]
+},
+"5": {
+"segs": [
+[
+"amused",
+"Bak, \"estağfurullah\" dedin! Kaç ay oldu?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Üç ay. Yaptığın çayı her gün içiyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Demek öğretmenin benim. Helal olsun bana!"
+]
+]
+}
+}
+}

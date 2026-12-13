@@ -1,0 +1,112 @@
+{
+"ep": "r3_friends_s02",
+"cast": {
+"B": "can"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"stiff",
+"Can, seninle bir şey konuşmam lazım."
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Hayırdır? Yüzün çok ciddi."
+]
+]
+},
+"3": {
+"segs": [
+[
+"shy",
+"Geçen ay sana verdiğim parayı hatırlıyor musun?"
+]
+]
+},
+"4": {
+"segs": [
+[
+"flustered",
+"Hangi para? Aa, o iki bin lira mı?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"shy",
+"Evet. Kusura bakma ama bu ay bana lazım."
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Tabii, haklısın. Ben tamamen unutmuşum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Söylemek çok zordu. Üç gündür düşünüyorum."
+]
+]
+},
+"8": {
+"segs": [
+[
+"gentle",
+"Neden zor olsun? Para senin paran."
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Bilmiyorum, aramız bozulmasın istedim."
+]
+]
+},
+"10": {
+"segs": [
+[
+"cheerful",
+"Bozulmaz ya. Dur, hemen gönderiyorum."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Geldi. Ama Can, sen üç bin göndermişsin."
+]
+]
+},
+"12": {
+"segs": [
+[
+"amused",
+"Bin lirası faiz. Onunla çay ısmarlarsın işte."
+]
+]
+},
+"13": {
+"segs": [
+[
+"amused",
+"Öldüm! Bu parayla sana kahvaltı ısmarlarım!"
+]
+]
+}
+}
+}

@@ -1,0 +1,112 @@
+{
+"ep": "r3_culture_s01",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Cumartesi kuzenimin düğünü var. Sen de davetlisin!"
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Ben mi? Ama onu hiç tanımıyorum ki."
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Önemli değil. Bizde düğüne herkes gelir."
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Peki ne giymem lazım? Ne götürmem lazım?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Şık giyin. Hediye olarak altın ya da para takılır."
+]
+]
+},
+"6": {
+"segs": [
+[
+"surprised",
+"Altın mı? Gerçek altın mı yani?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"Evet, küçük bir tane. Gelinin elbisesine iğneyle takıyorsun."
+]
+]
+},
+"8": {
+"segs": [
+[
+"flustered",
+"Ben mi takacağım? Herkesin önünde mi?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"cheerful",
+"Tabii. Törenden sonra sıraya girersin, tebrik edersin, takarsın."
+]
+]
+},
+"10": {
+"segs": [
+[
+"worried",
+"Ya iğne batarsa? Gelini yaralarsam ne olur?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"amused",
+"Öldüm ya! Kimse gelini yaralamadı bugüne kadar."
+]
+]
+},
+"12": {
+"segs": [
+[
+"shy",
+"İlk ben olabilirim. Pratik yapabilir miyiz?"
+]
+]
+},
+"13": {
+"segs": [
+[
+"teasing",
+"Tamam, gel. Ama benim kazağıma takma, yeni!"
+]
+]
+}
+}
+}

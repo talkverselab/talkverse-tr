@@ -1,0 +1,72 @@
+{
+"ep": "r1_friends_s07",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Elif, seninle fotoğraf çekilmek istiyorum."
+]
+]
+},
+"2": {
+"segs": [
+[
+"flustered",
+"Olur! Dur, saçım kötü."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Yok, çok güzel. Hadi!"
+]
+]
+},
+"4": {
+"segs": [
+[
+"excited",
+"Tamam. Bir, iki, üç!"
+]
+]
+},
+"5": {
+"segs": [
+[
+"sad",
+"Allah'ım, gözlerim kapalı çıktı!"
+]
+]
+},
+"6": {
+"segs": [
+[
+"amused",
+"Öldüm! Bunu kardeşime atıyorum."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shout",
+"Hayır! Bir daha çekelim, lütfen!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"teasing",
+"Olmaz. Bu çok komik!"
+]
+]
+}
+}
+}

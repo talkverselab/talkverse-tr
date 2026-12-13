@@ -1,0 +1,72 @@
+{
+"ep": "r1_friends_s06",
+"cast": {
+"B": "woman_y"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"cheerful",
+"Merhaba! Sen {name} misin?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Evet, merhaba. Sen Deniz'sin, değil mi?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Aynen. Zeynep senden çok bahsediyor."
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Öyle mi? İyi şeyler mi?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"teasing",
+"İyi şeyler. Bir de çok yemek yiyormuşsun."
+]
+]
+},
+"6": {
+"segs": [
+[
+"shout",
+"Yok artık! Zeynep!"
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Şaka şaka. Memnun oldum!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"Ben de. Hadi yemek yiyelim!"
+]
+]
+}
+}
+}

@@ -1,0 +1,96 @@
+{
+"ep": "r2_culture_s03",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Kahven bitti mi? Fincanın ağzını kapat, ters çevir."
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Neden? Ne yapacaksın?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Falına bakacağım. Biraz bekle, soğusun."
+]
+]
+},
+"4": {
+"segs": [
+[
+"teasing",
+"Fal mı? Sen buna inanıyor musun?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"amused",
+"İnanmam ama çok eğlenceli. Aç bakalım."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Tamam, açtım. Ne görüyorsun?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"Bir yol var. Uzun bir yolculuk, başka bir ülke."
+]
+]
+},
+"8": {
+"segs": [
+[
+"excited",
+"Doğru! Başka ne tür şeyler var?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"shy",
+"Bir de kalp var. Yani aşk var."
+]
+]
+},
+"10": {
+"segs": [
+[
+"teasing",
+"Kim acaba? Adı yazıyor mu?"
+]
+]
+},
+"11": {
+"segs": [
+[
+"flustered",
+"Şey… Burası biraz karışık. Neyse!"
+]
+]
+}
+}
+}

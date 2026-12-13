@@ -1,0 +1,72 @@
+{
+"ep": "r1_travel_s05",
+"cast": {
+"B": "staff"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"İyi akşamlar. Rezervasyonum var."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz. Adınız nedir?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"polite",
+"{name}. İki gece kalacağım."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Tamam, buldum. Odanız üçüncü katta bulunuyor."
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Teşekkürler. Wifi şifresi ne?"
+]
+]
+},
+"6": {
+"segs": [
+[
+"neutral",
+"Şifre: çayseverim. Odanın içinde de yazıyor."
+]
+]
+},
+"7": {
+"segs": [
+[
+"amused",
+"Çay… severim? Ben de severim!"
+]
+]
+},
+"8": {
+"segs": [
+[
+"cheerful",
+"O zaman bir çay ikram edelim!"
+]
+]
+}
+}
+}

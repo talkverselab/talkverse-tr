@@ -1,0 +1,72 @@
+{
+"ep": "r1_love_s02",
+"cast": {
+"B": "emre"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Pardon, bu kitap senin mi?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"cheerful",
+"Evet, benim. Sağ ol!"
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Türkçe öğreniyorsun demek."
+]
+]
+},
+"4": {
+"segs": [
+[
+"sad",
+"Evet ama çok zor."
+]
+]
+},
+"5": {
+"segs": [
+[
+"gentle",
+"Eğer istersen yardım ederim."
+]
+]
+},
+"6": {
+"segs": [
+[
+"surprised",
+"Gerçekten mi? Nasıl?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"teasing",
+"Numaranı ver. Her gün bir kelime yazarım."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shy",
+"Bir kelime mi? Tamam… yaz bakalım."
+]
+]
+}
+}
+}

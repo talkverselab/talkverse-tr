@@ -1,0 +1,96 @@
+{
+"ep": "r2_work_s01",
+"cast": {
+"B": "boss"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"polite",
+"Merhaba. İş ilanı için geldim."
+]
+]
+},
+"2": {
+"segs": [
+[
+"polite",
+"Hoş geldiniz. Daha önce kafede çalıştınız mı?"
+]
+]
+},
+"3": {
+"segs": [
+[
+"cheerful",
+"Henüz çalışmadım. Ama çabuk öğrenirim."
+]
+]
+},
+"4": {
+"segs": [
+[
+"neutral",
+"Güzel. Hafta sonları çalışabilir misiniz?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"polite",
+"Tabii. Cumartesi, pazar boşum, üniversite yok."
+]
+]
+},
+"6": {
+"segs": [
+[
+"cheerful",
+"Türkçeniz iyi. Müşterilerle konuşabilirsiniz."
+]
+]
+},
+"7": {
+"segs": [
+[
+"shy",
+"Sağ olun. Ancak bazen yavaş konuşuyorum."
+]
+]
+},
+"8": {
+"segs": [
+[
+"neutral",
+"Sorun değil. Peki çay demlemeyi biliyor musunuz?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"flustered",
+"Şey… Poşet çay yapabilirim."
+]
+]
+},
+"10": {
+"segs": [
+[
+"tsukkomi",
+"Poşet çay mı? Burası Türkiye!"
+]
+]
+},
+"11": {
+"segs": [
+[
+"excited",
+"Öğrenirim! Yarın başlayabilir miyim?"
+]
+]
+}
+}
+}

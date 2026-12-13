@@ -1,0 +1,112 @@
+{
+"ep": "r3_life_s02",
+"cast": {
+"B": "man_m"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"worried",
+"Abi, bu koltuk kapıdan geçmez ki!"
+]
+]
+},
+"2": {
+"segs": [
+[
+"surprised",
+"Nasıl geçmez? Eski evden çıktı ama."
+]
+]
+},
+"3": {
+"segs": [
+[
+"neutral",
+"Orada kapı genişti. Burada merdiven dar."
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Peki ne yapacağız? Koltuksuz mu kalacağım?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"neutral",
+"Dur bakalım. Ayaklarını sökersek belki geçer."
+]
+]
+},
+"6": {
+"segs": [
+[
+"polite",
+"Tamam, sökelim. Alet var mı yanınızda? Dikkatli olalım."
+]
+]
+},
+"7": {
+"segs": [
+[
+"neutral",
+"Var tabii. Siz şu ucundan sıkı tutun."
+]
+]
+},
+"8": {
+"segs": [
+[
+"shout",
+"Tuttum ama çok ağır! Biraz sola!"
+]
+]
+},
+"9": {
+"segs": [
+[
+"shout",
+"Sola olmaz, duvar var! Yukarı kaldırın!"
+]
+]
+},
+"10": {
+"segs": [
+[
+"flustered",
+"Kaldıramıyorum! Sıkıştı! Eyvah, komşu da çıkmak istiyor."
+]
+]
+},
+"11": {
+"segs": [
+[
+"shout",
+"Beklesin biraz. Bir, iki, üç, hadi!"
+]
+]
+},
+"12": {
+"segs": [
+[
+"excited",
+"Geçti! Yok artık, gerçekten geçti!"
+]
+]
+},
+"13": {
+"segs": [
+[
+"amused",
+"Dedim size. Şimdilik bu kadar, sırada buzdolabı var."
+]
+]
+}
+}
+}

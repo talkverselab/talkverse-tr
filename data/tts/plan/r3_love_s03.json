@@ -1,0 +1,120 @@
+{
+"ep": "r3_love_s03",
+"cast": {
+"B": "elif"
+},
+"turns": {
+"1": {
+"segs": [
+[
+"excited",
+"Annem babam içeride. Hazır mısın?"
+]
+]
+},
+"2": {
+"segs": [
+[
+"worried",
+"Hazır değilim. Ellerim terliyor, dizlerim titriyor, bak."
+]
+]
+},
+"3": {
+"segs": [
+[
+"gentle",
+"Sakin ol. Seni çok sevecekler, hele büyükannem."
+]
+]
+},
+"4": {
+"segs": [
+[
+"worried",
+"Ya Türkçem yetmezse? Ya yanlış bir şey dersem?"
+]
+]
+},
+"5": {
+"segs": [
+[
+"amused",
+"Yanlış dersen gülerler, o kadar. Kaba insanlar değiller."
+]
+]
+},
+"6": {
+"segs": [
+[
+"flustered",
+"Annene ne diyeceğim? \"Teyze\" mi, \"anne\" mi?"
+]
+]
+},
+"7": {
+"segs": [
+[
+"teasing",
+"Daha \"anne\" deme, babam bayılır."
+]
+]
+},
+"8": {
+"segs": [
+[
+"worried",
+"Tamam, teyze. Babana \"amca\". Elini öpüyor muyum?"
+]
+]
+},
+"9": {
+"segs": [
+[
+"gentle",
+"Öpersen çok sevinirler. Ama zorunda değilsin."
+]
+]
+},
+"10": {
+"segs": [
+[
+"shy",
+"Öpeceğim. Bütün hafta bunu çalıştım."
+]
+]
+},
+"11": {
+"segs": [
+[
+"surprised",
+"Sen bunun için pratik mi yaptın?"
+]
+]
+},
+"12": {
+"segs": [
+[
+"amused",
+"Can'ın elini on kere öptüm. Çok güldü."
+]
+]
+},
+"13": {
+"segs": [
+[
+"gentle",
+"Seni şimdi daha çok seviyorum. Hadi girelim."
+]
+]
+},
+"14": {
+"segs": [
+[
+"flustered",
+"Bir dakika! \"Elinize sağlık\" yemekten sonra, değil mi?"
+]
+]
+}
+}
+}
