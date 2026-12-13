@@ -21,7 +21,8 @@ class SpeakMatch {
 
   /// 비교용 단어 목록.
   static List<String> words(String s) {
-    var t = s.toLowerCase();
+    // 터키어식 소문자(İ→i, I→ı 먼저) — 보통 toLowerCase 는 İ 를 「i + 윗점」 두 글자로 만든다(외부 리뷰 12-13)
+    var t = s.replaceAll('İ', 'i').replaceAll('I', 'ı').toLowerCase().replaceAll('\u0307', '');
     final b = StringBuffer();
     for (final ch in t.split('')) {
       b.write(_fold[ch] ?? ch);

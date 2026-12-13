@@ -36,16 +36,18 @@ class ChunkIndexService {
   Future<void> ensureLoaded() async {
     if (_loaded) return;
     await EpisodeCatalog.instance.ensureLoaded();
+    // 옛 원고 + 새 회화(R0~R4) 중 열 수 있는 편(외부 리뷰 12-13 — 옛 5편만 찾히던 것)
     final titles = {
-      for (final m in EpisodeCatalog.instance.all) '${m.level}/${m.id}': m.title,
+      for (final m in EpisodeCatalog.instance.practice) '${m.level}/${m.id}': m.title,
     };
     final turns = await appDb.select(appDb.turns).get();
     for (final t in turns) {
+      if (!titles.containsKey('${t.level}/${t.episodeId}')) continue;
       _add(IndexedSentence(
         t.es,
         t.rd ?? '',
         t.ko ?? '',
-        trf('회화 · {0}', [titles['${t.level}/${t.episodeId}'] ?? t.level]),
+        trf('회화 · {0}', [tr(titles['${t.level}/${t.episodeId}'] ?? t.level)]),
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
       ));
     }

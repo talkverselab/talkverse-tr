@@ -6,6 +6,7 @@ import '../core/l10n.dart';
 import '../core/level_labels.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../data/tr_affixes.dart' show trLower;
 import '../data/db/app_database.dart';
 import '../embed.dart';
 import '../services/art_service.dart';
@@ -86,11 +87,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final q = _query.trim().toLowerCase();
+    final q = trLower(_query.trim()); // 터키어식 소문자(İ→i, I→ı)
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final shown = pool
         .where((w) => _filter == 'sfx' ? w.pos == 'suffix' : (w.pos != 'suffix' && (_filter == 'ALL' || w.region == _filter)))
-        .where((w) => q.isEmpty || w.word.toLowerCase().contains(q) || (w.meaningKo ?? '').contains(q))
+        .where((w) => q.isEmpty || trLower(w.word).contains(q) || (w.meaningKo ?? '').contains(q))
         .toList();
     // 접미사 묶음은 구간이 바뀌는 자리에서 단원을 끊어, 단원 머리의 구간 표시가 맞게 한다.
     final units = <List<WordRow>>[];

@@ -66,7 +66,12 @@ class _SentenceFlashcardScreenState extends State<SentenceFlashcardScreen> {
       q.where((t) => t.episodeId.equals(widget.episodeId!));
     }
     q.orderBy([(t) => OrderingTerm(expression: t.id)]);
-    final turns = await q.get();
+    var turns = await q.get();
+    // 편을 고르지 않고 열면 연습 목록(옛 원고 + 열 수 있는 새 회화)에 든 편의 문장만 — 잠긴 편 문장은 넣지 않는다(외부 리뷰 12-13)
+    if (widget.episodeId == null) {
+      final ok = {for (final m in EpisodeCatalog.instance.practice) '${m.level}/${m.id}'};
+      turns = [for (final t in turns) if (ok.contains('${t.level}/${t.episodeId}')) t];
+    }
 
     final progress = await appDb.select(appDb.userProgress).get();
     final byId = {for (final p in progress) p.turnId: p};

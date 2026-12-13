@@ -8,6 +8,7 @@ import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import 'grammar_lesson_screen.dart';
 import '../core/l10n.dart';
+import '../widgets/leave_guard.dart';
 
 class _Q {
   final String ko;
@@ -88,7 +89,9 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return LeaveGuard(
+      active: _i > 0 && _i < _qs.length,
+      child: Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
         title: Text(trf('{0} · 테스트', [widget.lesson.title])),
@@ -101,6 +104,7 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
           : _i >= _qs.length
               ? _summary()
               : _question(),
+    ),
     );
   }
 

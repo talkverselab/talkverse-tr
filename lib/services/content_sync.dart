@@ -162,6 +162,9 @@ class ContentSync {
 
   void cancel() => _cancel = true;
 
+  /// 이번 그림 목록의 버전(「나중에」를 고른 버전을 기억하는 데 쓴다).
+  String? get wantedVersion => _wantedVersion;
+
   Future<bool> _fetchFile(String key, String v) async {
     try {
       final f = File('${_dir!.path}/$key');

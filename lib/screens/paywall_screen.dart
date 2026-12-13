@@ -76,7 +76,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text(tr('터키어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
+                    Row(children: [
+                      Expanded(child: Text(tr('터키어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo))),
+                      // 닫기 단추는 언제나 보이게(스토어 심사, 외부 리뷰 12-13)
+                      IconButton(key: const ValueKey('paywall-close'), tooltip: tr('닫기'), icon: const Icon(Icons.close, color: AppColors.tinta), onPressed: () => Navigator.maybePop(context)),
+                    ]),
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
@@ -86,8 +90,6 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 여러 기기에서 어디서나')),
                     const SizedBox(height: 10),
-                    Text(tr('터키어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
-                    const SizedBox(height: 6),
                     if (Purchase.loadState.value == 'failed' && Purchase.products.value.isEmpty) ...[
                       // 스토어 연결 실패 — 끝없이 돌지 않게 안내 + 다시 시도·닫기(PAYWALL_SPEC §3)
                       Container(
@@ -104,12 +106,17 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           ]),
                         ]),
                       ),
+                    ] else if (Purchase.products.value.isEmpty) ...[
+                      // 상품을 받는 중 — 빈 제목·「—」 가격 줄을 늘어놓지 않는다
+                      const Padding(padding: EdgeInsets.symmetric(vertical: 18), child: Center(child: CircularProgressIndicator(strokeWidth: 2.5))),
                     ] else ...[
-                      for (final p in Purchase.plans.where((x) => !x.bundle)) _planTile(p, busy),
+                      Text(tr('터키어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+                      const SizedBox(height: 6),
+                      for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
                       const SizedBox(height: 8),
                       Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                       const SizedBox(height: 6),
-                      for (final p in Purchase.plans.where((x) => x.bundle)) _planTile(p, busy),
+                      for (final p in Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
                     ],
                     const SizedBox(height: 10),
                     if (st == 'error') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'), style: const TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
@@ -124,19 +131,22 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           style: const TextStyle(fontSize: 12, color: AppColors.tinta, height: 1.45, fontWeight: FontWeight.w600),
                         ),
                       ),
+                    // 상품을 못 받았으면 구매 단추·해지 안내를 숨긴다(위 「다시 시도」·「닫기」만)
+                    if (Purchase.products.value.isNotEmpty) ...[
                     FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: AppColors.rojo, foregroundColor: Colors.white, minimumSize: const Size.fromHeight(54), textStyle: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900), shape: const StadiumBorder()),
                       onPressed: busy || sel == null || selPrice == null ? null : () => Purchase.buy(sel.id),
                       child: busy
                           ? const SizedBox(width: 22, height: 22, child: CircularProgressIndicator(strokeWidth: 2.5, color: Colors.white))
-                          : Text(sel == null ? tr('이용권을 골라 주세요') : selPrice == null ? tr('스토어에 연결하는 중…') : '${tr('구매')} · $selPrice'),
+                          : Text(sel == null ? tr('이용권을 골라 주세요') : selPrice == null ? tr('스토어에 연결하는 중…') : trf('구매 · {0}', [selPrice])),
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
+                      isIOS ? trf('구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4),
                     ),
+                    ],
                     const SizedBox(height: 6),
                     OutlinedButton(
                       style: OutlinedButton.styleFrom(shape: const StadiumBorder(), side: const BorderSide(color: _line), minimumSize: const Size.fromHeight(44)),

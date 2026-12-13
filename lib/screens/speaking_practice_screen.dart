@@ -16,6 +16,8 @@ import '../widgets/spanish_decor.dart';
 import 'episode_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
+import '../widgets/leave_guard.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 /// 단계별 제한 시간(초).
 const _stageSeconds = {1: 10, 2: 5, 3: 2};
@@ -58,8 +60,13 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
     final learnedIds = {for (final p in progress) if (p.learned || p.reviewCount > 0) p.turnId};
 
     final items = <_EpItem>[];
-    for (final meta in EpisodeCatalog.instance.all) {
-      final ep = turns.where((t) => t.level == meta.level && t.episodeId == meta.id).toList();
+    final byEp = <String, List<TurnRow>>{};
+    for (final t in turns) {
+      byEp.putIfAbsent('${t.level}/${t.episodeId}', () => []).add(t);
+    }
+    // 옛 원고 + 새 회화(R0~R4) 중 열 수 있는 편(외부 리뷰 12-13)
+    for (final meta in EpisodeCatalog.instance.practice) {
+      final ep = byEp['${meta.level}/${meta.id}'] ?? const <TurnRow>[];
       if (ep.isEmpty) continue;
       final learned = ep.where((t) => learnedIds.contains(t.id)).length;
       final passed3 = ep.where((t) => (prefs.getInt('speak_best_${t.id}') ?? 0) >= 3).length;
@@ -258,15 +265,51 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     if (!mounted) return;
     setState(() {});
     if (_turns.isEmpty) return;
+    await _initSpeech();
+  }
+
+  static const _kMicExplained = 'mic_explained_v1';
+
+  /// 권한 창 전에 왜 필요한지 한 번 보여 주고(외부 리뷰 12-13), 실패하면 「다시 시도」·「설정 열기」가 있는 안내로.
+  Future<void> _initSpeech() async {
+    final prefs = await Prefs.getInstance();
+    if (!SpeechService.instance.tried && !(prefs.getBool(_kMicExplained) ?? false)) {
+      if (!mounted) return;
+      final go = await showDialog<bool>(
+        context: context,
+        builder: (c) => AlertDialog(
+          title: Text(tr('마이크를 써요')),
+          content: Text(tr('문장 말하기는 내가 말한 소리를 기기의 음성 인식으로 글자로 바꿔 맞는지 봅니다. 다음 창에서 마이크와 음성 인식을 허용해 주세요.')),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),
+            FilledButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('계속'))),
+          ],
+        ),
+      );
+      if (go != true) {
+        if (mounted) Navigator.maybePop(context);
+        return;
+      }
+      await prefs.setBool(_kMicExplained, true);
+    }
     final ok = await SpeechService.instance.init();
+    if (!mounted) return;
     if (!ok) {
       setState(() {
         _phase = _Phase.error;
-        _error = tr('음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.');
+        _error = isIOS
+            ? tr('음성 인식을 쓸 수 없습니다. 설정에서 이 앱의 마이크와 음성 인식을 허용한 뒤 다시 시도해 주세요.')
+            : tr('음성 인식을 쓸 수 없습니다. 설정 → 앱 → 이 앱 → 권한에서 마이크를 허용하고, Google 음성 인식이 설치돼 있는지 확인한 뒤 다시 시도해 주세요.');
       });
       return;
     }
     _startTurn();
+  }
+
+  Future<void> _retrySpeech() async {
+    SpeechService.instance.reset();
+    setState(() => _phase = _Phase.ready);
+    await _initSpeech();
   }
 
   void _startTurn() {
@@ -387,7 +430,9 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return LeaveGuard(
+      active: _results.isNotEmpty && _phase != _Phase.done,
+      child: Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
         title: Text(trf('{0} · {1}단계', [widget.meta.title, widget.stage])),
@@ -403,7 +448,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       body: _turns.isEmpty
           ? const Center(child: CircularProgressIndicator())
           : switch (_phase) {
-              _Phase.error => _message(_error ?? tr('오류')),
+              _Phase.error => _errorView(_error ?? tr('오류')),
               _Phase.batchResult => _resultView(
                   _results.sublist(_results.length - _batch.clamp(0, _results.length)),
                   button: tr('계속'),
@@ -412,13 +457,22 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
                   button: tr('처음부터 다시'), onTap: _restart, summary: true),
               _ => _testView(),
             },
+    ),
     );
   }
 
-  Widget _message(String text) => Center(
+  Widget _errorView(String text) => Center(
         child: Padding(
           padding: const EdgeInsets.all(32),
-          child: Text(text, textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Text(text, textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+            const SizedBox(height: 18),
+            Wrap(spacing: 10, runSpacing: 8, alignment: WrapAlignment.center, children: [
+              FilledButton(key: const ValueKey('speech-retry'), onPressed: _retrySpeech, child: Text(tr('다시 시도'))),
+              // 아이폰은 이 앱의 설정 화면을 바로 연다(안드로이드는 위 안내대로)
+              if (isIOS) OutlinedButton(onPressed: () => launchUrl(Uri.parse('app-settings:')), child: Text(tr('설정 열기'))),
+            ]),
+          ]),
         ),
       );
 

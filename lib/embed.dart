@@ -1,8 +1,10 @@
 import 'services/dialogue_audio.dart';
 import 'package:flutter/material.dart';
 
+import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
+import 'core/prefs.dart';
 import 'core/theme.dart';
 import 'data/account.dart';
 import 'data/db/app_database.dart';
@@ -16,6 +18,7 @@ import 'services/content_sync.dart';
 import 'services/ko_reading.dart';
 import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
+import 'services/tts_service.dart';
 import 'services/usage.dart';
 
 export 'core/embed_env.dart' show embedded;
@@ -27,6 +30,8 @@ export 'core/embed_env.dart' show embedded;
 late final AppDatabase appDb;
 bool _inited = false;
 bool _syncFirst = false;
+/// 기본 자료 넣기가 실패했으면 그 오류 — 첫 화면에서 멈추지 않고 안내·다시 시도 화면을 띄운다(외부 리뷰 12-13).
+Object? _seedError;
 
 /// 「다른 언어 배우기」 — 통합 앱이 넘긴 콜백(없으면 메뉴를 안 보인다).
 VoidCallback? switchLanguage;
@@ -38,7 +43,12 @@ Future<void> embedInit({bool standalone = false}) async {
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
+  try {
+    await SeedLoader(appDb).seedIfNeeded();
+  } catch (e) {
+    _seedError = e;
+    debugPrint('embedInit: seed failed $e');
+  }
   await KoReadingPrefs.load();
   await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다
   await LearnerPrefs.load();
@@ -62,11 +72,18 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
-  await SeedLoader(appDb).seedWordsIfChanged(); // 서버에서 절벽 단어표가 바뀌었으면 단어 표를 다시 채운다
+  try {
+    if (_seedError == null) await SeedLoader(appDb).seedWordsIfChanged(); // 서버에서 절벽 단어표가 바뀌었으면 단어 표를 다시 채운다
+  } catch (e) {
+    debugPrint('embedInit: word table refresh failed $e'); // 앱에 든 단어 표로 연다
+  }
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(일본어앱 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  // 그림 목록 확인은 6초까지만 기다린다 — 못 받으면 이번에는 묻지 않고 앱을 연다(그림은 볼 때 받아 옴)
+  _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 6), onTimeout: () => false);
+  // 이 그림 버전에서 이미 「나중에」를 골랐으면 다시 묻지 않는다
+  if (_syncFirst && (await Prefs.getInstance()).getString(SyncScreen.kLater) == ContentSync.instance.wantedVersion) _syncFirst = false;
 }
 
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 · 설정에 「다른 언어 배우기」.
@@ -88,6 +105,7 @@ class TurkishUniverseApp extends StatelessWidget {
       valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
         key: ValueKey('app-$lang'),
+        scaffoldMessengerKey: TtsService.messenger, // 기기에 터키어 음성이 없을 때 안내
         title: tr('터키어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -97,12 +115,23 @@ class TurkishUniverseApp extends StatelessWidget {
         builder: (context, child) {
           final mq = MediaQuery.of(context);
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
-          return MediaQuery(
-            data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: child ?? const SizedBox.shrink(),
+          // 두 화면 기기(듀오)·접는 폰의 가림과 좌우 시스템 여백 — 모든 화면 공통 여백(외부 리뷰 12-13, vi 와 같은 틀)
+          return DisplayFeatureInset(
+            // 여백을 뺀 MediaQuery 를 다시 읽어 글자 크기 한도만 더한다(바깥 mq 로 덮어쓰지 않게)
+            child: Builder(builder: (c) {
+              final m = MediaQuery.of(c);
+              return MediaQuery(
+                data: m.copyWith(textScaler: m.textScaler.clamp(maxScaleFactor: 1.2)),
+                child: child ?? const SizedBox.shrink(),
+              );
+            }),
           );
         },
-        home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
+        home: _seedError != null
+            ? const _SeedError()
+            : syncFirst && !SyncScreen.passed
+                ? const SyncScreen(next: _FirstLang())
+                : const _FirstLang(),
       ),
     );
   }
@@ -119,4 +148,46 @@ class _FirstLang extends StatefulWidget {
 class _FirstLangState extends State<_FirstLang> {
   @override
   Widget build(BuildContext context) => UiLang.chosen ? const MainScreen() : UiLangSelectScreen(onDone: () => setState(() {}));
+}
+
+/// 기본 자료를 넣지 못했을 때 — 멈춘 화면 대신 안내와 다시 시도.
+class _SeedError extends StatefulWidget {
+  const _SeedError();
+
+  @override
+  State<_SeedError> createState() => _SeedErrorState();
+}
+
+class _SeedErrorState extends State<_SeedError> {
+  bool _busy = false;
+
+  Future<void> _retry() async {
+    setState(() => _busy = true);
+    try {
+      await SeedLoader(appDb).seedIfNeeded();
+      _seedError = null;
+      if (mounted) Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => const _FirstLang()));
+    } catch (e) {
+      _seedError = e;
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        body: SafeArea(
+          child: Center(
+            child: Padding(
+              padding: const EdgeInsets.all(28),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                const Icon(Icons.error_outline, size: 44, color: AppColors.muted),
+                const SizedBox(height: 14),
+                Text(tr('학습 자료를 준비하지 못했어요. 저장 공간을 확인한 뒤 다시 시도해 주세요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, height: 1.5)),
+                const SizedBox(height: 18),
+                FilledButton(onPressed: _busy ? null : _retry, child: Text(tr('다시 시도'))),
+              ]),
+            ),
+          ),
+        ),
+      );
 }

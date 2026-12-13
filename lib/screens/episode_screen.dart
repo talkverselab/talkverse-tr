@@ -16,6 +16,8 @@ import 'sentence_flashcard_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 import '../services/usage.dart';
+import '../data/entitlement.dart';
+import '../services/dialogue_service.dart';
 
 /// 에피소드/다이얼로그 메타 (Learn 탭·회화 허브·홈 공용).
 class EpisodeMeta {
@@ -86,7 +88,60 @@ class EpisodeCatalog {
         _byLevel[level] = const [];
       }
     }
+    try {
+      await _loadNew();
+    } catch (e) {
+      debugPrint('EpisodeCatalog: new practice list failed $e'); // 옛 원고만으로 연다
+    }
     _loaded = true;
+  }
+
+  // ── 새 회화(R0~R4) — 「문장 말하기」「문장 카드」「청크 검색」도 새 회화 문장을 쓰게(외부 리뷰 12-13) ──
+  static const newLevels = ['R0', 'R1', 'R2', 'R3', 'R4'];
+  final Set<String> _freeNew = {};
+
+  /// 연습 화면 세 곳이 쓰는 목록 — 옛 원고 전부 + 새 회화 중 열 수 있는 편(무료 편, 이용권이 있으면 전부).
+  /// [all] 은 「에피소드」 메뉴·홈이 그대로 쓴다(옛 원고만).
+  List<EpisodeMeta> get practice => [
+        ...all,
+        for (final l in newLevels)
+          for (final m in forLevel(l))
+            if (Entitlement.premium || _freeNew.contains(m.id)) m,
+      ];
+
+  /// 새 회화를 목록에 올리고, 문장을 turns 표에 넣거나 바뀐 줄을 고친다(진도 기록은 줄 id 에 붙어 있어 지우지 않는다).
+  /// 화자는 편마다 달라 `<편id>:<A|B>` 로 적고 [speaker] 가 그 편의 이름·성별을 돌려준다.
+  Future<void> _loadNew() async {
+    final svc = DialogueService.instance;
+    await svc.ensureLoaded();
+    final eps = [for (final d in svc.all) if (newLevels.contains(d.region) && d.turns.isNotEmpty) d];
+    for (final l in newLevels) {
+      _byLevel[l] = [for (final d in eps) if (d.region == l) EpisodeMeta(l, d.id, d.title, d.emoji)];
+      _speakers[l] = {
+        for (final d in eps)
+          if (d.region == l)
+            for (final sp in {for (final t in d.turns) t.speaker}) '${d.id}:$sp': SpeakerMeta(d.speakerName(sp), d.voiceGender(sp)),
+      };
+    }
+    _freeNew
+      ..clear()
+      ..addAll([for (final d in eps) if (Entitlement.freeEpisode(d)) d.id]);
+    final have = await (appDb.select(appDb.turns)..where((t) => t.level.isIn(newLevels))).get();
+    final byKey = {for (final r in have) '${r.episodeId}#${r.num}': r};
+    final ins = <TurnsCompanion>[];
+    for (final d in eps) {
+      for (final t in d.turns) {
+        final sp = '${d.id}:${t.speaker}';
+        final old = byKey['${d.id}#${t.num}'];
+        if (old == null) {
+          ins.add(TurnsCompanion.insert(level: d.region, episodeId: Value(d.id), num: t.num, speaker: sp, es: t.tl, rd: Value(t.rd), ko: Value(t.ko), note: Value(t.note)));
+        } else if (old.es != t.tl || old.ko != t.ko || old.rd != t.rd || old.speaker != sp || old.level != d.region) {
+          await (appDb.update(appDb.turns)..where((x) => x.id.equals(old.id)))
+              .write(TurnsCompanion(level: Value(d.region), speaker: Value(sp), es: Value(t.tl), rd: Value(t.rd), ko: Value(t.ko), note: Value(t.note)));
+        }
+      }
+    }
+    if (ins.isNotEmpty) await appDb.batch((b) => b.insertAll(appDb.turns, ins));
   }
 }
 

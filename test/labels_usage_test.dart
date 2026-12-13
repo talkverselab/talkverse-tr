@@ -10,7 +10,7 @@ void main() {
   });
   test('결제 화면 한 줄·환불 기준 문구', () {
     expect(Usage.storeRefundLine, '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.');
-    expect(Usage.refundLine(30), contains('30%'));
+    expect(Usage.refundLine(30), contains('스토어')); // 앱 안 결제 환불은 스토어 정책 안내(외부 리뷰 12-13)
     expect(Usage.lang, 'tr');
   });
 }

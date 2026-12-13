@@ -418,10 +418,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어'), sub: 'Kelime', badge: 'W', color: AppColors.oliva,
           builder: (_) => const TopicVocabScreen()),
-        _MenuItem(label: tr('표현'), sub: 'İfade', badge: 'E', color: AppColors.rojoLight,
-          builder: (_) => TopicVocabScreen(
-              title: tr('주제별 표현'),
-              asset: 'assets/data/vocab/travel_expressions.json')),
+        // 「표현」(주제별 표현)은 자료(travel_expressions.json)가 0묶음이라 메뉴에서 뺀다 — 채우면 되살림(외부 리뷰 12-13)
         _MenuItem(label: tr('단어 카드'), sub: 'Kartlar', badge: 'R', color: AppColors.gualdaDeep,
           builder: (_) => const WordFlashcardScreen()),
       ]),
