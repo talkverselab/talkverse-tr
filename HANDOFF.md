@@ -40,6 +40,14 @@
 
 - **음성 시간창 없음(사용자 12-02 「이 원칙 없애」, uk 전달)**: 음성(TTS)은 시각에 묶이지 않는다. 남는 규칙 = 3090 순서 짐프리 → 문법 영상 → 음성(앞 순서가 쓰는 중이면 기다림).
 
+## 12-21 밤 필수 회화 10편(Fable 작성) · 그림 계획 250편
+- **필수 회화**: tv_01~10 전부 Fable 하위 에이전트가 씀(01~05 는 Opus 판을 다시 씀, 06~10 새로: 호칭 · 모음조화와 mı/mi/mu/mü · 격 -e/-de/-den · 시제 -di/-iyor/-ecek · -miş). 제미나이 검수 2회(Fable 하위 에이전트), 11줄 반영. 밑글 `data/newdlg/TV/src_tv.json` → `python3 tools/build_tv_tr.py write`(01~05 만 assets 에도 씀, 06~10 은 data/newdlg/TV 에만).
+- **아직 안 한 것(사용자가 말할 때까지)**: 서버 원고 올림(서버에는 12-14 Opus 판 01~05 가 그대로, rev 35) · `_release.json` 에 06~10 넣기 · 빌드 · 20개 언어 번역 · 음성 · 그림 요청. `~/talkverse/READY/tr_tv_scene_request_20261214.md` 는 옛 Opus 판 기준이라 새 원고로 다시 써야 함.
+- **확인 못 한 것**: tv_01 가상 전화번호 599 123 45 67 이 미배정 대역인지(제미나이는 그렇다고 답, 공식 표 확인 못 함) · tv_08 탁심–카드쾨이 버스 노선 설정.
+- **아티팩트**: 「튀르키예어 필수 회화」 https://claude.ai/artifact/G1MEjdVc4iJ4KSG2LKhbrQ (slug 79858d20-805a-4f0a-8b52-01392a303af9). 다시 만들기 = `tools/tv_artifact/gen.py`(tpl.html 과 같은 폴더에서 실행, 경로는 스크립트 안).
+- **회화 장면 그림 계획**: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/tr.json` 250편(skip 0, ref 없음 1). 그림이 `~/talkverse/READY/grok_conv_tr_20261221/` 에 차면 uk 가 대사 대조 검수를 부탁함.
+- 하위 에이전트는 전부 Fable(12-21 사용자 지시). 빌드는 사용자가 「빌드」라고 할 때만.
+
 ## 2026-12-03 — vi 일주일 체크리스트 대조(vi 전달 사용자 지시 「니꺼 베껴서 빌드」) — 문서 `~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`
 - **이번에 넣음(`65170c4`, 서버 원고 rev 10, 빌드 49)**: ① 1-7 회화 음성 = 서버 목록(`/art/tr/audio/manifest`, 65편 681턴 × 남·여)의 녹음으로 읽음 — `lib/services/dialogue_audio.dart` `speakTurn()`. 녹음 문장이 지금 대사와 다르거나 없으면 기기 음성(지금 680/681턴 일치, `r0_love_a1` 턴 1 만 다름). ② 1-8 언어감각 영상 = `art/video/tr/sense_L<급>.mp4`(원고 `video` 가 있으면 그것) + 주소에 파일 지문. **서버에 tr 영상은 아직 없음** → 칸 숨김. ③ 1-3 주제별 낱말·표현(`vocab/*.json`)을 서버 원고 대상에 넣음(`loadData()`).
 - **이미 있던 것**: 1-1 회화 원고 · 1-2 언어감각 과정(세션 번호를 코드에 안 박음) · 1-3 문법·L0 문장 · 1-6 커리큘럼(묶음 rev 4, **서버는 rev 3** — uk 에 알림) · 1-9 그림·장면 컷 목록 · 1-10 환불 기준(`rule.none_from`) · 2-1 · 2-2 · 2-8(L0 과정 안) · 2-9 · 2-10 · 2-11.
