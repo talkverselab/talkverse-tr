@@ -1,0 +1,203 @@
+{
+ "id": "tv_07",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "level": "L1",
+ "title": "모음조화 필수 다이얼로그 · 누구게?",
+ "emoji": "🐈",
+ "topic": "모음조화 · 질문 mı/mi/mu/mü",
+ "why": "튀르키예어는 접미사의 모음이 앞 낱말의 마지막 모음을 따라 바뀐다(모음조화). 묻는 말 하나가 mı·mi·mu·mü 네 꼴이라 첫 주에 꼭 걸리고, 이것을 넘으면 다른 접미사도 같은 규칙으로 풀린다.",
+ "scene": "잔이 일하는 카페 테라스. 잔이 「내 마음속에 누가 있다」며 맞혀 보라고 하고, '나'는 예·아니요 질문으로 좁혀 간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Can"
+ },
+ "register": "casual",
+ "twist": 15,
+ "twist_type": "misread",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "질문 mı/mi/mu/mü 를 마지막 모음에 맞춰 고르기: a·ı → mı, e·i → mi, o·u → mu, ö·ü → mü. 따로 띄어 쓴다. Ben miyim?",
+ "expressions": [
+  "Büyük mü?",
+  "Güzel mi?",
+  "Tatlı mı?",
+  "Mutlu mu?",
+  "Ben miyim?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Aklımda biri var. Bil bakalım kim!",
+   "rd": "아클름다 비리 바르. 빌 바칼름 킴!",
+   "ko": "내 마음속에 누가 있어. 누군지 맞혀 봐!",
+   "note": "aklımda = 내 머릿속에 · biri = 누군가 · bil bakalım = 맞혀 봐",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tamam, soruyorum. Büyük mü, küçük mü?",
+   "rd": "타맘, 소루요룸. 뷔윅 뮈, 퀴췩 뮈?",
+   "ko": "좋아, 물을게. 커, 작아?",
+   "note": "büyük·küçük 의 마지막 모음이 ü → mü",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Küçük.",
+   "rd": "퀴췩.",
+   "ko": "작아.",
+   "note": "küçük = 작은",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Güzel mi?",
+   "rd": "귀젤 미?",
+   "ko": "예뻐?",
+   "note": "güzel 의 마지막 모음이 e → mi",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Çok güzel.",
+   "rd": "촉 귀젤.",
+   "ko": "아주 예뻐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tatlı mı?",
+   "rd": "타틀르 므?",
+   "ko": "귀여워?",
+   "note": "tatlı 의 마지막 모음이 ı → mı. tatlı = 단, 귀여운, 사랑스러운",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Çok tatlı!",
+   "rd": "촉 타틀르!",
+   "ko": "엄청 귀여워!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Şu an burada mı?",
+   "rd": "슈 안 부라다 므?",
+   "ko": "지금 여기 있어?",
+   "note": "burada 의 마지막 모음이 a → mı · şu an = 지금",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Evet, burada. Tam karşımda.",
+   "rd": "에벳, 부라다. 탐 카르심다.",
+   "ko": "응, 여기 있어. 바로 내 앞에.",
+   "note": "karşımda = 내 맞은편에 · tam = 바로",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Karşında mı? ...Mutlu mu?",
+   "rd": "카르신다 므? ...무틀루 무?",
+   "ko": "네 앞에? …행복해 보여?",
+   "note": "mutlu 의 마지막 모음이 u → mu · mutlu = 행복한",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Evet, çok mutlu. Bana bakıyor.",
+   "rd": "에벳, 촉 무틀루. 바나 바크요르.",
+   "ko": "응, 아주 행복해. 나를 보고 있어.",
+   "note": "bana = 나에게 · bakıyor = 보고 있다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Türkçe biliyor mu?",
+   "rd": "튀르크체 빌리요르 무?",
+   "ko": "튀르키예어 할 줄 알아?",
+   "note": "biliyor 의 마지막 모음이 o → mu. 동사 뒤에서도 같은 규칙.",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Hmm... Biraz anlıyor.",
+   "rd": "흐므므... 비라즈 안르요르.",
+   "ko": "음… 조금 알아들어.",
+   "note": "biraz = 조금 · anlamak = 이해하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Yoksa... ben miyim?",
+   "rd": "욕사... 벤 미임?",
+   "ko": "혹시… 나야?",
+   "note": "ben 의 마지막 모음이 e → mi + yim(나) = miyim · yoksa = 혹시",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Hayır, arkandaki kedi! Ama üzülme, sen de tatlısın.",
+   "rd": "하이으르, 아르칸다키 케디! 아마 위쥘메, 센 데 타틀르슨.",
+   "ko": "아니, 네 뒤에 있는 고양이! 그래도 서운해하지 마, 너도 귀여워.",
+   "note": "arkandaki = 네 뒤에 있는 · kedi = 고양이 · üzülme = 속상해하지 마. 이스탄불은 길고양이의 도시.",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

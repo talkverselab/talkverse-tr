@@ -6,15 +6,18 @@
  "region": "R1",
  "island": "life",
  "kind": "short",
+ "level": "L2",
  "title": "큰 숫자 필수 다이얼로그 · 바다가 보이는 집",
  "emoji": "🏢",
+ "topic": "큰 숫자",
+ "why": "튀르키예는 물가 때문에 월세·집값에 bin(천)·milyon(백만)이 예사로 나온다. 큰 수를 못 들으면 집도 못 구한다.",
  "scene": "이스탄불 부동산. 방을 구하러 온 '나'와 중개인 무라트 씨.",
  "speakers": {
   "A": "{name}",
   "B": "Murat Bey"
  },
  "register": "polite",
- "twist": 14,
+ "twist": 16,
  "twist_type": "reveal",
  "purpose": [
   "survival"
@@ -22,12 +25,13 @@
  "domain": [
   "life"
  ],
- "goal": "큰 숫자: bin(천)·on bin·yüz bin·milyon, 월세(kira)·보증금(depozito)·중개 수수료(komisyon)",
+ "goal": "큰 숫자: bin(천)·on bin·yüz bin·milyon, kırk beş bin·doksan bin·yüz otuz beş bin·on iki milyon, 월세(kira)·보증금(depozito)·수수료(komisyon)",
  "expressions": [
   "kirası ne kadar",
-  "bin",
-  "milyon",
-  "toplam"
+  "kırk beş bin lira",
+  "on iki milyon",
+  "toplam",
+  "deniz manzaralı"
  ],
  "turns": [
   {
@@ -35,8 +39,8 @@
    "speaker": "B",
    "tl": "Hoş geldiniz! Bu daire çok güzel, hem de deniz manzaralı!",
    "rd": "호시 겔디니즈! 부 다이레 촉 귀젤, 헴 데 데니즈 만자랄르!",
-   "ko": "어서 오세요! 이 집 정말 좋아요. 바다가 보여요!",
-   "note": "daire = 아파트 한 채 · deniz manzaralı = 바다 전망",
+   "ko": "어서 오세요! 이 집 정말 좋아요. 게다가 바다 전망이에요!",
+   "note": "daire = 아파트 한 채 · deniz manzaralı = 바다가 보이는",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -57,8 +61,8 @@
    "speaker": "B",
    "tl": "Aylığı kırk beş bin lira.",
    "rd": "아일르으 크르크 베시 빈 리라.",
-   "ko": "한 달에 4만 5천 리라요.",
-   "note": "bin = 천(1,000) · kırk beş bin = 45,000 · aylığı = 한 달치",
+   "ko": "한 달에 4만 5천 리라예요.",
+   "note": "bin = 천. kırk beş bin = 45 × 1,000 = 45,000. aylığı = 한 달치",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -69,7 +73,7 @@
    "tl": "Kırk beş bin mi? Çok pahalı!",
    "rd": "크르크 베시 빈 미? 촉 파할르!",
    "ko": "4만 5천이요? 너무 비싸요!",
-   "note": "",
+   "note": "1,000 은 그냥 bin (bir bin 아님).",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -80,7 +84,7 @@
    "tl": "İstanbul'da normal. Depozito iki kira, yani doksan bin lira.",
    "rd": "이스탄불다 노르말. 데포지토 이키 키라, 야니 독산 빈 리라.",
    "ko": "이스탄불에선 보통이에요. 보증금은 월세 두 달치, 그러니까 9만 리라.",
-   "note": "depozito = 보증금 · doksan bin = 90,000",
+   "note": "depozito = 보증금 · doksan bin = 90,000 · yani = 그러니까",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -110,10 +114,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Yüz otuz beş bin! Peki satın almak istesem kaç lira?",
-   "rd": "위즈 오투즈 베시 빈! 페키 사튼 알막 이스테셈 카치 리라?",
-   "ko": "13만 5천! 그럼 사려면 몇 리라예요?",
-   "note": "satın almak = 사다 · istesem = 원한다면",
+   "tl": "Yüz otuz beş bin! Peki satış fiyatı ne kadar?",
+   "rd": "위즈 오투즈 베시 빈! 페키 사트시 피야트 네 카다르?",
+   "ko": "13만 5천! 그럼 매매가는 얼마예요?",
+   "note": "satış = 판매 · satış fiyatı = 매매가 (satılık = 파는, 매물) · fiyat = 값",
    "tags": [],
    "new": [],
    "emotion": "shout"
@@ -121,9 +125,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Satılık fiyatı on iki milyon lira.",
-   "rd": "사틀륵 피야트 온 이키 밀욘 리라.",
-   "ko": "매매가는 1,200만 리라예요.",
+   "tl": "On iki milyon lira.",
+   "rd": "온 이키 밀욘 리라.",
+   "ko": "1,200만 리라예요.",
    "note": "milyon = 백만 · on iki milyon = 12,000,000",
    "tags": [],
    "new": [],
@@ -132,54 +136,76 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "On iki milyon mu! Ben bunu ancak yüz yılda öderim.",
-   "rd": "온 이키 밀욘 무! 벤 부누 안작 위즈 이을다 외데림.",
-   "ko": "1,200만! 나는 백 년은 걸려야 갚겠네요.",
-   "note": "yüz yıl = 백 년",
+   "tl": "On iki milyon mu? Bin, on bin, yüz bin, milyon... Kaç sıfır var?",
+   "rd": "온 이키 밀욘 무? 빈, 온 빈, 위즈 빈, 밀욘... 카치 스프르 바르?",
+   "ko": "1,200만이요? 천, 만, 십만, 백만… 0 이 몇 개예요?",
+   "note": "bin(1,000) → on bin(10,000) → yüz bin(100,000) → milyon(1,000,000). 한국어의 「만」 같은 단위가 없어서 천으로 센다.",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Altı sıfır. Güzel sayıyorsunuz!",
+   "rd": "알트 스프르. 귀젤 사이으요르수누즈!",
+   "ko": "0 이 여섯 개요. 잘 세시네요!",
+   "note": "sıfır = 0 · saymak = 세다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Benim bütçem ayda on bin lira.",
+   "rd": "베님 뷔트쳄 아이다 온 빈 리라.",
+   "ko": "제 예산은 한 달에 1만 리라예요.",
+   "note": "bütçe = 예산 · ayda = 한 달에 · on bin = 10,000",
    "tags": [],
    "new": [],
    "emotion": "sad"
   },
   {
-   "num": 11,
+   "num": 13,
    "speaker": "B",
-   "tl": "Merak etmeyin, size daha ucuz bir daire göstereyim. Ayda on bin lira.",
-   "rd": "메락 에트메인, 시제 다하 우주즈 비르 다이레 괴스테레임. 아이다 온 빈 리라.",
-   "ko": "걱정 마세요, 더 싼 집 보여 드릴게요. 한 달에 1만 리라.",
-   "note": "on bin = 10,000",
+   "tl": "On bin mi? Tamam, o da var! O da deniz manzaralı.",
+   "rd": "온 빈 미? 타맘, 오 다 바르! 오 다 데니즈 만자랄르.",
+   "ko": "1만이요? 좋아요, 그것도 있어요! 거기도 바다 전망이에요.",
+   "note": "o da = 그것도",
    "tags": [],
    "new": [],
-   "emotion": "gentle"
+   "emotion": "cheerful"
   },
   {
-   "num": 12,
+   "num": 14,
    "speaker": "A",
-   "tl": "On bin mi? Deniz manzarası var mı?",
-   "rd": "온 빈 미? 데니즈 만자라스 바르 므?",
-   "ko": "1만이요? 바다 보여요?",
-   "note": "",
+   "tl": "Gerçekten mi? Hemen bakalım!",
+   "rd": "게르첵텐 미? 헤멘 바칼름!",
+   "ko": "정말요? 당장 봐요!",
+   "note": "hemen = 당장 · bakalım = 봅시다",
    "tags": [],
    "new": [],
    "emotion": "excited"
   },
   {
-   "num": 13,
+   "num": 15,
    "speaker": "B",
-   "tl": "Tabii, bodrum katta ama deniz manzarası var.",
-   "rd": "타비이, 보드룸 카타 아마 데니즈 만자라스 바르.",
-   "ko": "물론이죠! 지하층이지만 바다가 보여요.",
+   "tl": "Buyurun. Bodrum kat ama deniz manzarası var.",
+   "rd": "부유룬. 보드룸 캇 아마 데니즈 만자라스 바르.",
+   "ko": "자, 여기요. 지하층이지만 바다는 보여요.",
    "note": "bodrum kat = 지하층",
    "tags": [],
    "new": [],
    "emotion": "teasing"
   },
   {
-   "num": 14,
+   "num": 16,
    "speaker": "A",
    "tl": "Bu deniz manzarası değil, duvardaki deniz fotoğrafı!",
    "rd": "부 데니즈 만자라스 데일, 두바르다키 데니즈 포토라프!",
    "ko": "이건 바다 전망이 아니라 벽에 붙은 바다 사진이잖아요!",
-   "note": "duvar = 벽 · fotoğraf = 사진",
+   "note": "duvar = 벽 · duvardaki = 벽에 있는 · fotoğraf = 사진",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

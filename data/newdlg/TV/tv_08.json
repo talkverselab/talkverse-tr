@@ -1,0 +1,214 @@
+{
+ "id": "tv_08",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "level": "L1",
+ "title": "격 필수 다이얼로그 · 어디로? 어디서?",
+ "emoji": "🚌",
+ "topic": "격 -e / -de / -den",
+ "why": "「~로」「~에(서)」「~에서부터」를 튀르키예어는 낱말 끝의 -e/-de/-den 으로만 가른다. nereye·nerede·nereden 을 못 가리면 길을 묻지도, 버스를 타지도 못한다.",
+ "scene": "'나'는 버스를 타고 탁심으로 제이넵을 만나러 가는 길. 제이넵이 전화로 어디냐고 묻는데, 창밖에 다리가 보인다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zeynep"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "reveal",
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "nerede(어디에)·nereye(어디로)·nereden(어디서부터)와 -de/-da/-te, -e/-a, -den/-dan/-tan: otobüste, Taksim'e, Taksim'den, evden, Kadıköy'de, sana·bana",
+ "expressions": [
+  "Neredesin?",
+  "Nereye gidiyorsun?",
+  "Nereden bindin?",
+  "Taksim'e / Taksim'den",
+  "Ben sana geliyorum"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alo, neredesin?",
+   "rd": "알로, 네레데신?",
+   "ko": "여보세요, 어디야?",
+   "note": "nerede = 어디에 + sin(너) · Alo = 여보세요",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Otobüsteyim.",
+   "rd": "오토뷔스테임.",
+   "ko": "버스 안이야.",
+   "note": "otobüs + te(~에) + yim(나). s·t·k·p·ç·ş·f·h 뒤에서는 -de 가 -te 로.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nereye gidiyorsun?",
+   "rd": "네레예 기디요르순?",
+   "ko": "어디로 가는데?",
+   "note": "nereye = 어디로",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Taksim'e gidiyorum. Sana geliyorum!",
+   "rd": "탁시메 기디요룸. 사나 겔리요룸!",
+   "ko": "탁심으로 가. 너한테 가는 중이야!",
+   "note": "-e/-a = ~로, ~에게: Taksim'e. sen + e → sana(너에게), ben + e → bana(나에게).",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Güzel. Nereden bindin?",
+   "rd": "귀젤. 네레덴 빈딘?",
+   "ko": "좋아. 어디서 탔어?",
+   "note": "nereden = 어디서(부터) · binmek = 타다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Evden çıktım, duraktan bindim.",
+   "rd": "에브덴 측틈, 두락탄 빈딤.",
+   "ko": "집에서 나와서 정류장에서 탔어.",
+   "note": "-den/-dan = ~에서(부터): ev → evden. durak → duraktan (k 뒤에서 -tan) · durak = 정류장",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Şimdi neredesin? Pencereden bak.",
+   "rd": "심디 네레데신? 펜제레덴 박.",
+   "ko": "지금은 어디야? 창밖을 봐.",
+   "note": "pencereden bak = 창으로 (밖을) 봐",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Deniz var... Köprüdeyim!",
+   "rd": "데니즈 바르... 쾹뤼데임!",
+   "ko": "바다가 있어… 나 다리 위야!",
+   "note": "köprü = 다리 · köprüdeyim = 다리에 있어",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Köprüde misin? Ama evinden Taksim'e köprü yok ki!",
+   "rd": "쾹뤼데 미신? 아마 에빈덴 탁시메 쾹뤼 욕 키!",
+   "ko": "다리 위라고? 그런데 너희 집에서 탁심까지는 다리가 없는데!",
+   "note": "evinden = 네 집에서 · yok ki = 없잖아. 이스탄불의 다리는 유럽 쪽과 아시아 쪽을 잇는다.",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ne? Ama otobüsün önünde “Taksim” yazıyor!",
+   "rd": "네? 아마 오토뷔쉰 외뉜데 탁심 야즈요르!",
+   "ko": "뭐? 그런데 버스 앞에 「탁심」이라고 쓰여 있어!",
+   "note": "ön = 앞 · otobüsün önünde = 버스 앞에 · yazıyor = 쓰여 있다. 버스 앞 표지판에는 양쪽 종점이 함께 적힌다(Kadıköy–Taksim).",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Evet. O otobüs Taksim'e gitmiyor, Taksim'den geliyor!",
+   "rd": "에벳. 오 오토뷔스 탁시메 기트미요르, 탁심덴 겔리요르!",
+   "ko": "맞아. 그 버스는 탁심으로 가는 게 아니라 탁심에서 오는 거야!",
+   "note": "Taksim'e(탁심으로) ↔ Taksim'den(탁심에서). 접미사 하나로 방향이 반대가 된다.",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eyvah! Peki ben nereye gidiyorum?",
+   "rd": "에이바흐! 페키 벤 네레예 기디요룸?",
+   "ko": "큰일 났다! 그럼 나는 어디로 가고 있어?",
+   "note": "Eyvah! = 아이고, 큰일 났다!",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Kadıköy'e. Sorun değil, Kadıköy'de in.",
+   "rd": "카드쾨예. 소룬 데일, 카드쾨이데 인.",
+   "ko": "카드쾨이로. 괜찮아, 카드쾨이에서 내려.",
+   "note": "Kadıköy'e(~로) · Kadıköy'de(~에서) · inmek = 내리다 · sorun değil = 문제없어",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Sonra ne yapayım?",
+   "rd": "손라 네 야파이음?",
+   "ko": "그다음엔 어떻게 해?",
+   "note": "ne yapayım? = 뭘 할까?",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Orada bekle. Ben sana geliyorum.",
+   "rd": "오라다 베클레. 벤 사나 겔리요룸.",
+   "ko": "거기서 기다려. 내가 너한테 갈게.",
+   "note": "orada = 거기에서 · beklemek = 기다리다. 4번 줄의 「Sana geliyorum」이 뒤집혔다.",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Sen bana mı geliyorsun? Yaşasın yanlış otobüs!",
+   "rd": "센 바나 므 겔리요르순? 야샤슨 얀르시 오토뷔스!",
+   "ko": "네가 나한테 온다고? 잘못 탄 버스 만세!",
+   "note": "bana = 나에게 · yaşasın = 만세 · yanlış = 틀린, 잘못된",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

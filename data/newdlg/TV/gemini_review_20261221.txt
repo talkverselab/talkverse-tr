@@ -1,0 +1,108 @@
+===== 답 1 (1~5편) =====
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 문법·자연스러움·초급 적합성 수정
+1편-15줄
+수정: Şaka yaptım, şaka! Ama numaran bana lazım. Oğlum da bekâr, kızım da bekâr. Hangisi arasın seni? 또는 원문 그대로 두되 어조만 유의.
+이유: 원문(Hangisi arasın?)도 문법적으로 맞고 자연스럽지만, 12세 학습자 기준으로는 중매 농담이 살짝 어른스러울 수 있습니다. 다만 튀르키예 정서상 아주머니가 던지는 가벼운 농담이라 크게 문제 되지는 않으며, 수위를 낮추려면 Kahveye çağırırım, oğlumla kızımla da tanışırsın.(커피 마시러 부를게, 우리 아들딸하고도 인사해.)처럼 바꿀 수 있습니다.
+2편-4줄
+수정: Yoldayım. Beş dakikaya oradayım.
+이유: 일상 구어에서는 소요 시간(beş dakikada: 5분 만에)보다 기한·도착 시점을 나타내는 여격(beş dakikaya: 5분 뒤에)을 훨씬 자주 씁니다.
+4편-10줄
+수정: Elli mi? O zaman altmış olsun! Yarım kilo alayım lütfen.
+이유: 원문(Yarım kilo lütfen.)도 충분히 자연스럽지만, 앞 문장의 어감과 자연스럽게 이어지도록 alayım(살게요/주세요)을 넣으면 실제 장터 말투에 더 가깝습니다.
+4편-14줄
+수정: Vallahi en iyi müşterimsiniz! Yarın yine gelin! 또는 En iyi müşterimsiniz! Yarın yine gelin!
+이유: Siz benim en iyi müşterimsiniz!는 문법적으로 맞지만 영어 직역투(You are my best customer) 느낌이 납니다. 주어를 생략하고 benim도 빼야 튀르키예어답게 자연스럽습니다.
+5편-8줄
+수정: Yüz otuz beş bin! Peki satış fiyatı ne kadar?
+이유: satılık은 '매물로 나온'이라는 형용사/명사이므로 가격을 물을 때는 satış fiyatı(매매가)를 쓰는 것이 맞습니다.
+5편-15줄
+수정: Buyurun. Bodrum kat ama deniz manzaralı. 또는 Buyurun. Bodrum kat ama deniz görüyor.
+이유: 원문(deniz manzarası var)도 틀리진 않지만, 1줄(deniz manzaralı), 13줄(deniz manzaralı)과 표현을 맞추거나 부동산에서 실제로 많이 쓰는 deniz görüyor(바다가 보여요)를 쓰는 편이 더 매끄럽습니다.
+2. 튀르키예 현실(가격·관행·호칭·지리·교통) 점검
+1편 (호칭·문화): 옆집 아주머니를 Ayşe Teyze라고 부르고, 이사 온 이웃에게 음식을 나눠 주며(이웃 정) 번호를 물어보는 것은 매우 현실적입니다.
+2편 (교통): 이스탄불에서 선착장(iskele) 배(vapur)를 30분 간격으로 타는 설정과, 반대편에서 오는 배를 보고 손 흔드는 반전은 지리적·교통적으로 아주 자연스럽습니다.
+3편 (요일·음식): 바클라바를 찻집에서 먹는 것, 엄마가 만트(mantı)를 해 주는 것, 일요일 아침상(pazar kahvaltısı) 문화 모두 튀르키예 일상과 잘 맞습니다.
+4편 (장터 가격 — 2026년 기준): 동네 장터(pazar)에서 토마토 1kg 60리라, 사과 1kg 50리라는 계절과 지역에 따라 충분히 현실적인 범위입니다.
+5편 (이스탄불 부동산 가격·관행 — 2026년 기준): 월세 45,000리라, 보증금 두 달치(최대 법적 기준은 통상 3달치이나 실무에서 1~2달치 흔함), 중개 수수료 한 달치(+부가세 별도인 경우가 많음), 매매가 1,200만 리라는 2026년 이스탄불의 바다 전망 중급 이상 아파트 시세로 꽤 현실적입니다.
+3. 「특히 봐 주세요」 항목별 답변
+(가) 1편 8~10줄 (가상 전화번호 599 123 45 67)
+자연스럽다(사용 가능). 튀르키예 휴대전화 번호는 50x, 51x, 53x, 54x, 55x, 56x 대역을 주로 쓰며 599는 현재 일반 통신사에 배정되지 않은 대역이라 가상 번호로 쓰기에 적절하고 3-3-2-2 읽기 연습에도 딱 좋습니다. 다만 실제 현행 번호와 겹칠 가능성을 완전히 피하고 싶다면 500 000 00 00 같은 명백한 예시 번호도 무방합니다.
+(나) 1편 4줄·5줄·12줄·15줄
+Ama ben yalnız yaşıyorum! → 자연스럽다. 혼잣말 겸 당황한 느낌을 잘 살렸습니다.
+Olsun, ye! → 자연스럽다. 나이가 지긋한 튀르키예 아주머니(Teyze)가 이웃 젊은이에게 정겹게 건네는 아주 흔한 말투입니다.
+Sizin numaranız ne? → 자연스럽다. 다만 7줄에서 아주머니가 kaç을 썼으므로 초급 학습자에게 패턴을 통일해 주려면 Sizin numaranız kaç?가 더 좋습니다.
+Hangisi arasın? → 자연스럽다. 문법·어감 모두 맞지만 12세 수위를 고려하면 앞서 적은 대로 가벼운 초대 표현으로 순화하는 것도 고려할 만합니다.
+(다) 2편 4줄·9줄
+Beş dakikada oradayım → 어색하다. 구어에서는 기한·도착 예정 시점을 뜻하는 Beş dakikaya oradayım이 훨씬 자연스럽습니다.
+Yarım saattir bekliyorum → 자연스럽다. 5시 45분부터 6시 15분까지 30분 경과(-dir) 표현으로 문법과 상황이 정확합니다.
+(라) 3편 11줄·3줄·9줄
+Perşembe akşamı kuzenimin düğünü var → 자연스럽다. 튀르키예에서 결혼식은 주말뿐 아니라 평일 저녁에도 흔히 열립니다.
+Bugün günlerden ne, biliyor musun? → 자연스럽다. "오늘 무슨 요일인지 알아?"의 가장 표준적인 표현입니다.
+sen de geliyorsun → 자연스럽다. 친구에게 "너도 당연히 오는 거야"라고 말할 때 현재시제(-yor)로 예정된 일을 단정하는 어투가 딱 맞습니다.
+(마) 4편 10줄·11줄·13줄·14줄
+O zaman altmış olsun! Yarım kilo lütfen. → 자연스럽다. 장터에서 흥정하며 무게를 주문하는 흐름이 매끄럽습니다(Yarım kilo alayım lütfen도 좋음).
+Domates yetmiş, elma otuz. Toplam yüz lira. → 자연스럽다. 토마토 1kg 70리라 + 사과 0.5kg(60의 절반) 30리라 = 100리라 계산이 정확합니다.
+Yüz lira para üstünüz. → 자연스럽다. 200리라를 받고 100리라를 돌려주며 하는 간결한 구어 표현입니다.
+Siz benim en iyi müşterimsiniz! → 어색하다. 문법 오류는 없으나 Siz benim이 들어가 번역투처럼 들리므로 En iyi müşterimsiniz! 또는 Vallahi en iyi müşterimsiniz!가 자연스럽습니다.
+2026년 가격 현실성 → 현실적이다. 장터 기준 토마토 60리라·사과 50리라는 무리 없는 수준입니다.
+(바) 5편 8줄·11줄·15줄
+satılık fiyatı → 어색하다. satış fiyatı(매매가)로 고쳐야 맞습니다.
+Altı sıfır. Güzel sayıyorsunuz! → 자연스럽다. 100만(milyon)의 0 개수(6개)도 맞고 칭찬 어조도 자연스럽습니다.
+Bodrum kat ama deniz manzarası var. → 자연스럽다. 다만 앞선 대사들과 표현을 맞추려면 deniz manzaralı나 deniz görüyor가 더 매끄럽습니다.
+2026년 이스탄불 부동산 가격 현실성 → 현실적이다. 월세 45,000리라, 보증금 두 달치, 수수료 한 달치, 매매가 1,200만 리라 모두 현재 이스탄불 바다 전망 매물 기준으로 설득력이 있습니다.
+
+===== 답 2 (6~10편) =====
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄 단위 검수 (어색하거나 틀린 줄만)
+6편-1줄: Kolay gelsin abi! → Kolay gelsin, abi! (구두점 정리; 시미트 장수에게 abi는 자연스럽고 한국어 번역은 「아비」로 맞추는 편이 정확).
+6편-8줄: teyze·amca 설명이 실제 관행과 어긋남 → Yaşlıca kadınlara “teyze”, erkeklere “amca” deriz. Büyüklerle “sen” değil, “siz” konuşuruz. (「할머니/할아버지뻘」이 아니라 중장년 이상·어른 전반에 쓰는 친근한 호칭이며, siz는 deriz보다 konuşuruz·kullanırız가 자연스러움).
+6편-10줄: Arkadaşın kim? → Bu arkadaşın kim? 또는 Yanındaki kim? (처음 보는 동행인에게 묻는 자연스러운 표현).
+6편-16줄: Bana sadece “Elif” de. ...Ya da “canım”. → Bana sadece “Elif” de... ya da “canım”. (초급 A1~A2 기준 canım은 관용적 애칭이라 「내 사람/자기야」 느낌으로 오해할 수 있으므로 주석이나 쉬운 대안 병기 권장).
+7편-10줄: Karşında mı? ...Mutlu mu? → Karşında mı? Mutlu mu? (음성·대본 리듬상 생략부호 남용 정리; 고양이 맥락에서 mutlu는 농담으로 통함).
+7편-15줄: arkandaki kedi! → Arkandaki kedi! (문장 첫 글자 대문자).
+8편-9줄: evinden Taksim'e köprü yok! → evinden Taksim'e köprü yok ki! 또는 senin taraftan Taksim'e köprü yok! (지리·논리상 evinden보다 출발 권역·해협 건너는 맥락이 자연스러움).
+8편-10줄: otobüste “Taksim” yazıyor! → otobüsün önünde “Taksim” yazıyor! (차체 전광판/표시판 기준).
+8편-16줄: Yaşasın yanlış otobüs! → Yaşasın yanlış otobüs ama! 또는 İyi ki yanlış otobüse binmişim! (명사구 감탄보다 동사형·구어체 감탄이 자연스러움).
+9편-8줄: Tamam, içiyorum... Ama sonra gideceğim. → Tamam, içeyim... ama sonra gideceğim. (지금 막 마시겠다고 수락할 때는 현재진행 içiyorum보다 권유·수락 içeyim이 자연스러움).
+9편-10줄: Tatlı da mı var? ...Tamam, yiyeceğim. → Tatlı da mı var? Tamam, yiyeyim. (마찬가지로 수락은 yiyeceğim보다 yiyeyim).
+9편-15줄: Sabah kahvaltı da yapacağız! → Sabah kahvaltı da ederiz! 또는 Sabah kahvaltı da yaparız! (약속·확정 계획에는 yapacağız가 가능하나, 일상적·반강제적 권유/예고 뉘앙스에는 ederiz/yaparız도 흔함).
+10편-3줄: Ayşe Teyze söyledi. → Ayşe Teyze anlatmış. 또는 Ayşe Teyze demiş. (15줄의 demiş와 시점·전달 일관성 맞추기; 아래 (마) 항목 참고).
+10편-15줄: Bir şey daha demiş: çok tatlıymış. ...O doğruymuş. → Bir şey daha demiş: çok tatlıymış... O doğruymuş. 또는 ...O doğruymuş! (전해 들은 내용의 재인용은 demiş가 맞고, 마지막 확인 반전은 doğruymuş보다 doğruymuş!·doğruymuş galiba 쪽이 반전 맛이 살아남).
+2. 튀르키예 현실 고증 (가격·관행·호칭·지리·교통)
+호칭·관행: 골목 시미트 장수가 abi, 손님에게 abla를 쓰는 건 매우 흔하다. 다만 teyze/amca는 할머니·할아버지 고정이 아니라 동네 어른·중장년층 전반에 쓰인다.
+지리·교통(8편): 이스탄불에서 탁심(유럽 측)과 카드쾨이(아나톨리아 측)는 보스포루스 해협을 사이에 두고 있어 다리(15 Temmuz Şehitler Köprüsü 등)나 페리를 건넌다. 다만 「집에서 탁심까지 다리가 없다」는 말은 화자(제이넵)가 출발지를 유럽 측으로 전제하고 있다는 뜻으로만 성립하며, 실제 시내버스 노선 체계상 카드쾨이 방면 행선지가 탁심으로 잘못 떠서 오인하는 상황은 현실감이 다소 약하다(보통 반대 방향 노선·종점 오인이나 정류장 착각이 자연스러움).
+3. 초급(A1~A2, 만 12세 이상) 난이도·수위 검토
+어려운/애매한 표현:
+canım (6편-16줄): 연인·가족 간 애칭으로 쓰여 A1~A2 학습자에게 「그냥 친구인데 왜?」라는 혼동을 줄 수 있음. 대안: Bana sadece “Elif” de. (가볍게 부를 땐 “canım”도 쓰지만 지금은 패스!) 수준으로 주석 처리.
+Yaşasın yanlış otobüs! (8편-16줄): 문법적으로 어색하므로 İyi ki yanlış otobüse binmişim! 같은 고정 표현으로 교체 권장.
+abartmış (10편-14줄): A2 후반~B1 어휘. 대안: biraz fazla söylemiş 또는 abartmış 유지 시 뜻풀이 병기.
+12세 수위: 전반적으로 문제없음. 6편-16줄의 canım만 뉘앙스 오해 방지용 안내를 붙이면 충분.
+4. 「특히 봐 주세요」 항목별 판정
+(가) 6편:
+2줄 abla: 자연스럽다 — 서비스직·상인이 젊은 여성 손님에게 친근감과 예의를 담아 abla라고 부르는 것은 흔하다.
+4·8줄 deriz: 자연스럽다 — 일반적·집단적 관습을 설명할 때 1인칭 복수 현재(deriz)가 자연스럽다.
+6줄 O kibarlık.: 어색하다 — 구어에서는 O nezaketten. 또는 Kibarlık olsun diye.가 훨씬 자연스럽다.
+8줄 teyze·amca 설명: 어색하다 — 「할머니/할아버지뻘」로 한정하기보다 나이 든 어른·이웃 전반에 쓰는 호칭으로 설명해야 맞다.
+12줄 서른 살 teyze 발끈: 자연스럽다 — 도시·중산층 맥락에서 30세에 teyze 소리를 듣고 발끈하는 반응은 과장된 유머로 충분히 통한다.
+(나) 7편:
+1줄 Aklımda biri var. Bil bakalım kim!: 자연스럽다 — 수수께끼 놀이 도입으로 자연스럽고 구어적이다.
+15줄 sen de tatlısın: 자연스럽다 — 성별과 무관하게 사람·동물 모두에게 「귀엽다/사랑스럽다」는 뜻으로 쓰인다.
+2~14줄 mi/mı/mu/mü: 자연스럽다 — 앞 모음 조화(küçük→mü, güzel→mi, tatlı→mı, burada→mı, mutlu→mu, biliyor→mu, ben→miyim)가 모두 맞다.
+고양이 biri·mutlu·Türkçe biliyor mu?: 자연스럽다 — 의인화 농담으로 초급 회화 맥락에서 무리 없이 통한다.
+(다) 8편:
+10줄 otobüste “Taksim” yazıyor: 어색하다 — 전면 행선판 기준으로는 otobüsün önünde 또는 camda가 더 자연스럽다.
+탁심–카드쾨이 다리 버스 설정: 어색하다 — 해협 횡단 다리 자체는 실재하지만, 행선지 표기 착각만으로 반대편 대륙 방면 버스를 타는 설정은 실제 노선 운용과 거리감이 있다.
+9줄 evinden Taksim'e köprü yok: 어색하다 — 출발지 기준이 모호해 오해를 부르므로 senin yoldan·oradan 등으로 다듬는 편이 낫다.
+16줄 Yaşasın yanlış otobüs!: 어색하다 — 감탄 대상이 명사구라 부자연스럽고, İyi ki yanlış otobüse binmişim!이 자연스럽다.
+(라) 9편:
+5줄 Bir çay daha içeceksin, değil mi?: 자연스럽다 — 확인·유도 질문으로 자연스럽다.
+8줄 Tamam, içiyorum... Ama sonra gideceğim.: 어색하다 — 지금 마시겠다는 수락에는 içeyim이 자연스럽다.
+14줄 ben bu evden ne zaman çıkacağım?: 자연스럽다 — 답답함을 드러내는 구어 질문으로 통한다.
+15줄 Sabah kahvaltı da yapacağız!: 자연스럽다 — 일정 예고로 성립하지만, 한국어 「같이 먹을 거야」의 정감 있는 뉘앙스에는 kahvaltı da ederiz 쪽이 더 자연스럽다.
+(마) 10편 -miş:
+2줄 Kimmiş?·4줄 Nasıl biriymiş?·5·7·9·10·11줄: 자연스럽다 — 전해 들은 소문을 묻고 이어받는 전형적인 -miş 용법이다.
+14줄 Ayşe Teyze abartmış!: 자연스럽다 — 과장된 소문을 접한 뒤의 추론·감탄으로 자연스럽다.
+15줄 Bir şey daha demiş: çok tatlıymış. ...O doğruymuş. 및 demiş vs dedi: 어색하다 — 엘리프가 아이셰 아주머니에게 직접 들은 말을 「그랬대」로 옮기는 맥락이라면 demiş가 맞지만(3줄 söyledi는 화자 시점의 사실 진술이라 dedi로 맞추거나 15줄을 demiş로 유지할 수 있음), 마지막 반전 O doğruymuş는 추측/전언이 아니라 눈앞에서 확인한 사실이므로 doğruymuş보다 doğruymuş!·doğruymuş meğer 쪽이 자연스럽다.

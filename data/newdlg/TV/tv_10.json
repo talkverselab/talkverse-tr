@@ -1,0 +1,203 @@
+{
+ "id": "tv_10",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "level": "L2",
+ "title": "시제 필수 다이얼로그 2 · 그랬대",
+ "emoji": "👂",
+ "topic": "-miş (전해 들은 말 · 이제 안 일)",
+ "why": "튀르키예어는 직접 본 일(-di)과 전해 들은 일·이제 안 일(-miş)을 동사 끝에서 가른다. 한국어 「~했대」「~했네」에 맞는 꼴로, 이것을 모르면 소문과 사실을 섞어 말하게 된다.",
+ "scene": "동네 찻집. 엘리프가 아이셰 아주머니에게 들은 소문을 '나'에게 전한다. 동네에 대단한 사람이 새로 이사 왔다는데.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "전해 들은 말 -miş/-mış/-muş/-müş: gelmiş, oynamış, demiş / 명사·형용사 뒤 -(y)miş: zenginmiş, ünlüymüş, varmış / -iyormuş: oturuyormuş. 직접 본 일 -di 와 견주기(görmedim, söyledi)",
+ "expressions": [
+  "Duydun mu?",
+  "gelmiş",
+  "Kimmiş?",
+  "zenginmiş / varmış",
+  "oturuyormuş"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Duydun mu? Mahalleye yeni biri gelmiş!",
+   "rd": "두이둔 무? 마할레예 예니 비리 겔미시!",
+   "ko": "들었어? 동네에 새로 누가 왔대!",
+   "note": "gel + miş = 왔대(전해 들은 말) · duymak = 듣다 · mahalle = 동네",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Öyle mi? Kimmiş?",
+   "rd": "외일레 미? 킴미시?",
+   "ko": "그래? 누구래?",
+   "note": "kim + miş = 누구래? 명사·의문사 뒤에도 -miş 를 붙인다.",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bilmiyorum, ben görmedim. Ayşe Teyze söyledi.",
+   "rd": "빌미요룸, 벤 괴르메딤. 아이셰 테이제 쇠일레디.",
+   "ko": "몰라, 나는 못 봤어. 아이셰 아주머니가 말했어.",
+   "note": "직접 겪은 일은 -di: görmedim(못 봤다), söyledi(말했다 — 엘리프가 직접 들었다).",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Nasıl biriymiş?",
+   "rd": "나슬 비리이미시?",
+   "ko": "어떤 사람이래?",
+   "note": "biri + ymiş: 모음 뒤에서는 y 를 끼운다 · nasıl = 어떤",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Çok zenginmiş. Üç arabası varmış.",
+   "rd": "촉 젠긴미시. 위치 아라바스 바르므시.",
+   "ko": "엄청 부자래. 차가 세 대 있대.",
+   "note": "zengin + miş = 부자래 · var + mış = 있대 (a 뒤에서 -mış)",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vay! Başka?",
+   "rd": "바이! 바시카?",
+   "ko": "우아! 또?",
+   "note": "başka = 다른 것, 또",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Çok ünlüymüş. Filmlerde oynamış.",
+   "rd": "촉 윈뤼이뮈시. 필름레르데 오이나므시.",
+   "ko": "엄청 유명하대. 영화에도 나왔대.",
+   "note": "ünlü + ymüş (ü 뒤에서 -müş) · oyna + mış = 연기했대 · ünlü = 유명한",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Gerçekten mi? Nereden gelmiş?",
+   "rd": "게르첵텐 미? 네레덴 겔미시?",
+   "ko": "정말? 어디서 왔대?",
+   "note": "nereden = 어디에서",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Uzaklardan gelmiş. Türkçe öğreniyormuş.",
+   "rd": "우자클라르단 겔미시. 튀르크체 외레니요르무시.",
+   "ko": "먼 데서 왔대. 튀르키예어를 배우고 있대.",
+   "note": "öğreniyor + muş = 배우고 있대 (o 뒤에서 -muş) · uzak = 먼",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ben de Türkçe öğreniyorum! Nerede oturuyormuş?",
+   "rd": "벤 데 튀르크체 외레니요룸! 네레데 오투루요르무시?",
+   "ko": "나도 튀르키예어 배우는데! 어디 산대?",
+   "note": "oturuyormuş = 산대. 「나」 이야기는 -miş 없이 öğreniyorum.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ayşe Teyze'nin apartmanında, sekiz numarada oturuyormuş.",
+   "rd": "아이셰 테이제닌 아파르트마는다, 세키즈 누마라다 오투루요르무시.",
+   "ko": "아이셰 아주머니네 건물 8호에 산대.",
+   "note": "apartman = 아파트 건물 · sekiz numara = 8호",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Sekiz numara mı? Elif... orada ben oturuyorum!",
+   "rd": "세키즈 누마라 므? 엘리프... 오라다 벤 오투루요룸!",
+   "ko": "8호라고? 엘리프… 거기 내가 사는데!",
+   "note": "orada = 거기에",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ne? O sen misin? Ama senin araban yok ki!",
+   "rd": "네? 오 센 미신? 아마 세닌 아라반 욕 키!",
+   "ko": "뭐? 그게 너야? 근데 너 차 없잖아!",
+   "note": "araban = 네 차 · yok ki = 없잖아",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Yok. Ünlü de değilim. Ayşe Teyze abartmış!",
+   "rd": "욕. 윈뤼 데 데일림. 아이셰 테이제 아바르트므시!",
+   "ko": "없지. 유명하지도 않아. 아이셰 아주머니가 부풀렸네!",
+   "note": "abart + mış = 부풀렸네. -miş 는 「이제 알고 보니」에도 쓴다 · abartmak = 과장하다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Bir şey daha dedi: çok tatlıymış. ...O doğruymuş.",
+   "rd": "비르 셰이 다하 데디 촉 타틀르이므시. ...오 도루이무시.",
+   "ko": "하나 더 말했어. 엄청 귀엽대. …그건 맞는 말이었네.",
+   "note": "de + di = 말했다(엘리프가 직접 들었으니 -di) · tatlı + ymış = 귀엽대 · doğru + ymuş = 맞았네(지금 보고 알았다)",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

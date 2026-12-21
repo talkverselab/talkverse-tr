@@ -6,37 +6,41 @@
  "region": "R1",
  "island": "life",
  "kind": "short",
+ "level": "L1",
  "title": "돈 필수 다이얼로그 · 흥정은 쉬워요",
  "emoji": "🍅",
- "scene": "동네 장터(pazar). 튀르키예 돈이 아직 낯선 '나'가 채소 장수 하산 아저씨와 흥정한다.",
+ "topic": "돈",
+ "why": "값을 묻고(ne kadar·kaç lira) 듣고 거스름돈을 받는 일은 장터·가게에서 날마다 하는데, 십 단위 수(elli·altmış·yetmiş)가 빨리 지나가 놓치기 쉽다.",
+ "scene": "동네 장터(pazar). 흥정을 「값을 바꾸는 것」으로만 아는 '나'가 채소 장수 하산 아저씨와 흥정한다.",
  "speakers": {
   "A": "{name}",
   "B": "Hasan Abi"
  },
  "register": "mixed",
- "twist": 14,
+ "twist": 15,
  "twist_type": "slip",
  "purpose": [
   "survival"
  ],
  "domain": [
-  "shopping"
+  "life"
  ],
- "goal": "돈: lira·kuruş, kaç lira / ne kadar, para üstü(거스름돈), 흥정(pazarlık)",
+ "goal": "돈: lira, ne kadar / kaç lira, pahalı, pazarlık(흥정), toplam(합계), para üstü(거스름돈), 십 단위 수 30·50·60·70·100·200",
  "expressions": [
-  "kaç lira",
   "ne kadar",
-  "para üstü",
-  "pazarlık"
+  "kaç lira",
+  "pazarlık yapalım",
+  "toplam",
+  "para üstü"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Buyurun, buyurun! Domates, biber, hepsi taze!",
-   "rd": "부유룬, 부유룬! 도마테스, 비베르, 헵시 타제!",
-   "ko": "어서 오세요, 어서 와요! 토마토, 고추, 다 싱싱해요!",
-   "note": "Buyurun = 어서 오세요 / 여기 있어요",
+   "tl": "Buyurun, buyurun! Domates, biber, elma, hepsi taze!",
+   "rd": "부유룬, 부유룬! 도마테스, 비베르, 엘마, 헵시 타제!",
+   "ko": "어서 오세요, 어서 와요! 토마토, 고추, 사과, 다 싱싱해요!",
+   "note": "Buyurun = 어서 오세요 / 여기 있어요 · taze = 싱싱한",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -44,10 +48,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Domatesin kilosu ne kadar?",
-   "rd": "도마테신 킬로수 네 카다르?",
-   "ko": "토마토 1킬로에 얼마예요?",
-   "note": "ne kadar = 얼마 · lira = 튀르키예 돈, 1 lira = 100 kuruş",
+   "tl": "Kolay gelsin abi. Domatesin kilosu ne kadar?",
+   "rd": "콜라이 겔신 아비. 도마테신 킬로수 네 카다르?",
+   "ko": "수고하세요, 아저씨. 토마토 1킬로에 얼마예요?",
+   "note": "Kolay gelsin = 수고하세요(일하는 사람에게 하는 인사) · ne kadar? = 얼마예요?",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -58,7 +62,7 @@
    "tl": "Altmış lira.",
    "rd": "알트므시 리라.",
    "ko": "60리라요.",
-   "note": "altmış = 60",
+   "note": "altmış = 60 · lira = 튀르키예 돈",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -69,7 +73,7 @@
    "tl": "Altmış lira mı? Çok pahalı!",
    "rd": "알트므시 리라 므? 촉 파할르!",
    "ko": "60리라요? 너무 비싸요!",
-   "note": "pahalı = 비싼",
+   "note": "pahalı = 비싼 ↔ ucuz = 싼",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -79,8 +83,8 @@
    "speaker": "B",
    "tl": "Pahalı mı? Bu gerçek köy domatesi!",
    "rd": "파할르 므? 부 게르첵 쾨이 도마테시!",
-   "ko": "비싸다고요? 이거 시골 토마토예요!",
-   "note": "köy = 시골, 마을",
+   "ko": "비싸다고요? 이거 진짜 시골 토마토예요!",
+   "note": "köy = 시골, 마을 · gerçek = 진짜",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"
@@ -88,9 +92,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Pazarlık yapalım, yetmiş lira olur mu?",
-   "rd": "파자를륵 야팔름, 예트미시 리라 올루르 무?",
-   "ko": "흥정해요, 70리라 어때요?",
+   "tl": "Pazarlık yapalım. Yetmiş lira olur mu?",
+   "rd": "파자를륵 야팔름. 예트미시 리라 올루르 무?",
+   "ko": "흥정해요. 70리라 어때요?",
    "note": "pazarlık = 흥정 · yetmiş = 70 · olur mu? = 돼요?",
    "tags": [],
    "new": [],
@@ -102,7 +106,7 @@
    "tl": "Yetmiş mi? ...Olur, olur! Tabii olur!",
    "rd": "예트미시 미? ...올루르, 올루르! 타비이 올루르!",
    "ko": "70이요? …되죠, 되죠! 물론 되죠!",
-   "note": "",
+   "note": "olur = 돼요",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -110,10 +114,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Bir kilo verin lütfen. Buyurun, yüz lira.",
-   "rd": "비르 킬로 베린 뤼트펜. 부유룬, 위즈 리라.",
-   "ko": "1킬로 주세요. 여기 100리라요.",
-   "note": "yüz = 100",
+   "tl": "Bir kilo verin lütfen. Elma kaç lira?",
+   "rd": "비르 킬로 베린 뤼트펜. 엘마 카치 리라?",
+   "ko": "1킬로 주세요. 사과는 몇 리라예요?",
+   "note": "kaç lira? = 몇 리라예요? (ne kadar 와 같은 뜻)",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -121,68 +125,79 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Otuz lira para üstünüz. Elmalara da bakın!",
-   "rd": "오투즈 리라 파라 위스튀뉘즈. 엘말라라 다 바큰!",
-   "ko": "거스름돈 30리라요. 사과도 보세요!",
+   "tl": "Elmanın kilosu elli lira.",
+   "rd": "엘마는 킬로수 엘리 리라.",
+   "ko": "사과는 1킬로에 50리라예요.",
+   "note": "elli = 50",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Elli mi? O zaman altmış olsun! Yarım kilo lütfen.",
+   "rd": "엘리 미? 오 자만 알트므시 올순! 야름 킬로 뤼트펜.",
+   "ko": "50이요? 그럼 60으로 해요! 반 킬로 주세요.",
+   "note": "yarım kilo = 반 킬로 · olsun = ~로 합시다",
+   "tags": [],
+   "new": [],
+   "emotion": "proud"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Altmış mı? Olur tabii! Domates yetmiş, elma otuz. Toplam yüz lira.",
+   "rd": "알트므시 므? 올루르 타비이! 도마테스 예트미시, 엘마 오투즈. 토플람 위즈 리라.",
+   "ko": "60이요? 물론 되죠! 토마토 70, 사과 30. 합계 100리라.",
+   "note": "otuz = 30 · yüz = 100 · toplam = 합계. 60리라의 반 킬로 = 30리라.",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Buyurun, iki yüz lira.",
+   "rd": "부유룬, 이키 위즈 리라.",
+   "ko": "여기 200리라요.",
+   "note": "iki yüz = 200",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Yüz lira para üstünüz.",
+   "rd": "위즈 리라 파라 위스튀뉘즈.",
+   "ko": "거스름돈 100리라요.",
    "note": "para üstü = 거스름돈",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
   },
   {
-   "num": 10,
-   "speaker": "A",
-   "tl": "Elmalar ne kadar?",
-   "rd": "엘말라르 네 카다르?",
-   "ko": "사과는 얼마예요?",
-   "note": "ne kadar = 얼마",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral"
-  },
-  {
-   "num": 11,
-   "speaker": "B",
-   "tl": "Elmanın kilosu elli lira ama size elli beş!",
-   "rd": "엘마는 킬로수 엘리 리라 아마 시제 엘리 베시!",
-   "ko": "사과는 1킬로 50리라인데 손님한텐 55!",
-   "note": "elli = 50, elli beş = 55",
-   "tags": [],
-   "new": [],
-   "emotion": "teasing"
-  },
-  {
-   "num": 12,
-   "speaker": "A",
-   "tl": "Elli beş mi? Bu nasıl indirim?",
-   "rd": "엘리 베시 미? 부 나슬 인디림?",
-   "ko": "55요? 이게 무슨 할인이에요?",
-   "note": "indirim = 할인",
-   "tags": [],
-   "new": [],
-   "emotion": "surprised"
-  },
-  {
-   "num": 13,
-   "speaker": "B",
-   "tl": "Size özel indirim! Sadece sizin için.",
-   "rd": "시제 외젤 인디림! 사데제 시진 이친.",
-   "ko": "손님 특별 할인! 손님한테만.",
-   "note": "özel = 특별한",
-   "tags": [],
-   "new": [],
-   "emotion": "amused"
-  },
-  {
    "num": 14,
-   "speaker": "A",
-   "tl": "Pazarlık çok kolaymış, altmış liralık domatesi yetmiş liraya aldım!",
-   "rd": "파자를륵 촉 콜라이므시, 알트므시 리랄륵 도마테시 예트미시 리라야 알듬!",
-   "ko": "흥정 정말 쉽네요, 60리라짜리 토마토를 70리라에 샀어요!",
-   "note": "altmış liralık = 60리라짜리",
+   "speaker": "B",
+   "tl": "En iyi müşterimsiniz! Yarın yine gelin!",
+   "rd": "엔 이이 뮈시테림시니즈! 야른 이네 겔린!",
+   "ko": "최고의 손님이세요! 내일 또 오세요!",
+   "note": "müşteri = 손님 · en iyi = 가장 좋은 · müşterimsiniz = (당신은) 내 손님이에요",
    "tags": [],
    "new": [],
    "emotion": "excited"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Pazarlık çok kolaymış! Altmış liralık domatesi yetmiş liraya aldım!",
+   "rd": "파자를륵 촉 콜라이므시! 알트므시 리랄륵 도마테시 예트미시 리라야 알듬!",
+   "ko": "흥정 정말 쉽네요! 60리라짜리 토마토를 70리라에 샀어요!",
+   "note": "altmış liralık = 60리라짜리 · yetmiş liraya = 70리라에 · kolaymış = 쉽네(해 보고 알았다)",
+   "tags": [],
+   "new": [],
+   "emotion": "proud"
   }
  ]
 }

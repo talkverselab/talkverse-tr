@@ -6,24 +6,28 @@
  "region": "R1",
  "island": "life",
  "kind": "short",
+ "level": "L1",
  "title": "숫자 필수 다이얼로그 · 전화번호 좀 줘요",
  "emoji": "🔢",
- "scene": "새로 이사 온 '나'에게 옆집 아이셰 아주머니가 뵤렉을 들고 와서 전화번호를 묻는다.",
+ "topic": "숫자",
+ "why": "숫자 0~10과 전화번호는 첫날부터 쓰는데, 튀르키예는 번호를 한 자리씩이 아니라 백·십 단위로 묶어 읽어서 따로 익혀야 한다.",
+ "scene": "새로 이사 온 '나'의 집 문 앞. 옆집 아이셰 아주머니가 뵤렉 한 접시를 들고 와서 전화번호를 묻는다.",
  "speakers": {
   "A": "{name}",
   "B": "Ayşe Teyze"
  },
  "register": "mixed",
- "twist": 14,
+ "twist": 15,
  "twist_type": "reveal",
  "purpose": [
-  "making_friends"
+  "survival"
  ],
  "domain": [
   "life"
  ],
- "goal": "숫자 0~10과 전화번호 읽기(세 자리·두 자리씩 묶어 읽음), 112",
+ "goal": "숫자 0~10 세기, kaç tane / kaç numara, 전화번호를 세 자리·세 자리·두 자리·두 자리로 묶어 읽기, 112",
  "expressions": [
+  "kaç tane",
   "kaç numara",
   "telefon numaran kaç",
   "şaka yaptım"
@@ -34,8 +38,8 @@
    "speaker": "B",
    "tl": "Hoş geldin komşu! Sana börek getirdim.",
    "rd": "호시 겔딘 콤슈! 사나 뵈렉 게티르딤.",
-   "ko": "어서 와요, 이웃! 뵤렉 가져왔어요.",
-   "note": "komşu = 이웃. 튀르키예에서는 새 이웃에게 음식을 가져가는 일이 흔하다.",
+   "ko": "어서 와요, 이웃! 뵤렉 가져왔어.",
+   "note": "komşu = 이웃 · börek = 튀르키예식 파이. 새 이웃에게 음식을 가져가는 일이 흔하다.",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -43,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Çok teşekkür ederim! Siz kaç numarada oturuyorsunuz?",
-   "rd": "촉 테셰퀴르 에데림! 시즈 카치 누마라다 오투루요르수누즈?",
-   "ko": "정말 고맙습니다! 아주머니는 몇 호에 사세요?",
-   "note": "kaç numara = 몇 번(몇 호)",
+   "tl": "Çok teşekkür ederim! Kaç tane var?",
+   "rd": "촉 테셰퀴르 에데림! 카치 타네 바르?",
+   "ko": "정말 고맙습니다! 몇 개예요?",
+   "note": "kaç = 몇 · tane = 개 · var = 있다",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -54,10 +58,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ben yedi numaradayım. Sen sekiz numaradasın, değil mi?",
-   "rd": "벤 예디 누마라다이음. 센 세키즈 누마라다슨, 데일 미?",
-   "ko": "난 7호야. 너는 8호지?",
-   "note": "yedi = 7, sekiz = 8",
+   "tl": "Sayalım: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on. On tane!",
+   "rd": "사얄름 비르, 이키, 위치, 되르트, 베시, 알트, 예디, 세키즈, 도쿠즈, 온. 온 타네!",
+   "ko": "세어 보자. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열. 열 개!",
+   "note": "1~10: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on. 수 뒤의 명사는 복수꼴을 쓰지 않는다: on tane.",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -65,21 +69,21 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Evet, sekiz numaradayım.",
-   "rd": "에벳, 세키즈 누마라다이음.",
-   "ko": "네, 8호에 살아요.",
-   "note": "-dayım = ~에 있어요(살아요)",
+   "tl": "On tane mi? Ama ben yalnız yaşıyorum!",
+   "rd": "온 타네 미? 아마 벤 얄느즈 야시요룸!",
+   "ko": "열 개요? 저 혼자 사는데요!",
+   "note": "yalnız = 혼자 · yaşıyorum = 살아요",
    "tags": [],
    "new": [],
-   "emotion": "neutral"
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Telefon numaran kaç? Bir şey olursa ararım.",
-   "rd": "텔레폰 누마란 카치? 비르 셰이 올루르사 아라름.",
-   "ko": "전화번호가 몇 번이야? 무슨 일 있으면 전화할게.",
-   "note": "telefon numaran kaç = 네 전화번호 몇 번이야",
+   "tl": "Olsun, ye! Ben yedi numarada oturuyorum. Sen sekiz numaradasın, değil mi?",
+   "rd": "올순, 예! 벤 예디 누마라다 오투루요룸. 센 세키즈 누마라다슨, 데일 미?",
+   "ko": "괜찮아, 먹어! 난 7호에 살아. 너는 8호지?",
+   "note": "numara = 번호, 호수 · yedi numarada = 7호에 · değil mi? = 그렇지?",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -87,10 +91,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Sıfır, beş, üç, iki...",
-   "rd": "스프르, 베시, 위치, 이키...",
-   "ko": "영, 오, 삼, 이…",
-   "note": "sıfır = 0, beş = 5, üç = 3, iki = 2",
+   "tl": "Evet, sekiz numaradayım.",
+   "rd": "에벳, 세키즈 누마라다이음.",
+   "ko": "네, 8호예요.",
+   "note": "-dayım = (나는) ~에 있어요",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -98,21 +102,21 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Öyle tek tek değil! Beş yüz otuz iki de.",
-   "rd": "외일레 텍 텍 데일! 베시 위즈 오투즈 이키 데.",
-   "ko": "그렇게 한 자리씩 말고! 「오백삼십이」라고 해.",
-   "note": "튀르키예 사람은 전화번호를 한 자리씩이 아니라 묶어서 읽는다: 532 = beş yüz otuz iki(오백삼십이).",
+   "tl": "Telefon numaran kaç? Bir şey olursa ararım.",
+   "rd": "텔레폰 누마란 카치? 비르 셰이 올루르사 아라름.",
+   "ko": "전화번호가 몇 번이야? 무슨 일 있으면 전화할게.",
+   "note": "numaran = 네 번호 · aramak = 전화하다",
    "tags": [],
    "new": [],
-   "emotion": "tsukkomi"
+   "emotion": "gentle"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Tamam. Beş yüz otuz iki, dört yüz elli altı, yetmiş sekiz, doksan.",
-   "rd": "타맘. 베시 위즈 오투즈 이키, 되르트 위즈 엘리 알트, 예트미시 세키즈, 독산.",
-   "ko": "알겠어요. 오백삼십이, 사백오십육, 칠십팔, 구십.",
-   "note": "532 456 78 90 — 세 자리, 세 자리, 두 자리, 두 자리로 끊어 읽는다.",
+   "tl": "Sıfır, beş, dokuz, dokuz...",
+   "rd": "스프르, 베시, 도쿠즈, 도쿠즈...",
+   "ko": "영, 오, 구, 구…",
+   "note": "sıfır = 0",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -120,38 +124,60 @@
   {
    "num": 9,
    "speaker": "B",
+   "tl": "Öyle tek tek değil! Beş yüz doksan dokuz de.",
+   "rd": "외일레 텍 텍 데일! 베시 위즈 독산 도쿠즈 데.",
+   "ko": "그렇게 한 자리씩 말고! 「오백구십구」라고 해.",
+   "note": "tek tek = 하나씩. 튀르키예에서는 전화번호를 묶어 읽는다: 599 = beş yüz doksan dokuz. yüz = 100, doksan = 90.",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi.",
+   "rd": "타맘. 베시 위즈 독산 도쿠즈, 위즈 이르미 위치, 크르크 베시, 알트므시 예디.",
+   "ko": "알겠어요. 오백구십구, 백이십삼, 사십오, 육십칠.",
+   "note": "599 123 45 67 — 세 자리, 세 자리, 두 자리, 두 자리. yirmi = 20, kırk = 40, altmış = 60. 100 은 그냥 yüz (bir yüz 아님).",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
    "tl": "Aferin! Hemen kaydettim.",
    "rd": "아페린! 헤멘 카이데팀.",
    "ko": "잘했어! 바로 저장했어.",
-   "note": "Aferin = 잘했어",
+   "note": "Aferin = 잘했어 · kaydetmek = 저장하다",
    "tags": [],
    "new": [],
    "emotion": "amused"
   },
   {
-   "num": 10,
+   "num": 12,
    "speaker": "A",
-   "tl": "Sizin numaranız ne?",
-   "rd": "시진 누마라느즈 네?",
+   "tl": "Sizin numaranız kaç?",
+   "rd": "시진 누마라느즈 카치?",
    "ko": "아주머니 번호는요?",
-   "note": "sizin numaranız ne? = 당신 번호는 뭐예요?(높임)",
+   "note": "어른에게는 siz: numaranız = 당신 번호",
    "tags": [],
    "new": [],
    "emotion": "polite"
   },
   {
-   "num": 11,
+   "num": 13,
    "speaker": "B",
    "tl": "Benim numaram çok kolay, yüz on iki.",
    "rd": "베님 누마람 촉 콜라이, 위즈 온 이키.",
    "ko": "내 번호는 아주 쉬워. 백십이.",
-   "note": "yüz on iki = 112",
+   "note": "kolay = 쉬운 · yüz on iki = 112",
    "tags": [],
    "new": [],
    "emotion": "teasing"
   },
   {
-   "num": 12,
+   "num": 14,
    "speaker": "A",
    "tl": "Yüz on iki mi? O ambulans numarası!",
    "rd": "위즈 온 이키 미? 오 암불란스 누마라스!",
@@ -162,23 +188,12 @@
    "emotion": "surprised"
   },
   {
-   "num": 13,
+   "num": 15,
    "speaker": "B",
-   "tl": "Şaka yaptım, şaka! Ama numaran bana lazım.",
-   "rd": "샤카 얍틈, 샤카! 아마 누마란 바나 라즘.",
-   "ko": "농담이야, 농담! 그런데 네 번호는 나한테 꼭 필요해.",
-   "note": "Şaka yaptım = 농담했어 · lazım = 필요해",
-   "tags": [],
-   "new": [],
-   "emotion": "amused"
-  },
-  {
-   "num": 14,
-   "speaker": "B",
-   "tl": "Oğlum da bekâr, kızım da bekâr. Hangisi arasın?",
-   "rd": "올룸 다 베카르, 크즘 다 베카르. 한기시 아라슨?",
-   "ko": "우리 아들도 미혼, 딸도 미혼이야. 둘 중 누가 전화하면 좋겠어?",
-   "note": "bekâr = 미혼. 동네 아주머니의 중매는 튀르키예 드라마 단골 장면.",
+   "tl": "Şaka yaptım, şaka! Ama numaran bana lazım. Oğlum da bekâr, kızım da bekâr. Hangisi arasın?",
+   "rd": "샤카 얍틈, 샤카! 아마 누마란 바나 라즘. 올룸 다 베카르, 크즘 다 베카르. 한기시 아라슨?",
+   "ko": "농담이야, 농담! 그런데 네 번호는 꼭 필요해. 우리 아들도 미혼, 딸도 미혼이거든. 누가 전화하면 좋겠어?",
+   "note": "şaka = 농담 · lazım = 필요하다 · bekâr = 미혼. 동네 아주머니의 중매는 튀르키예 드라마 단골 장면.",
    "tags": [],
    "new": [],
    "emotion": "teasing"

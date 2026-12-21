@@ -1,0 +1,217 @@
+===== 보낸 글 1 (1~5편) =====
+당신은 이스탄불 표준 튀르키예어 원어민 편집자입니다. 아래는 외국인 초급(A1~A2, 만 12세 이상) 학습 앱의 짧은 회화 5편(1~5편) 초안입니다. 각 편은 한 가지 기초(숫자·시간·요일·돈·큰 숫자)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 끝에 반전이 있습니다. 「나」는 학습자 본인(외국인, 성별 미정)입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 튀르키예 사람이 그 상황에서 쓰는 자연스러운 말인지, 문법·철자(모음조화·자음 변화·아포스트로피 포함)가 맞는지. 어색하거나 틀린 줄은 「편 번호-줄 번호」와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 튀르키예 현실과 안 맞는 것(가격·관행·호칭·지리·교통)이 있으면 지적해 주세요.
+3. 초급 학습자에게 너무 어려운 줄이나 낱말이 있으면 쉬운 대안을 주세요. 12세 수위에 안 맞는 것도요.
+4. 아래 「특히 봐 주세요」의 각 항목에는 고칠 것이 없더라도 「자연스럽다 / 어색하다」와 이유를 한 줄씩 꼭 답해 주세요.
+그 밖에 고칠 것이 없는 줄은 적지 마세요. 전체를 다시 옮겨 적을 필요는 없습니다. 줄 수와 반전은 유지하는 범위에서 고쳐 주세요.
+
+특히 봐 주세요:
+(가) 1편 8~10줄: 전화번호 599 123 45 67 은 가상 번호로 쓰려는 것입니다. 튀르키예에서 599 가 실제로 배정되지 않은(걸리지 않는) 휴대전화 대역이 맞습니까? 아니라면 실제로 걸리지 않을 가상 번호를 제안해 주세요(5로 시작, 3-3-2-2 로 묶어 읽기 좋은 것).
+(나) 1편 4줄 「Ama ben yalnız yaşıyorum!」, 5줄 「Olsun, ye!」 — 이웃 아주머니와의 말투로 자연스러운지. 12줄 「Sizin numaranız ne?」(kaç 이 나은지), 15줄 「Hangisi arasın?」.
+(다) 2편 4줄 「Beş dakikada oradayım」(dakikaya 와 어느 쪽이 나은지), 9줄 「Yarım saattir bekliyorum」. 3줄 5시 45분 도착 → 9줄 6시 15분이므로 30분 계산은 맞습니다.
+(라) 3편 11줄 「Perşembe akşamı kuzenimin düğünü var」, 3줄 「Bugün günlerden ne, biliyor musun?」, 9줄 「sen de geliyorsun」.
+(마) 4편 10줄 「O zaman altmış olsun! Yarım kilo lütfen.」, 11줄 「Domates yetmiş, elma otuz. Toplam yüz lira.」, 13줄 「Yüz lira para üstünüz.」, 14줄 「Siz benim en iyi müşterimsiniz!」. 장터 토마토 1kg 60리라·사과 50리라가 2026년 현실에 맞는지.
+(바) 5편 8줄 「satılık fiyatı」(satış fiyatı 가 맞는지), 11줄 「Altı sıfır. Güzel sayıyorsunuz!」, 15줄 「Bodrum kat ama deniz manzarası var.」. 월세 45,000·보증금 두 달치·수수료 한 달치·매매가 1,200만 리라가 2026년 이스탄불 현실에 맞는지.
+
+## 1편 숫자 필수 다이얼로그 · 전화번호 좀 줘요
+장면: 새로 이사 온 '나'의 집 문 앞. 옆집 아이셰 아주머니가 뵤렉 한 접시를 들고 와서 전화번호를 묻는다.
+1. Ayşe Teyze: Hoş geldin komşu! Sana börek getirdim. (어서 와요, 이웃! 뵤렉 가져왔어.)
+2. 나: Çok teşekkür ederim! Kaç tane var? (정말 고맙습니다! 몇 개예요?)
+3. Ayşe Teyze: Sayalım: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on. On tane! (세어 보자. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열. 열 개!)
+4. 나: On tane mi? Ama ben yalnız yaşıyorum! (열 개요? 저 혼자 사는데요!)
+5. Ayşe Teyze: Olsun, ye! Ben yedi numarada oturuyorum. Sen sekiz numaradasın, değil mi? (괜찮아, 먹어! 난 7호에 살아. 너는 8호지?)
+6. 나: Evet, sekiz numaradayım. (네, 8호예요.)
+7. Ayşe Teyze: Telefon numaran kaç? Bir şey olursa ararım. (전화번호가 몇 번이야? 무슨 일 있으면 전화할게.)
+8. 나: Sıfır, beş, dokuz, dokuz... (영, 오, 구, 구…)
+9. Ayşe Teyze: Öyle tek tek değil! Beş yüz doksan dokuz de. (그렇게 한 자리씩 말고! 「오백구십구」라고 해.)
+10. 나: Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi. (알겠어요. 오백구십구, 백이십삼, 사십오, 육십칠.)
+11. Ayşe Teyze: Aferin! Hemen kaydettim. (잘했어! 바로 저장했어.)
+12. 나: Sizin numaranız ne? (아주머니 번호는요?)
+13. Ayşe Teyze: Benim numaram çok kolay, yüz on iki. (내 번호는 아주 쉬워. 백십이.)
+14. 나: Yüz on iki mi? O ambulans numarası! (112요? 그건 구급차 번호잖아요!)
+15. Ayşe Teyze: Şaka yaptım, şaka! Ama numaran bana lazım. Oğlum da bekâr, kızım da bekâr. Hangisi arasın? (농담이야, 농담! 그런데 네 번호는 꼭 필요해. 우리 아들도 미혼, 딸도 미혼이거든. 누가 전화하면 좋겠어?)
+
+## 2편 시간 필수 다이얼로그 · 오 분이면 가
+장면: 이스탄불 선착장. 6시 반 배를 타려고 '나'가 늦는 친구 잔과 메시지를 주고받는다.
+1. 나: Can, saat kaçta buluşuyoruz? (잔, 우리 몇 시에 만나?)
+2. Can: Saat altıda, iskelede. Vapur altı buçukta kalkıyor. (6시에, 선착장에서. 배는 6시 반에 떠나.)
+3. 나: Ben geldim. Saat altıya çeyrek var. Sen neredesin? (나 왔어. 지금 6시 15분 전이야. 넌 어디야?)
+4. Can: Yoldayım. Beş dakikada oradayım. (가는 중이야. 5분이면 거기 가.)
+5. 나: Can, saat tam altı. (잔, 지금 정각 6시야.)
+6. Can: Tamam, tamam. Beş dakika! (알았어, 알았어. 5분만!)
+7. 나: Saat altıyı on geçiyor! (6시 10분이야!)
+8. Can: Geliyorum, koşuyorum! (가고 있어, 뛰고 있어!)
+9. 나: Altıyı çeyrek geçiyor. Yarım saattir bekliyorum! (6시 15분이야. 30분째 기다리고 있어!)
+10. Can: Beş dakika, söz! (5분, 약속!)
+11. 나: Altı buçuğa beş var! Vapur kalkıyor! (6시 반 5분 전이야! 배 떠난다!)
+12. Can: Neredesin? Seni göremiyorum. (어디야? 네가 안 보여.)
+13. 나: Tabii ki vapurdayım! Saat tam altı buçuk. Sen neredesin? (당연히 배 안이지! 지금 딱 6시 반이야. 넌 어딘데?)
+14. Can: Ben de vapurdayım! Karşıdan gelen vapura bak. El sallayan benim! (나도 배 안이야! 맞은편에서 오는 배 봐. 손 흔드는 사람이 나야!)
+
+## 3편 요일 필수 다이얼로그 · 다이어트는 월요일부터
+장면: 동네 찻집. 바클라바를 세 개째 먹는 '나'에게 친구 엘리프가 다이어트는 언제 하냐고 묻는다.
+1. Elif: Bu ne? Üçüncü baklava bu! (이게 뭐야? 바클라바 세 개째잖아!)
+2. 나: Merak etme, diyete pazartesi başlıyorum. (걱정 마. 다이어트는 월요일에 시작해.)
+3. Elif: Bugün günlerden ne, biliyor musun? (오늘 무슨 요일인지 알아?)
+4. 나: Bilmiyorum. Pazar mı? (몰라. 일요일인가?)
+5. Elif: Pazartesi! Bugün pazartesi! (월요일! 오늘이 월요일이야!)
+6. 나: O zaman yarın başlıyorum. Salı daha iyi. (그럼 내일 시작할게. 화요일이 더 좋아.)
+7. Elif: Yarın benim doğum günüm. Pasta var. (내일은 내 생일이야. 케이크 있어.)
+8. 나: Tamam, çarşamba. (좋아, 수요일.)
+9. Elif: Çarşamba annem mantı yapacak, sen de geliyorsun. (수요일엔 우리 엄마가 만트를 만들 거야. 너도 오는 거야.)
+10. 나: Perşembe? (목요일은?)
+11. Elif: Perşembe akşamı kuzenimin düğünü var. (목요일 저녁엔 사촌 결혼식이 있어.)
+12. 나: Cuma? (금요일은?)
+13. Elif: Cuma Can'ın doğum günü. Yine pasta var. (금요일은 잔 생일이야. 또 케이크 있어.)
+14. 나: Cumartesi? Pazar? (토요일? 일요일?)
+15. Elif: Hafta sonu kahvaltı var, pazar kahvaltısı olmadan olmaz! (주말엔 아침 모임이 있지! 일요일 아침상은 빠질 수 없어.)
+16. Elif: Tamam, ben de pazartesi başlıyorum. Garson, iki baklava daha lütfen! (좋아, 나도 월요일부터 시작할래. 저기요, 바클라바 두 개 더요!)
+
+## 4편 돈 필수 다이얼로그 · 흥정은 쉬워요
+장면: 동네 장터(pazar). 흥정을 「값을 바꾸는 것」으로만 아는 '나'가 채소 장수 하산 아저씨와 흥정한다.
+1. Hasan Abi: Buyurun, buyurun! Domates, biber, elma, hepsi taze! (어서 오세요, 어서 와요! 토마토, 고추, 사과, 다 싱싱해요!)
+2. 나: Kolay gelsin abi. Domatesin kilosu ne kadar? (수고하세요, 아저씨. 토마토 1킬로에 얼마예요?)
+3. Hasan Abi: Altmış lira. (60리라요.)
+4. 나: Altmış lira mı? Çok pahalı! (60리라요? 너무 비싸요!)
+5. Hasan Abi: Pahalı mı? Bu gerçek köy domatesi! (비싸다고요? 이거 진짜 시골 토마토예요!)
+6. 나: Pazarlık yapalım. Yetmiş lira olur mu? (흥정해요. 70리라 어때요?)
+7. Hasan Abi: Yetmiş mi? ...Olur, olur! Tabii olur! (70이요? …되죠, 되죠! 물론 되죠!)
+8. 나: Bir kilo verin lütfen. Elma kaç lira? (1킬로 주세요. 사과는 몇 리라예요?)
+9. Hasan Abi: Elmanın kilosu elli lira. (사과는 1킬로에 50리라예요.)
+10. 나: Elli mi? O zaman altmış olsun! Yarım kilo lütfen. (50이요? 그럼 60으로 해요! 반 킬로 주세요.)
+11. Hasan Abi: Altmış mı? Olur tabii! Domates yetmiş, elma otuz. Toplam yüz lira. (60이요? 물론 되죠! 토마토 70, 사과 30. 합계 100리라.)
+12. 나: Buyurun, iki yüz lira. (여기 200리라요.)
+13. Hasan Abi: Yüz lira para üstünüz. (거스름돈 100리라요.)
+14. Hasan Abi: Siz benim en iyi müşterimsiniz! Yarın yine gelin! (손님이 제 최고 손님이에요! 내일 또 오세요!)
+15. 나: Pazarlık çok kolaymış! Altmış liralık domatesi yetmiş liraya aldım! (흥정 정말 쉽네요! 60리라짜리 토마토를 70리라에 샀어요!)
+
+## 5편 큰 숫자 필수 다이얼로그 · 바다가 보이는 집
+장면: 이스탄불 부동산. 방을 구하러 온 '나'와 중개인 무라트 씨.
+1. Murat Bey: Hoş geldiniz! Bu daire çok güzel, hem de deniz manzaralı! (어서 오세요! 이 집 정말 좋아요. 게다가 바다 전망이에요!)
+2. 나: Kirası ne kadar? (월세가 얼마예요?)
+3. Murat Bey: Aylığı kırk beş bin lira. (한 달에 4만 5천 리라예요.)
+4. 나: Kırk beş bin mi? Çok pahalı! (4만 5천이요? 너무 비싸요!)
+5. Murat Bey: İstanbul'da normal. Depozito iki kira, yani doksan bin lira. (이스탄불에선 보통이에요. 보증금은 월세 두 달치, 그러니까 9만 리라.)
+6. 나: Doksan bin... (9만…)
+7. Murat Bey: Bir de komisyon var, bir kira. Toplam yüz otuz beş bin lira. (중개 수수료도 있어요, 월세 한 달치. 합계 13만 5천 리라.)
+8. 나: Yüz otuz beş bin! Peki satılık fiyatı ne kadar? (13만 5천! 그럼 매매가는 얼마예요?)
+9. Murat Bey: On iki milyon lira. (1,200만 리라예요.)
+10. 나: On iki milyon mu? Bin, on bin, yüz bin, milyon... Kaç sıfır var? (1,200만이요? 천, 만, 십만, 백만… 0 이 몇 개예요?)
+11. Murat Bey: Altı sıfır. Güzel sayıyorsunuz! (0 이 여섯 개요. 잘 세시네요!)
+12. 나: Benim bütçem ayda on bin lira. (제 예산은 한 달에 1만 리라예요.)
+13. Murat Bey: On bin mi? Tamam, o da var! O da deniz manzaralı. (1만이요? 좋아요, 그것도 있어요! 거기도 바다 전망이에요.)
+14. 나: Gerçekten mi? Hemen bakalım! (정말요? 당장 봐요!)
+15. Murat Bey: Buyurun. Bodrum kat ama deniz manzarası var. (자, 여기요. 지하층이지만 바다는 보여요.)
+16. 나: Bu deniz manzarası değil, duvardaki deniz fotoğrafı! (이건 바다 전망이 아니라 벽에 붙은 바다 사진이잖아요!)
+
+===== 보낸 글 2 (6~10편) =====
+당신은 이스탄불 표준 튀르키예어 원어민 편집자입니다. 아래는 외국인 초급(A1~A2, 만 12세 이상) 학습 앱의 짧은 회화 5편(6~10편) 초안입니다. 각 편은 한 가지 기초(호칭·모음조화·격 어미·시제·전해 들은 말 -miş)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 끝에 반전이 있습니다. 「나」는 학습자 본인(외국인, 성별 미정)입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 튀르키예 사람이 그 상황에서 쓰는 자연스러운 말인지, 문법·철자(모음조화·자음 변화·아포스트로피 포함)가 맞는지. 어색하거나 틀린 줄은 「편 번호-줄 번호」와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 튀르키예 현실과 안 맞는 것(가격·관행·호칭·지리·교통)이 있으면 지적해 주세요.
+3. 초급 학습자에게 너무 어려운 줄이나 낱말이 있으면 쉬운 대안을 주세요. 12세 수위에 안 맞는 것도요.
+4. 아래 「특히 봐 주세요」의 각 항목에는 고칠 것이 없더라도 「자연스럽다 / 어색하다」와 이유를 한 줄씩 꼭 답해 주세요.
+그 밖에 고칠 것이 없는 줄은 적지 마세요. 전체를 다시 옮겨 적을 필요는 없습니다. 줄 수와 반전은 유지하는 범위에서 고쳐 주세요.
+
+특히 봐 주세요:
+(가) 6편 2줄: 시미트 장수가 젊은 여자 손님을 「abla」라 부르는 것이 자연스러운지. 4·8줄 「deriz」, 6줄 「O kibarlık.」, 8줄의 teyze·amca 설명이 맞는지, 12줄 서른 살 여자가 teyze 소리에 발끈하는 것이 현실적인지.
+(나) 7편 1줄 「Aklımda biri var. Bil bakalım kim!」, 15줄 「sen de tatlısın」(상대가 남자여도 자연스러운지 — 「나」의 성별은 정해져 있지 않습니다). 2~14줄 mi/mı/mu/mü 가 모두 맞는지. 고양이를 두고 「biri」「mutlu」「Türkçe biliyor mu?」라 하는 것이 농담으로 통하는지.
+(다) 8편 10줄 「otobüste “Taksim” yazıyor」(otobüsün üstünde 등이 나은지), 탁심–카드쾨이를 다리로 건너는 버스가 실제로 있을 법한 설정인지, 9줄 「evinden Taksim'e köprü yok」, 16줄 「Yaşasın yanlış otobüs!」.
+(라) 9편 5줄 「Bir çay daha içeceksin, değil mi?」, 8줄 「Tamam, içiyorum... Ama sonra gideceğim.」, 14줄 「ben bu evden ne zaman çıkacağım?」, 15줄 「Sabah kahvaltı da yapacağız!」.
+(마) 10편의 -miş 줄 전부: 2줄 「Kimmiş?」, 4줄 「Nasıl biriymiş?」, 5·7·9·10·11줄, 14줄 「Ayşe Teyze abartmış!」, 15줄 「Bir şey daha demiş: çok tatlıymış. ...O doğruymuş.」. 엘리프가 아이셰 아주머니에게 직접 들었는데(3줄 söyledi) 15줄에서 「demiş」라 하는 것이 맞는지, 「dedi」여야 하는지.
+
+## 6편 호칭 필수 다이얼로그 · 다 가족이야?
+장면: 동네 골목. 엘리프가 시미트 장수를 「아비」라고 부르자 '나'는 둘이 남매인 줄 안다. 지나가던 이웃에게 배운 호칭을 써 보다가 실수한다.
+1. Elif: Kolay gelsin abi! İki simit lütfen. (수고하세요, 아저씨! 시미트 두 개 주세요.)
+2. Simitçi: Buyur abla, sıcak sıcak! (여기요, 따끈따끈해요!)
+3. 나: Elif, o senin abin mi? (엘리프, 저분이 네 오빠야?)
+4. Elif: Hayır, tanımıyorum! Bizden büyük erkeklere “abi” deriz. (아니, 모르는 사람이야! 우리보다 나이 많은 남자한테는 「아비」라고 해.)
+5. 나: Ama o sana “abla” dedi. Sen ondan büyük müsün? (그런데 저분은 너한테 「아블라」라고 했잖아. 네가 더 나이 많아?)
+6. Elif: Hayır! O kibarlık. Kadınlara “abla”, erkeklere “abi”. (아니! 그건 예의야. 여자한테는 「아블라」, 남자한테는 「아비」.)
+7. 나: Peki yaşlılara ne deriz? (그럼 어르신들한테는 뭐라고 해?)
+8. Elif: Yaşlı kadınlara “teyze”, yaşlı erkeklere “amca”. Onlara “sen” değil, “siz” deriz. (할머니뻘 여자는 「테이제」, 할아버지뻘 남자는 「암자」. 그분들한테는 「센」 말고 「시즈」라고 해.)
+9. 나: Abi, abla, teyze, amca... Herkes aile gibi! (아비, 아블라, 테이제, 암자… 다들 가족 같네!)
+10. Komşu: Merhaba Elif! Arkadaşın kim? (안녕, 엘리프! 친구는 누구야?)
+11. 나: Merhaba teyze! Nasılsınız? (안녕하세요, 아주머니! 잘 지내세요?)
+12. Komşu: Teyze mi? Ben daha otuz yaşındayım! (아주머니라고? 나 이제 서른이야!)
+13. 나: Çok özür dilerim... abla! (정말 죄송합니다… 아블라!)
+14. Elif: Dikkat et! “Teyze” tehlikeli bir kelime. (조심해! 「테이제」는 위험한 낱말이야.)
+15. 나: Peki sana ne diyeyim? Elif abla mı? (그럼 너는 뭐라고 불러? 엘리프 아블라?)
+16. Elif: Hayır! Bana sadece “Elif” de. ...Ya da “canım”. (아니! 나는 그냥 「엘리프」라고 해. …아니면 「자늠」.)
+
+## 7편 모음조화 필수 다이얼로그 · 누구게?
+장면: 잔이 일하는 카페 테라스. 잔이 「내 마음속에 누가 있다」며 맞혀 보라고 하고, '나'는 예·아니요 질문으로 좁혀 간다.
+1. Can: Aklımda biri var. Bil bakalım kim! (내 마음속에 누가 있어. 누군지 맞혀 봐!)
+2. 나: Tamam, soruyorum. Büyük mü, küçük mü? (좋아, 물을게. 커, 작아?)
+3. Can: Küçük. (작아.)
+4. 나: Güzel mi? (예뻐?)
+5. Can: Çok güzel. (아주 예뻐.)
+6. 나: Tatlı mı? (귀여워?)
+7. Can: Çok tatlı! (엄청 귀여워!)
+8. 나: Şu an burada mı? (지금 여기 있어?)
+9. Can: Evet, burada. Tam karşımda. (응, 여기 있어. 바로 내 앞에.)
+10. 나: Karşında mı? ...Mutlu mu? (네 앞에? …행복해 보여?)
+11. Can: Evet, çok mutlu. Bana bakıyor. (응, 아주 행복해. 나를 보고 있어.)
+12. 나: Türkçe biliyor mu? (튀르키예어 할 줄 알아?)
+13. Can: Hmm... Biraz anlıyor. (음… 조금 알아들어.)
+14. 나: Yoksa... ben miyim? (혹시… 나야?)
+15. Can: Hayır, arkandaki kedi! Ama üzülme, sen de tatlısın. (아니, 네 뒤에 있는 고양이! 그래도 서운해하지 마, 너도 귀여워.)
+
+## 8편 격 필수 다이얼로그 · 어디로? 어디서?
+장면: '나'는 버스를 타고 탁심으로 제이넵을 만나러 가는 길. 제이넵이 전화로 어디냐고 묻는데, 창밖에 다리가 보인다.
+1. Zeynep: Alo, neredesin? (여보세요, 어디야?)
+2. 나: Otobüsteyim. (버스 안이야.)
+3. Zeynep: Nereye gidiyorsun? (어디로 가는데?)
+4. 나: Taksim'e gidiyorum. Sana geliyorum! (탁심으로 가. 너한테 가는 중이야!)
+5. Zeynep: Güzel. Nereden bindin? (좋아. 어디서 탔어?)
+6. 나: Evden çıktım, duraktan bindim. (집에서 나와서 정류장에서 탔어.)
+7. Zeynep: Şimdi neredesin? Pencereden bak. (지금은 어디야? 창밖을 봐.)
+8. 나: Deniz var... Köprüdeyim! (바다가 있어… 나 다리 위야!)
+9. Zeynep: Köprüde misin? Ama evinden Taksim'e köprü yok! (다리 위라고? 그런데 너희 집에서 탁심까지는 다리가 없는데!)
+10. 나: Ne? Ama otobüste “Taksim” yazıyor! (뭐? 그런데 버스에 「탁심」이라고 쓰여 있어!)
+11. Zeynep: Evet. O otobüs Taksim'e gitmiyor, Taksim'den geliyor! (맞아. 그 버스는 탁심으로 가는 게 아니라 탁심에서 오는 거야!)
+12. 나: Eyvah! Peki ben nereye gidiyorum? (큰일 났다! 그럼 나는 어디로 가고 있어?)
+13. Zeynep: Kadıköy'e. Sorun değil, Kadıköy'de in. (카드쾨이로. 괜찮아, 카드쾨이에서 내려.)
+14. 나: Sonra ne yapayım? (그다음엔 어떻게 해?)
+15. Zeynep: Orada bekle. Ben sana geliyorum. (거기서 기다려. 내가 너한테 갈게.)
+16. 나: Sen bana mı geliyorsun? Yaşasın yanlış otobüs! (네가 나한테 온다고? 잘못 탄 버스 만세!)
+
+## 9편 시제 필수 다이얼로그 · 먹었어요, 마셨어요
+장면: 아이셰 아주머니 집에 잠깐 인사하러 들른 '나'. 아주머니는 먹이고, 차를 따르고, 또 먹인다. '나'는 좀처럼 집을 나서지 못한다.
+1. Ayşe Teyze: Hoş geldin! Yemek yedin mi? (어서 와! 밥 먹었어?)
+2. 나: Yedim teyze, evde yedim. (먹었어요, 아주머니. 집에서 먹었어요.)
+3. Ayşe Teyze: Olmaz! Burada da yiyeceksin. Bak, börek yaptım. (안 돼! 여기서도 먹어야지. 봐, 뵤렉 만들었어.)
+4. 나: Çok güzel! Ama yiyorum, yiyorum, bitmiyor! (정말 맛있어요! 그런데 먹어도 먹어도 줄지를 않아요!)
+5. Ayşe Teyze: Bir çay daha içeceksin, değil mi? (차 한 잔 더 마실 거지?)
+6. 나: İçtim teyze. Üç bardak içtim! (마셨어요, 아주머니. 석 잔 마셨어요!)
+7. Ayşe Teyze: Üç bardak az. Bak, ben hâlâ içiyorum. (석 잔은 적어. 봐, 난 아직도 마시고 있어.)
+8. 나: Tamam, içiyorum... Ama sonra gideceğim. (알겠어요, 마실게요… 그런데 이것만 마시고 갈 거예요.)
+9. Ayşe Teyze: Nereye gidiyorsun? Daha tatlı yemedin! (어딜 가? 아직 단것도 안 먹었잖아!)
+10. 나: Tatlı da mı var? ...Tamam, yiyeceğim. (단것도 있어요? …알겠어요, 먹을게요.)
+11. Ayşe Teyze: Aferin! Baklavayı da ben yaptım. (잘한다! 바클라바도 내가 만들었어.)
+12. 나: Yedim, içtim. Artık gidiyorum teyze! (먹었고, 마셨어요. 이제 정말 가요, 아주머니!)
+13. Ayşe Teyze: Dur! Akşam yemeği yapıyorum. Akşam da burada yiyeceksin. (잠깐! 저녁밥 하는 중이야. 저녁도 여기서 먹을 거야.)
+14. 나: Teyze, ben bu evden ne zaman çıkacağım? (아주머니, 저는 이 집에서 언제 나가게 돼요?)
+15. Ayşe Teyze: Yarın. Sabah kahvaltı da yapacağız! (내일. 아침에 아침밥도 같이 먹을 거야!)
+
+## 10편 시제 필수 다이얼로그 2 · 그랬대
+장면: 동네 찻집. 엘리프가 아이셰 아주머니에게 들은 소문을 '나'에게 전한다. 동네에 대단한 사람이 새로 이사 왔다는데.
+1. Elif: Duydun mu? Mahalleye yeni biri gelmiş! (들었어? 동네에 새로 누가 왔대!)
+2. 나: Öyle mi? Kimmiş? (그래? 누구래?)
+3. Elif: Bilmiyorum, ben görmedim. Ayşe Teyze söyledi. (몰라, 나는 못 봤어. 아이셰 아주머니가 말했어.)
+4. 나: Nasıl biriymiş? (어떤 사람이래?)
+5. Elif: Çok zenginmiş. Üç arabası varmış. (엄청 부자래. 차가 세 대 있대.)
+6. 나: Vay! Başka? (우아! 또?)
+7. Elif: Çok ünlüymüş. Filmlerde oynamış. (엄청 유명하대. 영화에도 나왔대.)
+8. 나: Gerçekten mi? Nereden gelmiş? (정말? 어디서 왔대?)
+9. Elif: Uzaklardan gelmiş. Türkçe öğreniyormuş. (먼 데서 왔대. 튀르키예어를 배우고 있대.)
+10. 나: Ben de Türkçe öğreniyorum! Nerede oturuyormuş? (나도 튀르키예어 배우는데! 어디 산대?)
+11. Elif: Ayşe Teyze'nin apartmanında, sekiz numarada oturuyormuş. (아이셰 아주머니네 건물 8호에 산대.)
+12. 나: Sekiz numara mı? Elif... orada ben oturuyorum! (8호라고? 엘리프… 거기 내가 사는데!)
+13. Elif: Ne? O sen misin? Ama senin araban yok ki! (뭐? 그게 너야? 근데 너 차 없잖아!)
+14. 나: Yok. Ünlü de değilim. Ayşe Teyze abartmış! (없지. 유명하지도 않아. 아이셰 아주머니가 부풀렸네!)
+15. Elif: Bir şey daha demiş: çok tatlıymış. ...O doğruymuş. (하나 더 말했대. 엄청 귀엽대. …그건 맞는 말이었네.)

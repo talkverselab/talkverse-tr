@@ -6,9 +6,12 @@
  "region": "R1",
  "island": "friends",
  "kind": "short",
- "title": "시간 필수 다이얼로그 · 배는 여섯 시 반",
+ "level": "L1",
+ "title": "시간 필수 다이얼로그 · 오 분이면 가",
  "emoji": "⛴️",
- "scene": "이스탄불 선착장. 6시 반 배를 타려고 친구 잔을 기다리며 메시지를 주고받는다.",
+ "topic": "시간",
+ "why": "튀르키예어 시간은 「6시를 10분 지남」「6시 반에 5분 남음」처럼 격 접미사(-i/-e)와 geçiyor/var 로 말해서, 숫자만 알아서는 시계를 못 읽는다.",
+ "scene": "이스탄불 선착장. 6시 반 배를 타려고 '나'가 늦는 친구 잔과 메시지를 주고받는다.",
  "speakers": {
   "A": "{name}",
   "B": "Can"
@@ -20,57 +23,57 @@
   "making_friends"
  ],
  "domain": [
-  "travel"
+  "friends"
  ],
- "goal": "시간 읽기: 정각·buçuk(반)·çeyrek(15분)·geçiyor(지났다)·var(남았다)",
+ "goal": "시간 읽기: saat kaç / saat kaçta, 정각(tam), buçuk(반), çeyrek(15분), -i … geçiyor(지남), -e … var(전), yarım saat(30분 동안)",
  "expressions": [
-  "saat kaç",
-  "buçuk",
-  "çeyrek",
-  "geçiyor",
-  "var"
+  "saat kaçta",
+  "altıyı on geçiyor",
+  "altıya çeyrek var",
+  "altı buçuk",
+  "beş dakika"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Can, saat kaç, biliyor musun?",
-   "rd": "잔, 사앗 카치, 빌리요르 무순?",
-   "ko": "잔, 지금 몇 시인지 알아?",
-   "note": "Saat kaç? = 몇 시야?",
-   "tags": [],
-   "new": [],
-   "emotion": "annoyed"
-  },
-  {
-   "num": 2,
-   "speaker": "B",
-   "tl": "Biliyorum. Saat altı.",
-   "rd": "빌리요룸. 사앗 알트.",
-   "ko": "알지. 여섯 시.",
-   "note": "saat altı = 6시(정각)",
+   "tl": "Can, saat kaçta buluşuyoruz?",
+   "rd": "잔, 사앗 카치타 불루슈요루즈?",
+   "ko": "잔, 우리 몇 시에 만나?",
+   "note": "saat kaç? = 몇 시야? · saat kaçta? = 몇 시에? · buluşmak = 만나다",
    "tags": [],
    "new": [],
    "emotion": "neutral"
   },
   {
-   "num": 3,
-   "speaker": "A",
-   "tl": "Hayır! Saat altıyı on geçiyor.",
-   "rd": "하이으르! 사앗 알트이으 온 게치요르.",
-   "ko": "아니거든! 6시 10분이야.",
-   "note": "altıyı on geçiyor = 6시를 10분 지났다 = 6시 10분",
+   "num": 2,
+   "speaker": "B",
+   "tl": "Saat altıda, iskelede. Vapur altı buçukta kalkıyor.",
+   "rd": "사앗 알트다, 이스켈레데. 바푸르 알트 부축타 칼크요르.",
+   "ko": "6시에, 선착장에서. 배는 6시 반에 떠나.",
+   "note": "altıda = 6시에 · buçuk = 반, altı buçukta = 6시 반에 · iskele = 선착장 · vapur = (이스탄불의) 여객선",
    "tags": [],
    "new": [],
-   "emotion": "tsukkomi"
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ben geldim. Saat altıya çeyrek var. Sen neredesin?",
+   "rd": "벤 겔딤. 사앗 알트야 체이렉 바르. 센 네레데신?",
+   "ko": "나 왔어. 지금 6시 15분 전이야. 넌 어디야?",
+   "note": "çeyrek = 15분(4분의 1) · altıya çeyrek var = 6시까지 15분 남았다 = 5시 45분",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Tamam, tamam. Beş dakikada oradayım.",
-   "rd": "타맘, 타맘. 베시 다키카다 오라다이음.",
-   "ko": "알았어, 알았어. 5분이면 거기 가.",
-   "note": "beş dakikada = 5분 안에",
+   "tl": "Yoldayım. Beş dakikaya oradayım.",
+   "rd": "욜다이음. 베시 다키카야 오라다이음.",
+   "ko": "가는 중이야. 5분이면 거기 가.",
+   "note": "yoldayım = 길 위야, 가는 중이야 · dakika = 분 · beş dakikaya = 5분 뒤에, 5분이면",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -78,21 +81,21 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vapur altı buçukta kalkıyor.",
-   "rd": "바푸르 알트 부축타 칼크요르.",
-   "ko": "배는 6시 반에 떠나.",
-   "note": "buçuk = 반 · altı buçukta = 6시 반에. 이스탄불 배는 시간을 정확히 지킨다.",
+   "tl": "Can, saat tam altı.",
+   "rd": "잔, 사앗 탐 알트.",
+   "ko": "잔, 지금 정각 6시야.",
+   "note": "tam = 정확히, 정각",
    "tags": [],
    "new": [],
-   "emotion": "worried"
+   "emotion": "neutral"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Biliyorum. Daha yirmi dakika var.",
-   "rd": "빌리요룸. 다하 이르미 다키카 바르.",
-   "ko": "알아. 아직 20분 남았잖아.",
-   "note": "var = 있다(남았다)",
+   "tl": "Tamam, tamam. Beş dakika!",
+   "rd": "타맘, 타맘. 베시 다키카!",
+   "ko": "알았어, 알았어. 5분만!",
+   "note": "「Beş dakika!」는 늦는 사람의 단골 말.",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -100,10 +103,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Can! Saat altıyı çeyrek geçiyor. Neredesin?",
-   "rd": "잔! 사앗 알트이으 체이렉 게치요르. 네레데신?",
-   "ko": "잔! 6시 15분이야. 어디야?",
-   "note": "çeyrek = 15분(4분의 1) · altıyı çeyrek geçiyor = 6시 15분",
+   "tl": "Saat altıyı on geçiyor!",
+   "rd": "사앗 알트이으 온 게치요르!",
+   "ko": "6시 10분이야!",
+   "note": "altıyı on geçiyor = 6시를 10분 지나고 있다 = 6시 10분. 지난 시각에는 -(y)ı/-i 를 붙인다.",
    "tags": [],
    "new": [],
    "emotion": "annoyed"
@@ -111,54 +114,54 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Yoldayım. Beş dakika!",
-   "rd": "욜다이음. 베시 다키카!",
-   "ko": "가는 중이야. 5분!",
-   "note": "Yoldayım = 가는 중이야",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral"
-  },
-  {
-   "num": 9,
-   "speaker": "A",
-   "tl": "Altı buçuğa beş var!",
-   "rd": "알트 부추아 베시 바르!",
-   "ko": "6시 반까지 5분 남았어!",
-   "note": "altı buçuğa beş var = 6시 반에 5분 전 = 6시 25분",
-   "tags": [],
-   "new": [],
-   "emotion": "shout"
-  },
-  {
-   "num": 10,
-   "speaker": "B",
-   "tl": "Koşuyorum işte!",
-   "rd": "코슈요룸 이시테!",
-   "ko": "뛰고 있다니까!",
-   "note": "işte = (강조) ~라니까",
+   "tl": "Geliyorum, koşuyorum!",
+   "rd": "겔리요룸, 코슈요룸!",
+   "ko": "가고 있어, 뛰고 있어!",
+   "note": "koşmak = 뛰다",
    "tags": [],
    "new": [],
    "emotion": "excited"
   },
   {
-   "num": 11,
+   "num": 9,
    "speaker": "A",
-   "tl": "Saat tam altı buçuk. Vapur kalkıyor!",
-   "rd": "사앗 탐 알트 부축. 바푸르 칼크요르!",
-   "ko": "정확히 6시 반. 배 떠난다!",
-   "note": "tam = 정확히",
+   "tl": "Altıyı çeyrek geçiyor. Yarım saattir bekliyorum!",
+   "rd": "알트이으 체이렉 게치요르. 야름 사아티르 베클리요룸!",
+   "ko": "6시 15분이야. 30분째 기다리고 있어!",
+   "note": "yarım saat = 30분(시간의 길이). saat altı = 6시, altı saat = 여섯 시간 — 순서가 바뀌면 뜻이 바뀐다. -tir = ~째",
    "tags": [],
    "new": [],
-   "emotion": "worried"
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Beş dakika, söz!",
+   "rd": "베시 다키카, 쇠즈!",
+   "ko": "5분, 약속!",
+   "note": "söz = 약속(할게)",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Altı buçuğa beş var! Vapur kalkıyor!",
+   "rd": "알트 부추아 베시 바르! 바푸르 칼크요르!",
+   "ko": "6시 반 5분 전이야! 배 떠난다!",
+   "note": "altı buçuğa beş var = 6시 반까지 5분 남았다 = 6시 25분. buçuk + a → buçuğa (k → ğ).",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
   },
   {
    "num": 12,
    "speaker": "B",
    "tl": "Neredesin? Seni göremiyorum.",
    "rd": "네레데신? 세니 괴레미요룸.",
-   "ko": "어디야? 안 보여.",
-   "note": "",
+   "ko": "어디야? 네가 안 보여.",
+   "note": "göremiyorum = 볼 수 없어",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -166,10 +169,10 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Tabii ki vapurdayım! Sen neredesin?",
-   "rd": "타비이 키 바푸르다이음! 센 네레데신?",
-   "ko": "당연히 배 안이지! 넌 어딘데?",
-   "note": "Tabii ki = 당연히",
+   "tl": "Tabii ki vapurdayım! Saat tam altı buçuk. Sen neredesin?",
+   "rd": "타비이 키 바푸르다이음! 사앗 탐 알트 부축. 센 네레데신?",
+   "ko": "당연히 배 안이지! 지금 딱 6시 반이야. 넌 어딘데?",
+   "note": "tabii ki = 당연히 · vapurdayım = 배에 있어",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"
@@ -180,7 +183,7 @@
    "tl": "Ben de vapurdayım! Karşıdan gelen vapura bak. El sallayan benim!",
    "rd": "벤 데 바푸르다이음! 카르시단 겔렌 바푸라 박. 엘 살라얀 베님!",
    "ko": "나도 배 안이야! 맞은편에서 오는 배 봐. 손 흔드는 사람이 나야!",
-   "note": "karşıdan gelen = 맞은편에서 오는 · el sallamak = 손을 흔들다",
+   "note": "karşıdan gelen = 맞은편에서 오는 · el sallamak = 손을 흔들다. 잔은 반대쪽 선착장에서 탔다.",
    "tags": [],
    "new": [],
    "emotion": "excited"

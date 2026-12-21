@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>튀르키예어 필수 회화</title>
+<meta name="claude:search" content="튀르키예어 학습 앱의 필수 회화 열 편을 한 장에 모은 원고 보기. 숫자, 시간, 요일, 돈, 큰 숫자, 호칭, 모음조화, 격, 시제, -miş 를 한 화면에 한 편씩 채팅 모양으로 보여 준다. 줄마다 튀르키예어 원문과 한국어 뜻, 풀이가 있고 편 머리에 주제와 고른 까닭이 있다. 옆으로 넘기거나 위 목차로 편을 고른다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 한 화면 한 편: 옆으로 넘기는 스냅 스크롤, 편 안은 세로로 읽는 채팅 */
+  --bg:#f3f5f4; --panel:#ffffff; --ink:#16282b; --muted:#5d7175; --line:#d5dedd;
+  --accent:#0f7f8f; --accent-soft:#dff0f1; --twist:#b4472f;
+  --display:"Gowun Batang","Noto Serif KR",serif;
+  --body:"IBM Plex Sans","IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1719; --panel:#182427; --ink:#e6eeee; --muted:#93a7aa; --line:#2b3b3f;
+  --accent:#55c3cf; --accent-soft:#17383d; --twist:#f08c6f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1719; --panel:#182427; --ink:#e6eeee; --muted:#93a7aa; --line:#2b3b3f;
+  --accent:#55c3cf; --accent-soft:#17383d; --twist:#f08c6f; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;display:flex;flex-direction:column}
+.top{flex:none;display:flex;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+.top h1{font-family:var(--display);font-size:1.05rem;margin:0;white-space:nowrap}
+.toc{display:flex;gap:6px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:thin;padding:2px}
+.toc a{flex:none;font-size:.8rem;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.toc a b{font-weight:600;margin-right:5px;font-variant-numeric:tabular-nums}
+.toc a[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+.step{flex:none;display:flex;gap:6px}
+button{font:inherit;font-size:.85rem;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)} :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.deck{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
+.ep{flex:0 0 100%;min-width:0;scroll-snap-align:start;overflow-y:auto;padding:28px 16px 48px}
+.inner{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+.eyebrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0;font-size:.8rem;color:var(--muted)}
+.eyebrow .num{font-family:var(--display);font-size:1.5rem;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.eyebrow .state{border:1px solid var(--line);border-radius:4px;padding:0 6px}
+h2{font-family:var(--display);font-size:2rem;line-height:1.2;margin:4px 0 0;text-wrap:balance}
+.sub{font-family:var(--display);font-size:1.15rem;color:var(--muted);margin:2px 0 14px}
+dl{margin:0;display:grid;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+dl div{display:grid;grid-template-columns:7.5em 1fr;gap:12px}
+dt{font-size:.8rem;color:var(--muted);padding-top:2px} dd{margin:0;font-size:.92rem}
+.chat{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.turn{display:flex;flex-direction:column;gap:3px;max-width:88%}
+.turn.me{align-self:flex-end;align-items:flex-end}
+.who{font-size:.74rem;color:var(--muted);padding:0 6px}
+.bubble{background:var(--panel);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 14px}
+.me .bubble{background:var(--accent-soft);border-color:transparent;border-radius:14px 14px 4px 14px}
+.twist .bubble{border-color:var(--twist)}
+.twist .who::after{content:" · 반전";color:var(--twist)}
+.bubble p{margin:0}
+.tl{font-size:1.08rem;font-weight:500}
+.ko{font-size:.92rem;margin-top:2px!important}
+.note{font-size:.78rem;color:var(--muted);margin-top:6px!important;padding-top:6px;border-top:1px dashed var(--line)}
+@media (max-width:520px){.top h1{display:none} h2{font-size:1.6rem} dl div{grid-template-columns:1fr;gap:0} .turn{max-width:94%}}
+@media (prefers-reduced-motion:no-preference){.deck{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>튀르키예어 필수 회화</h1>
+  <nav class="toc" aria-label="편 목록"><!--NAV--></nav>
+  <div class="step"><button type="button" id="prev" aria-label="앞 편">이전</button><button type="button" id="next" aria-label="다음 편">다음</button></div>
+</div>
+<main class="deck" id="deck" tabindex="0">
+<!--EPS-->
+</main>
+<script>
+const deck=document.getElementById('deck'),eps=[...deck.children],links=[...document.querySelectorAll('.toc a')];
+const cur=()=>Math.round(deck.scrollLeft/deck.clientWidth);
+const go=i=>{i=Math.max(0,Math.min(eps.length-1,i));deck.scrollTo({left:i*deck.clientWidth});};
+const mark=()=>{const i=cur();links.forEach((a,k)=>a.setAttribute('aria-current',k===i));links[i].scrollIntoView({block:'nearest',inline:'nearest'});};
+document.getElementById('prev').onclick=()=>go(cur()-1);
+document.getElementById('next').onclick=()=>go(cur()+1);
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.dataset.i);history.replaceState(null,'',a.getAttribute('href'));}));
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur()+1);if(e.key==='ArrowLeft')go(cur()-1);});
+deck.addEventListener('scroll',()=>requestAnimationFrame(mark));
+const fromHash=()=>{const i=eps.findIndex(s=>'#'+s.id===location.hash);if(i>=0)deck.scrollTo({left:i*deck.clientWidth,behavior:'instant'});mark();};
+addEventListener('hashchange',fromHash);fromHash();
+</script>
+</body>
+</html>

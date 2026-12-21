@@ -1,0 +1,216 @@
+{
+ "id": "tv_06",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "draft": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "level": "L1",
+ "title": "호칭 필수 다이얼로그 · 다 가족이야?",
+ "emoji": "🥯",
+ "topic": "호칭",
+ "why": "튀르키예에서는 모르는 사람도 abi·abla·teyze·amca 로 부르고 sen/siz 를 가려 쓴다. 첫날 길에서 바로 듣는 말인데, 나이를 잘못 짚으면(teyze) 실례가 된다.",
+ "scene": "동네 골목. 엘리프가 시미트 장수를 「아비」라고 부르자 '나'는 둘이 남매인 줄 안다. 지나가던 이웃에게 배운 호칭을 써 보다가 실수한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elif",
+  "C": "Simitçi",
+  "D": "Komşu"
+ },
+ "register": "mixed",
+ "twist": 12,
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "goal": "호칭 abi(형·오빠뻘 남자)·abla(누나·언니뻘 여자)·teyze(아주머니)·amca(아저씨)·canım, 어른에게는 siz",
+ "expressions": [
+  "Kolay gelsin abi",
+  "Buyur abla",
+  "teyze / amca",
+  "sen değil, siz",
+  "canım"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Kolay gelsin abi! İki simit lütfen.",
+   "rd": "콜라이 겔신 아비! 이키 시밋 뤼트펜.",
+   "ko": "수고하세요, 아저씨! 시미트 두 개 주세요.",
+   "note": "abi = 형·오빠(원래 꼴 ağabey). 손위 남자를 부르는 말 · simit = 깨 묻힌 고리 빵",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "tl": "Buyur abla, sıcak sıcak!",
+   "rd": "부유르 아블라, 스작 스작!",
+   "ko": "여기요, 따끈따끈해요!",
+   "note": "abla = 누나·언니. 가게에서는 손님을 abla·abi 라고 부르기도 한다 · sıcak = 뜨거운",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Elif, o senin abin mi?",
+   "rd": "엘리프, 오 세닌 아빈 미?",
+   "ko": "엘리프, 저분이 네 오빠야?",
+   "note": "abin = 네 오빠(abi + n)",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hayır, tanımıyorum! Bizden büyük erkeklere “abi” deriz.",
+   "rd": "하이으르, 타느므요룸! 비즈덴 뷔윅 에르케클레레 아비 데리즈.",
+   "ko": "아니, 모르는 사람이야! 우리보다 나이 많은 남자한테는 「아비」라고 해.",
+   "note": "tanımak = (사람을) 알다 · bizden büyük = 우리보다 나이 많은 · deriz = (보통) ~라고 한다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ama o sana “abla” dedi. Sen ondan büyük müsün?",
+   "rd": "아마 오 사나 아블라 데디. 센 온단 뷔윅 뮈쉰?",
+   "ko": "그런데 저분은 너한테 「아블라」라고 했잖아. 네가 더 나이 많아?",
+   "note": "dedi = 말했다 · ondan büyük = 그보다 나이 많은",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hayır! Kibarlıktan öyle diyor. Kadınlara “abla”, erkeklere “abi”.",
+   "rd": "하이으르! 키바를륵탄 외일레 디요르. 카든라라 아블라, 에르케클레레 아비.",
+   "ko": "아니! 예의로 그렇게 부르는 거야. 여자한테는 「아블라」, 남자한테는 「아비」.",
+   "note": "kibarlık = 예의, 공손함 · kibarlıktan = 예의로(-tan = ~에서, ~때문에) · öyle diyor = 그렇게 말한다 · kadın = 여자 · erkek = 남자",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Peki yaşlılara ne deriz?",
+   "rd": "페키 야실를라라 네 데리즈?",
+   "ko": "그럼 어르신들한테는 뭐라고 해?",
+   "note": "yaşlı = 나이 든 (사람)",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Yaşlı kadınlara “teyze”, yaşlı erkeklere “amca”. Onlara “sen” değil, “siz” deriz.",
+   "rd": "야실르 카든라라 테이제, 야실르 에르케클레레 암자. 온라라 센 데일, 시즈 데리즈.",
+   "ko": "나이 든 여자한테는 「테이제」, 나이 든 남자한테는 「암자」. 그분들한테는 「센」 말고 「시즈」라고 해.",
+   "note": "teyze = 이모 → 아주머니 · amca = 삼촌 → 아저씨. 할머니·할아버지만이 아니라 부모뻘 어른에게 두루 쓴다 · sen = 너 / siz = 당신(높임). 선생님은 hocam.",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Abi, abla, teyze, amca... Herkes aile gibi!",
+   "rd": "아비, 아블라, 테이제, 암자... 헤르케스 아일레 기비!",
+   "ko": "아비, 아블라, 테이제, 암자… 다들 가족 같네!",
+   "note": "herkes = 모두 · aile = 가족 · gibi = ~같은",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "D",
+   "tl": "Merhaba Elif! Arkadaşın kim?",
+   "rd": "메르하바 엘리프! 아르카다신 킴?",
+   "ko": "안녕, 엘리프! 친구는 누구야?",
+   "note": "arkadaşın = 네 친구",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Merhaba teyze! Nasılsınız?",
+   "rd": "메르하바 테이제! 나슬스느즈?",
+   "ko": "안녕하세요, 아주머니! 잘 지내세요?",
+   "note": "Nasılsınız? = (siz 에게) 어떻게 지내세요?",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 12,
+   "speaker": "D",
+   "tl": "Teyze mi? Ben daha otuz yaşındayım!",
+   "rd": "테이제 미? 벤 다하 오투즈 야신다이음!",
+   "ko": "아주머니라고? 나 이제 서른이야!",
+   "note": "daha = 아직, 겨우 · otuz yaşındayım = 서른 살이다",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Çok özür dilerim... abla!",
+   "rd": "촉 외쥐르 딜레림... 아블라!",
+   "ko": "정말 죄송합니다… 아블라!",
+   "note": "özür dilerim = 죄송합니다",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Dikkat et! “Teyze” tehlikeli bir kelime.",
+   "rd": "디캇 엣! 테이제 테흘리켈리 비르 켈리메.",
+   "ko": "조심해! 「테이제」는 위험한 낱말이야.",
+   "note": "dikkat et = 조심해 · tehlikeli = 위험한 · kelime = 낱말. 젊어 보이면 abla 가 안전하다.",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Peki sana ne diyeyim? Elif abla mı?",
+   "rd": "페키 사나 네 디예임? 엘리프 아블라 므?",
+   "ko": "그럼 너는 뭐라고 불러? 엘리프 아블라?",
+   "note": "ne diyeyim? = 뭐라고 할까?",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Hayır! Bana sadece “Elif” de. ...Ya da “canım”.",
+   "rd": "하이으르! 바나 사데제 엘리프 데. ...야 다 자늠.",
+   "ko": "아니! 나는 그냥 「엘리프」라고 해. …아니면 「자늠」.",
+   "note": "sadece = 그냥, 오직 · ya da = 아니면 · canım = 「내 영혼」, 친구·가족처럼 가까운 사이에 두루 쓰는 애칭(연인만 쓰는 말이 아니다)",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}
