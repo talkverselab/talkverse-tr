@@ -116,15 +116,19 @@ class TurkishUniverseApp extends StatelessWidget {
           final mq = MediaQuery.of(context);
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           // 두 화면 기기(듀오)·접는 폰의 가림과 좌우 시스템 여백 — 모든 화면 공통 여백(외부 리뷰 12-13, vi 와 같은 틀)
-          return DisplayFeatureInset(
-            // 여백을 뺀 MediaQuery 를 다시 읽어 글자 크기 한도만 더한다(바깥 mq 로 덮어쓰지 않게)
-            child: Builder(builder: (c) {
-              final m = MediaQuery.of(c);
-              return MediaQuery(
-                data: m.copyWith(textScaler: m.textScaler.clamp(maxScaleFactor: 1.2)),
-                child: child ?? const SizedBox.shrink(),
-              );
-            }),
+          // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+          return Directionality(
+            textDirection: UiLang.isRtl(lang) ? TextDirection.rtl : TextDirection.ltr,
+            child: DisplayFeatureInset(
+              // 여백을 뺀 MediaQuery 를 다시 읽어 글자 크기 한도만 더한다(바깥 mq 로 덮어쓰지 않게)
+              child: Builder(builder: (c) {
+                final m = MediaQuery.of(c);
+                return MediaQuery(
+                  data: m.copyWith(textScaler: m.textScaler.clamp(maxScaleFactor: 1.2)),
+                  child: child ?? const SizedBox.shrink(),
+                );
+              }),
+            ),
           );
         },
         home: _seedError != null

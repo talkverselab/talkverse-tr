@@ -94,9 +94,10 @@ class _WeekLine extends StatelessWidget {
 
 /// 일요일의 「일」은 주제 「일」(work)과 원문이 같아 번역 언어에서는 따로 적는다.
 const _sunday = {
-  'en': 'Sun', 'ja': '日', 'zh-Hant': '週日', 'zh': '周日', 'th': 'อา.', 'id': 'Min', 'ms': 'Ahd', 'fil': 'Lin',
+  'en': 'Sun', 'ja': '日', 'zh-Hant': '週日', 'zh-Hans': '周日', 'th': 'อา.', 'id': 'Min', 'ms': 'Ahd', 'fil': 'Lin',
   'my': 'နွေ', 'km': 'អា', 'lo': 'ອາ', 'hi': 'रवि', 'uz': 'Ya', 'kk': 'Жс', 'mn': 'Ня', 'es': 'dom',
   'pt': 'Dom', 'de': 'So', 'fr': 'dim.', 'it': 'Dom', 'nl': 'zo', 'vi': 'CN',
+  'ru': 'Вс', 'pl': 'Nd', 'hu': 'V', 'el': 'Κυρ', 'ar': 'الأحد', 'fa': 'یکشنبه', // 12-13 추가 7개
 };
 
 String _dayName(List<String> names, int weekday) {
