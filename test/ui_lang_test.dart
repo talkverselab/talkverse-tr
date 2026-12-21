@@ -9,18 +9,35 @@ import 'package:turkish_universe/services/learner_prefs.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('화면 언어 목록 — 한국어 + 번역 20개 + 베트남어(가르치는 터키어는 없음) + 옛 간체', () {
+  test('화면 언어 목록 29개 — 한국어 + 번역 20개 + 베트남어 + 12-13 추가 7개(가르치는 터키어는 없음), 아랍어·페르시아어만 RTL', () {
     final codes = [for (final l in UiLang.langs) l.$1];
     expect(codes.first, 'ko');
+    expect(codes.length, 29);
     expect(codes, containsAll(['en', 'ja', 'zh-Hant', 'th', 'id', 'ms', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'es', 'pt', 'de', 'fr', 'it', 'nl', 'vi']));
+    expect(codes.sublist(22), ['zh-Hans', 'ru', 'pl', 'hu', 'el', 'ar', 'fa']);
     expect(codes, isNot(contains('tr')));
+    expect(codes, isNot(contains('zh'))); // 옛 간체(앱 안 사전)는 zh-Hans 로 바뀜
     expect(codes.toSet().length, codes.length);
+    expect(codes.where(UiLang.isRtl).toList(), ['ar', 'fa']);
+  });
+
+  test('옛 简体中文(zh) 설정은 간체(zh-Hans)로 이어받고, 아랍어는 RTL·화살표 ←', () async {
+    SharedPreferences.setMockInitialValues({'app_lang': 'zh'});
+    await UiLang.init();
+    expect(UiLang.code, 'zh-Hans');
+    expect(UiLang.chosen, isTrue);
+    expect(UiLang.rtl, isFalse);
+    expect(arrowFwd, '→');
+    await UiLang.set('ar');
+    expect(UiLang.rtl, isTrue);
+    expect(arrowFwd, '←');
+    await UiLang.set('ko');
   });
 
   test('번역 묶음 — 목록의 언어마다 있고, 자리표가 원문과 같고 한글이 남지 않음', () {
     final ph = RegExp(r'\{\d+\}'), han = RegExp('[가-힣]');
     for (final (code, _, _) in UiLang.langs) {
-      if (code == 'ko' || code == 'zh') continue;
+      if (code == 'ko') continue;
       final f = File('assets/data/i18n/$code.json');
       expect(f.existsSync(), isTrue, reason: code);
       final s = (json.decode(f.readAsStringSync()) as Map)['s'] as Map;
