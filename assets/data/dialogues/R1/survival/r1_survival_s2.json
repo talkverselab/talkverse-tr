@@ -126,10 +126,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Evet. Yol kısa ama ücret aynı.",
-   "rd": "에벳. 욜 크사 아마 위지렛 아이느.",
-   "ko": "네. 길은 짧아도 요금은 같아요.",
-   "note": "aynı = 같은",
+   "tl": "Evet, otel arkanızdaydı. Şaka yaptım, para istemem!",
+   "rd": "에벳, 오텔 아르카느즈다이드. 샤카 얍틈, 파라 이스테멤!",
+   "ko": "네, 호텔은 바로 뒤에 있었어요. 장난이었어요, 돈은 안 받아요!",
+   "note": "şaka yapmak = 장난치다 · istemem = 안 원해요",
    "tags": [],
    "new": [],
    "emotion": "amused"

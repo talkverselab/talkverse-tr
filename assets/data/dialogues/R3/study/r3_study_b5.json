@@ -82,16 +82,16 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ama saat dört oldu! Öğle arası mı hâlâ?",
-   "rd": "아마 사앗 되르트 올두! 욀레 아라스 므 할라?",
-   "ko": "근데 네 시가 됐는데요! 아직도 점심시간이에요?",
+   "tl": "Ama saat bir buçuk oldu! Öğle arası mı hâlâ?",
+   "rd": "아마 사앗 비르 부축 올두! 욀레 아라스 므 할라?",
+   "ko": "근데 한 시 반이 됐는데요! 아직도 점심시간이에요?",
    "note": "hâlâ = 아직도",
    "tags": [],
    "new": [],
    "segs": [
     [
      "annoyed",
-     "Ama saat dört oldu!"
+     "Ama saat bir buçuk oldu!"
     ],
     [
      "tsukkomi",

@@ -12,7 +12,7 @@
  ],
  "title": "손바닥 컨닝",
  "emoji": "🖐️",
- "scene": "시험장, 손바닥에 적은 터키어 표현 하나로 컨닝 검사가 시작되고 줄줄이 걸린다",
+ "scene": "시험장, 손바닥에 적은 튀르키예어 표현 하나로 컨닝 검사가 시작되고 줄줄이 걸린다",
  "speakers": {
   "A": "{name}",
   "B": "Zeynep",
@@ -48,7 +48,7 @@
    "speaker": "A",
    "tl": "Hiçbir şey. Türkçe kelimeler. Bazen unutuyorum.",
    "rd": "히치비르 셰이. 튀르크체 켈리멜레르. 바젠 우누투요룸.",
-   "ko": "아무것도 아냐. 터키어 단어들. 가끔 까먹어서.",
+   "ko": "아무것도 아냐. 튀르키예어 단어들. 가끔 까먹어서.",
    "note": "aklımdan çıkıyor = 까먹는다",
    "tags": [],
    "new": [],
@@ -57,8 +57,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Elime mi yazdın? Kopya sanırlar, hemen sil.",
-   "rd": "엘리메 미 야즈든? 콥야 사느를라르, 헤멘 실.",
+   "tl": "Eline mi yazdın? Kopya sanırlar, hemen sil.",
+   "rd": "엘리네 미 야즈든? 콥야 사느를라르, 헤멘 실.",
    "ko": "손에 썼어? 컨닝인 줄 알아, 당장 지워.",
    "note": "kopya = 컨닝",
    "tags": [],

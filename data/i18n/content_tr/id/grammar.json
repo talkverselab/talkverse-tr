@@ -369,5 +369,15 @@
 "계산서 갖다주시겠어요?": "Bisakah Anda membawakan tagihannya?",
 "문법 스텝 목록 — 이 목록 그대로 그린다(개수·순서·제목). 내용 파일이 없거나 빈 스텝은 숨김. 서버 원고에서 이 파일·lessonN.json 을 바꾸면 앱을 다시 내지 않고 스텝이 늘거나 줄어든다(2026-11-23, 지금 15칸).": "Daftar langkah tata bahasa — digambar persis sesuai daftar ini (jumlah · urutan · judul). Langkah yang tidak punya berkas isi atau kosong disembunyikan. Jika berkas ini atau lessonN.json di naskah server diubah, langkah bertambah atau berkurang tanpa merilis ulang aplikasi (2026-11-23, sekarang 15 langkah).",
 "핵심 동사 (콘텐츠 대기). persons = [ben, sen, o, biz, siz, onlar]": "Kata kerja inti (menunggu konten). persons = [ben, sen, o, biz, siz, onlar]",
-"카페{로|2} 가. 5분 뒤에 버스{에서|3} 내려.": "Aku pergi {ke|2} kafe. Lima menit lagi aku turun {dari|3} bus."
+"카페{로|2} 가. 5분 뒤에 버스{에서|3} 내려.": "Aku pergi {ke|2} kafe. Lima menit lagi aku turun {dari|3} bus.",
+"튀르키예어 기본 문형 1": "Pola kalimat dasar bahasa Turki 1",
+"나 튀르키예어 할 수 있어.": "Aku bisa bahasa Turki.",
+"-e·-a — 「가는 곳」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 튀르키예어는 갈라요. 모음 뒤엔 -ye·-ya.": "-e·-a — tempat tujuan. Seperti \"ke\" (pergi ke kafe), bedanya dengan \"di\": bahasa Turki membedakan keduanya lewat akhiran. Setelah vokal -ye·-ya.",
+"한국어는 「빵을 사 / 그 빵을 사」 둘 다 「을」이지만 튀르키예어는 정해진 것에만 붙여요.": "Dalam bahasa Indonesia \"beli roti\" dan \"beli roti itu\" tidak dibedakan lewat akhiran, tetapi bahasa Turki memasang akhiran hanya pada benda yang tertentu.",
+"누가 하는지는 맨 끝에 — yapıyorum 나, yapıyorsun 너, yapıyor 그. 한국어는 끝이 같아도 튀르키예어는 사람마다 달라요.": "Siapa pelakunya ditunjukkan di ujung — yapıyorum aku, yapıyorsun kamu, yapıyor dia. Dalam bahasa Turki ujung kata kerja berbeda untuk tiap orang.",
+"튀르키예어 배우고 있어요.": "Saya sedang belajar bahasa Turki.",
+"한국어는 「했어」 하나로 말해도 튀르키예어는 본 일(-dı)과 들은 일(-mış)을 갈라요.": "Dalam bahasa Indonesia \"sudah ~\" dipakai untuk keduanya, tetapi bahasa Turki membedakan hal yang disaksikan sendiri (-dı) dan hal yang didengar (-mış).",
+"튀르키예 사람이야?": "Apakah kamu orang Turki?",
+"튀르키예어 할 수 있어요.": "Saya bisa berbicara bahasa Turki.",
+"튀르키예어 하세요?": "Apakah Anda bisa berbahasa Turki?"
 }

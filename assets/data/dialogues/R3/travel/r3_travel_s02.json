@@ -78,10 +78,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ne güzel! Yalnız mı gidiyorsun? Evli misin, annen izin verdi mi?",
-   "rd": "네 귀젤! 얄느즈 므 기디요르순? 에블리 미신, 안넨 이진 베르디 미?",
-   "ko": "좋겠다! 혼자 가니? 결혼은 했니, 엄마가 허락하셨니?",
-   "note": "evli = 결혼한",
+   "tl": "Ne güzel! Yalnız mı gidiyorsun? Annen merak etmiyor mu?",
+   "rd": "네 귀젤! 얄느즈 므 기디요르순? 안넨 메락 에트미요르 무?",
+   "ko": "좋겠다! 혼자 가니? 엄마가 걱정 안 하시니?",
+   "note": "merak etmek = 걱정하다, 궁금해하다",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -89,9 +89,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Verdi teyze. Ben yirmi beş yaşındayım.",
-   "rd": "베르디 테이제. 벤 이르미 베시 야신다이음.",
-   "ko": "허락하셨어요 아주머니. 저 스물다섯 살이에요.",
+   "tl": "Ediyor teyze. Ama ben yirmi beş yaşındayım.",
+   "rd": "에디요르 테이제. 아마 벤 이르미 베시 야신다이음.",
+   "ko": "하시죠 아주머니. 근데 저 스물다섯 살이에요.",
    "note": "yaşındayım = ~살이에요",
    "tags": [],
    "new": [],

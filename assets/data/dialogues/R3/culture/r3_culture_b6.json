@@ -213,10 +213,10 @@
   {
    "num": 14,
    "speaker": "A",
-   "tl": "Olmaz! O zaman yarın saz çalabilirim değil mi?",
-   "rd": "올마즈! 오 자만 야른 사즈 찰라빌리림 데일 미?",
+   "tl": "Yok artık! O zaman yarın saz çalabilirim değil mi?",
+   "rd": "욕 아르특! 오 자만 야른 사즈 찰라빌리림 데일 미?",
    "ko": "말도 안 돼요! 그럼 내일 사즈 칠 수 있는 거죠?",
-   "note": "olsun = 말도 안 돼요",
+   "note": "yok artık = 말도 안 돼요",
    "tags": [
     "expr:yok artık",
     "expr:yani"

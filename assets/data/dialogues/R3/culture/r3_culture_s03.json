@@ -84,7 +84,7 @@
    "speaker": "B",
    "tl": "Maşallah, Türkçen çok iyi. Peki hangi takımı tutuyorsun?",
    "rd": "마샬라흐, 튀르크첸 촉 이이. 페키 한기 타크므 투투요르순?",
-   "ko": "대단하네, 터키어 잘하네요. 그런데 어느 팀 응원해요?",
+   "ko": "대단하네, 튀르키예어 잘하네요. 그런데 어느 팀 응원해요?",
    "note": "takım tutmak = 팀을 응원하다",
    "tags": [
     "expr:maşallah"
@@ -130,10 +130,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Ne dedin sen? Makas elimde, dikkat et!",
-   "rd": "네 데딘 센? 마카스 엘림데, 디캇 엣!",
-   "ko": "지금 뭐라고 했어요? 가위가 내 손에 있어요, 조심해요!",
-   "note": "makas = 가위",
+   "tl": "Ne dedin sen? Bak, elim titredi!",
+   "rd": "네 데딘 센? 박, 엘림 티트레디!",
+   "ko": "지금 뭐라고 했어요? 봐요, 손이 떨렸잖아요!",
+   "note": "titremek = 떨리다",
    "tags": [],
    "new": [],
    "emotion": "shout"
@@ -155,10 +155,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Duvara bak. Otuz yıldır o forma orada asılı, kutsal.",
-   "rd": "두바라 박. 오투즈 이을드르 오 포르마 오라다 아슬르, 쿠트살.",
-   "ko": "벽을 봐요. 30년째 저 유니폼이 걸려 있어요, 신성한 거예요.",
-   "note": "kutsal = 신성한",
+   "tl": "Duvara bak. Otuz yıldır o forma orada asılı, çok değerli.",
+   "rd": "두바라 박. 오투즈 이을드르 오 포르마 오라다 아슬르, 촉 데에를리.",
+   "ko": "벽을 봐요. 30년째 저 유니폼이 걸려 있어요, 아주 귀한 거예요.",
+   "note": "değerli = 귀한",
    "tags": [],
    "new": [],
    "emotion": "stiff"

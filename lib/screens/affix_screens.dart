@@ -32,7 +32,7 @@ class AffixDictionaryScreen extends StatelessWidget {
           builder: (context, snap) => ListView(
             padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
             children: [
-              Text(tr('터키어는 낱말 끝에 접사를 줄줄이 붙여 뜻을 바꿉니다(ev → evler → evlerim → evlerimde). 한국어 조사·어미와 거의 1:1 — 모양은 앞 모음에 맞춰 골라요(모음조화).'),
+              Text(tr('튀르키예어는 낱말 끝에 접사를 줄줄이 붙여 뜻을 바꿉니다(ev → evler → evlerim → evlerimde). 한국어 조사·어미와 거의 1:1 — 모양은 앞 모음에 맞춰 골라요(모음조화).'),
                   style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight, height: 1.45)),
               for (final k in AffixKind.values) ...[
                 const SizedBox(height: 18),

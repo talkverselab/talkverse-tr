@@ -36,7 +36,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     final labels = [
       trf('전체 {0}', [trLetters.length]),
       trf('모음 {0}', [trLetters.where((l) => l.vowel).length]),
-      trf('터키어 글자 {0}', [trLetters.where((l) => l.special).length]),
+      trf('튀르키예어 글자 {0}', [trLetters.where((l) => l.special).length]),
       trf('주의할 소리 {0}', [trLetters.where((l) => l.tricky).length]),
       tr('모음조화'),
     ];
@@ -180,7 +180,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     return ListView(
       padding: EdgeInsets.fromLTRB(16, 16, 16, 24 + bottomInset(context)),
       children: [
-        Text(tr('터키어 접미사는 앞 낱말의 마지막 모음에 맞춰 모음이 바뀐다. 외우는 표가 아니라 귀로 익히는 규칙.'),
+        Text(tr('튀르키예어 접미사는 앞 낱말의 마지막 모음에 맞춰 모음이 바뀐다. 외우는 표가 아니라 귀로 익히는 규칙.'),
             style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.5)),
         const SizedBox(height: 12),
         const TrVowelChart(selected: ''),

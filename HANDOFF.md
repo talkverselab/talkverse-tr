@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **12-25 문화 점검 반영(사용자 「참고까지 전부」)** — 목록 `~/talkverse/READY/culture/tr.md`.
+  - 문장(서버 rev 38, 21개 언어 번역 포함): 회화 약 57줄(대사·독음·뜻·풀이)·낱말 25개 뜻·표기·13개 제외(비속어·술·자살 등, `data/cliff_culture_fix.json` — `build_cliff_words.py` 가 마지막에 덮음)·낱말 카드 bira→ayran·이름 3개(Temel·Dursun → Selami·Hikmet). 「터키」→「튀르키예」(언어 이름도 「튀르키예어」). 앱 이름 「터키어유니버스」는 상표라 그대로. 밑글(`data/dialogue_new`)은 안 고침 — 거기서 다시 만들면 되돌아감.
+  - 화면 문구 14개도 「튀르키예어」로 바꿈(코드) → 다음 빌드부터 보임. 번역 원고에는 옛 열쇠도 남겨 지금 깔린 앱도 그대로 번역됨.
+  - 녹음이 있는데 대사가 바뀐 19줄(남·여 38개)은 지금 기기 음성으로 나옴 → 새로 만들어야 함(PC 필요, 사용자 확인 뒤).
+  - 그림: 히잡·기모노·신상 등 381장을 PC 로컬 모델로 새로 그림(사용자 「300장 다고쳐」「그림은 우리로컬모델써」). 도구 `tools/art_tr/`, PC `D:\models\art_local\tr_1225`, 작업 「TR art 1225」. 올릴 때는 튀르키예어 전용 줄(lang tr, jp=1)로만 — 공용 me·hi 파일은 그대로.
+- **12-25 구독(안드로이드)**: 바꾸기 때 옛 구독을 넘겨 이중 결제 막음(`5e1c446`), Play 가 돌려준 구독은 지금부터 3일 열림(`fb9b362`). 실제 결제 시험은 안 함. 빌드 전.
 - **12-14 토크버스 필수 회화(uk TV_ESSENTIAL_ROLLOUT) — 빌드 73**(`0479caa`) https://apps.talkverse.uk/7cKdr/1467, 서버 원고 rev 35. Zealot·PC 백업·BUILD_DONE·flutter clean 끝.
   - 앱: 편 파일의 `series` 만 보고 회화 목록 맨 위 「⭐ ★필수 토크버스 필수 회화」 줄 + 편마다 「★ 필수」 뱃지(`DialogueService.seriesNames/seriesList`, 주제 줄·레벨 수에서는 뺌). 편 id 는 코드에 없음 — 서버 원고로 더하거나 뺄 수 있다(시험 `test/series_tag_test.dart`). 확인 컷 `~/talkverse/READY/tr_tv_shots_20261214/`(ko·en, `integration_test/tv_shots_test.dart`).
   - 5편 tv_01~05(R1, 무료, `_release.json` 에 넣어 보임 — 그림 없이, 음성은 기기 음성): 밑글 `tools/build_tv_tr.py`, 제미나이 검수 `data/newdlg/TV/gemini_review_20261214.txt` 반영. **Opus 로 쓴 원고 → 12-14 11:00 공지로 Fable 재작성 대상. Fable 한도(12-19 13시 풀림)로 하위 에이전트가 멈춤 → uk 에 알림. uk 답(NOTICES 12-14 12:00): Opus 판 5편은 서버에 그대로 둠, 그림 요청서는 그때까지 보내지 않음, 12-19 13:00 뒤 같은 에이전트를 이어 돌려 다시 씀(세션이 바뀌었으면 새 Fable 에이전트). 풀리면 Fable 로 다시 쓰고 → 제미나이 검수(Opus 하위 에이전트) → 서버 원고만 올림(빌드 불필요) → 그림 요청서 고쳐 알림.** 그림 요청서 `~/talkverse/READY/tr_tv_scene_request_20261214.md` 는 보류 표시.

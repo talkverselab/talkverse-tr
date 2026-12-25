@@ -69,8 +69,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Mahalle herkes konuşuyor. Sen Zeynep’le evleniyormuşsun.",
-   "rd": "마할레 헤르케스 코누슈요르. 센 제이네플레 에블레니요르무시순.",
+   "tl": "Mahallede herkes konuşuyor. Sen Zeynep’le evleniyormuşsun.",
+   "rd": "마할레데 헤르케스 코누슈요르. 센 제이네플레 에블레니요르무시순.",
    "ko": "동네 사람 다 얘기해. 너 제이넵이랑 결혼한다며.",
    "note": "evleniyormuşsun = 결혼한다며",
    "tags": [
@@ -80,7 +80,7 @@
    "segs": [
     [
      "neutral",
-     "Mahalle herkes konuşuyor."
+     "Mahallede herkes konuşuyor."
     ],
     [
      "teasing",

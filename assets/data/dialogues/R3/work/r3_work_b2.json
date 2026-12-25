@@ -184,10 +184,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "Evet, elinize! Ama ayağınız da çok güzel.",
-   "rd": "에벳, 엘리니제! 아마 아야으느즈 다 촉 귀젤.",
-   "ko": "네, 손이요! 근데 발도 아주 예쁘세요.",
-   "note": "eller = 손들",
+   "tl": "Evet, elinize! Ayağınız hiç karışmadı, biliyorum!",
+   "rd": "에벳, 엘리니제! 아야으느즈 히치 카르시마드, 빌리요룸!",
+   "ko": "네, 손이요! 발은 아무 상관 없는 거 알아요!",
+   "note": "karışmak = 끼어들다, 상관하다",
    "tags": [],
    "new": [],
    "segs": [
@@ -197,7 +197,7 @@
     ],
     [
      "cheerful",
-     "Ama ayağınız da çok güzel."
+     "Ayağınız hiç karışmadı, biliyorum!"
     ]
    ]
   },
@@ -239,9 +239,9 @@
   {
    "num": 15,
    "speaker": "C",
-   "tl": "Bugün imzalıyoruz. Ama ayağımla yapacağım, haberiniz olsun.",
-   "rd": "부귄 임잘르요루즈. 아마 아야음라 야파자음, 하베리니즈 올순.",
-   "ko": "오늘 서명하죠. 근데 발로 할 거예요, 알아 두세요.",
+   "tl": "Bugün imzalıyoruz. Ama elimle yapacağım, haberiniz olsun.",
+   "rd": "부귄 임잘르요루즈. 아마 엘림레 야파자음, 하베리니즈 올순.",
+   "ko": "오늘 서명하죠. 근데 손으로 할 거예요, 알아 두세요.",
    "note": "haberiniz olsun = 알아 두세요",
    "tags": [],
    "new": [],
@@ -252,7 +252,7 @@
     ],
     [
      "teasing",
-     "Ama ayağımla yapacağım, haberiniz olsun."
+     "Ama elimle yapacağım, haberiniz olsun."
     ]
    ]
   }

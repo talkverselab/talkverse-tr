@@ -1006,7 +1006,21 @@
 "예: 온천 여관에 늦게 도착해서 체크인": "Contoh: Tiba larut di penginapan pemandian air panas lalu check-in",
 "한국 학습자, 오늘도 시작해요": "Ayo mulai hari ini juga",
 "필수": "Wajib",
-"토크버스 필수 회화": "Percakapan Wajib Talkverse"
+"토크버스 필수 회화": "Percakapan Wajib Talkverse",
+"그림을 보고 튀르키예어로 말해 보세요": "Lihat gambarnya lalu ucapkan dalam bahasa Turki",
+"여행 튀르키예어 · {0}항목": "Bahasa Turki untuk perjalanan · {0} butir",
+"이 말을 튀르키예어로 해 보세요": "Ucapkan ini dalam bahasa Turki",
+"튀르키예어 글자 {0}": "Huruf Turki {0}",
+"튀르키예어 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 128개가 대사의 60%를 차지하고, 457개면 82%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L4)을 나눕니다.": "Kata yang sering muncul dalam dialog film·drama Turki sangat sedikit. 128 kata pertama mencakup 60% dialog, dan 457 kata sudah 82%. Setelah itu, sebanyak apa pun kata dihafal, porsi yang bisa dipahami hanya naik sedikit demi sedikit — lereng curam ini disebut “tebing”, dan di tiap ujung tebing kami membagi level (L0~L4).",
+"튀르키예어 접미사는 앞 낱말의 마지막 모음에 맞춰 모음이 바뀐다. 외우는 표가 아니라 귀로 익히는 규칙.": "Vokal sufiks bahasa Turki berubah mengikuti vokal terakhir kata di depannya. Ini bukan tabel untuk dihafal, melainkan aturan yang dibiasakan lewat telinga.",
+"튀르키예어가림": "Sembunyikan bahasa Turki",
+"튀르키예어는 낱말 끝에 접사를 줄줄이 붙여 뜻을 바꿉니다(ev → evler → evlerim → evlerimde). 한국어 조사·어미와 거의 1:1 — 모양은 앞 모음에 맞춰 골라요(모음조화).": "Bahasa Turki mengubah arti dengan merangkai afiks di akhir kata (ev → evler → evlerim → evlerimde) — bentuknya dipilih sesuai vokal di depannya (harmoni vokal).",
+"튀르키예어로 말해 본 뒤 카드를 눌러요": "Ucapkan dalam bahasa Turki lalu ketuk kartunya",
+"튀르키예어로 바르게 쓴 것을 고르세요.": "Pilih penulisan bahasa Turki yang benar.",
+"한국어 보고 튀르키예어로 말하기": "Lihat arti lalu ucapkan dalam bahasa Turki",
+"한글 보고 튀르키예어로 · 10초/5초/2초": "Lihat arti lalu ucapkan dalam bahasa Turki · 10/5/2 detik",
+"📍 모음 위치 — 튀르키예어 8모음": "📍 Posisi vokal — 8 vokal bahasa Turki",
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Perangkat ini tidak punya suara bahasa Turki sehingga tidak ada suara. Unduh suara bahasa Turki di Pengaturan → Text-to-speech (TTS)."
 },
 "t": {
 "Achievement: load 실패 {0}": "",

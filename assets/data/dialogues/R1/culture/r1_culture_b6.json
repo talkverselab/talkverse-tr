@@ -154,10 +154,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Anladım. Ama lokum fena değil.",
-   "rd": "안라듬. 아마 로쿰 페나 데일.",
-   "ko": "알겠어요. 근데 로쿰 나쁘지 않은데요.",
-   "note": "anladım = 알겠어요",
+   "tl": "Anladım. O zaman bu lokum yenmez artık.",
+   "rd": "안라듬. 오 자만 부 로쿰 옌메즈 아르특.",
+   "ko": "알겠어요. 그럼 이 로쿰은 이제 못 먹겠네요.",
+   "note": "anladım = 알겠어요 · yenmez = 못 먹는다",
    "tags": [
     "expr:anladım"
    ],
@@ -169,7 +169,7 @@
     ],
     [
      "amused",
-     "Ama lokum fena değil."
+     "O zaman bu lokum yenmez artık."
     ]
    ]
   }

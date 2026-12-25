@@ -3,8 +3,8 @@
  "variety": "tr_TR",
  "version": "v2-2026-09-11",
  "schema": "v2-L1-8turn",
- "title": "L1 — 터키어 첫 만남 (초안)",
- "description": "터키어 회화 초안 — 5편 × 8턴. 한글 독음 포함.",
+ "title": "L1 — 튀르키예어 첫 만남 (초안)",
+ "description": "튀르키예어 회화 초안 — 5편 × 8턴. 한글 독음 포함.",
  "kpi": {
   "episodes_target": 5,
   "turns_per_episode": 8,
@@ -73,7 +73,7 @@
      "speaker": "A",
      "es": "Koreliyim. Türkçe öğreniyorum.",
      "rd": "코렐리임. 튀르크체 외레니요룸.",
-     "ko": "한국인이야. 터키어 배우고 있어.",
+     "ko": "한국인이야. 튀르키예어 배우고 있어.",
      "note": "Koreliyim = 한국인이야",
      "tags": [
       "draft"
@@ -91,7 +91,7 @@
      "speaker": "B",
      "es": "Vay! Türkçen güzelmiş.",
      "rd": "바이! 튀르크첸 귀젤미시.",
-     "ko": "와! 터키어 잘하네.",
+     "ko": "와! 튀르키예어 잘하네.",
      "note": "Vay = 와",
      "tags": [
       "draft"

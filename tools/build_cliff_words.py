@@ -45,6 +45,14 @@ for f in glob.glob(str(ROOT / 'assets/data/dialogues/**/*.json'), recursive=True
 conv = [o for o in old.values() if o['word'] not in seen and (o['region'] == 'conv' or o['word'] in lem)]
 for o in sorted(conv, key=lambda o: int(o['rank'])):
     rows.append({'rank': int(o['rank']) if o['region'] == 'conv' else 5000 + int(o['rank']), 'word': o['word'], 'pos': o.get('pos') or '', 'ko': o.get('ko', ''), 'region': 'conv'})
+# 문화 점검(12-25)에서 고친 것 — 다시 만들어도 되돌아가지 않게 마지막에 덮는다: 제외 {낱말: 이유} · 고침 {낱말: [새 표기|null, 새 뜻|null]}
+fix = json.loads((ROOT / 'data/cliff_culture_fix.json').read_text(encoding='utf-8'))
+for r in rows:
+    w = r['word']
+    if w in fix['제외']: r.update(region='x', why=fix['제외'][w])
+    nw, ko = fix['고침'].get(w, (None, None))
+    if nw: r['word'] = nw
+    if ko: r['ko'] = ko
 out = {'ends': {name: end for _, name, end in ENDS}, 'keys': {k: name for k, name, _ in ENDS}, 'words': rows}
 (ROOT / 'assets/data/cliff').mkdir(exist_ok=True)
 (ROOT / 'assets/data/cliff/words_tr.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')

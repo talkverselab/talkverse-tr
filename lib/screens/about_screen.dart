@@ -33,7 +33,7 @@ class AboutScreen extends StatelessWidget {
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(color: AppColors.calDeep, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
             child: Text(
-              tr('터키어 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 128개가 대사의 60%를 차지하고, 457개면 82%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L4)을 나눕니다.'),
+              tr('튀르키예어 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 128개가 대사의 60%를 차지하고, 457개면 82%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L4)을 나눕니다.'),
               style: const TextStyle(color: AppColors.tinta, fontSize: 14, height: 1.6),
             ),
           ),

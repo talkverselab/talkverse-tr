@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "C",
-   "tl": "{name} bey, kapıda çocuk var. Kedi tutuyor, para istiyor.",
-   "rd": "{name} 베이, 카프다 초죽 바르. 케디 투투요르, 파라 이스티요르.",
-   "ko": "{name} 씨, 문 앞에 애가 있어요. 고양이를 들고, 돈 달래요.",
-   "note": "kapıda = 문 앞에",
+   "tl": "Hocam, kapıda çocuk var. Kedi tutuyor, para istiyor.",
+   "rd": "호잠, 카프다 초죽 바르. 케디 투투요르, 파라 이스티요르.",
+   "ko": "선생님, 문 앞에 애가 있어요. 고양이를 들고, 돈 달래요.",
+   "note": "kapıda = 문 앞에 · hocam = 선생님(남녀 모두에게 쓰는 부름말)",
    "tags": [],
    "new": [],
    "emotion": "polite"

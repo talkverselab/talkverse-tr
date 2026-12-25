@@ -119,7 +119,7 @@
    "tl": "Teyze, ben kapıcı değilim! Sadece bugün…",
    "rd": "테이제, 벤 카프즈 데일림! 사데제 부귄…",
    "ko": "아주머니, 저 관리인 아니에요! 오늘만…",
-   "note": "kapıcı = 건물 관리인",
+   "note": "kapıcı = 건물 관리인(공식 명칭은 apartman görevlisi, 부를 때는 이름 + Bey)",
    "tags": [],
    "new": [],
    "emotion": "flustered"
@@ -140,10 +140,10 @@
   {
    "num": 9,
    "speaker": "C",
-   "tl": "Kapıcı! Yan dairenin köpeği yine havlıyor. Bir şey yapın lütfen!",
-   "rd": "카프즈! 얀 다이레닌 쾨페이 이네 하블르요르. 비르 셰이 야픈 뤼트펜!",
-   "ko": "관리인님! 옆집 개가 또 짖어요. 어떻게 좀 해 주세요!",
-   "note": "lütfen = 주세요",
+   "tl": "Bakar mısınız? Yan dairenin köpeği yine havlıyor. Bir şey yapın lütfen!",
+   "rd": "바카르 므스느즈? 얀 다이레닌 쾨페이 이네 하블르요르. 비르 셰이 야픈 뤼트펜!",
+   "ko": "저기요! 옆집 개가 또 짖어요. 어떻게 좀 해 주세요!",
+   "note": "bakar mısınız = 저기요 · lütfen = 부탁해요",
    "tags": [
     "expr:şey"
    ],

@@ -12,7 +12,7 @@
  ],
  "title": "애플 티, 마이 프렌드",
  "emoji": "🌿",
- "scene": "향신료 가게에서 터키어로 말하는데 주인은 끝까지 영어로만 답한다",
+ "scene": "향신료 가게에서 튀르키예어로 말하는데 주인은 끝까지 영어로만 답한다",
  "speakers": {
   "A": "{name}",
   "B": "Nihat",
@@ -22,7 +22,7 @@
  "twist": 8,
  "twist_type": "ignore",
  "flags": [],
- "goal": "anlamadım·lütfen 으로 가게에서 끝까지 터키어로 말하기",
+ "goal": "anlamadım·lütfen 으로 가게에서 끝까지 튀르키예어로 말하기",
  "expressions": [
   "merhaba",
   "lütfen",
@@ -49,7 +49,7 @@
    "speaker": "A",
    "tl": "Merhaba, Türkçe öğreniyorum. Kekik var mı lütfen?",
    "rd": "메르하바, 튀르크체 외레니요룸. 케킥 바르 므 뤼트펜?",
-   "ko": "안녕하세요, 터키어 배우고 있어요. 타임 있어요?",
+   "ko": "안녕하세요, 튀르키예어 배우고 있어요. 타임 있어요?",
    "note": "merhaba = 안녕하세요",
    "tags": [
     "expr:merhaba"
@@ -76,7 +76,7 @@
    "speaker": "A",
    "tl": "Türkçe konuşun lütfen. Kekik istiyorum, kekik.",
    "rd": "튀르크체 코누슌 뤼트펜. 케킥 이스티요룸, 케킥.",
-   "ko": "터키어로 말씀해 주세요. 타임 주세요, 타임.",
+   "ko": "튀르키예어로 말씀해 주세요. 타임 주세요, 타임.",
    "note": "lütfen = 부탁해요",
    "tags": [
     "expr:lütfen"
@@ -138,10 +138,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "İngilizce sordum ama. İngilizce bilmiyor musunuz?",
-   "rd": "인길리즈제 소르둠 아마. 인길리즈제 빌미요르 무수누즈?",
-   "ko": "영어로 물었는데요. 영어 모르세요?",
-   "note": "İngilizce = 영어",
+   "tl": "İngilizce sordum ama. Türkçem mi kötü, İngilizcem mi?",
+   "rd": "인길리즈제 소르둠 아마. 튀르크쳄 미 쾨튀, 인길리즈젬 미?",
+   "ko": "영어로 물었는데요. 제 튀르키예어가 문제예요, 영어가 문제예요?",
+   "note": "İngilizcem = 내 영어",
    "tags": [],
    "new": [
     "İngilizce"
@@ -151,9 +151,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Yok ya, on cümle biliyorum. Ne arıyordunuz?",
-   "rd": "욕 야, 온 쥠레 빌리요룸. 네 아르요르두누즈?",
-   "ko": "아뇨, 열 문장 알아요. 뭐 찾으셨죠?",
+   "tl": "Yok ya, ikisi de güzel. Ne arıyordunuz?",
+   "rd": "욕 야, 이키시 데 귀젤. 네 아르요르두누즈?",
+   "ko": "아뇨, 둘 다 좋아요. 뭐 찾으셨죠?",
    "note": "yok ya = 아뇨",
    "tags": [
     "expr:yok ya"

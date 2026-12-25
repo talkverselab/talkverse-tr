@@ -369,5 +369,15 @@
 "내가 전화하{면|2} 안 받아. 네가 해!": "Tớ mà gọi {thì|2} cậu ấy không nghe đâu. Cậu gọi đi!",
 "알았어. 대신 네가 피자 사{면|2}.": "Được thôi. Nhưng {nếu|2} cậu mời tớ pizza.",
 "네가 상자 옮{길 수 있|1}으{면|2}, 피자 두 판!": "Nếu cậu {có thể|1} khiêng cái thùng {thì|2} hai cái pizza!",
-"어서 오{세요|1}! 무엇을 도와드릴까요?": "Chào mừng quý {khách|1}! Tôi có thể giúp gì ạ?"
+"어서 오{세요|1}! 무엇을 도와드릴까요?": "Chào mừng quý {khách|1}! Tôi có thể giúp gì ạ?",
+"튀르키예어 기본 문형 1": "Mẫu câu cơ bản tiếng Thổ Nhĩ Kỳ 1",
+"나 튀르키예어 할 수 있어.": "Tớ nói được tiếng Thổ Nhĩ Kỳ.",
+"-e·-a — 「가는 곳」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 튀르키예어는 갈라요. 모음 뒤엔 -ye·-ya.": "-e·-a — \"nơi đi đến\". Tiếng Thổ Nhĩ Kỳ phân biệt rõ \"ở quán\" và \"đến quán\". Sau nguyên âm là -ye·-ya.",
+"한국어는 「빵을 사 / 그 빵을 사」 둘 다 「을」이지만 튀르키예어는 정해진 것에만 붙여요.": "Tiếng Việt nói \"mua bánh mì\" hay \"mua cái bánh mì đó\" đều không đổi, nhưng tiếng Thổ Nhĩ Kỳ chỉ gắn đuôi vào vật xác định.",
+"누가 하는지는 맨 끝에 — yapıyorum 나, yapıyorsun 너, yapıyor 그. 한국어는 끝이 같아도 튀르키예어는 사람마다 달라요.": "Ai làm thì thể hiện ở cuối — yapıyorum tôi, yapıyorsun cậu, yapıyor người ấy. Tiếng Việt giữ nguyên động từ, còn tiếng Thổ Nhĩ Kỳ đổi đuôi theo từng người.",
+"튀르키예어 배우고 있어요.": "Tôi đang học tiếng Thổ Nhĩ Kỳ.",
+"한국어는 「했어」 하나로 말해도 튀르키예어는 본 일(-dı)과 들은 일(-mış)을 갈라요.": "Tiếng Việt nói chung một kiểu là \"đã làm\", còn tiếng Thổ Nhĩ Kỳ phân biệt việc tận mắt thấy (-dı) và việc nghe kể (-mış).",
+"튀르키예 사람이야?": "Cậu là người Thổ Nhĩ Kỳ à?",
+"튀르키예어 할 수 있어요.": "Tôi nói được tiếng Thổ Nhĩ Kỳ.",
+"튀르키예어 하세요?": "Anh/chị biết tiếng Thổ Nhĩ Kỳ không ạ?"
 }

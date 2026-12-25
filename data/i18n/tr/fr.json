@@ -1006,7 +1006,21 @@
 "예: 온천 여관에 늦게 도착해서 체크인": "Ex. : Arriver tard dans une auberge thermale et s'enregistrer",
 "한국 학습자, 오늘도 시작해요": "Commençons aussi aujourd'hui",
 "필수": "Indispensable",
-"토크버스 필수 회화": "Dialogues essentiels Talkverse"
+"토크버스 필수 회화": "Dialogues essentiels Talkverse",
+"그림을 보고 튀르키예어로 말해 보세요": "Regardez l'image et dites-le en turc",
+"여행 튀르키예어 · {0}항목": "Turc de voyage · {0} entrées",
+"이 말을 튀르키예어로 해 보세요": "Dites ceci en turc",
+"튀르키예어 글자 {0}": "Lettres turques {0}",
+"튀르키예어 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 128개가 대사의 60%를 차지하고, 457개면 82%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L4)을 나눕니다.": "Les mots vraiment fréquents dans les répliques des films et séries turcs sont très peu nombreux. Les 128 premiers couvrent 60 % des répliques, et 457 suffisent pour 82 %. Ensuite, on a beau apprendre des mots, la part comprise n'augmente que peu à peu — cette pente raide s'appelle la « falaise », et chaque endroit où elle s'achève délimite un palier (L0~L4).",
+"튀르키예어 접미사는 앞 낱말의 마지막 모음에 맞춰 모음이 바뀐다. 외우는 표가 아니라 귀로 익히는 규칙.": "La voyelle d'un suffixe turc change selon la dernière voyelle du mot qui précède. Ce n'est pas un tableau à mémoriser, mais une règle qui s'acquiert à l'oreille.",
+"튀르키예어가림": "Masquer le turc",
+"튀르키예어는 낱말 끝에 접사를 줄줄이 붙여 뜻을 바꿉니다(ev → evler → evlerim → evlerimde). 한국어 조사·어미와 거의 1:1 — 모양은 앞 모음에 맞춰 골라요(모음조화).": "Le turc modifie le sens en enchaînant les suffixes à la fin des mots (ev → evler → evlerim → evlerimde). Leur forme se choisit d'après la voyelle précédente (harmonie vocalique).",
+"튀르키예어로 말해 본 뒤 카드를 눌러요": "Dites-le en turc, puis touchez la carte",
+"튀르키예어로 바르게 쓴 것을 고르세요.": "Choisissez la graphie correcte en turc.",
+"한국어 보고 튀르키예어로 말하기": "Voir votre langue et le dire en turc",
+"한글 보고 튀르키예어로 · 10초/5초/2초": "Voir le sens et le dire en turc · 10 s/5 s/2 s",
+"📍 모음 위치 — 튀르키예어 8모음": "📍 Position des voyelles — les 8 voyelles du turc",
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Cet appareil n'a pas de voix turque, donc aucun son. Téléchargez une voix turque dans Paramètres → Synthèse vocale (TTS)."
 },
 "t": {
 "Achievement: load 실패 {0}": "",

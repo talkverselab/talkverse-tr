@@ -174,9 +174,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Ben mi? Şey... evet, üç bin. El yapımı, çok özel.",
-   "rd": "벤 미? 셰이... 에벳, 위치 빈. 엘 야프므, 촉 외젤.",
-   "ko": "저요? 어... 네, 삼천이요. 수제고, 아주 특별해요.",
+   "tl": "Ben mi? Şey... evet, bin lira. El yapımı, çok özel.",
+   "rd": "벤 미? 셰이... 에벳, 빈 리라. 엘 야프므, 촉 외젤.",
+   "ko": "저요? 어... 네, 천 리라요. 수제고, 아주 특별해요.",
    "note": "şey = 어, 그",
    "tags": [
     "expr:şey"
@@ -201,9 +201,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Yok artık! Ne yapıyorsun? Altı bin verdi adam!",
-   "rd": "욕 아르특! 네 야프요르순? 알트 빈 베르디 아담!",
-   "ko": "말도 안 돼! 너 뭐 하는 거야? 저 사람 육천 냈어!",
+   "tl": "Yok artık! Ne yapıyorsun? İki tane sattın!",
+   "rd": "욕 아르특! 네 야프요르순? 이키 타네 사튼!",
+   "ko": "말도 안 돼! 너 뭐 하는 거야? 두 개나 팔았잖아!",
    "note": "yok artık = 말도 안 돼",
    "tags": [
     "expr:yok artık"
@@ -227,10 +227,10 @@
   {
    "num": 14,
    "speaker": "A",
-   "tl": "Benimki ne olacak? Bin lira demiştiniz.",
-   "rd": "베님키 네 올라작? 빈 리라 데미시티니즈.",
-   "ko": "제 거는요? 천 리라라고 했었죠.",
-   "note": "demiştik = 말했었다",
+   "tl": "Benimki de bin lira o zaman, değil mi?",
+   "rd": "베님키 데 빈 리라 오 자만, 데일 미?",
+   "ko": "그럼 제 것도 천 리라 맞죠?",
+   "note": "benimki = 내 것 · değil mi = 맞죠?",
    "tags": [],
    "new": [],
    "emotion": "polite"

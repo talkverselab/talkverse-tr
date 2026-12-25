@@ -568,7 +568,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
                         const SizedBox(height: 6),
                         KoReadingText(x.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
                       ] else
-                        Text(tr('터키어로 말해 본 뒤 카드를 눌러요'), style: const TextStyle(fontSize: 13, color: AppColors.muted)),
+                        Text(tr('튀르키예어로 말해 본 뒤 카드를 눌러요'), style: const TextStyle(fontSize: 13, color: AppColors.muted)),
                     ]),
                   ),
                 ),

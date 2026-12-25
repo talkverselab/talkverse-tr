@@ -210,10 +210,10 @@
   {
    "num": 15,
    "speaker": "E",
-   "tl": "Kaptan, koyda yer var. Kaç dakikaya varırız?",
-   "rd": "캅탄, 코이다 예르 바르. 카치 다키카야 바르르즈?",
+   "tl": "Kaptan, koyda yer var. Kaç dakikada varırsınız?",
+   "rd": "캅탄, 코이다 예르 바르. 카치 다키카다 바르르스느즈?",
    "ko": "선장님, 만에 자리 있습니다. 몇 분이면 도착합니까?",
-   "note": "kaç dakikada = 몇 분 만에",
+   "note": "kaç dakikada = 몇 분이면",
    "tags": [],
    "new": [],
    "emotion": "polite"

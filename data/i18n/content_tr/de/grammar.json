@@ -369,5 +369,15 @@
 "좋다! 나는 과일 가져{갈게|1}.": "Toll! Ich {bringe|1} Obst mit.",
 "수영{하고 싶어|2}? 물 차{가울 거야|1}.": "{Möchtest|2} du schwimmen? Das Wasser {wird|1} kalt sein.",
 "난 그냥 모래 위에서 자{고 싶어|2}.": "Ich {möchte|2} einfach im Sand schlafen.",
-"알았어. 대신 네가 피자 사{면|2}.": "Gut. Aber nur, {wenn|2} du mir eine Pizza spendierst."
+"알았어. 대신 네가 피자 사{면|2}.": "Gut. Aber nur, {wenn|2} du mir eine Pizza spendierst.",
+"튀르키예어 기본 문형 1": "Grundsatzmuster Türkisch 1",
+"나 튀르키예어 할 수 있어.": "Ich kann Türkisch sprechen.",
+"-e·-a — 「가는 곳」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 튀르키예어는 갈라요. 모음 뒤엔 -ye·-ya.": "-e·-a — „der Ort, zu dem man geht\". Im Deutschen unterscheidet man „im Café sein\" und „ins Café gehen\" auch, im Türkischen steht dafür eine eigene Endung. Nach Vokal -ye·-ya.",
+"한국어는 「빵을 사 / 그 빵을 사」 둘 다 「을」이지만 튀르키예어는 정해진 것에만 붙여요.": "Im Deutschen sagt man „Brot kaufen\" und „das Brot kaufen\" mit anderem Artikel; im Türkischen bekommt nur das bestimmte Objekt die Endung.",
+"누가 하는지는 맨 끝에 — yapıyorum 나, yapıyorsun 너, yapıyor 그. 한국어는 끝이 같아도 튀르키예어는 사람마다 달라요.": "Wer etwas tut, zeigt die Endung am Schluss — yapıyorum ich, yapıyorsun du, yapıyor er. Im Deutschen ändert sich die Endung ebenfalls, hier sind es eigene Personenendungen.",
+"튀르키예어 배우고 있어요.": "Ich lerne Türkisch.",
+"한국어는 「했어」 하나로 말해도 튀르키예어는 본 일(-dı)과 들은 일(-mış)을 갈라요.": "Im Deutschen sagt man beides mit „hat gemacht\", das Türkische trennt Gesehenes (-dı) und Gehörtes (-mış).",
+"튀르키예 사람이야?": "Bist du Türke?",
+"튀르키예어 할 수 있어요.": "Ich kann Türkisch sprechen.",
+"튀르키예어 하세요?": "Sprechen Sie Türkisch?"
 }

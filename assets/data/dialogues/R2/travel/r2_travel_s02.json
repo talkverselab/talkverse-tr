@@ -117,9 +117,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Günlük iki yüz. Bence alın. Buranın şoförleri…",
-   "rd": "귄뤽 이키 위즈. 벤제 알른. 부라는 쇼푀를레리…",
-   "ko": "하루 200이요. 드는 게 좋아요. 여기 운전자들이…",
+   "tl": "Günlük iki yüz. Bence alın. Buranın yolları…",
+   "rd": "귄뤽 이키 위즈. 벤제 알른. 부라는 욜라르…",
+   "ko": "하루 200이요. 드는 게 좋아요. 여기 길이…",
    "note": "bence alın = 제 생각엔 드세요",
    "tags": [
     "expr:bence"
@@ -130,9 +130,9 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Ne olmuş buranın şoförlerine?",
-   "rd": "네 올무시 부라는 쇼푀를레리네?",
-   "ko": "여기 운전자들이 어떤데요?",
+   "tl": "Ne olmuş buranın yollarına?",
+   "rd": "네 올무시 부라는 욜라르나?",
+   "ko": "여기 길이 어떤데요?",
    "note": "ne olmuş = 어떤데요",
    "tags": [],
    "new": [],
@@ -141,10 +141,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Çok hızlılar diyelim. Kaza riski yüksek.",
-   "rd": "촉 흐즐를라르 디옐림. 카자 리스키 윅섹.",
-   "ko": "아주 빠르다고만 해 두죠. 사고 위험이 높아요.",
-   "note": "kaza = 사고 · risk = 위험 · yüksek = 높은",
+   "tl": "Çok virajlı diyelim. Kaza riski yüksek.",
+   "rd": "촉 비라즐르 디옐림. 카자 리스키 윅섹.",
+   "ko": "아주 꼬불꼬불하다고만 해 두죠. 사고 위험이 높아요.",
+   "note": "virajlı = 굽은 데가 많은 · kaza = 사고 · risk = 위험 · yüksek = 높은",
    "tags": [],
    "new": [],
    "emotion": "amused"

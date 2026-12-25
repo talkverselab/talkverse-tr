@@ -30,8 +30,7 @@
   "valla",
   "yok artık",
   "aynen",
-  "öldüm",
-  "maşallah"
+  "öldüm"
  ],
  "turns": [
   {
@@ -148,12 +147,11 @@
   {
    "num": 10,
    "speaker": "C",
-   "tl": "Önce karısı hastalanmıştı, şimdi koca çıktı. Aile büyüyor, maşallah!",
-   "rd": "왼제 카르스 하스탈란므시트, 심디 코자 측트. 아일레 뷔위요르, 마샬라흐!",
-   "ko": "전엔 아내가 아프더니, 이젠 남편이 나왔네. 식구 늘어난다, 축하해!",
-   "note": "maşallah = 축하해",
+   "tl": "Önce karısı hastalanmıştı, şimdi koca çıktı. Sıradaki kim acaba?",
+   "rd": "왼제 카르스 하스탈란므시트, 심디 코자 측트. 스라다키 킴 아자바?",
+   "ko": "전엔 아내가 아프더니, 이젠 남편이 나왔네. 다음은 누구려나?",
+   "note": "sıradaki = 다음 차례 · acaba = ~려나",
    "tags": [
-    "expr:maşallah",
     "callback:r1_friends_a5"
    ],
    "new": [],
@@ -173,10 +171,10 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Sen kaçtıktan sonra söyledi. “Karısı duymasın.”",
-   "rd": "센 카치특탄 손라 쇠일레디. 카르스 두이마슨.",
-   "ko": "너 도망간 다음에 말씀하셨어. 「아내가 들으면 안 되는데.」",
-   "note": "eş = 배우자 · -dıktan sonra = ~한 뒤에",
+   "tl": "Sen kaçtıktan sonra söyledi. “Önce h harfini çalışsın.”",
+   "rd": "센 카치특탄 손라 쇠일레디. 왼제 흐 하르피니 찰르시슨.",
+   "ko": "너 도망간 다음에 말씀하셨어. 「먼저 h 글자부터 연습하라고 하세요.」",
+   "note": "harf = 글자 · -dıktan sonra = ~한 뒤에",
    "tags": [
     "form:-dıktan sonra"
    ],

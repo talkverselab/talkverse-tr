@@ -51,8 +51,8 @@
    "speaker": "B",
    "tl": "Hoş bulduk. Önemli değil, on dakikaya biter.",
    "rd": "호시 불둑. 외넴리 데일, 온 다키카야 비테르.",
-   "ko": "잘 오셨어요. 별거 아니에요, 10분이면 끝나요.",
-   "note": "hoş bulduk = 잘 오셨어요; önemli değil = 별거 아니에요",
+   "ko": "반갑습니다. 별거 아니에요, 10분이면 끝나요.",
+   "note": "hoş bulduk = 반갑습니다(어서 오라는 인사에 손님이 하는 답) · önemli değil = 별거 아니에요",
    "tags": [
     "expr:önemli değil",
     "expr:hoş bulduk"

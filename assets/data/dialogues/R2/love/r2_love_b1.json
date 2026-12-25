@@ -25,7 +25,7 @@
  "flags": [
   "romance"
  ],
- "goal": "hoş bulduk·elinize sağlık 으로 터키 가정 방문 예절 지키기",
+ "goal": "hoş bulduk·elinize sağlık 으로 튀르키예 가정 방문 예절 지키기",
  "expressions": [
   "hiç sorma",
   "hoş geldin",
@@ -110,7 +110,7 @@
    "tl": "Hoş bulduk. Elinize sağlık.",
    "rd": "호시 불둑. 엘리니제 살륵.",
    "ko": "반갑습니다. 정말 감사합니다.",
-   "note": "hoş bulduk = 잘 오셨어요; elinize sağlık = 수고하셨습니다",
+   "note": "hoş bulduk = 반갑습니다(어서 오라는 인사에 손님이 하는 답) · elinize sağlık = 잘 먹겠습니다, 수고하셨습니다",
    "tags": [
     "expr:hoş bulduk",
     "expr:teşekkür ederim"

@@ -179,16 +179,14 @@
   {
    "num": 9,
    "speaker": "C",
-   "tl": "Amca, selam! Yine turist mi yakaladın?",
-   "rd": "암자, 셀람! 이네 투리스트 미 야칼라든?",
-   "ko": "삼촌, 안녕! 또 관광객 잡았어?",
-   "note": "amca = 삼촌 · turist = 관광객",
+   "tl": "Amca, selam! Yine pazarlık mı yapıyorsun?",
+   "rd": "암자, 셀람! 이네 파자를륵 므 야프요르순?",
+   "ko": "삼촌, 안녕! 또 흥정하고 있어?",
+   "note": "amca = 삼촌 · pazarlık = 흥정",
    "tags": [
     "expr:selam"
    ],
-   "new": [
-    "turist"
-   ],
+   "new": [],
    "segs": [
     [
      "cheerful",
@@ -196,7 +194,7 @@
     ],
     [
      "teasing",
-     "Yine turist mi yakaladın?"
+     "Yine pazarlık mı yapıyorsun?"
     ]
    ]
   },

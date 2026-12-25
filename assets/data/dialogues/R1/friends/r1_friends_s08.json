@@ -10,9 +10,9 @@
  "domain": [
   "friends"
  ],
- "title": "내 터키어 칭찬받고 손사래 치기",
+ "title": "내 튀르키예어 칭찬받고 손사래 치기",
  "emoji": "🗣️",
- "scene": "내 터키어 칭찬받고 손사래 치기",
+ "scene": "내 튀르키예어 칭찬받고 손사래 치기",
  "speakers": {
   "A": "{name}",
   "B": "Can"
@@ -21,7 +21,7 @@
  "twist": 5,
  "twist_type": "reveal",
  "flags": [],
- "goal": "내 터키어 칭찬받고 손사래 치기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
+ "goal": "내 튀르키예어 칭찬받고 손사래 치기 — 핵심 표현 3개를 소리와 함께 따라 말한다",
  "expressions": [
   "ya",
   "yok ya",
@@ -33,7 +33,7 @@
    "speaker": "B",
    "tl": "{name}, Türkçen çok iyi ya!",
    "rd": "{name}, 튀르크첸 촉 이이 야!",
-   "ko": "{name}, 너 터키어 진짜 잘한다!",
+   "ko": "{name}, 너 튀르키예어 진짜 잘한다!",
    "note": "ya = 문장 끝 추임새(진짜)",
    "tags": [
     "expr:ya"

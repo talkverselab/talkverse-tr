@@ -189,10 +189,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "İnşallah uçağı kaçarım.",
-   "rd": "인샬라흐 우차으 카차름.",
+   "tl": "İnşallah uçağı kaçırırım.",
+   "rd": "인샬라흐 우차으 카츠르름.",
    "ko": "비행기 놓치면 좋겠다.",
-   "note": "inşallah = 좋겠다",
+   "note": "inşallah = 좋겠다 · uçağı kaçırmak = 비행기를 놓치다",
    "tags": [
     "expr:inşallah",
     "simkung"

@@ -96,8 +96,8 @@
   {
    "num": 5,
    "speaker": "C",
-   "tl": "Oğlum, onu değil! Bunu koy, bunu!",
-   "rd": "올룸, 오누 데일! 부누 코이, 부누!",
+   "tl": "Evladım, onu değil! Bunu koy, bunu!",
+   "rd": "에블라듬, 오누 데일! 부누 코이, 부누!",
    "ko": "얘야, 그거 말고! 이거, 이거 둬!",
    "note": "evladım = 얘야(남녀 공통)",
    "tags": [],
@@ -120,10 +120,10 @@
   {
    "num": 7,
    "speaker": "C",
-   "tl": "Yendik, oğlum, yendik!",
-   "rd": "옌딕, 올룸, 옌딕!",
+   "tl": "Yendik, evladım, yendik!",
+   "rd": "옌딕, 에블라듬, 옌딕!",
    "ko": "이겼다, 얘야, 우리가 이겼어!",
-   "note": "kazandık = 우리가 이겼다",
+   "note": "yendik = 우리가 이겼다",
    "tags": [],
    "new": [],
    "emotion": "excited"

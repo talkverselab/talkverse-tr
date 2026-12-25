@@ -143,7 +143,7 @@ class _TopicVocabScreenState extends State<TopicVocabScreen> {
                     fontSize: 16,
                     fontWeight: FontWeight.w800)),
             const SizedBox(height: 2),
-            Text(trf('여행 터키어 · {0}항목', [total]),
+            Text(trf('여행 튀르키예어 · {0}항목', [total]),
                 style: const TextStyle(
                     color: AppColors.tintaLight,
                     fontSize: 10,
@@ -244,7 +244,7 @@ class _ThemeDetailScreenState extends State<_ThemeDetailScreen> {
 
   String get _modeLabel => switch (_mode) {
         StudyMode.all => tr('전체'),
-        StudyMode.hideTx => tr('터키어가림'),
+        StudyMode.hideTx => tr('튀르키예어가림'),
         StudyMode.hideKo => tr('뜻가림'),
       };
 

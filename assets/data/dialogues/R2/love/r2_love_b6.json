@@ -12,7 +12,7 @@
  ],
  "title": "m 한 글자",
  "emoji": "💌",
- "scene": "Elif 생일 카드를 터키어로 썼는데 첫 줄에 m 한 글자가 더 붙었다",
+ "scene": "Elif 생일 카드를 튀르키예어로 썼는데 첫 줄에 m 한 글자가 더 붙었다",
  "speakers": {
   "A": "{name}",
   "B": "Elif"
@@ -59,7 +59,7 @@
    "speaker": "B",
    "tl": "Türkçe kart mı yazmışsın? Vay be!",
    "rd": "튀르크체 카르트 므 야즈므시슨? 바이 베!",
-   "ko": "터키어로 카드를 썼어? 와 대박!",
+   "ko": "튀르키예어로 카드를 썼어? 와 대박!",
    "note": "vay be = 와 대박",
    "tags": [
     "expr:vay be"

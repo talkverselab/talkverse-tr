@@ -46,7 +46,7 @@ class TtsService {
     _warned = true;
     messenger.currentState?.showSnackBar(SnackBar(
       duration: const Duration(seconds: 8),
-      content: Text(tr('이 기기에 터키어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 터키어 음성을 내려받아 주세요.')),
+      content: Text(tr('이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.')),
     ));
   }
 

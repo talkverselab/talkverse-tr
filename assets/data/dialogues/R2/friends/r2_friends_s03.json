@@ -80,10 +80,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Tamam, ben sarıyım. İddiaya var mısın?",
-   "rd": "타맘, 벤 사르이음. 이디아야 바르 므슨?",
-   "ko": "좋아, 난 노랑. 내기할래?",
-   "note": "iddiaya var mısın = 내기할래?",
+   "tl": "Tamam, ben sarıyım. Yemeğine var mısın?",
+   "rd": "타맘, 벤 사르이음. 예메이네 바르 므슨?",
+   "ko": "좋아, 난 노랑. 밥 내기 할래?",
+   "note": "yemeğine var mısın = 밥 내기 할래?",
    "tags": [
     "dictation"
    ],

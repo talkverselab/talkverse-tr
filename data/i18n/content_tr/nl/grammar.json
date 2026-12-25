@@ -369,5 +369,15 @@
 "도와주시겠어요?": "Kunt u me helpen?",
 "계산서 갖다주시겠어요?": "Kunt u de rekening brengen?",
 "문법 스텝 목록 — 이 목록 그대로 그린다(개수·순서·제목). 내용 파일이 없거나 빈 스텝은 숨김. 서버 원고에서 이 파일·lessonN.json 을 바꾸면 앱을 다시 내지 않고 스텝이 늘거나 줄어든다(2026-11-23, 지금 15칸).": "Lijst met grammaticastappen — precies zo getekend (aantal · volgorde · titels). Stappen zonder inhoudsbestand of met lege inhoud worden verborgen. Als dit bestand of lessonN.json in het serverscript verandert, komen er stappen bij of vallen er af zonder de app opnieuw uit te brengen (2026-11-23, nu 15 vakken).",
-"핵심 동사 (콘텐츠 대기). persons = [ben, sen, o, biz, siz, onlar]": "Kernwerkwoorden (inhoud volgt). persons = [ben, sen, o, biz, siz, onlar]"
+"핵심 동사 (콘텐츠 대기). persons = [ben, sen, o, biz, siz, onlar]": "Kernwerkwoorden (inhoud volgt). persons = [ben, sen, o, biz, siz, onlar]",
+"튀르키예어 기본 문형 1": "Basiszinsvormen in het Turks 1",
+"나 튀르키예어 할 수 있어.": "Ik kan Turks spreken.",
+"-e·-a — 「가는 곳」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 튀르키예어는 갈라요. 모음 뒤엔 -ye·-ya.": "-e·-a — 'waarheen'. Het Turks onderscheidt 'ik ben in het café' (-de) van 'ik ga naar het café' (-e), net als 'in' en 'naar' in het Nederlands. Na een klinker -ye·-ya.",
+"한국어는 「빵을 사 / 그 빵을 사」 둘 다 「을」이지만 튀르키예어는 정해진 것에만 붙여요.": "Het Nederlands zegt 'een brood' of 'het brood' met een lidwoord. Het Turks heeft geen lidwoord en markeert alleen het bepaalde voorwerp met een uitgang.",
+"누가 하는지는 맨 끝에 — yapıyorum 나, yapıyorsun 너, yapıyor 그. 한국어는 끝이 같아도 튀르키예어는 사람마다 달라요.": "Wie het doet, staat helemaal aan het eind — yapıyorum ik, yapıyorsun jij, yapıyor hij/zij. Het Turks verandert het eind per persoon, net als het Nederlands (ik werk, jij werkt).",
+"튀르키예어 배우고 있어요.": "Ik leer Turks.",
+"한국어는 「했어」 하나로 말해도 튀르키예어는 본 일(-dı)과 들은 일(-mış)을 갈라요.": "Het Nederlands heeft één verleden tijd ('deed'), maar het Turks onderscheidt wat je zelf zag (-dı) van wat je hoorde (-mış).",
+"튀르키예 사람이야?": "Ben je Turks?",
+"튀르키예어 할 수 있어요.": "Ik kan Turks spreken.",
+"튀르키예어 하세요?": "Spreekt u Turks?"
 }

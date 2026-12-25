@@ -206,14 +206,12 @@
   {
    "num": 15,
    "speaker": "B",
-   "tl": "Hiçbir şey deme. Ama acele et, faiz işliyor.",
-   "rd": "히치비르 셰이 데메. 아마 아젤레 엣, 파이즈 이실리요르.",
-   "ko": "아무 말도 하지 마. 근데 서둘러, 이자 붙고 있어.",
-   "note": "faiz işliyor = 이자가 붙는다",
+   "tl": "Hiçbir şey deme. Ama acele et, çay soğuyor.",
+   "rd": "히치비르 셰이 데메. 아마 아젤레 엣, 차이 소우요르.",
+   "ko": "아무 말도 하지 마. 근데 서둘러, 차 식는다.",
+   "note": "soğumak = 식다",
    "tags": [],
-   "new": [
-    "faiz"
-   ],
+   "new": [],
    "emotion": "teasing"
   }
  ]

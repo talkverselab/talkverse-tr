@@ -183,10 +183,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "Eve kadar dört saat yürümek. Hadi, bir çay daha.",
-   "rd": "에베 카다르 되르트 사앗 위뤼멕. 하디, 비르 차이 다하.",
-   "ko": "집까지 걸어서 네 시간. 자, 한 잔 더.",
-   "note": "yürüyerek = 걸어서",
+   "tl": "Olsun, Marmaray var. Hadi, bir çay daha.",
+   "rd": "올순, 마르마라이 바르. 하디, 비르 차이 다하.",
+   "ko": "괜찮아, 마르마라이 있어. 자, 한 잔 더.",
+   "note": "Marmaray = 보스포루스 해협 밑을 지나는 전철",
    "tags": [
     "expr:hadi"
    ],

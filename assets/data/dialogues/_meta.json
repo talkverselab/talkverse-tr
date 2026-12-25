@@ -1,7 +1,7 @@
 {
  "lang": "tr",
  "variety": "tr_TR",
- "label": "표준 튀르키예 터키어 (Türkiye)",
+ "label": "표준 튀르키예어 (Türkiye)",
  "version": "v1-2026-09-03",
  "schema": "v1",
  "levels": {
@@ -33,7 +33,7 @@
   },
   "B": {
    "name": "TBD",
-   "role": "터키어 화자(여)",
+   "role": "튀르키예어 화자(여)",
    "gender": "female"
   }
  }

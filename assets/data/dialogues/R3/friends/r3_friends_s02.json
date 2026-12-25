@@ -167,10 +167,10 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Bin lirası faiz. Onunla çay ısmarlarsın işte.",
-   "rd": "빈 리라스 파이즈. 오눈라 차이 으스마를라르슨 이시테.",
-   "ko": "천 리라는 이자야. 그걸로 차이나 사.",
-   "note": "faiz = 이자",
+   "tl": "Bin lirası hediye. Onunla çay ısmarlarsın işte.",
+   "rd": "빈 리라스 헤디예. 오눈라 차이 으스마를라르슨 이시테.",
+   "ko": "천 리라는 선물이야. 그걸로 차이나 사.",
+   "note": "hediye = 선물",
    "tags": [],
    "new": [],
    "emotion": "amused"

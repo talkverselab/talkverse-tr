@@ -1,5 +1,5 @@
 {
- "_meta": "동네 지도의 장소(ko map_places.json 그대로 — id·x·y·ix·iy 바꾸지 않음, uk L0_MAP_GUIDE 12-13). x·y = 코드로 그리는 지도 위 핀 자리(0~1), ix·iy = 그림 지도(assets/images/map/l0_town.jpg — 승인된 그림을 넣으면 그것) 위 자리. L0 상황 묶음(tr_l0_bundles.json)의 place 가 이 id 를 쓴다. 터키 생활에 맞게 이름만 바꿈: 편의점 → 동네 가게(bakkal).",
+ "_meta": "동네 지도의 장소(ko map_places.json 그대로 — id·x·y·ix·iy 바꾸지 않음, uk L0_MAP_GUIDE 12-13). x·y = 코드로 그리는 지도 위 핀 자리(0~1), ix·iy = 그림 지도(assets/images/map/l0_town.jpg — 승인된 그림을 넣으면 그것) 위 자리. L0 상황 묶음(tr_l0_bundles.json)의 place 가 이 id 를 쓴다. 튀르키예 생활에 맞게 이름만 바꿈: 편의점 → 동네 가게(bakkal).",
  "places": [
   {
    "id": "home",

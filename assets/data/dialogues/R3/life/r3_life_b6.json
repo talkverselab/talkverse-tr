@@ -13,7 +13,7 @@
  ],
  "title": "월세에 뽀뽀를",
  "emoji": "🔑",
- "scene": "첫 집 보러 간 날, 집주인 앞에서 터키어가 줄줄이 무너짐",
+ "scene": "첫 집 보러 간 날, 집주인 앞에서 튀르키예어가 줄줄이 무너짐",
  "speakers": {
   "A": "{name}",
   "B": "Taner",
@@ -51,7 +51,7 @@
    "speaker": "A",
    "tl": "Merhaba, adım {name}. Türkçem biraz zayıf, kusura bakmayın.",
    "rd": "메르하바, 아듬 {name}. 튀르크쳄 비라즈 자이으프, 쿠수라 박마이은.",
-   "ko": "안녕하세요, 제 이름은 {name}. 터키어가 좀 서툴러요, 죄송합니다.",
+   "ko": "안녕하세요, 제 이름은 {name}. 튀르키예어가 좀 서툴러요, 죄송합니다.",
    "note": "merhaba = 안녕하세요 / kusura bakmayın = 죄송합니다",
    "tags": [
     "expr:kusura bakmayın",
@@ -104,7 +104,7 @@
    "speaker": "B",
    "tl": "\"Evde\" demek istemişti hocam. Türkçesi daha yeni.",
    "rd": "\"에브데\" 데멕 이스테미시티 호잠. 튀르크체시 다하 예니.",
-   "ko": "'댁에서'라는 뜻이었어요, 선생님. 터키어가 아직 초보라서요.",
+   "ko": "'댁에서'라는 뜻이었어요, 선생님. 튀르키예어가 아직 초보라서요.",
    "note": "demek istedi = 말하려던 것",
    "tags": [],
    "new": [],
@@ -178,10 +178,10 @@
   {
    "num": 12,
    "speaker": "C",
-   "tl": "Öpecek misiniz?! Eşim duymasın!",
-   "rd": "외페젝 미시니즈?! 에심 두이마슨!",
-   "ko": "뽀뽀요?! 제 아내가 들으면 안 돼요!",
-   "note": "duymasın = 듣지 않게",
+   "tl": "Parayı öpebilirsiniz ama sonra bana verin!",
+   "rd": "파라이으 외페빌리르시니즈 아마 손라 바나 베린!",
+   "ko": "돈에는 입 맞춰도 되지만, 그다음엔 저한테 주세요!",
+   "note": "öpebilirsiniz = 입 맞춰도 돼요",
    "tags": [],
    "new": [],
    "emotion": "shout"

@@ -369,5 +369,15 @@
 "나": "Yo",
 "{네|2} 펜, {네|2} 머리에 꽂혀 있어!": "{Tu|2} bolígrafo, ¡está en {tu|2} pelo!",
 "나가{고 있어|1}, 나간다고!": "¡{Voy|1}, voy!",
-"한 번도 {안|1} 마셔 봤{어|2}?": "¿{Nunca|1} lo {has|2} probado?"
+"한 번도 {안|1} 마셔 봤{어|2}?": "¿{Nunca|1} lo {has|2} probado?",
+"튀르키예어 기본 문형 1": "Estructuras básicas del turco 1",
+"나 튀르키예어 할 수 있어.": "Puedo hablar turco.",
+"-e·-a — 「가는 곳」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 튀르키예어는 갈라요. 모음 뒤엔 -ye·-ya.": "-e·-a — «lugar al que se va». En español «estoy en el café / voy al café» pueden confundirse, pero en turco se distinguen. Tras vocal, -ye·-ya.",
+"한국어는 「빵을 사 / 그 빵을 사」 둘 다 「을」이지만 튀르키예어는 정해진 것에만 붙여요.": "En español «compro pan / compro el pan» se distinguen con el artículo; en turco lo marca la terminación, solo en lo determinado.",
+"누가 하는지는 맨 끝에 — yapıyorum 나, yapıyorsun 너, yapıyor 그. 한국어는 끝이 같아도 튀르키예어는 사람마다 달라요.": "Quién lo hace se marca al final — yapıyorum yo, yapıyorsun tú, yapıyor él/ella. En turco, aunque en coreano el final sea igual, cada persona tiene su forma.",
+"튀르키예어 배우고 있어요.": "Estoy aprendiendo turco.",
+"한국어는 「했어」 하나로 말해도 튀르키예어는 본 일(-dı)과 들은 일(-mış)을 갈라요.": "En español se puede decir todo con un solo pasado, pero en turco se distingue lo que se vio (-dı) de lo que se oyó (-mış).",
+"튀르키예 사람이야?": "¿Eres turco?",
+"튀르키예어 할 수 있어요.": "Sé hablar turco.",
+"튀르키예어 하세요?": "¿Habla turco?"
 }

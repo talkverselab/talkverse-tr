@@ -109,10 +109,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Yurtta bir sen bir ben kaldık.",
-   "rd": "유르타 비르 센 비르 벤 칼득.",
-   "ko": "기숙사에 학생이랑 나만 남았네요.",
-   "note": "bir … bir de = ~랑 ~만",
+   "tl": "Bu katta bir tek senin ışığın yanıyor.",
+   "rd": "부 카타 비르 텍 세닌 으시은 야느요르.",
+   "ko": "이 층에 불 켜진 방은 학생 방뿐이에요.",
+   "note": "bir tek = 오직 · yanmak = (불이) 켜지다",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -136,7 +136,7 @@
    "tl": "Kapatma. Al bunu, evden öğrenciye diye gönderdiler.",
    "rd": "카파트마. 알 부누, 에브덴 외렌지예 디예 괸데르딜레르.",
    "ko": "끄지 마요. 이거 받아요, 우리 집에서 학생 주라고 보냈어요.",
-   "note": "tutun = 받으세요",
+   "note": "al bunu = 이거 받아요",
    "tags": [],
    "new": [],
    "emotion": "gentle"

@@ -47,7 +47,7 @@
    "speaker": "B",
    "tl": "Sor. Türkçen gelişsin.",
    "rd": "소르. 튀르크첸 겔리시신.",
-   "ko": "물어봐. 터키어 늘어야지.",
+   "ko": "물어봐. 튀르키예어 늘어야지.",
    "note": "sor = 물어봐",
    "tags": [],
    "new": [],
@@ -167,10 +167,10 @@
   {
    "num": 12,
    "speaker": "C",
-   "tl": "Sınav cuma. Eşimin kulağına gitmesin yeter.",
-   "rd": "스나브 주마. 에시민 쿨라으나 기트메신 예테르.",
-   "ko": "시험은 금요일이에요. 제 배우자 귀에만 안 들어가면 돼요.",
-   "note": "eşim = 내 배우자",
+   "tl": "Sınav cuma. Ama önce “h” harfini çalışın.",
+   "rd": "스나브 주마. 아마 왼제 흐 하르피니 찰르신.",
+   "ko": "시험은 금요일이에요. 근데 먼저 「h」 글자부터 연습하세요.",
+   "note": "harf = 글자",
    "tags": [],
    "new": [],
    "emotion": "amused"

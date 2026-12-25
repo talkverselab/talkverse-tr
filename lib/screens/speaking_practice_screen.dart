@@ -94,7 +94,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(tr('문장 말하기')),
-          Text(tr('한국어 보고 터키어로 말하기'), style: const TextStyle(fontSize: 11, color: AppColors.tintaLight)),
+          Text(tr('한국어 보고 튀르키예어로 말하기'), style: const TextStyle(fontSize: 11, color: AppColors.tintaLight)),
         ]),
       ),
       body: _loading

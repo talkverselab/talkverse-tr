@@ -220,7 +220,7 @@ class _TrSoundBodyState extends State<TrSoundBody> {
           const SizedBox(height: 14),
         ],
         if (l.vowel)
-          _box(color, tr('📍 모음 위치 — 터키어 8모음'), TrVowelChart(selected: l.lower))
+          _box(color, tr('📍 모음 위치 — 튀르키예어 8모음'), TrVowelChart(selected: l.lower))
         else ...[
           InkWell(
             onTap: () => setState(() => _showChart = !_showChart),

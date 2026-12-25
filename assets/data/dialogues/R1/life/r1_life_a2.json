@@ -141,10 +141,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Şey... o kediye diye.",
-   "rd": "셰이... 오 케디예 디예.",
-   "ko": "저… 그건 고양이 주려고요.",
-   "note": "şey = 저…",
+   "tl": "Şey... onlar misafire diye.",
+   "rd": "셰이... 온라르 미사피레 디예.",
+   "ko": "저… 그건 손님 주려고요.",
+   "note": "şey = 저… · misafir = 손님",
    "tags": [
     "expr:şey"
    ],

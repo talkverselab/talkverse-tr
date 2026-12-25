@@ -47,7 +47,7 @@
    "speaker": "A",
    "tl": "Ne diyeceğim? Türkçede o laf var ya.",
    "rd": "네 디예제임? 튀르크체데 오 라프 바르 야.",
-   "ko": "뭐라고 해야 해? 터키어로 그런 말 있잖아.",
+   "ko": "뭐라고 해야 해? 튀르키예어로 그런 말 있잖아.",
    "note": "ne diyeyim = 뭐라고 할까",
    "tags": [],
    "new": [],
@@ -122,10 +122,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Yok… Şey… Siz mi?",
-   "rd": "욕… 셰이… 시즈 미?",
-   "ko": "아뇨… 저… 부장님이요?",
-   "note": "siz = 당신",
+   "tl": "Yok… Şey… Kimse!",
+   "rd": "욕… 셰이… 킴세!",
+   "ko": "아뇨… 저… 아무도요!",
+   "note": "kimse = 아무도",
    "tags": [],
    "new": [],
    "emotion": "flustered"
@@ -133,22 +133,12 @@
   {
    "num": 9,
    "speaker": "C",
-   "tl": "Ben mi? Ben buradayım ya!",
-   "rd": "벤 미? 벤 부라다이음 야!",
-   "ko": "저요? 저 여기 있는데요!",
-   "note": "buradayım = 여기 있다",
+   "tl": "Ben hastaydım ya, sadece hastaydım!",
+   "rd": "벤 하스타이듬 야, 사데제 하스타이듬!",
+   "ko": "저 아팠던 거잖아요, 그냥 아팠던 거!",
+   "note": "hastaydım = 아팠다",
    "tags": [],
-   "new": [],
-   "segs": [
-    [
-     "surprised",
-     "Ben mi?"
-    ],
-    [
-     "annoyed",
-     "Ben buradayım ya!"
-    ]
-   ]
+   "new": []
   },
   {
    "num": 10,
@@ -184,7 +174,7 @@
    "speaker": "A",
    "tl": "Olsun müdürüm. Çok şükür buradasınız.",
    "rd": "올순 뮈뒤륌. 촉 쉬퀴르 부라다스느즈.",
-   "ko": "그래도요, 부장님. 다행히 살아 계시잖아요.",
+   "ko": "그래도요, 부장님. 이렇게 나오셔서 다행이에요.",
    "note": "çok şükür = 다행히",
    "tags": [
     "expr:olsun",
