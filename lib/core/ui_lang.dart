@@ -57,6 +57,7 @@ class UiLang {
   static List<(RegExp, String)> _t = const [];
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
+  static final _mark = RegExp(r'^([^\p{L}\p{N}\s]+\s+)(\S[\s\S]*)$', unicode: true);
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
   static Map<String, String> _c = const {};
   static final _firstGap = RegExp(r'^(\S+\s+)(\S[\s\S]*)$'); // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「목」= Thu / neck)
@@ -241,8 +242,13 @@ class UiLang {
     final h2 = trimmed.length != ko.length
         ? (_s[trimmed] ?? _dict[trimmed])
         : null;
+    // 「💡 메모」는 틀(「{0}회」 등)보다 먼저 표시만 떼고 표에서 찾는다 — 「💡 bir şans = 기회」가 틀에 걸리지 않게(uk 12-26)
+    final mark = _mark.firstMatch(trimmed);
+    final h3 = mark == null ? null : (_s[mark[2]] ?? _dict[mark[2]]);
     if (h2 != null) {
       out = ko.replaceFirst(trimmed, h2);
+    } else if (h3 != null) {
+      out = ko.replaceFirst(trimmed, '${mark![1]}$h3');
     } else {
       for (final (re, tpl) in _t) {
         final mm = re.firstMatch(ko);
