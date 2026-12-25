@@ -1020,7 +1020,10 @@
 "한국어 보고 튀르키예어로 말하기": "Nhìn nghĩa, nói bằng tiếng Thổ Nhĩ Kỳ",
 "한글 보고 튀르키예어로 · 10초/5초/2초": "Nhìn nghĩa, nói tiếng Thổ Nhĩ Kỳ · 10 giây/5 giây/2 giây",
 "📍 모음 위치 — 튀르키예어 8모음": "📍 Vị trí nguyên âm — 8 nguyên âm tiếng Thổ Nhĩ Kỳ",
-"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Thiết bị này không có giọng Thổ Nhĩ Kỳ nên không có tiếng. Hãy tải giọng Thổ Nhĩ Kỳ tại Cài đặt điện thoại → Chuyển văn bản thành giọng nói (TTS)."
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Thiết bị này không có giọng Thổ Nhĩ Kỳ nên không có tiếng. Hãy tải giọng Thổ Nhĩ Kỳ tại Cài đặt điện thoại → Chuyển văn bản thành giọng nói (TTS).",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Hủy đăng ký: Cài đặt → tên của bạn (Apple ID) → Đăng ký → {0} → Hủy đăng ký",
+"구매 · {0}": "Mua · {0}",
+"받기 (약 {0}MB)": "Tải (khoảng {0} MB)"
 },
 "t": {
 "Achievement: load 실패 {0}": "",
@@ -1039,9 +1042,6 @@
 "DialogueAudio: 재생 실패 {0}/{1} {2}": "",
 "ScriptSync: 받기 실패 {0}": "",
 "ScriptSync: 상태 읽기 실패 {0}": "",
-"{0}단계": "Giai đoạn {0}",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Hủy đăng ký: Cài đặt → tên của bạn (Apple ID) → Đăng ký → {0} → Hủy đăng ký",
-"구매 · {0}": "Mua · {0}",
-"받기 (약 {0}MB)": "Tải (khoảng {0} MB)"
+"{0}단계": "Giai đoạn {0}"
 }
 }

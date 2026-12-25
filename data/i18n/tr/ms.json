@@ -1020,7 +1020,10 @@
 "한국어 보고 튀르키예어로 말하기": "Lihat terjemahan dan sebut dalam bahasa Turki",
 "한글 보고 튀르키예어로 · 10초/5초/2초": "Lihat terjemahan, sebut dalam bahasa Turki · 10/5/2 saat",
 "📍 모음 위치 — 튀르키예어 8모음": "📍 Kedudukan vokal — 8 vokal bahasa Turki",
-"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Peranti ini tidak mempunyai suara Turki jadi tiada bunyi. Muat turun suara Turki di Tetapan telefon → Teks-ke-ucapan (TTS)."
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Peranti ini tidak mempunyai suara Turki jadi tiada bunyi. Muat turun suara Turki di Tetapan telefon → Teks-ke-ucapan (TTS).",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Batalkan langganan: Tetapan → nama anda (Apple ID) → Langganan → {0} → Batal Langganan",
+"구매 · {0}": "Beli · {0}",
+"받기 (약 {0}MB)": "Muat turun (kira-kira {0} MB)"
 },
 "t": {
 "Achievement: load 실패 {0}": "",
@@ -1039,9 +1042,6 @@
 "DialogueAudio: 재생 실패 {0}/{1} {2}": "",
 "ScriptSync: 받기 실패 {0}": "",
 "ScriptSync: 상태 읽기 실패 {0}": "",
-"{0}단계": "Peringkat {0}",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Batalkan langganan: Tetapan → nama anda (Apple ID) → Langganan → {0} → Batal Langganan",
-"구매 · {0}": "Beli · {0}",
-"받기 (약 {0}MB)": "Muat turun (kira-kira {0} MB)"
+"{0}단계": "Peringkat {0}"
 }
 }

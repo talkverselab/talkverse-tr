@@ -1020,7 +1020,10 @@
 "한국어 보고 튀르키예어로 말하기": "Tingnan ang kahulugan at sabihin sa Turkish",
 "한글 보고 튀르키예어로 · 10초/5초/2초": "Tingnan ang kahulugan at sabihin sa Turkish · 10 seg/5 seg/2 seg",
 "📍 모음 위치 — 튀르키예어 8모음": "📍 Puwesto ng patinig — 8 patinig ng Turkish",
-"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Walang boses na Turkish ang device na ito kaya walang tunog. I-download ang boses na Turkish sa Settings → Text-to-speech (TTS) ng telepono."
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Walang boses na Turkish ang device na ito kaya walang tunog. I-download ang boses na Turkish sa Settings → Text-to-speech (TTS) ng telepono.",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Kanselahin ang subscription: Settings → pangalan mo (Apple ID) → Subscriptions → {0} → Cancel Subscription",
+"구매 · {0}": "Bumili · {0}",
+"받기 (약 {0}MB)": "I-download (mga {0} MB)"
 },
 "t": {
 "Achievement: load 실패 {0}": "",
@@ -1039,9 +1042,6 @@
 "DialogueAudio: 재생 실패 {0}/{1} {2}": "",
 "ScriptSync: 받기 실패 {0}": "",
 "ScriptSync: 상태 읽기 실패 {0}": "",
-"{0}단계": "Hakbang {0}",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Kanselahin ang subscription: Settings → pangalan mo (Apple ID) → Subscriptions → {0} → Cancel Subscription",
-"구매 · {0}": "Bumili · {0}",
-"받기 (약 {0}MB)": "I-download (mga {0} MB)"
+"{0}단계": "Hakbang {0}"
 }
 }

@@ -36,7 +36,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await UiLang.init();
     expect(UiLang.chosen, isFalse);
-    expect(tr('설정'), '설정');
+    expect(tr('설정'), 'Settings'); // 고르기 전에는 기기 언어(시험 기기 = 영어)로 짐작(12-25)
     await UiLang.set('en');
     expect(UiLang.chosen, isTrue);
     expect(tr('설정'), isNot('설정'));
@@ -50,6 +50,7 @@ void main() {
   test('이름 자리표가 든 뜻은 옮긴 뒤에 채운다 — 한국어 화면은 조사까지 맞춰 채움', () async {
     SharedPreferences.setMockInitialValues({});
     await UiLang.init();
+    await UiLang.set('ko');
     expect(LearnerPrefs.fill('저는 {name}이에요.', 'ko'), '저는 알렉스예요.');
     await UiLang.set('en');
     expect(LearnerPrefs.fill('번역 묶음에 없는 {name}이에요.', 'ko'), contains('알렉스')); // 묶음에 없으면 한국어 그대로

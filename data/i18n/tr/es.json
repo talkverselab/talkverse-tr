@@ -1020,7 +1020,10 @@
 "한국어 보고 튀르키예어로 말하기": "Mira el significado y dilo en turco",
 "한글 보고 튀르키예어로 · 10초/5초/2초": "Mira el significado y dilo en turco · 10 s/5 s/2 s",
 "📍 모음 위치 — 튀르키예어 8모음": "📍 Posición de las vocales — las 8 vocales del turco",
-"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Este dispositivo no tiene voz en turco, por eso no se oye nada. Descarga una voz en turco en Ajustes → Síntesis de voz (TTS)."
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Este dispositivo no tiene voz en turco, por eso no se oye nada. Descarga una voz en turco en Ajustes → Síntesis de voz (TTS).",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancelar suscripción: Ajustes → tu nombre (Apple ID) → Suscripciones → {0} → Cancelar suscripción",
+"구매 · {0}": "Comprar · {0}",
+"받기 (약 {0}MB)": "Descargar (unos {0} MB)"
 },
 "t": {
 "Achievement: load 실패 {0}": "",
@@ -1039,9 +1042,6 @@
 "DialogueAudio: 재생 실패 {0}/{1} {2}": "",
 "ScriptSync: 받기 실패 {0}": "",
 "ScriptSync: 상태 읽기 실패 {0}": "",
-"{0}단계": "Etapa {0}",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancelar suscripción: Ajustes → tu nombre (Apple ID) → Suscripciones → {0} → Cancelar suscripción",
-"구매 · {0}": "Comprar · {0}",
-"받기 (약 {0}MB)": "Descargar (unos {0} MB)"
+"{0}단계": "Etapa {0}"
 }
 }

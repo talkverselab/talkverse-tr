@@ -1020,7 +1020,10 @@
 "튀르키예어로 말해 본 뒤 카드를 눌러요": "Say it in Turkish, then tap the card",
 "여행 튀르키예어 · {0}항목": "Travel Turkish · {0} items",
 "튀르키예어 접미사는 앞 낱말의 마지막 모음에 맞춰 모음이 바뀐다. 외우는 표가 아니라 귀로 익히는 규칙.": "In Turkish suffixes, the vowel changes to match the last vowel of the preceding word. It's a rule you learn by ear, not a table to memorize.",
-"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "This device has no Turkish voice, so there's no sound. Download a Turkish voice in your phone's Settings → Text-to-speech (TTS)."
+"이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "This device has no Turkish voice, so there's no sound. Download a Turkish voice in your phone's Settings → Text-to-speech (TTS).",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancel subscription: Settings → your name (Apple ID) → Subscriptions → {0} → Cancel Subscription",
+"구매 · {0}": "Buy · {0}",
+"받기 (약 {0}MB)": "Download (about {0} MB)"
 },
 "t": {
 "Achievement: load 실패 {0}": "",
@@ -1039,9 +1042,6 @@
 "DialogueAudio: 재생 실패 {0}/{1} {2}": "",
 "ScriptSync: 받기 실패 {0}": "",
 "ScriptSync: 상태 읽기 실패 {0}": "",
-"{0}단계": "Stage {0}",
-"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Cancel subscription: Settings → your name (Apple ID) → Subscriptions → {0} → Cancel Subscription",
-"구매 · {0}": "Buy · {0}",
-"받기 (약 {0}MB)": "Download (about {0} MB)"
+"{0}단계": "Stage {0}"
 }
 }
