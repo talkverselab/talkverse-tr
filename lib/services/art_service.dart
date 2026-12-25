@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/foundation.dart' show debugPrint, visibleForTesting;
 import '../core/prefs.dart';
 
 import 'content_sync.dart';
@@ -31,31 +31,27 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  final Map<int, String> _byRank = {}; // rank → key_512
-  final Map<String, int> _rankByWord = {}; // word → rank
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
-  /// 단어(표제어) 또는 빈도 순위로 512px 그림 주소. 없으면 null.
-  Future<String?> urlFor(String word, {int? rank}) async {
+  /// 단어(표제어)로 512px 그림 주소. 낱말이 정확히 맞을 때만, 없으면 null.
+  /// 순위로는 찾지 않는다 — 그림 목록의 순위가 단어표와 달라 엉뚱한 그림이 붙는다(yerleşmek → şeref, uk 12-26).
+  Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
-    if (key == null || _base.isEmpty) return null;
-    return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
+    return urlForSync(word);
   }
 
   /// 문장 안 낱말 중 그림이 있는 것(가장 긴 것)의 그림. 낱말 단위로 맞춘다 — 부분 문자열로 찾으면 짧은 말이 엉뚱한 낱말에 걸린다.
-  /// 터키어는 어간 뒤에 접사가 붙으므로 낱말이 그림 단어(3자 이상)로 시작해도 맞은 것으로 본다(evlerimde → ev 는 2자라 제외, kediler → kedi).
+  /// 앞 글자만 같은 것은 맞은 것으로 보지 않는다 — 접사가 붙은 꼴과 다른 낱말을 가를 수 없다(inşallah → inşa 「건설」, altın → altı 「여섯」, 12-26).
   Future<MapEntry<String, String>?> urlInText(String text) async {
     await _ensure();
     if (_base.isEmpty || text.isEmpty) return null;
-    final tokens = _lower(text).split(RegExp(r"[^a-zçğıöşüâîû]+")).where((t) => t.isNotEmpty).toList();
+    final tokens = _lower(text).split(RegExp(r"[^a-zçğıöşüâîû]+")).toSet();
     String? best;
     for (final w in _byWord.keys) {
       final lw = _lower(w);
       if (lw.length < 2) continue;
-      final hit = tokens.any((t) => t == lw || (lw.length >= 3 && t.startsWith(lw)));
-      if (hit && (best == null || w.length > best.length)) best = w;
+      if (tokens.contains(lw) && (best == null || w.length > best.length)) best = w;
     }
     if (best == null) return null;
     final key = _byWord[best]!;
@@ -114,8 +110,8 @@ class ArtService {
   }
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
-  String? urlForSync(String word, {int? rank}) {
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+  String? urlForSync(String word) {
+    final key = _byWord[word];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -148,6 +144,13 @@ class ArtService {
     if (cached != null) _apply(cached); // 오래된 캐시라도 쓴다
   }
 
+  /// 시험용 — 그림 목록을 바로 넣는다.
+  @visibleForTesting
+  void setForTest(String manifest) {
+    _apply(manifest);
+    _loading = Future.value();
+  }
+
   bool _apply(String body) {
     try {
       final j = json.decode(body) as Map<String, dynamic>;
@@ -156,20 +159,12 @@ class ArtService {
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
       _byWord.clear();
-      _byRank.clear();
-      _rankByWord.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
         final key = m['key_512'] as String? ?? m['key_1024'] as String?;
         if (key == null) continue;
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
-        final r = m['rank'];
-        final rank = r is int ? r : (r is String ? int.tryParse(r) : null);
-        if (rank != null) {
-          _byRank[rank] = key;
-          if (w != null && w.isNotEmpty) _rankByWord[w] = rank;
-        }
       }
       return _byWord.isNotEmpty;
     } catch (e) {

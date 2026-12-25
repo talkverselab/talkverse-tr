@@ -167,7 +167,7 @@ class _WordCard extends StatelessWidget {
               decoration: BoxDecoration(color: Colors.white, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(14)),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
                 FutureBuilder<String?>(
-                  future: ArtService.instance.urlFor(w.word, rank: w.rank),
+                  future: ArtService.instance.urlFor(w.word),
                   builder: (_, s) => s.data == null
                       ? const SizedBox.shrink()
                       : Padding(
