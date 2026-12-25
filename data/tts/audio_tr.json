@@ -662,8 +662,8 @@
 "speaker": "am",
 "emotion": "teasing",
 "key": "audio/tr/r0_friends_a2/05_m.mp4",
-"sha1": "317eb89d8a9781d03b147da00676ecc2b8b8d86f",
-"ms": 1938
+"sha1": "70bea34329222508c73784751840c72ffe3be3cc",
+"ms": 1960
 },
 {
 "turn": 5,
@@ -671,8 +671,8 @@
 "speaker": "af",
 "emotion": "teasing",
 "key": "audio/tr/r0_friends_a2/05_f.mp4",
-"sha1": "e9361f61744f816656589642582b149a1972c4b2",
-"ms": 1669
+"sha1": "b2a414f1237a4899ad968a5fce217428e5fe2392",
+"ms": 2564
 },
 {
 "turn": 6,
@@ -3290,8 +3290,8 @@
 "speaker": "am",
 "emotion": "flustered",
 "key": "audio/tr/r1_life_a2/08_m.mp4",
-"sha1": "46c0a3283def221e5caa5b669d0461093b75c731",
-"ms": 1529
+"sha1": "963078e49d1c2ee7f54ed9e953217a6b88e699d8",
+"ms": 1956
 },
 {
 "turn": 8,
@@ -3299,8 +3299,8 @@
 "speaker": "af",
 "emotion": "flustered",
 "key": "audio/tr/r1_life_a2/08_f.mp4",
-"sha1": "40ef4dbfabb43120588c09f8a1f19c6cd8f4df78",
-"ms": 1601
+"sha1": "23c156caf494fec9018f5030e47ef33e315adda3",
+"ms": 2146
 }
 ],
 "r1_life_a3": [
@@ -4458,8 +4458,8 @@
 "speaker": "taxi",
 "emotion": "amused",
 "key": "audio/tr/r1_survival_s2/08_m.mp4",
-"sha1": "16fbea6e88606692f7f9c7268b89874ccaa8799d",
-"ms": 2436
+"sha1": "af494d9868ba91fbe7aa17296e294313234c1485",
+"ms": 3100
 },
 {
 "turn": 8,
@@ -4467,8 +4467,8 @@
 "speaker": "taxi",
 "emotion": "amused",
 "key": "audio/tr/r1_survival_s2/08_f.mp4",
-"sha1": "16fbea6e88606692f7f9c7268b89874ccaa8799d",
-"ms": 2436
+"sha1": "af494d9868ba91fbe7aa17296e294313234c1485",
+"ms": 3100
 }
 ],
 "r1_survival_s3": [
@@ -9584,8 +9584,8 @@
 "speaker": "can",
 "emotion": "neutral+teasing",
 "key": "audio/tr/r3_friends_b2/03_m.mp4",
-"sha1": "7f19dbc43675b9ca118c4518f1c8013d856244b4",
-"ms": 4300
+"sha1": "138a59f07834185905a005f5ac24262f407e0644",
+"ms": 4200
 },
 {
 "turn": 3,
@@ -9593,8 +9593,8 @@
 "speaker": "can",
 "emotion": "neutral+teasing",
 "key": "audio/tr/r3_friends_b2/03_f.mp4",
-"sha1": "7f19dbc43675b9ca118c4518f1c8013d856244b4",
-"ms": 4300
+"sha1": "138a59f07834185905a005f5ac24262f407e0644",
+"ms": 4200
 },
 {
 "turn": 4,
@@ -9892,8 +9892,8 @@
 "speaker": "man_m",
 "emotion": "polite",
 "key": "audio/tr/r3_life_b1/05_m.mp4",
-"sha1": "87ee90fafca51250c1e4a50256f8c6a50d1d3a53",
-"ms": 3200
+"sha1": "5e9902acb70444aeebef80539d27d6cf09fb1a41",
+"ms": 3100
 },
 {
 "turn": 5,
@@ -9901,8 +9901,8 @@
 "speaker": "man_m",
 "emotion": "polite",
 "key": "audio/tr/r3_life_b1/05_f.mp4",
-"sha1": "fafb72f0772d7ec3e12ab527f143cf15ec05444f",
-"ms": 4000
+"sha1": "5e9902acb70444aeebef80539d27d6cf09fb1a41",
+"ms": 3100
 },
 {
 "turn": 6,
@@ -11994,8 +11994,8 @@
 "speaker": "am",
 "emotion": "flustered",
 "key": "audio/tr/r3_travel_b2/10_m.mp4",
-"sha1": "571a55df0873765cf34d66d4f7d6ed07fd5e2e6a",
-"ms": 3300
+"sha1": "d67d22d77ceb1e76c289d5788630db975230cb10",
+"ms": 3600
 },
 {
 "turn": 10,
@@ -12003,8 +12003,8 @@
 "speaker": "af",
 "emotion": "flustered",
 "key": "audio/tr/r3_travel_b2/10_f.mp4",
-"sha1": "35b3abd19ca8b3d8782e1cb3e3216f3ec1814e4d",
-"ms": 3800
+"sha1": "f91d4c07c06c6acfe58881fa2217edda3097bfeb",
+"ms": 4400
 },
 {
 "turn": 11,
@@ -12030,8 +12030,8 @@
 "speaker": "elif",
 "emotion": "shout",
 "key": "audio/tr/r3_travel_b2/12_m.mp4",
-"sha1": "7cd566c579de682a56f23909c0f11fe236a21084",
-"ms": 3300
+"sha1": "493d527950fc7d0dc1aef3e55c752656363c6b65",
+"ms": 2865
 },
 {
 "turn": 12,
@@ -12039,8 +12039,8 @@
 "speaker": "elif",
 "emotion": "shout",
 "key": "audio/tr/r3_travel_b2/12_f.mp4",
-"sha1": "7cd566c579de682a56f23909c0f11fe236a21084",
-"ms": 3300
+"sha1": "493d527950fc7d0dc1aef3e55c752656363c6b65",
+"ms": 2865
 },
 {
 "turn": 13,
@@ -12066,8 +12066,8 @@
 "speaker": "am",
 "emotion": "polite",
 "key": "audio/tr/r3_travel_b2/14_m.mp4",
-"sha1": "7849132ee419fe89dc79e314bf0a02edb5128c56",
-"ms": 2005
+"sha1": "6570c2ce9e38a4ab03ac7f788bf3436b78572f10",
+"ms": 2446
 },
 {
 "turn": 14,
@@ -12075,8 +12075,8 @@
 "speaker": "af",
 "emotion": "polite",
 "key": "audio/tr/r3_travel_b2/14_f.mp4",
-"sha1": "18323a2d669c17ba7304382451eead1ec08bc001",
-"ms": 2355
+"sha1": "d135fb795d2cff2ac2e80b0ebc636e8074908c8e",
+"ms": 2479
 },
 {
 "turn": 15,
