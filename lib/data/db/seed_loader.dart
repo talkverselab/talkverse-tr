@@ -12,8 +12,8 @@ import 'app_database.dart';
 class SeedLoader {
   /// DB 업데이트 번호 — 번들 `assets/data/version.json` 이 기준(일본어앱 2026-11-04 방식, 옛 `words_seeded_vN` 키 폐지).
   /// - `db`: 단어·동사 표 번호. 저장 번호와 다르면 두 표를 비우고 다시 채운다(학습 기록과 무관).
-  /// - `turns`: 회화 턴 표 번호. 턴을 다시 넣으면 진도 기록(user_progress)이 지워지므로 회화 데이터가 바뀔 때만 따로 올린다.
-  ///   옛 키 `db_seeded_v2` 로 이미 턴이 들어간 폰은 지금 번호를 그대로 저장해 진도를 지킨다.
+  /// - `turns`: 회화 턴 표 번호. 회화 데이터가 바뀔 때만 따로 올린다. 학습 기록은 [_seedTurns] 가 지킨다(2026-12-26).
+  ///   옛 키 `db_seeded_v2` 로 이미 턴이 들어간 폰은 지금 번호를 그대로 저장한다.
   static const _kDbVersion = 'db_version';
   static const _kTurnsVersion = 'turns_version';
   static const _kLegacySeeded = 'db_seeded_v2';
@@ -31,7 +31,7 @@ class SeedLoader {
       await prefs.setInt(_kDbVersion, v.db);
     }
     final storedTurns = prefs.getInt(_kTurnsVersion) ?? (prefs.getBool(_kLegacySeeded) == true ? v.turns : null);
-    if (storedTurns != v.turns) await _seedTurns();
+    if (storedTurns != v.turns && !await _seedTurns()) return; // 못 읽었으면 번호를 적지 않고 다음에 다시
     await prefs.setInt(_kTurnsVersion, v.turns);
   }
 
@@ -127,10 +127,16 @@ class SeedLoader {
     await db.batch((b) => b.insertAllOnConflictUpdate(db.verbs, batch));
   }
 
+  static const _seedLevels = ['L1', 'L2', 'L3'];
+
   /// L1~L3 전체 턴 시딩. 'episodes' 또는 'dialogues' 키 사용.
-  Future<void> _seedTurns() async {
-    final batch = <Insertable<TurnRow>>[];
-    for (final level in ['L1', 'L2', 'L3']) {
+  ///
+  /// 학습 기록(user_progress · `speak_best_<턴 id>`)은 턴 id 에 묶여 있다. 그래서 (단계·편·턴 번호)가 같은 줄은
+  /// **id 를 그대로 두고 글만 바꾸고**, 없어진 줄과 그 기록만 지운다(사용자 결정 2026-12-26 — 업데이트로 기록이 사라지지 않게).
+  /// 새 회화(R0~R4) 줄은 EpisodeCatalog 가 넣는 것이라 여기서 건드리지 않는다.
+  Future<bool> _seedTurns() async {
+    final batch = <TurnsCompanion>[];
+    for (final level in _seedLevels) {
       final Map<String, dynamic> data;
       try {
         final raw = await rootBundle.loadString(assetPath('assets/data/dialogues/$level.json'));
@@ -161,12 +167,25 @@ class SeedLoader {
         }
       }
     }
-    if (batch.isNotEmpty) {
-      // 재시딩: 이전 버전 턴·진행 기록 제거 후 삽입 (turnId 재발급)
-      await db.delete(db.userProgress).go();
-      await db.delete(db.turns).go();
-      await db.batch((b) => b.insertAll(db.turns, batch));
-    }
+    if (batch.isEmpty) return false;
+    // 한 트랜잭션 — 중간에 앱이 꺼져도 옛 줄과 기록이 그대로 남는다
+    await db.transaction(() async {
+      final gone = {
+        for (final t in await (db.select(db.turns)..where((t) => t.level.isIn(_seedLevels))).get()) (t.level, t.episodeId, t.num): t.id,
+      };
+      final rows = <TurnsCompanion>[];
+      for (final t in batch) {
+        final id = gone.remove((t.level.value, t.episodeId.value, t.num.value));
+        rows.add(id == null ? t : t.copyWith(id: Value(id)));
+      }
+      final goneIds = gone.values.toList();
+      await db.batch((b) {
+        b.deleteWhere(db.userProgress, (p) => p.turnId.isIn(goneIds));
+        b.deleteWhere(db.turns, (t) => t.id.isIn(goneIds));
+        b.insertAllOnConflictUpdate(db.turns, rows);
+      });
+    });
+    return true;
   }
 
   Future<int> turnCount() => db.turns.count().getSingle();

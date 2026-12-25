@@ -8,6 +8,8 @@ enum StudyMode { all, hideTx, hideKo }
 class MemorizedStore {
   MemorizedStore._();
   static const _key = 'memorized_words';
+  /// 표기를 고친 낱말(옛 글자 → 새 글자) — 글자가 열쇠라, 고치면 외운 표시가 떨어지지 않게 여기에 적는다.
+  static const _renamed = {'hoşçakal': 'hoşça kal'};
   static final Set<String> _set = {};
   static final ValueNotifier<int> version = ValueNotifier(0);
   static bool _loaded = false;
@@ -15,7 +17,7 @@ class MemorizedStore {
   static Future<void> load() async {
     if (_loaded) return;
     final p = await Prefs.getInstance();
-    _set.addAll(p.getStringList(_key) ?? const []);
+    _set.addAll([for (final k in p.getStringList(_key) ?? const <String>[]) _renamed[k] ?? k]);
     _loaded = true;
     version.value++;
   }
