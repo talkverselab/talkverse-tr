@@ -38,6 +38,19 @@ class MemorizedStore {
     'afrika': 'Afrika',
     'tv': 'TV',
     'noel': 'Noel',
+    'hikaye': 'hikâye',
+    'imkan': 'imkân',
+    'dükkan': 'dükkân',
+    'kağıt': 'kâğıt',
+    'mahkum': 'mahkûm',
+    'rüzgar': 'rüzgâr',
+    'şikayet': 'şikâyet',
+    'zeka': 'zekâ',
+    'hakim': 'hâkim',
+    'mekan': 'mekân',
+    'kabus': 'kâbus',
+    'bekar': 'bekâr',
+    'inkar': 'inkâr',
   };
   static final Set<String> _set = {};
   static final ValueNotifier<int> version = ValueNotifier(0);

@@ -339,6 +339,58 @@
   "-ınca": [
    null,
    "-하자마자 / -하면(-ince)"
+  ],
+  "hikaye": [
+   "hikâye",
+   null
+  ],
+  "imkan": [
+   "imkân",
+   null
+  ],
+  "dükkan": [
+   "dükkân",
+   null
+  ],
+  "kağıt": [
+   "kâğıt",
+   null
+  ],
+  "mahkum": [
+   "mahkûm",
+   null
+  ],
+  "rüzgar": [
+   "rüzgâr",
+   null
+  ],
+  "şikayet": [
+   "şikâyet",
+   null
+  ],
+  "zeka": [
+   "zekâ",
+   null
+  ],
+  "hakim": [
+   "hâkim",
+   null
+  ],
+  "mekan": [
+   "mekân",
+   null
+  ],
+  "kabus": [
+   "kâbus",
+   null
+  ],
+  "bekar": [
+   "bekâr",
+   null
+  ],
+  "inkar": [
+   "inkâr",
+   null
   ]
  },
  "품사": {

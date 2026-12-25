@@ -4,6 +4,11 @@
 - **12-25 18:02 아이폰 TestFlight 2612251759 올림** — 안드로이드 74 와 같은 앱 코드(`c450227`), 심사 제출 없음. IPA 사본 `READY/tr_resume_1225/tr-ios.ipa`, PC 백업은 아직(PC 재개 뒤). `IOS_PC=none bash tools/ios_release.sh` 면 PC 백업을 건너뜀.
 - **12-25 필수 회화 1편 전화번호**: 끝 두 자리를 말하지 않게 10·11번 줄 고침(`c0c28c5`, 서버 rev 40). 이 편은 녹음 없음.
 - **12-25 17:10 빌드 74 끝** — 커밋 `c450227`, 안드로이드 APK, Zealot 설치 `apps.talkverse.uk/7cKdr/1539`. 다음 빌드 번호는 75 부터. PC 백업(scp)은 아직 — 사본 `READY/tr_resume_1225/tr-74.apk`. 아이폰은 uk 가 알리면.
+- **12-26 이상한 단어·엉뚱한 뜻 오류(uk `WORDCHECK2_20261226.md`)** — 서버 rev 46, 옛 파일 사본 `READY/tr_resume_1225/server_before_1226d/`.
+  - 철자: 모자 빠진 13개(hikâye imkân dükkân kâğıt mahkûm rüzgâr şikâyet zekâ hâkim mekân kâbus bekâr inkâr) 고침 — 목록에는 2개뿐이었으나 같은 잘못이라 함께. 그림표는 이미 바른 철자라 그림도 다시 붙음(bekâr·hâkim 줄만 더함). bağ 는 앱에서 「bond / tie」로 맞게 나와 그대로 둠. 외움 표시는 `_renamed` 가 다음 빌드부터 이어 줌.
+  - **낱말 뜻은 `UiLang.trWord(뜻, 낱말)` 로만 그릴 것** — 주제별 단어 목록·카드 3곳이 화면 문구 번역을 써서 Evet(네)가 「your」로 나왔음. 코드는 다음 빌드부터(`VocabWord.mean`), 깔린 앱은 화면 문구 「네」 번역을 21개 언어에서 「Yes」 쪽으로 바꿔 바로 고침. 낱말 칩의 짧은 뜻도 같은 방식으로. 시험 `test/word_meaning_test.dart`.
+  - 칩: 기본형이 있는 회화는 옛 이야기 5편(L1.json 40줄)뿐, 2곳 고침(Sağ ol → sağ ol, Tabii → tabii). 두 번 번역·읽기만 같은 낱말 잇기는 없음.
+  - ⚠ 회화 대사에는 모자 없는 철자가 8줄 남음(r1_culture_b2 Bekar · r1_life_a6 rüzgar · r2_travel_b7 kağıt · r2_culture_b3·r3_love_b2·r3_travel_b2 dükkan · r3_culture_b1 hikaye). 대사를 바꾸면 녹음 글과 달라져 그 편 전체가 기기 음성으로 바뀌므로, 모자를 무시하는 `DialogueAudio.sameText`(이번에 넣음)가 든 빌드가 나간 뒤에 고칠 것.
 - **12-26 낱말 뜻을 화면 언어 21개 모두에서 확인(uk `MEANING_ALL_LANGS_20261226.md`)**: 낱말표 2,418개(접사 263 포함)+주제별 단어 26개를 언어마다 끝까지 읽고 1,007칸 고침(`word_split.json` 「낱말|뜻」). 한국어 뜻 20개를 가름(belki 어쩌면 / muhtemelen·herhalde 아마도 / galiba ~인 것 같다, risk, evren, ton, buçuk, tanışmak, ısrar, 접사 -am·-em·-a·-e·-yim·-ince 등) — 옛 열쇠는 그대로 두어 옛 원고로도 번역됨. 모두 AI 검수이고 원어민·사전 대조는 안 함. 서버 rev 45, 옛 파일 사본 `READY/tr_resume_1225/server_before_1226c/`.
   - **영어로 비치던 낱말**: 앱은 영어 묶음의 c 칸을 밑에 깔아서, 영어에만 있는 「낱말|뜻」 열쇠는 다른 언어 화면에서 영어로 나왔음(언어마다 24~31칸). `pack_content.py` 가 이제 그 언어 번역으로 저절로 채움 — 영어만 고쳐도 안전.
   - 번역 전에 이어 붙이던 제목 9곳(회화·편·커리큘럼·문법 시험·말하기·청크 목록)을 따로 번역해 붙임 — 다음 빌드부터.

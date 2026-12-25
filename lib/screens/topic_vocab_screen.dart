@@ -20,6 +20,9 @@ class VocabWord {
   final String rd; // 한글 독음
   final String? ic; // 아이콘 이모지
   VocabWord(this.ko, this.tx, this.rd, {this.ic});
+
+  /// 화면에 보일 뜻 — 낱말 번역이 화면 문구 번역보다 먼저다(네 = Evet 가 「your」로 나오던 것, uk 12-26). [ko] 를 바로 그리지 말 것.
+  String get mean => UiLang.trWord(ko, tx);
 }
 
 class VocabSection {
@@ -138,7 +141,7 @@ class _TopicVocabScreenState extends State<TopicVocabScreen> with ScriptReload {
                   builder: (_) => WordQuizScreen(words: [
                         for (final th in themes)
                           for (final s in th.sections)
-                            for (final w in s.words) WQWord(w.tx, w.rd, UiLang.trWord(w.ko, w.tx)),
+                            for (final w in s.words) WQWord(w.tx, w.rd, w.mean),
                       ]))),
             ),
         ],
@@ -459,7 +462,7 @@ class _WordTileState extends State<_WordTile> {
                         ),
                       if (word.ko.isNotEmpty)
                         Text(
-                          hideKo ? '???' : word.ko,
+                          hideKo ? '???' : word.mean,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
@@ -544,7 +547,7 @@ class _WordDetailSheet extends StatelessWidget {
             if (word.ko.isNotEmpty) ...[
               const SizedBox(height: 4),
               Text(
-                word.ko,
+                word.mean,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   fontSize: 17,
@@ -645,7 +648,7 @@ class _WordRowState extends State<_WordRow> {
                         ),
                       if (word.ko.isNotEmpty)
                         Text(
-                          hideKo ? '???' : word.ko,
+                          hideKo ? '???' : word.mean,
                           style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w600,

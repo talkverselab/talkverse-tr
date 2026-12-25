@@ -88,9 +88,9 @@ class DialogueAudio {
     }
   }
 
-  /// 녹음 문장과 지금 대사가 같은지 — 대소문자·구두점·공백은 무시, 대사의 `{…}` 자리(이름·나라)는 녹음의 어떤 말과도 맞는다.
+  /// 녹음 문장과 지금 대사가 같은지 — 대소문자·구두점·공백·모자(hikaye = hikâye)는 무시, 대사의 `{…}` 자리(이름·나라)는 녹음의 어떤 말과도 맞는다.
   static bool sameText(String rec, String script) {
-    String n(String s) => s.replaceAll('I', 'ı').replaceAll('İ', 'i').toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');
+    String n(String s) => s.replaceAll('I', 'ı').replaceAll('İ', 'i').toLowerCase().replaceAll('â', 'a').replaceAll('î', 'i').replaceAll('û', 'u').replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');
     final parts = script.replaceAll(RegExp(r'[（(][^)）]*[)）]'), '').split(RegExp(r'\{[a-z_]+\}')).map(n).toList();
     final r = n(rec);
     if (parts.length == 1) return r == parts[0];
