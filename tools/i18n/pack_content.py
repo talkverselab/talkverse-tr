@@ -32,8 +32,9 @@ def main():
     ui |= {w['ko'] for w in cw if w['region'] == 'x'} - words
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
-    for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
-        if not d.is_dir(): continue
+    en_c = {}
+    dirs = [d for d in (ROOT / 'data/i18n/content_tr').iterdir() if d.is_dir()]
+    for d in sorted(dirs, key=lambda d: (d.name != 'en', d.name)):  # 영어 먼저 — 아래에서 영어 c 열쇠와 맞춘다
         s, t, c, empty, han, ph = {}, [], {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
@@ -50,6 +51,19 @@ def main():
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
                     s[ko] = tr
+        # 앱은 영어 c 를 밑에 깔고 고른 언어를 얹는다. 영어에만 있는 열쇠는 그 언어 번역이 있어도 영어로 보이므로 채운다(uk 12-26).
+        if d.name == 'en':
+            en_c = c
+        else:
+            own = json.loads((ROOT / f'assets/data/i18n/{d.name}.json').read_text(encoding='utf-8'))['s']
+            miss, n0 = [], len(c)
+            for k in en_c:
+                if k in c: continue
+                ko = k.split('|', 1)[1] if '|' in k else k
+                v = c.get(ko) or own.get(ko) or s.get(ko)
+                if v and not HAN.search(v): c[k] = v
+                elif HAN.search(ko): miss.append(k)
+            print(f'  영어에만 있던 열쇠 채움 {len(c) - n0} · 채울 번역 없음 {len(miss)} {miss[:12]}')
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

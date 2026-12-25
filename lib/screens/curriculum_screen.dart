@@ -245,7 +245,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             ),
           const SizedBox(height: 6),
           if (next != null)
-            FilledButton(key: const ValueKey('cur-next'), onPressed: () => _practice(st, next), child: Text(trf('다음 연습: {0}', [next.title])))
+            FilledButton(key: const ValueKey('cur-next'), onPressed: () => _practice(st, next), child: Text(trf('다음 연습: {0}', [tr(next.title)])))
           else if (ds.isNotEmpty)
             FilledButton.icon(
                 key: const ValueKey('cur-exam'), onPressed: () => _exam(st, ds), icon: const Icon(Icons.flag), label: Text(trf('코스 시험 보기 ({0}% 이상 통과)', [curStage?.pass ?? kPassPercent]))),
@@ -537,7 +537,7 @@ class _QuizScreenState extends State<_QuizScreen> {
     final last = i == widget.qs.length - 1;
     return Scaffold(
       backgroundColor: AppColors.washi,
-      appBar: AppBar(title: Text('${widget.title} · ${i + 1}/${widget.qs.length}')),
+      appBar: AppBar(title: Text('${tr(widget.title)} · ${i + 1}/${widget.qs.length}')),
       body: ListView(padding: EdgeInsets.fromLTRB(16, 16, 16, 24 + bottomInset(context)), children: [
         Text(q.kind == 'blank' ? tr('빈칸에 들어갈 말은?') : tr('뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
         const SizedBox(height: 8),
