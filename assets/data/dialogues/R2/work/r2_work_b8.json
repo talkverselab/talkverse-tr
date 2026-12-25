@@ -59,7 +59,7 @@
    "tl": "Gidince “mail at” diyor.",
    "rd": "기딘제 마일 앗 디요르.",
    "ko": "찾아가면 「메일 보내」 라고 해.",
-   "note": "yanına = 옆으로",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "annoyed"
@@ -147,7 +147,7 @@
    "tl": "Buyurun hocam, imza alındı. Üç gün istediniz, beş gün verdi.",
    "rd": "부유룬 호잠, 임자 알른드. 위치 귄 이스테디니즈, 베시 귄 베르디.",
    "ko": "여기요, 선생님, 사인 받았습니다. 사흘 쓰셨는데 닷새 주셨어요.",
-   "note": "imzalandı = 서명됐다",
+   "note": "imza alındı = 서명됐다",
    "tags": [
     "expr:hocam"
    ],

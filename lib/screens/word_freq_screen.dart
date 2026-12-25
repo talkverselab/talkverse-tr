@@ -89,13 +89,16 @@ class _WordFreqScreenState extends State<WordFreqScreen> with ScriptReload {
         if (!withConv && _filter == 'conv') _filter = 'ALL';
       });
 
+  /// 화면에 보이는 뜻(고른 화면 언어)에서도 찾는다 — 한국어 뜻만 찾으면 다른 언어 학습자는 자기 말로 못 찾는다(uk 12-26).
+  static bool _meaningHit(WordRow w, String q) => UiLang.code != 'ko' && (w.meaningKo ?? '').isNotEmpty && UiLang.trWord(w.meaningKo!, w.word).toLowerCase().contains(q);
+
   @override
   Widget build(BuildContext context) {
     final q = trLower(_query.trim()); // 터키어식 소문자(İ→i, I→ı)
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final shown = pool
         .where((w) => _filter == 'sfx' ? w.pos == 'suffix' : (w.pos != 'suffix' && (_filter == 'ALL' || w.region == _filter)))
-        .where((w) => q.isEmpty || trLower(w.word).contains(q) || (w.meaningKo ?? '').contains(q))
+        .where((w) => q.isEmpty || trLower(w.word).contains(q) || (w.meaningKo ?? '').contains(q) || _meaningHit(w, _query.trim().toLowerCase()))
         .toList();
     // 접미사 묶음은 구간이 바뀌는 자리에서 단원을 끊어, 단원 머리의 구간 표시가 맞게 한다.
     final units = <List<WordRow>>[];

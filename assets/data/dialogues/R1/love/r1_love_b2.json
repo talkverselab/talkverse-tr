@@ -53,7 +53,7 @@
    "tl": "Biraz biliyorum. Ne koyuyoruz?",
    "rd": "비라즈 빌리요룸. 네 코유요루즈?",
    "ko": "조금 알아. 뭐 걸고 해?",
-   "note": "ne için = 뭘 위해",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -77,7 +77,7 @@
    "tl": "Tamam. Ama ben gerçekten kötüyüm.",
    "rd": "타맘. 아마 벤 게르첵텐 쾨튀윔.",
    "ko": "좋아. 근데 나 진짜 못해.",
-   "note": "olur = 좋아",
+   "note": "tamam = 좋아",
    "tags": [
     "expr:olur"
    ],

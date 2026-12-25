@@ -41,7 +41,7 @@
    "tl": "Dilek tut evladım. Tavşan çekecek.",
    "rd": "딜렉 툿 에블라듬. 타브샨 체케젝.",
    "ko": "소원 빌어, 얘야. 토끼가 뽑아 줄 거야.",
-   "note": "niyet tutmak = 소원을 빌다 · tavşan = 토끼",
+   "note": "dilek tutmak = 소원을 빌다 · tavşan = 토끼",
    "tags": [],
    "new": [
     "tavşan"
@@ -65,7 +65,7 @@
    "tl": "Şşşt, şşşt. Bu tavşan her şeyi biliyor.",
    "rd": "스스트, 스스트. 부 타브샨 헤르 셰이 빌리요르.",
    "ko": "쉿, 쉿. 이 토끼는 다 알아.",
-   "note": "sus = 조용히 해",
+   "note": "şşşt = 조용히 해",
    "tags": [],
    "new": [],
    "emotion": "excited"
@@ -173,7 +173,7 @@
    "tl": "Yüz lira mı? Bana direkt söyleseydin.",
    "rd": "위즈 리라 므? 바나 디렉트 쇠일레세이딘.",
    "ko": "100리라? 나한테 그냥 말하지 그랬어.",
-   "note": "bedava = 공짜 · -seydin = ~했으면 좋았을 텐데",
+   "note": "-seydin = ~했으면 좋았을 텐데",
    "tags": [
     "form:-seydin",
     "simkung"

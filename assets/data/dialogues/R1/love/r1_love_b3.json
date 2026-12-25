@@ -69,7 +69,7 @@
    "tl": "Tek başıma! Küçük ama çok güzel.",
    "rd": "텍 바시마! 퀴췩 아마 촉 귀젤.",
    "ko": "혼자! 작은데 진짜 예뻐.",
-   "note": "yalnız = 혼자",
+   "note": "tek başıma = 혼자",
    "tags": [
     "expr:çok güzel"
    ],
@@ -156,7 +156,7 @@
    "tl": "\"Bir an kalbim durdu\" demek.",
    "rd": "\"비르 안 칼빔 두르두\" 데멕.",
    "ko": "「순간 내 심장이 멎었어」라는 뜻.",
-   "note": "ne demek = 무슨 뜻",
+   "note": "",
    "tags": [
     "simkung"
    ],

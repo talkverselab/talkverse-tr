@@ -61,7 +61,7 @@
    "tl": "Bulut kim? O sarı kedi mi? Onun adı Tombik.",
    "rd": "불룻 킴? 오 사르 케디 미? 오눈 아드 톰빅.",
    "ko": "불루트가 누구야? 저 노란 고양이? 쟤 이름 톰빅이야.",
-   "note": "şu = 저",
+   "note": "o = 저",
    "tags": [],
    "new": [],
    "segs": [
@@ -226,7 +226,7 @@
    "tl": "Ben kurtardım sanıyordum! “Aç kalmış, yazık” diyordum.",
    "rd": "벤 쿠르타르듬 사느요르둠! 아치 칼므시, 야즉 디요르둠.",
    "ko": "내가 구해 준 줄 알았어! 「배고프겠다, 불쌍해」 그랬는데.",
-   "note": "zavallı = 불쌍한",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "sad"

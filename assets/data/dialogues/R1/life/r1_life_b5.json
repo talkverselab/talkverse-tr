@@ -68,7 +68,7 @@
    "tl": "Ee, güzel mi bari?",
    "rd": "에에, 귀젤 미 바리?",
    "ko": "그래서? 맛있니?",
-   "note": "beğendin mi? = 마음에 들어?",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -129,7 +129,7 @@
    "tl": "Canım, \"elinize sağlık\" dersin. Mantı ölmedi ki!",
    "rd": "자늠, \"엘리니제 살륵\" 데르신. 만트 욀메디 키!",
    "ko": "얘야, 그럴 땐 '잘 먹었습니다'라고 하는 거야. 만트는 안 죽었어!",
-   "note": "olsun = (조의의) 표합니다",
+   "note": "",
    "tags": [],
    "new": [],
    "segs": [
@@ -149,7 +149,7 @@
    "tl": "Ölmedi mi? Ben bitirdim ama.",
    "rd": "욀메디 미? 벤 비티르딤 아마.",
    "ko": "안 죽었다고요? 제가 다 먹었는데요.",
-   "note": "hepsini = 전부를",
+   "note": "",
    "tags": [],
    "new": [],
    "segs": [

@@ -50,7 +50,7 @@
    "tl": "Yarın istemem abi. Şirketten çıkıyorum çünkü.",
    "rd": "야른 이스테멤 아비. 시르케텐 츠크요룸 췬퀴.",
    "ko": "내일은 됐어요, 아저씨. 회사에서 나가거든요.",
-   "note": "işten ayrılmak = 퇴사하다 — A 는 「일찍 나간다」 는 뜻",
+   "note": "şirketten çıkmak = 퇴사하다 — A 는 「일찍 나간다」 는 뜻",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -101,7 +101,7 @@
    "tl": "Evet çıkıyorum. Niye ki?",
    "rd": "에벳 츠크요룸. 니예 키?",
    "ko": "응, 나가. 왜?",
-   "note": "ne oldu ki = 왜, 뭔 일 있어?",
+   "note": "niye ki = 왜, 뭔 일 있어?",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -112,7 +112,7 @@
    "tl": "\"Niye\" mi? İki yıl yan yana çalıştık biz.",
    "rd": "\"니예\" 미? 이키 이을 얀 야나 찰르시특 비즈.",
    "ko": "「왜」라니? 우리 2년이나 같이 일했잖아.",
-   "note": "birlikte = 같이",
+   "note": "yan yana = 같이",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -123,7 +123,7 @@
    "tl": "İstifa formunu bugün verebilir misiniz?",
    "rd": "이스티파 포르무누 부귄 베레빌리르 미시니즈?",
    "ko": "퇴사 서류 오늘 주실 수 있어요?",
-   "note": "dilekçe = 신청서",
+   "note": "form = 신청서",
    "tags": [],
    "new": [],
    "emotion": "stiff"
@@ -178,7 +178,7 @@
    "tl": "Peki, yüzde 30. Son teklifim bu.",
    "rd": "페키, 위즈데 30. 손 테클리핌 부.",
    "ko": "좋아요, 30%. 이게 마지막 제안이에요.",
-   "note": "son fiyat = 마지막 가격",
+   "note": "son teklif = 마지막 가격",
    "tags": [],
    "new": [],
    "emotion": "stiff"

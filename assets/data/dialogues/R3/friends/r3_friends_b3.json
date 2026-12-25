@@ -54,7 +54,7 @@
    "tl": "Düğünde insan çok. Zeynep görünüyor mu?",
    "rd": "뒤윈데 인산 촉. 제이넵 괴뤼뉘요르 무?",
    "ko": "결혼식 사람 진짜 많다. 제이넵 보여?",
-   "note": "kalabalık = 붐비는",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -130,7 +130,7 @@
    "tl": "Teşekkürler. Hadi, takı zamanı, şimdi sizin sıranız.",
    "rd": "테셰퀴를레르. 하디, 타크 자마느, 심디 시진 스라느즈.",
    "ko": "고마워요. 자, 축의금 달아 줄 시간이에요, 이제 그쪽 차례예요.",
-   "note": "takı = 신부에게 달아 주는 금·돈 · sıra sizde = 당신 차례",
+   "note": "takı = 신부에게 달아 주는 금·돈 · sizin sıranız = 당신 차례",
    "tags": [
     "expr:sağ olun"
    ],

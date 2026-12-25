@@ -117,7 +117,7 @@
    "tl": "'Kesin değil' ne demek? Zaten kestim.",
    "rd": "케신 데일 네 데멕? 자텐 케스팀.",
    "ko": "'kesin değil'이 무슨 말이에요? 이미 잘랐는데요.",
-   "note": "kestim bile = 벌써 잘랐다",
+   "note": "zaten kestim = 벌써 잘랐다",
    "tags": [
     "expr:ne demek"
    ],
@@ -157,7 +157,7 @@
    "tl": "Peki burası? Neden yok burada?",
    "rd": "페키 부라스? 네덴 욕 부라다?",
    "ko": "그럼 여기는요? 여기는 왜 없어요?",
-   "note": "ya burası? = 여기는요?",
+   "note": "peki burası? = 여기는요?",
    "tags": [],
    "new": [],
    "emotion": "surprised"

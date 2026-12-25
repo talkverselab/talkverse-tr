@@ -155,7 +155,7 @@
    "tl": "Müdürüm, kusura bakmayın ama… çıkmak istiyorum.",
    "rd": "뮈뒤륌, 쿠수라 박마이은 아마… 측막 이스티요룸.",
    "ko": "부장님, 죄송하지만… 저 나가고 싶어요.",
-   "note": "izninizle = 실례지만",
+   "note": "kusura bakmayın = 실례지만",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -166,7 +166,7 @@
    "tl": "Önce karar. Yeni projeyi kim alacak? Amcanın fikri ne?",
    "rd": "왼제 카라르. 예니 프로제이 킴 알라작? 암자는 픽리 네?",
    "ko": "먼저 결정부터요. 새 프로젝트 누가 맡을까요? 아저씨 생각은요?",
-   "note": "ne dersin = 어떻게 생각해?",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "stiff"
@@ -201,7 +201,7 @@
    "tl": "Ne?! Kapı açılmadan yeni proje bana mı düştü?!",
    "rd": "네?! 카프 아츨마단 예니 프로제 바나 므 뒤시튀?!",
    "ko": "네?! 문도 안 열렸는데 새 프로젝트가 저한테 떨어졌다고요?!",
-   "note": "bana kaldı = 나한테 떨어졌다",
+   "note": "bana düştü = 나한테 떨어졌다",
    "tags": [],
    "new": [],
    "emotion": "shout"
@@ -212,7 +212,7 @@
    "tl": "Açıldı. Kolay gelsin hocam.",
    "rd": "아츨드. 콜라이 겔신 호잠.",
    "ko": "열렸네요. 잘 해 보세요, 선생님.",
-   "note": "hayırlı olsun = 잘되길",
+   "note": "kolay gelsin = 잘되길",
    "tags": [
     "callback:r2_work_b8"
    ],
@@ -225,7 +225,7 @@
    "tl": "Toplantı bitti. Çay {name} hocamın.",
    "rd": "토플란트 비티. 차이 {name} 호자믄.",
    "ko": "회의 끝. 차는 {name} 선생님이 쏘세요.",
-   "note": "çaylar … hocamdan = 차는 ~가 쏜다",
+   "note": "çay … hocamın = 차는 ~가 쏜다",
    "tags": [
     "callback:r2_work_b2"
    ],

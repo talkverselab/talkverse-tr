@@ -67,7 +67,7 @@
    "tl": "Beş yüz yazıyordu ya üstünde hani? Görelim.",
    "rd": "베시 위즈 야즈요르두 야 위스튄데 하니? 괴렐림.",
    "ko": "위에 오백이라고 쓰여 있던 그거 말이야? 어디 해 봐.",
-   "note": "hadi bakalım = 어디 한번 해 봐",
+   "note": "",
    "tags": [
     "expr:hadi",
     "callback:r1_travel_b1"
@@ -121,7 +121,7 @@
    "tl": "Durun! Nereye böyle? Gelin oturun, çay için.",
    "rd": "두룬! 네레예 뵈일레? 겔린 오투룬, 차이 이친.",
    "ko": "잠깐! 어디 가세요? 오세요, 앉아서 차 한잔해요.",
-   "note": "içelim = 마십시다",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -241,7 +241,7 @@
    "tl": "Sizinki bin lira, söz. Yarın gelin, beraber satarız!",
    "rd": "시진키 빈 리라, 쇠즈. 야른 겔린, 베라베르 사타르즈!",
    "ko": "손님 거는 천 리라, 약속해요. 내일도 오세요, 같이 팔아요!",
-   "note": "birlikte satarız = 같이 팔자",
+   "note": "beraber satarız = 같이 팔자",
    "tags": [],
    "new": [],
    "emotion": "excited"
@@ -252,7 +252,7 @@
    "tl": "Kazandın. Ama artık burada oturuyorsun sanki.",
    "rd": "카잔든. 아마 아르특 부라다 오투루요르순 산키.",
    "ko": "이겼네. 근데 너 이제 여기 사는 것 같다.",
-   "note": "galiba = 아마",
+   "note": "",
    "tags": [
     "expr:galiba"
    ],

@@ -49,7 +49,7 @@
    "tl": "Hiçbir şey. Türkçe kelimeler. Bazen unutuyorum.",
    "rd": "히치비르 셰이. 튀르크체 켈리멜레르. 바젠 우누투요룸.",
    "ko": "아무것도 아냐. 튀르키예어 단어들. 가끔 까먹어서.",
-   "note": "aklımdan çıkıyor = 까먹는다",
+   "note": "unutuyorum = 까먹는다",
    "tags": [],
    "new": [],
    "emotion": "shy"
@@ -86,7 +86,7 @@
    "tl": "Sessiz olun. Çantalar öne, telefonlar kapansın. Başlıyoruz.",
    "rd": "세시즈 올룬. 찬탈라르 외네, 텔레폰라르 카판슨. 바실르요루즈.",
    "ko": "조용히 하세요. 가방은 앞으로, 휴대폰은 끄세요. 시작합니다.",
-   "note": "kapalı = 꺼진",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "stiff"
@@ -159,7 +159,7 @@
    "tl": "Hocam, gelin! On kişi daha kopya çekmiş!",
    "rd": "호잠, 겔린! 온 키시 다하 콥야 첵미시!",
    "ko": "교수님, 와 주세요! 열 명이 더 컨닝했어요!",
-   "note": "otuz kişiden = 서른 명 중",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "shout"

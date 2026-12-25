@@ -85,7 +85,7 @@
    "tl": "Elif, bu bir kez!",
    "rd": "엘리프, 부 비르 케즈!",
    "ko": "엘리프, 이런 건 한 번이야!",
-   "note": "hayatında = 평생에",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "shout"
@@ -109,7 +109,7 @@
    "tl": "Tamam. Kahvaltı hazır. Gidiyorum.",
    "rd": "타맘. 카흐발트 하즈르. 기디요룸.",
    "ko": "알았어. 아침 다 됐대, 나 간다.",
-   "note": "geldim = 왔다",
+   "note": "",
    "tags": [],
    "new": [
     "kahvaltı"

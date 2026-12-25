@@ -82,7 +82,7 @@
    "tl": "Evet, iki saat sürdü. Hadi, oku.",
    "rd": "에벳, 이키 사앗 쉬르뒤. 하디, 오쿠.",
    "ko": "응, 두 시간 걸렸어. 어서, 읽어 봐.",
-   "note": "uğraşmak = 애쓰다",
+   "note": "",
    "tags": [
     "expr:hadi"
    ],
@@ -117,7 +117,7 @@
    "tl": "Normal bir şey değil mi? Mektuplarda öyle yazılır diye duydum.",
    "rd": "노르말 비르 셰이 데일 미? 멕투플라르다 외일레 야즐르르 디예 두이둠.",
    "ko": "평범한 말이잖아? 편지는 다 그렇게 쓴다던데.",
-   "note": "yazılıyor = 쓰인다",
+   "note": "yazılır = 쓰인다",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -180,7 +180,7 @@
    "tl": "\"Seni her gün özlüyorum.\" Bu da hata mı?",
    "rd": "\"세니 헤르 귄 외즐뤼요룸.\" 부 다 하타 므?",
    "ko": "「매일 너를 보고 싶어.」 이것도 실수야?",
-   "note": "yanlış = 틀린",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "shy"
@@ -205,7 +205,7 @@
    "tl": "Asla silme. O harfi olduğu gibi bırak.",
    "rd": "아슬라 실메. 오 하르피 올두우 기비 브락.",
    "ko": "절대 지우지 마. 그 글자 그대로 둬.",
-   "note": "sakın = 절대 ~하지 마",
+   "note": "asla = 절대 ~하지 마",
    "tags": [
     "simkung"
    ],

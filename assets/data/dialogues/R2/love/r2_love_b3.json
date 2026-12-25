@@ -125,7 +125,7 @@
    "tl": "Kadıköy. Evimin yanında, beş dakika yürüyüş.",
    "rd": "카드쾨이. 에비민 야는다, 베시 다키카 위뤼위시.",
    "ko": "카드쾨이. 우리 집 옆, 걸어서 5분.",
-   "note": "yürüyerek = 걸어서",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -160,7 +160,7 @@
    "tl": "Ama sen denizi hiç sevmiyorsun ki!",
    "rd": "아마 센 데니지 히치 세브미요르순 키!",
    "ko": "근데 너 바다 진짜 싫어하잖아!",
-   "note": "sevmezsin = 넌 안 좋아해",
+   "note": "sevmiyorsun = 넌 안 좋아해",
    "tags": [],
    "new": [],
    "emotion": "surprised"

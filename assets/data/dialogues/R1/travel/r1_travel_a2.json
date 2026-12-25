@@ -97,7 +97,7 @@
    "tl": "Çanta gişede. Bilet de hazır!",
    "rd": "찬타 기셰데. 빌렛 데 하즈르!",
    "ko": "가방은 매표소에 있어요. 표도 준비됐어요!",
-   "note": "yazıhane = 버스 회사 매표소",
+   "note": "gişe = 버스 회사 매표소",
    "tags": [
     "expr:hadi"
    ],
@@ -110,7 +110,7 @@
    "tl": "Sadece bakıyordum! Ne bileti?",
    "rd": "사데제 바크요르둠! 네 빌레티?",
    "ko": "저 그냥 구경만 했는데요! 무슨 표요?",
-   "note": "eyvah = 저…",
+   "note": "",
    "tags": [
     "expr:eyvah"
    ],
@@ -123,7 +123,7 @@
    "tl": "On dakika sonra. Nakit, kart?",
    "rd": "온 다키카 손라. 나킷, 카르트?",
    "ko": "10분 뒤 출발해요. 현금이요, 카드요?",
-   "note": "nakit mi, kart mı = 현금이요 카드요",
+   "note": "nakit, kart? = 현금이요 카드요",
    "tags": [
     "expr:çok güzel"
    ],

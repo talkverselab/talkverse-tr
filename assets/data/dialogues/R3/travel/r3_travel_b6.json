@@ -41,7 +41,7 @@
    "tl": "Nemrut'ta söylediğini konuşacak mıyız, yoksa unuttun mu?",
    "rd": "넴루타 쇠일레디이니 코누샤작 므이으즈, 욕사 우누툰 무?",
    "ko": "넴루트에서 네가 한 말 얘기할 거야, 아니면 잊었어?",
-   "note": "söylediğin şey = 네가 한 말",
+   "note": "söylediğin = 네가 한 말",
    "tags": [
     "callback:r3_travel_b5"
    ],
@@ -79,7 +79,7 @@
    "tl": "Bir saat mi? Çok zaman var. Su mu alalım, simit mi?",
    "rd": "비르 사앗 미? 촉 자만 바르. 수 무 알랄름, 시밋 미?",
    "ko": "한 시간? 시간 많네. 물 살까, 시미트 살까?",
-   "note": "vakit = 시간",
+   "note": "zaman = 시간",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -90,7 +90,7 @@
    "tl": "Simit istemiyorum, senin sözünü istiyorum. Bir kere ciddi ol.",
    "rd": "시밋 이스테미요룸, 세닌 쇠쥐뉘 이스티요룸. 비르 케레 지디 올.",
    "ko": "시미트 필요 없어, 네 말이 듣고 싶어. 한 번만이라도 진지해 봐.",
-   "note": "bir kez olsun = 한 번만이라도",
+   "note": "bir kere = 한 번만이라도",
    "tags": [],
    "new": [],
    "emotion": "annoyed"
@@ -129,7 +129,7 @@
    "tl": "Okuyorum, hepsini okudum. Bak, şu kedi sana bakıyor.",
    "rd": "오쿠요룸, 헵시니 오쿠둠. 박, 슈 케디 사나 바크요르.",
    "ko": "보고 있어, 다 읽었어. 봐, 저기 고양이가 너 쳐다봐.",
-   "note": "oradaki = 저기 있는",
+   "note": "",
    "tags": [
     "expr:bak"
    ],
@@ -181,7 +181,7 @@
    "tl": "Kedi yok! Etrafta tek kedi yok, baştan beri yoktu!",
    "rd": "케디 욕! 에트라프타 텍 케디 욕, 바시탄 베리 욕투!",
    "ko": "고양이 없어! 주위에 고양이 하나도 없어, 처음부터 없었어!",
-   "note": "başından beri = 처음부터",
+   "note": "baştan beri = 처음부터",
    "tags": [],
    "new": [],
    "emotion": "shout"
@@ -238,7 +238,7 @@
    "tl": "Zaten aldım. Bak, kedi.",
    "rd": "자텐 알듬. 박, 케디.",
    "ko": "벌써 샀거든. 봐, 고양이.",
-   "note": "bile = 벌써",
+   "note": "zaten = 벌써",
    "tags": [
     "expr:bak",
     "simkung"

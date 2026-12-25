@@ -86,7 +86,7 @@
    "tl": "Valizleri topladın mı? Sana bir şey çizdim, uçakta bak.",
    "rd": "발리즐레리 토플라든 므? 사나 비르 셰이 치즈딤, 우착타 박.",
    "ko": "가방 다 쌌어? 너한테 뭐 그렸어, 비행기에서 봐.",
-   "note": "bavul = 여행 가방 · çizmek = 그리다",
+   "note": "valiz = 여행 가방 · çizmek = 그리다",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -108,7 +108,7 @@
    "tl": "Ağlamadım. Sen tek başına ağlıyorsun, ben sadece çizdim.",
    "rd": "알라마듬. 센 텍 바시나 알르요르순, 벤 사데제 치즈딤.",
    "ko": "안 울렸어. 네가 혼자 우는 거지, 난 그냥 그렸어.",
-   "note": "kendin = 네 스스로",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "teasing"
@@ -172,7 +172,7 @@
    "tl": "Borç olduğu için geri gelmen lazım. Defter burada.",
    "rd": "보르치 올두우 이친 게리 겔멘 라즘. 데프테르 부라다.",
    "ko": "빚이 있으니까 돌아와야 해. 장부는 여기 있어.",
-   "note": "o yüzden = 그래서",
+   "note": "",
    "tags": [
     "simkung"
    ],
@@ -185,7 +185,7 @@
    "tl": "Ben de imzaladım. Tanık benim.",
    "rd": "벤 데 임잘라듬. 타늑 베님.",
    "ko": "나도 사인했어. 증인은 나야.",
-   "note": "imzalamak = 서명하다 · şahit = 증인",
+   "note": "imzalamak = 서명하다 · tanık = 증인",
    "tags": [],
    "new": [],
    "emotion": "gentle"

@@ -3,9 +3,24 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:turkish_universe/core/l10n.dart';
 import 'package:turkish_universe/services/dialogue_audio.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('표시 글자(💡·✎)를 앞에 붙인 메모도 옮겨진다', () async {
+    SharedPreferences.setMockInitialValues({});
+    await UiLang.init();
+    await UiLang.set('en');
+    final t = tr('설정');
+    expect(t, isNot('설정'));
+    expect(tr('💡 설정'), '💡 $t');
+    expect(tr('✎ 설정'), '✎ $t');
+    await UiLang.set('ko');
+  });
+
   test('녹음 글과 대사 — 모자(^) 차이는 같은 문장으로 본다', () {
     expect(DialogueAudio.sameText('Bir hikaye anlatayım.', 'Bir hikâye anlatayım.'), isTrue);
     expect(DialogueAudio.sameText('Bir hikaye anlatayım.', 'Bir masal anlatayım.'), isFalse);

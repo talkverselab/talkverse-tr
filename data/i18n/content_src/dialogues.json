@@ -356,15 +356,11 @@
 "tl": "Demem."
 },
 {
-"ko": "valla = 진짜",
-"tl": "Demem."
-},
-{
 "ko": "나 내일 볼 거야. 약속?",
 "tl": "Yarın izlerim. Söz?"
 },
 {
-"ko": "bakacam = 볼 거야",
+"ko": "izlerim = 볼 거야",
 "tl": "Yarın izlerim. Söz?"
 },
 {
@@ -1526,10 +1522,6 @@
 "tl": "Valla ben mesajı sevmiyorum."
 },
 {
-"ko": "yazmak = 쓰다, 문자하다",
-"tl": "Valla ben mesajı sevmiyorum."
-},
-{
 "ko": "근데 읽긴 했지?",
 "tl": "Ama okudun değil mi?"
 },
@@ -1607,7 +1599,7 @@
 "tl": "Telefonu buldum. Tekrar söyle, gerçekten güzeldin mi?"
 },
 {
-"ko": "bir daha = 한 번 더 — Elif 가 돌아왔다",
+"ko": "tekrar = 한 번 더 — Elif 가 돌아왔다",
 "tl": "Telefonu buldum. Tekrar söyle, gerçekten güzeldin mi?"
 },
 {
@@ -1721,10 +1713,6 @@
 "tl": "Elif, bu bir kez!"
 },
 {
-"ko": "hayatında = 평생에",
-"tl": "Elif, bu bir kez!"
-},
-{
 "ko": "괜찮아. 나중에 얘기해 줘.",
 "tl": "Sorun yok. Sonra anlat."
 },
@@ -1734,10 +1722,6 @@
 },
 {
 "ko": "알았어. 아침 다 됐대, 나 간다.",
-"tl": "Tamam. Kahvaltı hazır. Gidiyorum."
-},
-{
-"ko": "geldim = 왔다",
 "tl": "Tamam. Kahvaltı hazır. Gidiyorum."
 },
 {
@@ -1762,7 +1746,7 @@
 "tl": "Valiziniz iki kilo fazla efendim."
 },
 {
-"ko": "çanta = 가방 · kilo = 킬로 · fazla = 초과",
+"ko": "kilo = 킬로 · fazla = 초과",
 "tl": "Valiziniz iki kilo fazla efendim."
 },
 {
@@ -1863,7 +1847,7 @@
 "tl": "Çok! Asla bırakma."
 },
 {
-"ko": "hiç = 절대",
+"ko": "asla = 절대",
 "tl": "Çok! Asla bırakma."
 },
 {
@@ -1875,7 +1859,7 @@
 "tl": "Ya… aslında kaygan değil."
 },
 {
-"ko": "zaten = 사실, 어차피 — 들켰다",
+"ko": "aslında = 사실, 어차피 — 들켰다",
 "tl": "Ya… aslında kaygan değil."
 },
 {
@@ -1909,10 +1893,6 @@
 },
 {
 "ko": "귀엽다. 엘리프, 어디야?",
-"tl": "Tatlı. Elif, neredesin ya?"
-},
-{
-"ko": "çok güzel = 너무 좋다",
 "tl": "Tatlı. Elif, neredesin ya?"
 },
 {
@@ -2001,7 +1981,7 @@
 "tl": "Bir dayı çay verdi 😊"
 },
 {
-"ko": "adam = 남자, 아저씨",
+"ko": "dayı = 남자, 아저씨",
 "tl": "Bir dayı çay verdi 😊"
 },
 {
@@ -2051,10 +2031,6 @@
 },
 {
 "ko": "안탈리아야. 매일 같이 있어.",
-"tl": "Antalya'dayım. Her gün beraberiz."
-},
-{
-"ko": "birlikte = 같이",
 "tl": "Antalya'dayım. Her gün beraberiz."
 },
 {
@@ -2549,10 +2525,6 @@
 "tl": "{name}, 10 lira!"
 },
 {
-"ko": "on lira = 10리라",
-"tl": "{name}, 10 lira!"
-},
-{
 "ko": "헉! 음악이 왜 멈춰?",
 "tl": "Eyvah! Müzik niye durdu?"
 },
@@ -2675,10 +2647,6 @@
 "tl": "Hayır. O şarkı, babamın çaldığıydı."
 },
 {
-"ko": "çalardı = 치곤 했다",
-"tl": "Hayır. O şarkı, babamın çaldığıydı."
-},
-{
 "ko": "한 번 더 칠까요?",
 "tl": "Bir kez daha çalayım mı?"
 },
@@ -2688,10 +2656,6 @@
 },
 {
 "ko": "치세요. 나도 내 사즈 가져올게요.",
-"tl": "Çalın. Ben de sazımı getireyim."
-},
-{
-"ko": "getiriyorum = 가져온다",
 "tl": "Çalın. Ben de sazımı getireyim."
 },
 {
@@ -2744,7 +2708,7 @@
 "tl": "Kestirme, stadyum önünden. Büyük maç var."
 },
 {
-"ko": "kısa yol = 지름길",
+"ko": "kestirme = 지름길",
 "tl": "Kestirme, stadyum önünden. Büyük maç var."
 },
 {
@@ -2809,7 +2773,7 @@
 "tl": "Sus, Zeynep! Hiçbir anlamı yok…"
 },
 {
-"ko": "bir şey demek değil = 별 뜻 없다",
+"ko": "hiçbir anlamı yok = 별 뜻 없다",
 "tl": "Sus, Zeynep! Hiçbir anlamı yok…"
 },
 {
@@ -2870,10 +2834,6 @@
 "tl": "Yavrum, ne yapıyorsun? O ele sıkılır!"
 },
 {
-"ko": "ele dökülür = 손에 뿌린다",
-"tl": "Yavrum, ne yapıyorsun? O ele sıkılır!"
-},
-{
 "ko": "알겠어요. 그럼 이 로쿰은 이제 못 먹겠네요.",
 "tl": "Anladım. O zaman bu lokum yenmez artık."
 },
@@ -2892,10 +2852,6 @@
 },
 {
 "ko": "너 우리 친척방에 넣었다 😂",
-"tl": "Seni aile grubuna aldım 😂"
-},
-{
-"ko": "eklemek = 넣다",
 "tl": "Seni aile grubuna aldım 😂"
 },
 {
@@ -2932,10 +2888,6 @@
 },
 {
 "ko": "뵈렉이요? Elif, 이게 뭐야?!",
-"tl": "Börek mi? Elif, bu ne?!"
-},
-{
-"ko": "ne oluyor = 무슨 일이야",
 "tl": "Börek mi? Elif, bu ne?!"
 },
 {
@@ -3605,7 +3557,7 @@
 "tl": "6-5! Yine kazandım."
 },
 {
-"ko": "şeş beş = 주사위 6과 5 · kazanmak = 이기다",
+"ko": "6-5 = 주사위 6과 5 · kazanmak = 이기다",
 "tl": "6-5! Yine kazandım."
 },
 {
@@ -3634,10 +3586,6 @@
 },
 {
 "ko": "매일 아침, 공원에서. 「찻값은 잔이 내라」 하시던데.",
-"tl": "Her sabah parkta. 「Çayı kaybeden ısmarlar」 derdi."
-},
-{
-"ko": "ödesin = 내라고 해",
 "tl": "Her sabah parkta. 「Çayı kaybeden ısmarlar」 derdi."
 },
 {
@@ -3816,7 +3764,7 @@
 "tl": "Seninle konuşayım diye, senin dilinde."
 },
 {
-"ko": "kendi dilinde = 네 말로",
+"ko": "senin dilinde = 네 말로",
 "tl": "Seninle konuşayım diye, senin dilinde."
 },
 {
@@ -3883,6 +3831,10 @@
 },
 {
 "ko": "그럼 같이 공부하자!",
+"tl": "O zaman birlikte çalışalım!"
+},
+{
+"ko": "birlikte = 같이",
 "tl": "O zaman birlikte çalışalım!"
 },
 {
@@ -4939,10 +4891,6 @@
 "tl": "Karım yok! Karnım ağrıyor!"
 },
 {
-"ko": "pardon = 죄송해요",
-"tl": "Karım yok! Karnım ağrıyor!"
-},
-{
 "ko": "아, 배요! 'karım' 말고 'karnım'이에요.",
 "tl": "Aa, karnınız! Karım değil."
 },
@@ -4964,10 +4912,6 @@
 },
 {
 "ko": "100리라요. 아내분께도 안부 전해 주세요.",
-"tl": "Yüz lira. Karınıza da selam."
-},
-{
-"ko": "selam söyleyin = 안부 전해 주세요",
 "tl": "Yüz lira. Karınıza da selam."
 },
 {
@@ -5013,10 +4957,6 @@
 },
 {
 "ko": "나 여기서 아는 사람 없는데.",
-"tl": "Burada tanıdığım kimse yok ki."
-},
-{
-"ko": "tanımıyorum = 몰라(사람을)",
 "tl": "Burada tanıdığım kimse yok ki."
 },
 {
@@ -5272,7 +5212,7 @@
 "tl": "Ben de ineceğim! Uygun yerde durun lütfen."
 },
 {
-"ko": "müsait bir yerde = 적당한 데서(내릴 때)",
+"ko": "uygun yerde = 적당한 데서(내릴 때)",
 "tl": "Ben de ineceğim! Uygun yerde durun lütfen."
 },
 {
@@ -5370,10 +5310,6 @@
 "tl": "Ee, güzel mi bari?"
 },
 {
-"ko": "beğendin mi? = 마음에 들어?",
-"tl": "Ee, güzel mi bari?"
-},
-{
 "ko": "너무 맛있어요. 삼가 조의를 표합니다!",
 "tl": "Çok güzel. Başınız sağ olsun!"
 },
@@ -5402,15 +5338,7 @@
 "tl": "Canım, \"elinize sağlık\" dersin. Mantı ölmedi ki!"
 },
 {
-"ko": "olsun = (조의의) 표합니다",
-"tl": "Canım, \"elinize sağlık\" dersin. Mantı ölmedi ki!"
-},
-{
 "ko": "안 죽었다고요? 제가 다 먹었는데요.",
-"tl": "Ölmedi mi? Ben bitirdim ama."
-},
-{
-"ko": "hepsini = 전부를",
 "tl": "Ölmedi mi? Ben bitirdim ama."
 },
 {
@@ -5481,10 +5409,6 @@
 },
 {
 "ko": "내 쾨프테 어디 갔어?! 발코니에서 식히고 있었는데!",
-"tl": "Köftem nerede?! Balkonda soğutuyordum!"
-},
-{
-"ko": "soğuyordu = 식고 있었다",
 "tl": "Köftem nerede?! Balkonda soğutuyordum!"
 },
 {
@@ -5561,10 +5485,6 @@
 "tl": "Onu da. Burada kimse yok ki."
 },
 {
-"ko": "kimsem yok = 내 사람이 없다",
-"tl": "Onu da. Burada kimse yok ki."
-},
-{
 "ko": "에이 설마. 나는?",
 "tl": "Yok ya. Ben?"
 },
@@ -5623,10 +5543,6 @@
 },
 {
 "ko": "메시지 읽으신 거 다 알아요.",
-"tl": "Mesajları okuduğunuzu biliyorum."
-},
-{
-"ko": "okudunuz = 읽으셨다",
 "tl": "Mesajları okuduğunuzu biliyorum."
 },
 {
@@ -7022,10 +6938,6 @@
 "tl": "Annen adımı nasıl biliyor?"
 },
 {
-"ko": "nereden = 어디서",
-"tl": "Annen adımı nasıl biliyor?"
-},
-{
 "ko": "글쎄… 내가 맨날 네 얘기를 하거든.",
 "tl": "Bilmem ki… Hep senden bahsediyorum."
 },
@@ -7124,10 +7036,6 @@
 "tl": "Biraz biliyorum. Ne koyuyoruz?"
 },
 {
-"ko": "ne için = 뭘 위해",
-"tl": "Biraz biliyorum. Ne koyuyoruz?"
-},
-{
 "ko": "진 사람이 번호 주기. 됐지?",
 "tl": "Kaybeden numara verir. Olur mu?"
 },
@@ -7201,7 +7109,7 @@
 "tl": "Tek başıma! Küçük ama çok güzel."
 },
 {
-"ko": "yalnız = 혼자",
+"ko": "tek başıma = 혼자",
 "tl": "Tek başıma! Küçük ama çok güzel."
 },
 {
@@ -7339,7 +7247,7 @@
 "tl": "Söylemem. Güleceksin."
 },
 {
-"ko": "gülersin = 넌 웃을 거야",
+"ko": "güleceksin = 넌 웃을 거야",
 "tl": "Söylemem. Güleceksin."
 },
 {
@@ -8288,7 +8196,7 @@
 "tl": "Çanta gişede. Bilet de hazır!"
 },
 {
-"ko": "yazıhane = 버스 회사 매표소",
+"ko": "gişe = 버스 회사 매표소",
 "tl": "Çanta gişede. Bilet de hazır!"
 },
 {
@@ -8296,15 +8204,11 @@
 "tl": "Sadece bakıyordum! Ne bileti?"
 },
 {
-"ko": "eyvah = 저…",
-"tl": "Sadece bakıyordum! Ne bileti?"
-},
-{
 "ko": "10분 뒤 출발해요. 현금이요, 카드요?",
 "tl": "On dakika sonra. Nakit, kart?"
 },
 {
-"ko": "nakit mi, kart mı = 현금이요 카드요",
+"ko": "nakit, kart? = 현금이요 카드요",
 "tl": "On dakika sonra. Nakit, kart?"
 },
 {
@@ -8406,15 +8310,11 @@
 "tl": "O zaman normali nasıl?"
 },
 {
-"ko": "normal = 보통 · ya …? = 그럼 …는?",
+"ko": "normal = 보통",
 "tl": "O zaman normali nasıl?"
 },
 {
 "ko": "보여 드릴까요?",
-"tl": "Göstereyim mi?"
-},
-{
-"ko": "görmek = 보다",
 "tl": "Göstereyim mi?"
 },
 {
@@ -8447,10 +8347,6 @@
 "tl": "Size özel bin lira."
 },
 {
-"ko": "sizin için = 손님을 위해",
-"tl": "Size özel bin lira."
-},
-{
 "ko": "너무 비싸요! 800 안 돼요?",
 "tl": "Çok pahalı! 800 olmaz mı?"
 },
@@ -8471,15 +8367,7 @@
 "tl": "Mükemmel... Ama burada 500 yazıyor."
 },
 {
-"ko": "üstünde … yazıyor = 위에 …라고 써 있다",
-"tl": "Mükemmel... Ama burada 500 yazıyor."
-},
-{
 "ko": "그건 옛날 가격이고요. 차 한잔 하실래요?",
-"tl": "O eski fiyat. Çay içer misiniz?"
-},
-{
-"ko": "çok güzel = 정말 좋아요",
 "tl": "O eski fiyat. Çay içer misiniz?"
 },
 {
@@ -9830,10 +9718,6 @@
 "tl": "Çocuklar, bütün halıları serin! Misafir bakmayı biliyor!"
 },
 {
-"ko": "açın = 펴라",
-"tl": "Çocuklar, bütün halıları serin! Misafir bakmayı biliyor!"
-},
-{
 "ko": "아뇨, 잠깐만요! 바닥에 자리가 없어요!",
 "tl": "Hayır, bir dakika! Yerde yer yok!"
 },
@@ -10212,10 +10096,6 @@
 },
 {
 "ko": "헬로 마이 프렌드! 어디서 왔어요?",
-"tl": "Hello my friend! Nereden geldiniz?"
-},
-{
-"ko": "merhaba yerine hello = 안녕하세요 대신",
 "tl": "Hello my friend! Nereden geldiniz?"
 },
 {
@@ -10723,10 +10603,6 @@
 "tl": "Tabii efendim. Bisküvi de ister misiniz?"
 },
 {
-"ko": "yanına = 곁들여",
-"tl": "Tabii efendim. Bisküvi de ister misiniz?"
-},
-{
 "ko": "거품 머리"
 },
 {
@@ -10752,7 +10628,7 @@
 "tl": "Duştayken su kesildi. Gözlerim yanıyor!"
 },
 {
-"ko": "sular kesildi = 물이 끊겼다",
+"ko": "su kesildi = 물이 끊겼다",
 "tl": "Duştayken su kesildi. Gözlerim yanıyor!"
 },
 {
@@ -10761,10 +10637,6 @@
 },
 {
 "ko": "응. 윗집도 문을 안 열어 줬어.",
-"tl": "Evet. Üst kat da kapıyı açmadı."
-},
-{
-"ko": "üst komşu = 윗집",
 "tl": "Evet. Üst kat da kapıyı açmadı."
 },
 {
@@ -11105,10 +10977,6 @@
 },
 {
 "ko": "나한테? 나 거기 안 가는데…",
-"tl": "Bana mı? Ben oraya gitmiyorum ki..."
-},
-{
-"ko": "tabağın = 네 접시",
 "tl": "Bana mı? Ben oraya gitmiyorum ki..."
 },
 {
@@ -11818,7 +11686,7 @@
 "tl": "Tebrikler. Burası binanın yeni salonu."
 },
 {
-"ko": "hayırlı olsun = 잘됐네요, 축하해요",
+"ko": "tebrikler = 잘됐네요, 축하해요",
 "tl": "Tebrikler. Burası binanın yeni salonu."
 },
 {
@@ -11887,7 +11755,7 @@
 "tl": "Kafede çalışıyor. Yemek yemeyi de çok seviyor."
 },
 {
-"ko": "sever = 좋아한다",
+"ko": "seviyor = 좋아한다",
 "tl": "Kafede çalışıyor. Yemek yemeyi de çok seviyor."
 },
 {
@@ -12049,7 +11917,7 @@
 "tl": "'Kesin değil' ne demek? Zaten kestim."
 },
 {
-"ko": "kestim bile = 벌써 잘랐다",
+"ko": "zaten kestim = 벌써 잘랐다",
 "tl": "'Kesin değil' ne demek? Zaten kestim."
 },
 {
@@ -12069,7 +11937,7 @@
 "tl": "Peki burası? Neden yok burada?"
 },
 {
-"ko": "ya burası? = 여기는요?",
+"ko": "peki burası? = 여기는요?",
 "tl": "Peki burası? Neden yok burada?"
 },
 {
@@ -12099,10 +11967,6 @@
 },
 {
 "ko": "칸? 이 시간에 문 앞에서 뭐 해?",
-"tl": "Can? Bu saatte kapının önünde ne işin var ya?"
-},
-{
-"ko": "gece yarısı = 한밤중",
 "tl": "Can? Bu saatte kapının önünde ne işin var ya?"
 },
 {
@@ -12203,10 +12067,6 @@
 "tl": "Asansör bozuk, kapı da bozuk, ben de bıktım artık."
 },
 {
-"ko": "yorgun = 피곤한",
-"tl": "Asansör bozuk, kapı da bozuk, ben de bıktım artık."
-},
-{
 "ko": "실례합니다, 한 말씀 드려도 될까요?",
 "tl": "Affedersiniz, bir şey diyebilir miyim?"
 },
@@ -12231,10 +12091,6 @@
 "tl": "Ben mi yaptım? Balkonu sildim sadece, abartma!"
 },
 {
-"ko": "ayıp = 부끄러운 일, 너무함",
-"tl": "Ben mi yaptım? Balkonu sildim sadece, abartma!"
-},
-{
 "ko": "저기요, 저는 그냥…",
 "tl": "Şey, ben sadece..."
 },
@@ -12243,7 +12099,7 @@
 "tl": "Kimse başkan olmak istemiyor mu gerçekten?"
 },
 {
-"ko": "yönetici = 관리 대표",
+"ko": "başkan = 관리 대표",
 "tl": "Kimse başkan olmak istemiyor mu gerçekten?"
 },
 {
@@ -12251,15 +12107,7 @@
 "tl": "Ben... ne yapıyorum..."
 },
 {
-"ko": "şey = 저, 그게",
-"tl": "Ben... ne yapıyorum..."
-},
-{
 "ko": "봐라, {name} 말한다! 쟤가 하면 되겠다.",
-"tl": "Bakın, {name} konuşuyor! O yapsın o zaman."
-},
-{
-"ko": "o olsun = 저 사람으로 하자",
 "tl": "Bakın, {name} konuşuyor! O yapsın o zaman."
 },
 {
@@ -12321,10 +12169,6 @@
 },
 {
 "ko": "또요? 모뎀이 안 켜져요, 그게 문제라고요!",
-"tl": "Yine mi? Modem açılmıyor, sorun o ya!"
-},
-{
-"ko": "yanmıyor = 불이 안 들어온다",
 "tl": "Yine mi? Modem açılmıyor, sorun o ya!"
 },
 {
@@ -12393,10 +12237,6 @@
 "tl": "Saat üçte mi? Ne sesi bu?"
 },
 {
-"ko": "gece üçte = 새벽 세 시에",
-"tl": "Saat üçte mi? Ne sesi bu?"
-},
-{
 "ko": "소리 질러, '쳐, 뒤에!' 하고.",
 "tl": "Bağırıyor, 'vur arkanda!' diye."
 },
@@ -12442,10 +12282,6 @@
 },
 {
 "ko": "잠깐만 얘들아, 팀이 기다려. 손주가 가르쳐 줬어!",
-"tl": "Bir dakika çocuklar, takım bekliyor. Torunum öğretti!"
-},
-{
-"ko": "kanka = 친구야(teyze 입에서 나와서 웃김)",
 "tl": "Bir dakika çocuklar, takım bekliyor. Torunum öğretti!"
 },
 {
@@ -13270,10 +13106,6 @@
 "tl": "Kadıköy. Evimin yanında, beş dakika yürüyüş."
 },
 {
-"ko": "yürüyerek = 걸어서",
-"tl": "Kadıköy. Evimin yanında, beş dakika yürüyüş."
-},
-{
 "ko": "그럼 왜 매일 아침 여기 있어?",
 "tl": "O zaman neden her sabah buradasın?"
 },
@@ -13294,7 +13126,7 @@
 "tl": "Ama sen denizi hiç sevmiyorsun ki!"
 },
 {
-"ko": "sevmezsin = 넌 안 좋아해",
+"ko": "sevmiyorsun = 넌 안 좋아해",
 "tl": "Ama sen denizi hiç sevmiyorsun ki!"
 },
 {
@@ -13367,7 +13199,7 @@
 "tl": "Neden bu kadar zahmet ettin? Ben iyiyim, yarın düzelirim."
 },
 {
-"ko": "uğraşmak = 애쓰다",
+"ko": "zahmet etmek = 애쓰다",
 "tl": "Neden bu kadar zahmet ettin? Ben iyiyim, yarın düzelirim."
 },
 {
@@ -13405,10 +13237,6 @@
 },
 {
 "ko": "Elif, 얘는 누구니? 너무 귀엽다!",
-"tl": "Elif, bu kim? Çok tatlı!"
-},
-{
-"ko": "kızım = 얘야(딸에게 하듯)",
 "tl": "Elif, bu kim? Çok tatlı!"
 },
 {
@@ -13509,7 +13337,7 @@
 "tl": "Normal bir şey değil mi? Mektuplarda öyle yazılır diye duydum."
 },
 {
-"ko": "yazılıyor = 쓰인다",
+"ko": "yazılır = 쓰인다",
 "tl": "Normal bir şey değil mi? Mektuplarda öyle yazılır diye duydum."
 },
 {
@@ -13545,10 +13373,6 @@
 "tl": "\"Seni her gün özlüyorum.\" Bu da hata mı?"
 },
 {
-"ko": "yanlış = 틀린",
-"tl": "\"Seni her gün özlüyorum.\" Bu da hata mı?"
-},
-{
 "ko": "저… 그건 맞는 것 같아.",
 "tl": "Şey... bu galiba doğru."
 },
@@ -13561,7 +13385,7 @@
 "tl": "Asla silme. O harfi olduğu gibi bırak."
 },
 {
-"ko": "sakın = 절대 ~하지 마",
+"ko": "asla = 절대 ~하지 마",
 "tl": "Asla silme. O harfi olduğu gibi bırak."
 },
 {
@@ -13619,10 +13443,6 @@
 },
 {
 "ko": "규칙은 이거야. 먼저 쓰는 사람이 져.",
-"tl": "Kural bu. İlk yazan kaybeder."
-},
-{
-"ko": "kim önce = 누구든 먼저",
 "tl": "Kural bu. İlk yazan kaybeder."
 },
 {
@@ -13688,10 +13508,6 @@
 },
 {
 "ko": "세 잔째야! 페리 몇 시인지 알아?",
-"tl": "Üçüncü çay! Vapur saatini biliyor musun?"
-},
-{
-"ko": "kaçta = 몇 시에",
 "tl": "Üçüncü çay! Vapur saatini biliyor musun?"
 },
 {
@@ -14120,6 +13936,10 @@
 "tl": "Yorgun görünüyorsun. Ne oldu?"
 },
 {
+"ko": "yorgun = 피곤한",
+"tl": "Yorgun görünüyorsun. Ne oldu?"
+},
+{
 "ko": "어제 저녁까지 교실에 남았어.",
 "tl": "Dün akşama kadar sınıfta kaldım."
 },
@@ -14330,10 +14150,6 @@
 "tl": "Kantindeyim. Hoca burada, telefonda."
 },
 {
-"ko": "telefonla konuşmak = 통화하다",
-"tl": "Kantindeyim. Hoca burada, telefonda."
-},
-{
 "ko": "당장 갈게! 교수님 좀 붙잡아 줘!",
 "tl": "Hemen geliyorum! Hocayı tut biraz!"
 },
@@ -14472,10 +14288,6 @@
 "tl": "Sunum mu? Bugün sunum yok."
 },
 {
-"ko": "yok ki = 없는데",
-"tl": "Sunum mu? Bugün sunum yok."
-},
-{
 "ko": "있어요, 교수님. 명단에 제 이름 있어요.",
 "tl": "Var hocam. Listede adım var."
 },
@@ -14488,7 +14300,7 @@
 "tl": "Hangi liste? Adınız ne, bakalım."
 },
 {
-"ko": "bakayım = 어디 봅시다",
+"ko": "bakalım = 어디 봅시다",
 "tl": "Hangi liste? Adınız ne, bakalım."
 },
 {
@@ -14521,10 +14333,6 @@
 },
 {
 "ko": "강의실이야! 102호 맞지?",
-"tl": "Dersteyim! 102 değil mi?"
-},
-{
-"ko": "sınıf = 강의실",
 "tl": "Dersteyim! 102 değil mi?"
 },
 {
@@ -14585,10 +14393,6 @@
 "tl": "Ama ofiste buradan alın diyorlar!"
 },
 {
-"ko": "sizden = 여기서(당신에게서)",
-"tl": "Ama ofiste buradan alın diyorlar!"
-},
-{
 "ko": "안 돼요, 학장실이 먼저예요. 규칙이에요.",
 "tl": "Olmaz, önce dekanlık. Kural bu."
 },
@@ -14633,7 +14437,7 @@
 "tl": "Hangi imza? O belge geçen yıl kayboldu."
 },
 {
-"ko": "kalktı = 없어졌다",
+"ko": "kayboldu = 없어졌다",
 "tl": "Hangi imza? O belge geçen yıl kayboldu."
 },
 {
@@ -14743,10 +14547,6 @@
 "tl": "Zeynep, notlarını ödünç verebilir misin?"
 },
 {
-"ko": "verir misin = 줄래?",
-"tl": "Zeynep, notlarını ödünç verebilir misin?"
-},
-{
 "ko": "내일 매점에서 커피 마실까?",
 "tl": "Yarın kantinde kahve içelim mi?"
 },
@@ -14788,10 +14588,6 @@
 },
 {
 "ko": "뭐?! 들렸어?!",
-"tl": "Ne?! Duydun mu?!"
-},
-{
-"ko": "duyuyor muydun = 듣고 있었어?",
 "tl": "Ne?! Duydun mu?!"
 },
 {
@@ -15166,10 +14962,6 @@
 "tl": "Sana özel iki bin lira."
 },
 {
-"ko": "size özel = 손님만 특별히",
-"tl": "Sana özel iki bin lira."
-},
-{
 "ko": "너무 비싸요! 천 리라 드릴게요.",
 "tl": "Çok pahalı! Bin lira veririm."
 },
@@ -15179,10 +14971,6 @@
 },
 {
 "ko": "제 친구가 여기 사람이에요. 다 얘기해 줬어요.",
-"tl": "Arkadaşım buradan. Her şeyi anlattı."
-},
-{
-"ko": "buralı = 여기 사람",
 "tl": "Arkadaşım buradan. Her şeyi anlattı."
 },
 {
@@ -15275,10 +15063,6 @@
 "tl": "İyi. Boş bırak."
 },
 {
-"ko": "kalsın = 그대로 둬",
-"tl": "İyi. Boş bırak."
-},
-{
 "ko": "비워 두라니 무슨 말이야? 엘리프, 진심이야?",
 "tl": "Boş bırakmak ne demek? Elif, ciddi misin?"
 },
@@ -15295,7 +15079,7 @@
 "tl": "Gerçekten güzel. Keşke bu gemi durmasa."
 },
 {
-"ko": "keşke = ~라면 좋을 텐데 · vapur = 여객선",
+"ko": "keşke = ~라면 좋을 텐데",
 "tl": "Gerçekten güzel. Keşke bu gemi durmasa."
 },
 {
@@ -15416,7 +15200,7 @@
 "tl": "Ama iki bin yıldır kapalı, arkadaşlar."
 },
 {
-"ko": "yalnız = 다만 · kapalı = 닫힌",
+"ko": "kapalı = 닫힌",
 "tl": "Ama iki bin yıldır kapalı, arkadaşlar."
 },
 {
@@ -15518,7 +15302,7 @@
 "tl": "Dilek tut evladım. Tavşan çekecek."
 },
 {
-"ko": "niyet tutmak = 소원을 빌다 · tavşan = 토끼",
+"ko": "dilek tutmak = 소원을 빌다 · tavşan = 토끼",
 "tl": "Dilek tut evladım. Tavşan çekecek."
 },
 {
@@ -15531,6 +15315,10 @@
 },
 {
 "ko": "쉿, 쉿. 이 토끼는 다 알아.",
+"tl": "Şşşt, şşşt. Bu tavşan her şeyi biliyor."
+},
+{
+"ko": "şşşt = 조용히 해",
 "tl": "Şşşt, şşşt. Bu tavşan her şeyi biliyor."
 },
 {
@@ -15586,7 +15374,7 @@
 "tl": "Yüz lira mı? Bana direkt söyleseydin."
 },
 {
-"ko": "bedava = 공짜 · -seydin = ~했으면 좋았을 텐데",
+"ko": "-seydin = ~했으면 좋았을 텐데",
 "tl": "Yüz lira mı? Bana direkt söyleseydin."
 },
 {
@@ -15660,10 +15448,6 @@
 },
 {
 "ko": "여기선 매일 있는 일이에요. 놔 둬요, 내가 풀게요.",
-"tl": "Burada her gün olan şey. Bırakın, ben çözerim."
-},
-{
-"ko": "açmak = 풀다, 열다",
 "tl": "Burada her gün olan şey. Bırakın, ben çözerim."
 },
 {
@@ -16304,10 +16088,6 @@
 "tl": "Başka? Kimse yok mu?"
 },
 {
-"ko": "hiç kimse = 아무도",
-"tl": "Başka? Kimse yok mu?"
-},
-{
 "ko": "부장님, 제가 뭐 좀 말씀드렸는데요…",
 "tl": "Müdürüm, ben az önce bir şey söyledim ama…"
 },
@@ -16332,7 +16112,7 @@
 "tl": "Müdürüm, müşterilere indirim mesajı atalım."
 },
 {
-"ko": "gönderelim = 보내죠",
+"ko": "atalım = 보내죠",
 "tl": "Müdürüm, müşterilere indirim mesajı atalım."
 },
 {
@@ -16373,15 +16153,11 @@
 "tl": "Müdür geldi. Üç gün hasta yatmış."
 },
 {
-"ko": "hastaydı = 아팠다",
-"tl": "Müdür geldi. Üç gün hasta yatmış."
-},
-{
 "ko": "뭐라고 해야 해? 튀르키예어로 그런 말 있잖아.",
 "tl": "Ne diyeceğim? Türkçede o laf var ya."
 },
 {
-"ko": "ne diyeyim = 뭐라고 할까",
+"ko": "ne diyeceğim = 뭐라고 할까",
 "tl": "Ne diyeceğim? Türkçede o laf var ya."
 },
 {
@@ -16522,10 +16298,6 @@
 "tl": "O zaman neden buradasın?"
 },
 {
-"ko": "niye = 왜",
-"tl": "O zaman neden buradasın?"
-},
-{
 "ko": "너 가면 나도 가려고.",
 "tl": "Sen gidince ben de gideyim diye."
 },
@@ -16619,10 +16391,6 @@
 "tl": "Özür dileme. Kahve iyi satılıyor, fal da servis olsun."
 },
 {
-"ko": "bedava = 공짜",
-"tl": "Özür dileme. Kahve iyi satılıyor, fal da servis olsun."
-},
-{
 "ko": "밤의 케이크 도둑"
 },
 {
@@ -16633,10 +16401,6 @@
 },
 {
 "ko": "또 케이크 한 조각이 없어요. 누가 먹는 거죠?",
-"tl": "Yine bir dilim pasta yok. Kim yiyor bunu?"
-},
-{
-"ko": "eksik = 모자라는",
 "tl": "Yine bir dilim pasta yok. Kim yiyor bunu?"
 },
 {
@@ -16657,6 +16421,10 @@
 },
 {
 "ko": "이건 오늘 거야. 밤에 먹은 건 나 아니야, 진짜.",
+"tl": "Bu bugünkü. Gece yiyen ben değilim, valla."
+},
+{
+"ko": "valla = 진짜",
 "tl": "Bu bugünkü. Gece yiyen ben değilim, valla."
 },
 {
@@ -16729,10 +16497,6 @@
 "tl": "Gidince “mail at” diyor."
 },
 {
-"ko": "yanına = 옆으로",
-"tl": "Gidince “mail at” diyor."
-},
-{
 "ko": "수고 많으십니다. 차 드릴까요, 선생님?",
 "tl": "Kolay gelsin. Çay ister misiniz hocam?"
 },
@@ -16773,7 +16537,7 @@
 "tl": "Buyurun hocam, imza alındı. Üç gün istediniz, beş gün verdi."
 },
 {
-"ko": "imzalandı = 서명됐다",
+"ko": "imza alındı = 서명됐다",
 "tl": "Buyurun hocam, imza alındı. Üç gün istediniz, beş gün verdi."
 },
 {
@@ -16946,6 +16710,10 @@
 },
 {
 "ko": "왜? 뭐 틀린 거 있어?",
+"tl": "Neden? Yanlış bir şey mi var?"
+},
+{
+"ko": "yanlış = 틀린",
 "tl": "Neden? Yanlış bir şey mi var?"
 },
 {
@@ -17318,10 +17086,6 @@
 "tl": "Arkadaşlar, gelin bakın! Dede’yi yenen biri var!"
 },
 {
-"ko": "millet = 사람들",
-"tl": "Arkadaşlar, gelin bakın! Dede’yi yenen biri var!"
-},
-{
 "ko": "왜 다들 내 주위에 있어? Zeynep, 우리 차 마시러 왔잖아!",
 "tl": "Neden herkes etrafımda? Zeynep, biz çay içmeye gelmiştik!"
 },
@@ -17391,10 +17155,6 @@
 "tl": "Neden olmasın? Ben hepsini sayıyorum, kafamda yazılı."
 },
 {
-"ko": "hesap tutmak = 셈을 해 두다",
-"tl": "Neden olmasın? Ben hepsini sayıyorum, kafamda yazılı."
-},
-{
 "ko": "우리 속담에 있어. 커피 한 잔의 정은 40년 간다.",
 "tl": "Bizde atasözü var. Bir fincan kahvenin hatırı kırk yıl."
 },
@@ -17420,10 +17180,6 @@
 },
 {
 "ko": "늦었어, 벌써 가져왔거든. 자, 마셔, 도망 못 가.",
-"tl": "Geç kaldın, çoktan getirdim. Hadi iç, kaçamazsın."
-},
-{
-"ko": "kaçış = 도망",
 "tl": "Geç kaldın, çoktan getirdim. Hadi iç, kaçamazsın."
 },
 {
@@ -17520,7 +17276,7 @@
 "tl": "Tamam, sakin ol. Yavaş söyle, unutma."
 },
 {
-"ko": "aklından çıkmasın = 까먹지 마",
+"ko": "unutma = 까먹지 마",
 "tl": "Tamam, sakin ol. Yavaş söyle, unutma."
 },
 {
@@ -17533,10 +17289,6 @@
 },
 {
 "ko": "뭐? 누가 죽었어? 얘야, 누가 죽었다고?",
-"tl": "Ne? Kim öldü? Evladım, kim öldü?"
-},
-{
-"ko": "ölmüş = 죽었다더라",
 "tl": "Ne? Kim öldü? Evladım, kim öldü?"
 },
 {
@@ -17561,10 +17313,6 @@
 },
 {
 "ko": "아무도 나한테 말을 안 해. 전화 줘라, 내가 걸어 보마.",
-"tl": "Kimse benimle konuşmuyor. Telefonu ver, ben arayayım."
-},
-{
-"ko": "arayacağım = 전화하겠다",
 "tl": "Kimse benimle konuşmuyor. Telefonu ver, ben arayayım."
 },
 {
@@ -17629,10 +17377,6 @@
 "tl": "Nasıl gidiyor? İki haftadır oradasın, saz çaldın mı?"
 },
 {
-"ko": "bir aydır = 한 달째",
-"tl": "Nasıl gidiyor? İki haftadır oradasın, saz çaldın mı?"
-},
-{
 "ko": "말도 마. 사즈는 손에 잡아 보지도 못했어, 비질만 해.",
 "tl": "Hiç sorma. Sazı elime bile almadım, sadece süpürüyorum."
 },
@@ -17677,7 +17421,7 @@
 "tl": "Süpürürken tempo tutuyorsun. İlk hafta yanlıştı, şimdi doğru."
 },
 {
-"ko": "ritim tutmak = 박자를 맞추다",
+"ko": "tempo tutmak = 박자를 맞추다",
 "tl": "Süpürürken tempo tutuyorsun. İlk hafta yanlıştı, şimdi doğru."
 },
 {
@@ -17686,10 +17430,6 @@
 },
 {
 "ko": "아니. 내일은 사즈를 들고만 있어라. 치는 건 다음 달이다.",
-"tl": "Hayır. Yarın sadece sazı tut. Çalmak gelecek ay."
-},
-{
-"ko": "seneye = 내년에",
 "tl": "Hayır. Yarın sadece sazı tut. Çalmak gelecek ay."
 },
 {
@@ -17928,6 +17668,10 @@
 },
 {
 "ko": "알겠어요. 여기 사람은 아닌 것 같은데?",
+"tl": "Tamamdır. Sen buralı değilsin galiba?"
+},
+{
+"ko": "buralı = 여기 사람",
 "tl": "Tamamdır. Sen buralı değilsin galiba?"
 },
 {
@@ -18482,10 +18226,6 @@
 "tl": "Düğünde insan çok. Zeynep görünüyor mu?"
 },
 {
-"ko": "kalabalık = 붐비는",
-"tl": "Düğünde insan çok. Zeynep görünüyor mu?"
-},
-{
 "ko": "제이넵은 됐고, 일단 먹자. 고기 진짜 맛있어.",
 "tl": "Zeynep boş ver, önce yiyelim. Et çok lezzetli."
 },
@@ -18526,7 +18266,7 @@
 "tl": "Teşekkürler. Hadi, takı zamanı, şimdi sizin sıranız."
 },
 {
-"ko": "takı = 신부에게 달아 주는 금·돈 · sıra sizde = 당신 차례",
+"ko": "takı = 신부에게 달아 주는 금·돈 · sizin sıranız = 당신 차례",
 "tl": "Teşekkürler. Hadi, takı zamanı, şimdi sizin sıranız."
 },
 {
@@ -18691,10 +18431,6 @@
 "tl": "Ee, not ne oldu? Koca biraz yardım etti mi?"
 },
 {
-"ko": "peki = 그래서",
-"tl": "Ee, not ne oldu? Koca biraz yardım etti mi?"
-},
-{
 "ko": "5점 깎였어. 우리 헤어졌어.",
 "tl": "Beş puan düştü. Ayrıldık."
 },
@@ -18724,7 +18460,7 @@
 "tl": "Bulut kim? O sarı kedi mi? Onun adı Tombik."
 },
 {
-"ko": "şu = 저",
+"ko": "o = 저",
 "tl": "Bulut kim? O sarı kedi mi? Onun adı Tombik."
 },
 {
@@ -18793,10 +18529,6 @@
 },
 {
 "ko": "내가 구해 준 줄 알았어! 「배고프겠다, 불쌍해」 그랬는데.",
-"tl": "Ben kurtardım sanıyordum! “Aç kalmış, yazık” diyordum."
-},
-{
-"ko": "zavallı = 불쌍한",
 "tl": "Ben kurtardım sanıyordum! “Aç kalmış, yazık” diyordum."
 },
 {
@@ -18869,7 +18601,7 @@
 "tl": "Valizleri topladın mı? Sana bir şey çizdim, uçakta bak."
 },
 {
-"ko": "bavul = 여행 가방 · çizmek = 그리다",
+"ko": "valiz = 여행 가방 · çizmek = 그리다",
 "tl": "Valizleri topladın mı? Sana bir şey çizdim, uçakta bak."
 },
 {
@@ -18882,10 +18614,6 @@
 },
 {
 "ko": "안 울렸어. 네가 혼자 우는 거지, 난 그냥 그렸어.",
-"tl": "Ağlamadım. Sen tek başına ağlıyorsun, ben sadece çizdim."
-},
-{
-"ko": "kendin = 네 스스로",
 "tl": "Ağlamadım. Sen tek başına ağlıyorsun, ben sadece çizdim."
 },
 {
@@ -18913,15 +18641,11 @@
 "tl": "Borç olduğu için geri gelmen lazım. Defter burada."
 },
 {
-"ko": "o yüzden = 그래서",
-"tl": "Borç olduğu için geri gelmen lazım. Defter burada."
-},
-{
 "ko": "나도 사인했어. 증인은 나야.",
 "tl": "Ben de imzaladım. Tanık benim."
 },
 {
-"ko": "imzalamak = 서명하다 · şahit = 증인",
+"ko": "imzalamak = 서명하다 · tanık = 증인",
 "tl": "Ben de imzaladım. Tanık benim."
 },
 {
@@ -19930,10 +19654,6 @@
 "tl": "Bugün sen kapıcısın. Hadi, ekmeği de ver."
 },
 {
-"ko": "sensin = 너다",
-"tl": "Bugün sen kapıcısın. Hadi, ekmeği de ver."
-},
-{
 "ko": "저기요! 옆집 개가 또 짖어요. 어떻게 좀 해 주세요!",
 "tl": "Bakar mısınız? Yan dairenin köpeği yine havlıyor. Bir şey yapın lütfen!"
 },
@@ -19963,10 +19683,6 @@
 },
 {
 "ko": "안녕하세요, 저 왔어요! 건물은 어때요? 엘리베이터는요?",
-"tl": "Merhaba, geldim! Bina nasıl? Asansör?"
-},
-{
-"ko": "ne oldu = 어떻게 됐어요",
 "tl": "Merhaba, geldim! Bina nasıl? Asansör?"
 },
 {
@@ -20047,7 +19763,7 @@
 "tl": "Ben hiçbir şey söylemedim. Ekmek burada."
 },
 {
-"ko": "bir şey demedim = 아무 말 안 했다",
+"ko": "bir şey söylemedim = 아무 말 안 했다",
 "tl": "Ben hiçbir şey söylemedim. Ekmek burada."
 },
 {
@@ -20071,15 +19787,7 @@
 "tl": "Teyze, lütfen. Neden? Beni pek tanımıyorsunuz ki."
 },
 {
-"ko": "bile = ~조차",
-"tl": "Teyze, lütfen. Neden? Beni pek tanımıyorsunuz ki."
-},
-{
 "ko": "우리 아들도 오래 타지에서 공부했단다, 얘야. 거기서 누가 걔한테도 접시를 내줬어.",
-"tl": "Bizim oğlan da uzun süre gurbette okudu evladım. Orada biri ona da tabak verdi."
-},
-{
-"ko": "yıllarca = 몇 년이나",
 "tl": "Bizim oğlan da uzun süre gurbette okudu evladım. Orada biri ona da tabak verdi."
 },
 {
@@ -20140,10 +19848,6 @@
 "tl": "Bu mahalle hiç böyle sessiz olmamıştı. Teyzem bile oyun oynamıyo."
 },
 {
-"ko": "bu kadar = 이렇게",
-"tl": "Bu mahalle hiç böyle sessiz olmamıştı. Teyzem bile oyun oynamıyo."
-},
-{
 "ko": "칸, 할 말 있어. 엄마가 전화했는데, 집에 돌아오래.",
 "tl": "Can, bi şey söyleyeceğim. Annem aradı, eve dön diyo."
 },
@@ -20168,10 +19872,6 @@
 "tl": "Hmm. Tamam. İyi olmuş, annen seni görmek istiyodur."
 },
 {
-"ko": "özlemiştir = 그리워했을 거다",
-"tl": "Hmm. Tamam. İyi olmuş, annen seni görmek istiyodur."
-},
-{
 "ko": "그게 다야? '잘됐네'라고?",
 "tl": "Bu kadar mı? 'İyi olmuş' mu diyosun?"
 },
@@ -20192,7 +19892,7 @@
 "tl": "Bilmiyorum. Birinin 'gitme' demesi lazım değil mi?"
 },
 {
-"ko": "demeli = 말해야 한다",
+"ko": "demesi lazım = 말해야 한다",
 "tl": "Bilmiyorum. Birinin 'gitme' demesi lazım değil mi?"
 },
 {
@@ -20265,11 +19965,11 @@
 "tl": "\"Evde\" demek istemişti hocam. Türkçesi daha yeni."
 },
 {
-"ko": "demek istedi = 말하려던 것",
-"tl": "\"Evde\" demek istemişti hocam. Türkçesi daha yeni."
+"ko": "네, 네! 죄송해요. 그러니까 댁이 아주 늙어서 참 좋아요.",
+"tl": "Evet, evet! Pardon. Yani eviniz çok... çok yaşlı, çok güzel."
 },
 {
-"ko": "네, 네! 죄송해요. 그러니까 댁이 아주 늙어서 참 좋아요.",
+"ko": "pardon = 죄송해요",
 "tl": "Evet, evet! Pardon. Yani eviniz çok... çok yaşlı, çok güzel."
 },
 {
@@ -21396,7 +21096,7 @@
 "tl": "İyi dinle. Sarı takım bizim taraf, onları tut. Başka bir şey söyleme."
 },
 {
-"ko": "sarılar = 노란 팀",
+"ko": "sarı takım = 노란 팀",
 "tl": "İyi dinle. Sarı takım bizim taraf, onları tut. Başka bir şey söyleme."
 },
 {
@@ -21417,6 +21117,10 @@
 },
 {
 "ko": "시작했어. 절대 소리 지르지 마, 여기 다들 엄청 진지해.",
+"tl": "Başladı. Sakın bağırma, buradakiler çok ciddi."
+},
+{
+"ko": "sakın = 절대 ~하지 마",
 "tl": "Başladı. Sakın bağırma, buradakiler çok ciddi."
 },
 {
@@ -21452,7 +21156,7 @@
 "tl": "Emre, otuz kişi bana bakıyor. Eve mi gitmem lazım şimdi?"
 },
 {
-"ko": "gitmeli miyim = 가야 해?",
+"ko": "gitmem lazım mı = 가야 해?",
 "tl": "Emre, otuz kişi bana bakıyor. Eve mi gitmem lazım şimdi?"
 },
 {
@@ -21468,10 +21172,6 @@
 "tl": "Tamam Emre, sen halledersin. Oturun, ikinci yarı başlıyor."
 },
 {
-"ko": "sen bilirsin = 네가 알아서 해",
-"tl": "Tamam Emre, sen halledersin. Oturun, ikinci yarı başlıyor."
-},
-{
 "ko": "나랑 왔고, 나랑 나간다. 그거 한 번 더 말해 줄래?",
 "tl": "Benimle geldi, benimle çıkacak. Bir daha söyler misin?"
 },
@@ -21480,7 +21180,7 @@
 "tl": "Sarı takım bizim taraf. Sen de bizim tarafsın. Otur."
 },
 {
-"ko": "bizimsin = 넌 우리 편이야",
+"ko": "bizim tarafsın = 넌 우리 편이야",
 "tl": "Sarı takım bizim taraf. Sen de bizim tarafsın. Otur."
 },
 {
@@ -21506,6 +21206,10 @@
 },
 {
 "ko": "나 말 못 하잖아. 그래서 써 왔어, 보고 읽을게.",
+"tl": "Konuşamıyorum ya. O yüzden yazdım, okuyacağım şimdi."
+},
+{
+"ko": "o yüzden = 그래서",
 "tl": "Konuşamıyorum ya. O yüzden yazdım, okuyacağım şimdi."
 },
 {
@@ -21545,15 +21249,11 @@
 "tl": "Bak bak! Martı kâğıdı kaptı. Simit sandı herhalde!"
 },
 {
-"ko": "yakalamak = 잡다 — 그 갈매기",
+"ko": "kapmak = 잡다 — 그 갈매기",
 "tl": "Bak bak! Martı kâğıdı kaptı. Simit sandı herhalde!"
 },
 {
 "ko": "갈매기한테 읽으라고 해. 나보다 잘 읽겠다.",
-"tl": "Martıya oku de. Benden iyi okur."
-},
-{
-"ko": "okusun = 읽으라고 해",
 "tl": "Martıya oku de. Benden iyi okur."
 },
 {
@@ -21658,7 +21358,7 @@
 "tl": "Hayır, annenle konuşmak için. Bir gün karşılaşırsak diye…"
 },
 {
-"ko": "tanışırsak = 만나게 되면 — 끝맺지 않는다",
+"ko": "karşılaşırsak = 만나게 되면 — 끝맺지 않는다",
 "tl": "Hayır, annenle konuşmak için. Bir gün karşılaşırsak diye…"
 },
 {
@@ -21744,6 +21444,10 @@
 },
 {
 "ko": "고양이한테도 내 이름 붙였잖아. 네 말이 맞아, 일들이 많았어.",
+"tl": "Kedinin adını bile benim adım koydun. Haklısın, çok şey oldu."
+},
+{
+"ko": "bile = ~조차",
 "tl": "Kedinin adını bile benim adım koydun. Haklısın, çok şey oldu."
 },
 {
@@ -22041,7 +21745,7 @@
 "tl": "Ya Türkçem yetmezse? Ya yanlış bir şey dersem?"
 },
 {
-"ko": "ya … ise = ~면 어떡해",
+"ko": "ya … -se = ~면 어떡해",
 "tl": "Ya Türkçem yetmezse? Ya yanlış bir şey dersem?"
 },
 {
@@ -22569,6 +22273,10 @@
 "tl": "Ne? Gece yarısı mı? Dur, açıyorum!"
 },
 {
+"ko": "gece yarısı = 한밤중",
+"tl": "Ne? Gece yarısı mı? Dur, açıyorum!"
+},
+{
 "ko": "돌무쉬 릴레이"
 },
 {
@@ -22808,11 +22516,15 @@
 "tl": "Bursa mı? Şey… evet, evet."
 },
 {
+"ko": "şey = 저, 그게",
+"tl": "Bursa mı? Şey… evet, evet."
+},
+{
 "ko": "기쁜 소식이에요, 됐어요! 월요일부터 시작이고요, 축하해요.",
 "tl": "Güzel haber, oldu! Pazartesiden itibaren başlıyor, tebrikler."
 },
 {
-"ko": "müjde = 좋은 소식",
+"ko": "güzel haber = 좋은 소식",
 "tl": "Güzel haber, oldu! Pazartesiden itibaren başlıyor, tebrikler."
 },
 {
@@ -22864,7 +22576,7 @@
 "tl": "{name} Bey/Hanım, burs evrakını imzalamadınız. Para gelmez!"
 },
 {
-"ko": "yatmak = (돈이) 들어오다",
+"ko": "gelmek = (돈이) 들어오다",
 "tl": "{name} Bey/Hanım, burs evrakını imzalamadınız. Para gelmez!"
 },
 {
@@ -22889,10 +22601,6 @@
 },
 {
 "ko": "표 한 장 더 사면 되지. 나 원래 부르사 좋아해.",
-"tl": "Bir bilet daha alsak olur. Ben zaten Bursa'yı severim."
-},
-{
-"ko": "olsun = 되지, 괜찮아",
 "tl": "Bir bilet daha alsak olur. Ben zaten Bursa'yı severim."
 },
 {
@@ -22997,7 +22705,7 @@
 "tl": "Bayramda yurt boş, kurallar da tatilde."
 },
 {
-"ko": "izinli = 휴가 중인",
+"ko": "tatilde = 휴가 중인",
 "tl": "Bayramda yurt boş, kurallar da tatilde."
 },
 {
@@ -23139,7 +22847,7 @@
 "tl": "Hiçbir şey. Türkçe kelimeler. Bazen unutuyorum."
 },
 {
-"ko": "aklımdan çıkıyor = 까먹는다",
+"ko": "unutuyorum = 까먹는다",
 "tl": "Hiçbir şey. Türkçe kelimeler. Bazen unutuyorum."
 },
 {
@@ -23160,10 +22868,6 @@
 },
 {
 "ko": "조용히 하세요. 가방은 앞으로, 휴대폰은 끄세요. 시작합니다.",
-"tl": "Sessiz olun. Çantalar öne, telefonlar kapansın. Başlıyoruz."
-},
-{
-"ko": "kapalı = 꺼진",
 "tl": "Sessiz olun. Çantalar öne, telefonlar kapansın. Başlıyoruz."
 },
 {
@@ -23196,10 +22900,6 @@
 },
 {
 "ko": "교수님, 와 주세요! 열 명이 더 컨닝했어요!",
-"tl": "Hocam, gelin! On kişi daha kopya çekmiş!"
-},
-{
-"ko": "otuz kişiden = 서른 명 중",
 "tl": "Hocam, gelin! On kişi daha kopya çekmiş!"
 },
 {
@@ -23642,6 +23342,10 @@
 "tl": "Kuzen aradı, sizi görmüş. Ama arabalar arasından geçemiyor, yürüyerek geliyor!"
 },
 {
+"ko": "yürüyerek = 걸어서",
+"tl": "Kuzen aradı, sizi görmüş. Ama arabalar arasından geçemiyor, yürüyerek geliyor!"
+},
+{
 "ko": "걸어서요?! 다리 위를요? 말도 안 돼, 어디 있어요?",
 "tl": "Yürüyerek mi?! Köprünün üstünde mi? Yok artık, nerede?"
 },
@@ -23695,10 +23399,6 @@
 "tl": "Beş yüz yazıyordu ya üstünde hani? Görelim."
 },
 {
-"ko": "hadi bakalım = 어디 한번 해 봐",
-"tl": "Beş yüz yazıyordu ya üstünde hani? Görelim."
-},
-{
 "ko": "어서 오세요! 수제 세트예요, 손님만 특별히 삼천.",
 "tl": "Hoş geldiniz! El yapımı set, size özel üç bin."
 },
@@ -23712,10 +23412,6 @@
 },
 {
 "ko": "잠깐! 어디 가세요? 오세요, 앉아서 차 한잔해요.",
-"tl": "Durun! Nereye böyle? Gelin oturun, çay için."
-},
-{
-"ko": "içelim = 마십시다",
 "tl": "Durun! Nereye böyle? Gelin oturun, çay için."
 },
 {
@@ -23767,7 +23463,7 @@
 "tl": "Sizinki bin lira, söz. Yarın gelin, beraber satarız!"
 },
 {
-"ko": "birlikte satarız = 같이 팔자",
+"ko": "beraber satarız = 같이 팔자",
 "tl": "Sizinki bin lira, söz. Yarın gelin, beraber satarız!"
 },
 {
@@ -23788,7 +23484,7 @@
 "tl": "Yol harika! Bak, dağ, ağaç, her yer yemyeşil."
 },
 {
-"ko": "yeşil = 초록",
+"ko": "yemyeşil = 초록",
 "tl": "Yol harika! Bak, dağ, ağaç, her yer yemyeşil."
 },
 {
@@ -23884,10 +23580,6 @@
 "tl": "Bilet yoksa yenisini alırsınız. Kural bu, kusura bakmayın."
 },
 {
-"ko": "almanız lazım = 사셔야 합니다",
-"tl": "Bilet yoksa yenisini alırsınız. Kural bu, kusura bakmayın."
-},
-{
 "ko": "제가 내리면 양은요? 쟤도 표 없잖아요!",
 "tl": "Ben inersem kuzu ne olacak? Onun da bileti yok!"
 },
@@ -23934,10 +23626,6 @@
 },
 {
 "ko": "호랑이?! 세상에! 배에 호랑이가 있어?!",
-"tl": "Kaplan mı?! Allah allah! Gemide kaplan mı var?!"
-},
-{
-"ko": "tekne = 배",
 "tl": "Kaplan mı?! Allah allah! Gemide kaplan mı var?!"
 },
 {
@@ -24070,7 +23758,7 @@
 "tl": "Dün «taş taştır» demiştin. Üşüyorsun, gel, montumu giy."
 },
 {
-"ko": "üşümek = 춥다 · ceket = 재킷",
+"ko": "üşümek = 춥다 · mont = 재킷",
 "tl": "Dün «taş taştır» demiştin. Üşüyorsun, gel, montumu giy."
 },
 {
@@ -24106,10 +23794,6 @@
 "tl": "Şşt. Sabah kalkamadığımı biliyorsun. Niye kalktığımı düşün."
 },
 {
-"ko": "bir düşün = 한번 생각해 봐",
-"tl": "Şşt. Sabah kalkamadığımı biliyorsun. Niye kalktığımı düşün."
-},
-{
 "ko": "생각해 봤어. 알 것 같아. 근데 한 번 더 말해 줄래?",
 "tl": "Düşündüm. Sanırım anladım. Bir daha söyler misin?"
 },
@@ -24135,7 +23819,7 @@
 "tl": "Nemrut'ta söylediğini konuşacak mıyız, yoksa unuttun mu?"
 },
 {
-"ko": "söylediğin şey = 네가 한 말",
+"ko": "söylediğin = 네가 한 말",
 "tl": "Nemrut'ta söylediğini konuşacak mıyız, yoksa unuttun mu?"
 },
 {
@@ -24155,7 +23839,7 @@
 "tl": "Bir saat mi? Çok zaman var. Su mu alalım, simit mi?"
 },
 {
-"ko": "vakit = 시간",
+"ko": "zaman = 시간",
 "tl": "Bir saat mi? Çok zaman var. Su mu alalım, simit mi?"
 },
 {
@@ -24163,7 +23847,7 @@
 "tl": "Simit istemiyorum, senin sözünü istiyorum. Bir kere ciddi ol."
 },
 {
-"ko": "bir kez olsun = 한 번만이라도",
+"ko": "bir kere = 한 번만이라도",
 "tl": "Simit istemiyorum, senin sözünü istiyorum. Bir kere ciddi ol."
 },
 {
@@ -24180,10 +23864,6 @@
 },
 {
 "ko": "보고 있어, 다 읽었어. 봐, 저기 고양이가 너 쳐다봐.",
-"tl": "Okuyorum, hepsini okudum. Bak, şu kedi sana bakıyor."
-},
-{
-"ko": "oradaki = 저기 있는",
 "tl": "Okuyorum, hepsini okudum. Bak, şu kedi sana bakıyor."
 },
 {
@@ -24211,7 +23891,7 @@
 "tl": "Kedi yok! Etrafta tek kedi yok, baştan beri yoktu!"
 },
 {
-"ko": "başından beri = 처음부터",
+"ko": "baştan beri = 처음부터",
 "tl": "Kedi yok! Etrafta tek kedi yok, baştan beri yoktu!"
 },
 {
@@ -24243,7 +23923,7 @@
 "tl": "Zaten aldım. Bak, kedi."
 },
 {
-"ko": "bile = 벌써",
+"ko": "zaten = 벌써",
 "tl": "Zaten aldım. Bak, kedi."
 },
 {
@@ -24880,7 +24560,7 @@
 "tl": "Yarın istemem abi. Şirketten çıkıyorum çünkü."
 },
 {
-"ko": "işten ayrılmak = 퇴사하다 — A 는 「일찍 나간다」 는 뜻",
+"ko": "şirketten çıkmak = 퇴사하다 — A 는 「일찍 나간다」 는 뜻",
 "tl": "Yarın istemem abi. Şirketten çıkıyorum çünkü."
 },
 {
@@ -24900,7 +24580,7 @@
 "tl": "Evet çıkıyorum. Niye ki?"
 },
 {
-"ko": "ne oldu ki = 왜, 뭔 일 있어?",
+"ko": "niye ki = 왜, 뭔 일 있어?",
 "tl": "Evet çıkıyorum. Niye ki?"
 },
 {
@@ -24908,11 +24588,15 @@
 "tl": "\"Niye\" mi? İki yıl yan yana çalıştık biz."
 },
 {
+"ko": "yan yana = 같이",
+"tl": "\"Niye\" mi? İki yıl yan yana çalıştık biz."
+},
+{
 "ko": "퇴사 서류 오늘 주실 수 있어요?",
 "tl": "İstifa formunu bugün verebilir misiniz?"
 },
 {
-"ko": "dilekçe = 신청서",
+"ko": "form = 신청서",
 "tl": "İstifa formunu bugün verebilir misiniz?"
 },
 {
@@ -24940,7 +24624,7 @@
 "tl": "Peki, yüzde 30. Son teklifim bu."
 },
 {
-"ko": "son fiyat = 마지막 가격",
+"ko": "son teklif = 마지막 가격",
 "tl": "Peki, yüzde 30. Son teklifim bu."
 },
 {
@@ -24973,7 +24657,7 @@
 "tl": "Müşteri yarın imzalıyor. Bu akşamı bozma."
 },
 {
-"ko": "imza atmak = 서명하다",
+"ko": "imzalamak = 서명하다",
 "tl": "Müşteri yarın imzalıyor. Bu akşamı bozma."
 },
 {
@@ -24981,7 +24665,7 @@
 "tl": "Merak etme. Üç cümle ezberledim, hepsi çok nazik."
 },
 {
-"ko": "kibar = 공손한",
+"ko": "nazik = 공손한",
 "tl": "Merak etme. Üç cümle ezberledim, hepsi çok nazik."
 },
 {
@@ -25017,7 +24701,7 @@
 "tl": "Şimdi söyle. Hemen, tam şimdi."
 },
 {
-"ko": "tam zamanı = 딱 지금",
+"ko": "tam şimdi = 딱 지금",
 "tl": "Şimdi söyle. Hemen, tam şimdi."
 },
 {
@@ -25126,7 +24810,7 @@
 "tl": "Kolay mı? Ne diyeyim o zaman?"
 },
 {
-"ko": "ne söyleyeyim = 뭐라고 말할까",
+"ko": "ne diyeyim = 뭐라고 말할까",
 "tl": "Kolay mı? Ne diyeyim o zaman?"
 },
 {
@@ -25170,10 +24854,6 @@
 "tl": "Emre… kal deseydim? Yani…"
 },
 {
-"ko": "istersem = 내가 원하면",
-"tl": "Emre… kal deseydim? Yani…"
-},
-{
 "ko": "금요일에 묻지 마. 오늘 물어.",
 "tl": "Cuma sorma. Bugün sor."
 },
@@ -25195,7 +24875,7 @@
 "tl": "Bugün yine iki saat geç kaldın. Müdür hiçbir şey demiyor."
 },
 {
-"ko": "geç gelmek = 늦게 오다",
+"ko": "geç kalmak = 늦게 오다",
 "tl": "Bugün yine iki saat geç kaldın. Müdür hiçbir şey demiyor."
 },
 {
@@ -25215,7 +24895,7 @@
 "tl": "Yorgundum. Sabahtan pasta yemiştim."
 },
 {
-"ko": "sabahtan beri = 아침부터",
+"ko": "sabahtan = 아침부터",
 "tl": "Yorgundum. Sabahtan pasta yemiştim."
 },
 {
@@ -25239,7 +24919,7 @@
 "tl": "Can, şaka yapma. Sende bir şey var. Söyle."
 },
 {
-"ko": "dalga geçme = 놀리지 마",
+"ko": "şaka yapma = 놀리지 마",
 "tl": "Can, şaka yapma. Sende bir şey var. Söyle."
 },
 {
@@ -25360,11 +25040,15 @@
 "tl": "Kırk bin mi? Hayır, hayır. Otuz bin, son fiyat!"
 },
 {
+"ko": "son fiyat = 마지막 가격",
+"tl": "Kırk bin mi? Hayır, hayır. Otuz bin, son fiyat!"
+},
+{
 "ko": "우리 가격을 네가 깎고 있어! 그만 좀 해!",
 "tl": "Kendi fiyatımızı sen düşürüyorsun! Dur artık!"
 },
 {
-"ko": "fiyat kırmak = 값을 깎다",
+"ko": "fiyat düşürmek = 값을 깎다",
 "tl": "Kendi fiyatımızı sen düşürüyorsun! Dur artık!"
 },
 {
@@ -25392,15 +25076,11 @@
 "tl": "Müdürüm, sormayın. Elli bin otuz bin oldu."
 },
 {
-"ko": "hiç sormayın = 묻지도 마세요",
+"ko": "sormayın = 묻지도 마세요",
 "tl": "Müdürüm, sormayın. Elli bin otuz bin oldu."
 },
 {
 "ko": "3만이요?! 누가 그랬어요?!",
-"tl": "Otuz bin mi?! Kim söyledi bunu?!"
-},
-{
-"ko": "kim yaptı = 누가 했어요",
 "tl": "Otuz bin mi?! Kim söyledi bunu?!"
 },
 {
@@ -25493,15 +25173,11 @@
 "tl": "Müdürüm, kusura bakmayın ama… çıkmak istiyorum."
 },
 {
-"ko": "izninizle = 실례지만",
+"ko": "kusura bakmayın = 실례지만",
 "tl": "Müdürüm, kusura bakmayın ama… çıkmak istiyorum."
 },
 {
 "ko": "먼저 결정부터요. 새 프로젝트 누가 맡을까요? 아저씨 생각은요?",
-"tl": "Önce karar. Yeni projeyi kim alacak? Amcanın fikri ne?"
-},
-{
-"ko": "ne dersin = 어떻게 생각해?",
 "tl": "Önce karar. Yeni projeyi kim alacak? Amcanın fikri ne?"
 },
 {
@@ -25525,7 +25201,7 @@
 "tl": "Ne?! Kapı açılmadan yeni proje bana mı düştü?!"
 },
 {
-"ko": "bana kaldı = 나한테 떨어졌다",
+"ko": "bana düştü = 나한테 떨어졌다",
 "tl": "Ne?! Kapı açılmadan yeni proje bana mı düştü?!"
 },
 {
@@ -25533,7 +25209,7 @@
 "tl": "Açıldı. Kolay gelsin hocam."
 },
 {
-"ko": "hayırlı olsun = 잘되길",
+"ko": "kolay gelsin = 잘되길",
 "tl": "Açıldı. Kolay gelsin hocam."
 },
 {
@@ -25541,7 +25217,7 @@
 "tl": "Toplantı bitti. Çay {name} hocamın."
 },
 {
-"ko": "çaylar … hocamdan = 차는 ~가 쏜다",
+"ko": "çay … hocamın = 차는 ~가 쏜다",
 "tl": "Toplantı bitti. Çay {name} hocamın."
 },
 {

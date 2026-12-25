@@ -100,7 +100,7 @@
    "tl": "{name}, 10 lira!",
    "rd": "{name}, 10 리라!",
    "ko": "{name} 님, 10리라!",
-   "note": "on lira = 10리라",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "shout"

@@ -130,7 +130,7 @@
    "tl": "Bugün sen kapıcısın. Hadi, ekmeği de ver.",
    "rd": "부귄 센 카프즈슨. 하디, 엑메이 데 베르.",
    "ko": "오늘은 네가 관리인이지. 자, 빵도 줘.",
-   "note": "sensin = 너다",
+   "note": "",
    "tags": [
     "expr:hadi"
    ],
@@ -207,7 +207,7 @@
    "tl": "Merhaba, geldim! Bina nasıl? Asansör?",
    "rd": "메르하바, 겔딤! 비나 나슬? 아산쇠르?",
    "ko": "안녕하세요, 저 왔어요! 건물은 어때요? 엘리베이터는요?",
-   "note": "ne oldu = 어떻게 됐어요",
+   "note": "",
    "tags": [
     "expr:ne oldu",
     "expr:merhaba",

@@ -62,7 +62,7 @@
    "tl": "Güzel haber, oldu! Pazartesiden itibaren başlıyor, tebrikler.",
    "rd": "귀젤 하베르, 올두! 파자르테시덴 이티바렌 바실르요르, 테브리클레르.",
    "ko": "기쁜 소식이에요, 됐어요! 월요일부터 시작이고요, 축하해요.",
-   "note": "müjde = 좋은 소식",
+   "note": "güzel haber = 좋은 소식",
    "tags": [
     "expr:olsun"
    ],
@@ -146,7 +146,7 @@
    "tl": "{name} Bey/Hanım, burs evrakını imzalamadınız. Para gelmez!",
    "rd": "{name} 베이하늠, 부르스 에브라크느 임잘라마드느즈. 파라 겔메즈!",
    "ko": "{name} 씨, 장학금 서류 서명 안 하셨어요. 돈 안 들어와요!",
-   "note": "yatmak = (돈이) 들어오다",
+   "note": "gelmek = (돈이) 들어오다",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -157,7 +157,7 @@
    "tl": "Burs mu? Ne bursu? Ben Bursa'ya gidiyorum!",
    "rd": "부르스 무? 네 부르수? 벤 부르사야 기디요룸!",
    "ko": "장학금이요? 무슨 장학금이요? 저 부르사 가는데요!",
-   "note": "hangi = 어느",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -203,7 +203,7 @@
    "tl": "Bir bilet daha alsak olur. Ben zaten Bursa'yı severim.",
    "rd": "비르 빌렛 다하 알삭 올루르. 벤 자텐 부르사이으 세베림.",
    "ko": "표 한 장 더 사면 되지. 나 원래 부르사 좋아해.",
-   "note": "olsun = 되지, 괜찮아",
+   "note": "",
    "tags": [
     "simkung"
    ],

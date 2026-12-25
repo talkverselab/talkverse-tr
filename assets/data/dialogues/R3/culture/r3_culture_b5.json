@@ -149,7 +149,7 @@
    "tl": "Tamam, sakin ol. Yavaş söyle, unutma.",
    "rd": "타맘, 사킨 올. 야바시 쇠일레, 우누트마.",
    "ko": "자, 진정해. 천천히 말해, 까먹지 말고.",
-   "note": "aklından çıkmasın = 까먹지 마",
+   "note": "unutma = 까먹지 마",
    "tags": [
     "expr:hadi"
    ],
@@ -176,7 +176,7 @@
    "tl": "Ne? Kim öldü? Evladım, kim öldü?",
    "rd": "네? 킴 욀뒤? 에블라듬, 킴 욀뒤?",
    "ko": "뭐? 누가 죽었어? 얘야, 누가 죽었다고?",
-   "note": "ölmüş = 죽었다더라",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -245,7 +245,7 @@
    "tl": "Kimse benimle konuşmuyor. Telefonu ver, ben arayayım.",
    "rd": "킴세 베님레 코누시무요르. 텔레포누 베르, 벤 아라야이음.",
    "ko": "아무도 나한테 말을 안 해. 전화 줘라, 내가 걸어 보마.",
-   "note": "arayacağım = 전화하겠다",
+   "note": "",
    "tags": [],
    "new": [],
    "segs": [

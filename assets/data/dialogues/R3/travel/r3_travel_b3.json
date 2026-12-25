@@ -45,7 +45,7 @@
    "tl": "Yol harika! Bak, dağ, ağaç, her yer yemyeşil.",
    "rd": "욜 하리카! 박, 다, 아아치, 헤르 예르 옘예실.",
    "ko": "길 진짜 좋다! 봐, 산, 나무, 온통 초록이야.",
-   "note": "yeşil = 초록",
+   "note": "yemyeşil = 초록",
    "tags": [
     "expr:ya",
     "expr:bak"
@@ -225,7 +225,7 @@
    "tl": "Bilet yoksa yenisini alırsınız. Kural bu, kusura bakmayın.",
    "rd": "빌렛 욕사 예니시니 알르르스느즈. 쿠랄 부, 쿠수라 박마이은.",
    "ko": "표가 없으면 새로 사셔야 합니다. 규정입니다, 죄송합니다.",
-   "note": "almanız lazım = 사셔야 합니다",
+   "note": "",
    "tags": [
     "expr:kusura bakmayın"
    ],

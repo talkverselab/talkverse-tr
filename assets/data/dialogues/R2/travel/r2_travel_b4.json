@@ -83,7 +83,7 @@
    "tl": "İyi. Boş bırak.",
    "rd": "이이. 보시 브락.",
    "ko": "잘됐네. 비워 둬.",
-   "note": "kalsın = 그대로 둬",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -132,7 +132,7 @@
    "tl": "Gerçekten güzel. Keşke bu gemi durmasa.",
    "rd": "게르첵텐 귀젤. 케시케 부 게미 두르마사.",
    "ko": "진짜 예쁘다. 이 배가 안 멈췄으면.",
-   "note": "keşke = ~라면 좋을 텐데 · vapur = 여객선",
+   "note": "keşke = ~라면 좋을 텐데",
    "tags": [
     "expr:çok güzel",
     "form:keşke -se"

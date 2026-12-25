@@ -100,7 +100,7 @@
    "tl": "Fincan bunu nasıl biliyor?",
    "rd": "핀잔 부누 나슬 빌리요르?",
    "ko": "잔이 그걸 어떻게 알아요?",
-   "note": "nereden = 어디서",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -146,7 +146,7 @@
    "tl": "Kafede çalışıyor. Yemek yemeyi de çok seviyor.",
    "rd": "카페데 찰르시요르. 예멕 예메이 데 촉 세비요르.",
    "ko": "카페에서 일해. 먹는 것도 아주 좋아하고.",
-   "note": "sever = 좋아한다",
+   "note": "seviyor = 좋아한다",
    "tags": [],
    "new": [],
    "emotion": "teasing"

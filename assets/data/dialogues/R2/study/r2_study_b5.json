@@ -51,7 +51,7 @@
    "tl": "Sunum mu? Bugün sunum yok.",
    "rd": "수눔 무? 부귄 수눔 욕.",
    "ko": "발표요? 오늘은 발표가 없는데요.",
-   "note": "yok ki = 없는데",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -77,7 +77,7 @@
    "tl": "Hangi liste? Adınız ne, bakalım.",
    "rd": "한기 리스테? 아드느즈 네, 바칼름.",
    "ko": "무슨 명단이요? 이름이 뭐예요, 어디 봅시다.",
-   "note": "bakayım = 어디 봅시다",
+   "note": "bakalım = 어디 봅시다",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -137,7 +137,7 @@
    "tl": "Dersteyim! 102 değil mi?",
    "rd": "데르스테임! 102 데일 미?",
    "ko": "강의실이야! 102호 맞지?",
-   "note": "sınıf = 강의실",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "flustered"
@@ -148,7 +148,7 @@
    "tl": "102 mi? Biz 201'deyiz!",
    "rd": "102 미? 비즈 201데이즈!",
    "ko": "102? 우리 201호에 있어!",
-   "note": "iki yüz bir = 201",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi"

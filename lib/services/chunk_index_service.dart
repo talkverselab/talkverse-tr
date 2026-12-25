@@ -111,8 +111,7 @@ class ChunkIndexService {
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
     final nq = _norm(q);
-    if (nq.isEmpty) return const [];
-    final keys = _index.keys.where((k) => k.contains(nq)).toList()
+    final keys = (nq.isEmpty ? const <String>[] : _index.keys.where((k) => k.contains(nq))).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
         final eb = b == nq ? 0 : (b.startsWith(nq) ? 1 : 2);
@@ -120,9 +119,26 @@ class ChunkIndexService {
         final c = _index[b]!.length.compareTo(_index[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
+    final byMeaning = _byMeaning(q);
     return [
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+      if (byMeaning.isNotEmpty) ChunkHit(q, byMeaning),
     ];
+  }
+
+  List<String> _shown = const []; // [_all] 과 같은 차례, 화면 언어로 옮긴 뜻(소문자)
+  Object? _shownFor;
+
+  /// 화면에 보이는 뜻(고른 화면 언어)에서도 찾는다 — 터키어 청크 뒤에 한 묶음으로 붙인다(uk 12-26).
+  List<IndexedSentence> _byMeaning(String q) {
+    if (UiLang.code == 'ko' || RegExp(r'^[A-Za-z]$').hasMatch(q)) return const [];
+    final at = (UiLang.code, UiLang.contentRev.value, _all.length);
+    if (_shownFor != at) {
+      _shown = [for (final s in _all) UiLang.tr(s.ko).toLowerCase()];
+      _shownFor = at;
+    }
+    final lq = q.toLowerCase();
+    return [for (var i = 0; i < _all.length; i++) if (_shown[i].contains(lq)) _all[i]];
   }
 }

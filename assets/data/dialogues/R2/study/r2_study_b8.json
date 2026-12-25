@@ -33,7 +33,7 @@
    "tl": "Zeynep, notlarını ödünç verebilir misin?",
    "rd": "제이넵, 노틀라르느 외뒨치 베레빌리르 미신?",
    "ko": "Zeynep, 필기 좀 빌려줄래?",
-   "note": "verir misin = 줄래?",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "polite"
@@ -164,7 +164,7 @@
    "tl": "Ne?! Duydun mu?!",
    "rd": "네?! 두이둔 무?!",
    "ko": "뭐?! 들렸어?!",
-   "note": "duyuyor muydun = 듣고 있었어?",
+   "note": "",
    "tags": [
     "form:-iyor_muydun"
    ],

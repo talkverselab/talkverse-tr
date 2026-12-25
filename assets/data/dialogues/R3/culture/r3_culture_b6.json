@@ -92,7 +92,7 @@
    "tl": "Nasıl gidiyor? İki haftadır oradasın, saz çaldın mı?",
    "rd": "나슬 기디요르? 이키 하프타드르 오라다슨, 사즈 찰든 므?",
    "ko": "어떻게 돼 가? 2주째 거기 있는데, 사즈 쳐 봤어?",
-   "note": "bir aydır = 한 달째",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "teasing"
@@ -154,7 +154,7 @@
    "tl": "Usta, ben para ödüyorum! Üç haftadır süpürüyorum, bana bakmıyorsunuz bile!",
    "rd": "우스타, 벤 파라 외뒤요룸! 위치 하프타드르 쉬퓌뤼요룸, 바나 박므요르수누즈 빌레!",
    "ko": "스승님, 저 돈 내고 있어요! 3주째 쓸고 있는데, 저를 보시지도 않잖아요!",
-   "note": "üç aydır = 석 달째",
+   "note": "",
    "tags": [],
    "new": [],
    "segs": [
@@ -174,7 +174,7 @@
    "tl": "Bakmıyorum, doğru. Ama dinliyorum.",
    "rd": "박므요룸, 도루. 아마 딘리요룸.",
    "ko": "안 본다, 맞아. 하지만 듣고 있다.",
-   "note": "duymak = 듣다",
+   "note": "dinlemek = 듣다",
    "tags": [],
    "new": [],
    "segs": [
@@ -205,7 +205,7 @@
    "tl": "Süpürürken tempo tutuyorsun. İlk hafta yanlıştı, şimdi doğru.",
    "rd": "쉬퓌뤼르켄 템포 투투요르순. 일크 하프타 얀르시트, 심디 도루.",
    "ko": "너 비질할 때 박자를 타더라. 첫 주엔 틀렸는데, 이젠 맞아.",
-   "note": "ritim tutmak = 박자를 맞추다",
+   "note": "tempo tutmak = 박자를 맞추다",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -230,7 +230,7 @@
    "tl": "Hayır. Yarın sadece sazı tut. Çalmak gelecek ay.",
    "rd": "하이으르. 야른 사데제 사즈 툿. 찰막 겔레젝 아이.",
    "ko": "아니. 내일은 사즈를 들고만 있어라. 치는 건 다음 달이다.",
-   "note": "seneye = 내년에",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "stiff"

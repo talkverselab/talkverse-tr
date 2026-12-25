@@ -110,7 +110,7 @@
    "tl": "Çok! Asla bırakma.",
    "rd": "촉! 아슬라 브락마.",
    "ko": "엄청! 절대 놓지 마.",
-   "note": "hiç = 절대",
+   "note": "asla = 절대",
    "tags": [],
    "new": [],
    "segs": [
@@ -143,7 +143,7 @@
    "tl": "Ya… aslında kaygan değil.",
    "rd": "야… 아슬른다 카이간 데일.",
    "ko": "응… 사실 안 미끄러워.",
-   "note": "zaten = 사실, 어차피 — 들켰다",
+   "note": "aslında = 사실, 어차피 — 들켰다",
    "tags": [
     "simkung"
    ],

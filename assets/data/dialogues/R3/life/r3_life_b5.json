@@ -123,7 +123,7 @@
    "tl": "Bu mahalle hiç böyle sessiz olmamıştı. Teyzem bile oyun oynamıyo.",
    "rd": "부 마할레 히치 뵈일레 세시즈 올마므시트. 테이젬 빌레 오윤 오이나므요.",
    "ko": "이 동네 이렇게 조용한 적 처음이야. 이모도 게임 안 하고.",
-   "note": "bu kadar = 이렇게",
+   "note": "böyle = 이렇게",
    "tags": [
     "expr:olmaz",
     "callback:r2_life_b8"
@@ -185,7 +185,7 @@
    "tl": "Hmm. Tamam. İyi olmuş, annen seni görmek istiyodur.",
    "rd": "흐므므. 타맘. 이이 올무시, 안넨 세니 괴르멕 이스티요두르.",
    "ko": "응. 그래. 잘됐네, 엄마가 보고 싶어 하시겠다.",
-   "note": "özlemiştir = 그리워했을 거다",
+   "note": "",
    "tags": [
     "expr:tamam",
     "expr:olur",
@@ -235,7 +235,7 @@
    "tl": "Bilmiyorum. Birinin 'gitme' demesi lazım değil mi?",
    "rd": "빌미요룸. 비리닌 기트메 데메시 라즘 데일 미?",
    "ko": "몰라. 누군가는 '가지 마'라고 해야 하는 거 아닐까.",
-   "note": "demeli = 말해야 한다",
+   "note": "demesi lazım = 말해야 한다",
    "tags": [
     "expr:bilmem"
    ],

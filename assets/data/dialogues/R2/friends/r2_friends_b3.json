@@ -67,7 +67,7 @@
    "tl": "Duştayken su kesildi. Gözlerim yanıyor!",
    "rd": "두시타이켄 수 케실디. 괴즐레림 야느요르!",
    "ko": "샤워 중이었는데 물이 끊겼어. 눈 따가워!",
-   "note": "sular kesildi = 물이 끊겼다",
+   "note": "su kesildi = 물이 끊겼다",
    "tags": [],
    "new": [],
    "emotion": "flustered"
@@ -91,7 +91,7 @@
    "tl": "Evet. Üst kat da kapıyı açmadı.",
    "rd": "에벳. 위스트 캇 다 카프이으 아치마드.",
    "ko": "응. 윗집도 문을 안 열어 줬어.",
-   "note": "üst komşu = 윗집",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "annoyed"

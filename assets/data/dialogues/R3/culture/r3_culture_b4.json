@@ -64,7 +64,7 @@
    "tl": "Neden olmasın? Ben hepsini sayıyorum, kafamda yazılı.",
    "rd": "네덴 올마슨? 벤 헵시니 사이으요룸, 카팜다 야즐르.",
    "ko": "왜 없어? 나 다 계산해 둬, 머릿속에 전부 적혀 있어.",
-   "note": "hesap tutmak = 셈을 해 두다",
+   "note": "",
    "tags": [
     "expr:olmaz",
     "expr:şey"
@@ -131,7 +131,7 @@
    "tl": "Geç kaldın, çoktan getirdim. Hadi iç, kaçamazsın.",
    "rd": "게치 칼든, 촉탄 게티르딤. 하디 이치, 카차마즈슨.",
    "ko": "늦었어, 벌써 가져왔거든. 자, 마셔, 도망 못 가.",
-   "note": "kaçış = 도망",
+   "note": "",
    "tags": [
     "expr:yok"
    ],

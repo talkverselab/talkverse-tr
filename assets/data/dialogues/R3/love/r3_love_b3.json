@@ -66,7 +66,7 @@
    "tl": "İyi dinle. Sarı takım bizim taraf, onları tut. Başka bir şey söyleme.",
    "rd": "이이 딘레. 사르 타큼 비짐 타라프, 온라르 툿. 바시카 비르 셰이 쇠일레메.",
    "ko": "내 말 잘 들어. 노란 팀이 우리 편이야, 걔네 응원해. 딴말은 하지 마.",
-   "note": "sarılar = 노란 팀",
+   "note": "sarı takım = 노란 팀",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -181,7 +181,7 @@
    "tl": "Emre, otuz kişi bana bakıyor. Eve mi gitmem lazım şimdi?",
    "rd": "엠레, 오투즈 키시 바나 바크요르. 에베 미 기트멤 라즘 심디?",
    "ko": "Emre, 서른 명이 날 보고 있어. 나 지금 집에 가야 해?",
-   "note": "gitmeli miyim = 가야 해?",
+   "note": "gitmem lazım mı = 가야 해?",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -206,7 +206,7 @@
    "tl": "Tamam Emre, sen halledersin. Oturun, ikinci yarı başlıyor.",
    "rd": "타맘 엠레, 센 할레데르신. 오투룬, 이킨지 야르 바실르요르.",
    "ko": "알았다 Emre, 네가 알아서 해. 자 앉아, 후반 시작한다.",
-   "note": "sen bilirsin = 네가 알아서 해",
+   "note": "",
    "tags": [
     "expr:hadi"
    ],
@@ -230,7 +230,7 @@
    "tl": "Sarı takım bizim taraf. Sen de bizim tarafsın. Otur.",
    "rd": "사르 타큼 비짐 타라프. 센 데 비짐 타라프슨. 오투르.",
    "ko": "노란 팀은 우리 편. 너도 우리 편. 앉아.",
-   "note": "bizimsin = 넌 우리 편이야",
+   "note": "bizim tarafsın = 넌 우리 편이야",
    "tags": [],
    "new": [],
    "segs": [

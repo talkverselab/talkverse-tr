@@ -162,7 +162,7 @@
    "tl": "Kendi fiyatımızı sen düşürüyorsun! Dur artık!",
    "rd": "켄디 피야트므즈 센 뒤쉬뤼요르순! 두르 아르특!",
    "ko": "우리 가격을 네가 깎고 있어! 그만 좀 해!",
-   "note": "fiyat kırmak = 값을 깎다",
+   "note": "fiyat düşürmek = 값을 깎다",
    "tags": [],
    "new": [],
    "emotion": "shout"
@@ -223,7 +223,7 @@
    "tl": "Müdürüm, sormayın. Elli bin otuz bin oldu.",
    "rd": "뮈뒤륌, 소르마이은. 엘리 빈 오투즈 빈 올두.",
    "ko": "부장님, 묻지도 마세요. 5만이 3만 됐습니다.",
-   "note": "hiç sormayın = 묻지도 마세요",
+   "note": "sormayın = 묻지도 마세요",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -234,7 +234,7 @@
    "tl": "Otuz bin mi?! Kim söyledi bunu?!",
    "rd": "오투즈 빈 미?! 킴 쇠일레디 부누?!",
    "ko": "3만이요?! 누가 그랬어요?!",
-   "note": "kim yaptı = 누가 했어요",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "shout"

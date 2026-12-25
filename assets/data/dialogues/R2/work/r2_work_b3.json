@@ -63,7 +63,7 @@
    "tl": "Başka? Kimse yok mu?",
    "rd": "바시카? 킴세 욕 무?",
    "ko": "다른 건요? 아무도 없어요?",
-   "note": "hiç kimse = 아무도",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "stiff"
@@ -109,7 +109,7 @@
    "tl": "Müdürüm, müşterilere indirim mesajı atalım.",
    "rd": "뮈뒤륌, 뮈시테릴레레 인디림 메사즈 아탈름.",
    "ko": "부장님, 고객들한테 할인 문자를 보내시죠.",
-   "note": "gönderelim = 보내죠",
+   "note": "atalım = 보내죠",
    "tags": [],
    "new": [],
    "emotion": "polite"

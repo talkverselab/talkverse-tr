@@ -66,7 +66,7 @@
    "tl": "Size özel bin lira.",
    "rd": "시제 외젤 빈 리라.",
    "ko": "손님한테만 천 리라.",
-   "note": "sizin için = 손님을 위해",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -119,7 +119,7 @@
    "tl": "Mükemmel... Ama burada 500 yazıyor.",
    "rd": "뮈켐멜... 아마 부라다 500 야즈요르.",
    "ko": "완벽하네… 근데 여기 500이라고 써 있어.",
-   "note": "üstünde … yazıyor = 위에 …라고 써 있다",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "teasing"
@@ -130,7 +130,7 @@
    "tl": "O eski fiyat. Çay içer misiniz?",
    "rd": "오 에스키 피얏. 차이 이체르 미시니즈?",
    "ko": "그건 옛날 가격이고요. 차 한잔 하실래요?",
-   "note": "çok güzel = 정말 좋아요",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "polite"

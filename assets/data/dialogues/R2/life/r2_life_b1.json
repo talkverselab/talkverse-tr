@@ -187,7 +187,7 @@
    "tl": "Tebrikler. Burası binanın yeni salonu.",
    "rd": "테브리클레르. 부라스 비나는 예니 살로누.",
    "ko": "축하합니다. 여기가 건물의 새 거실이에요.",
-   "note": "hayırlı olsun = 잘됐네요, 축하해요",
+   "note": "tebrikler = 잘됐네요, 축하해요",
    "tags": [
     "expr:olsun"
    ],

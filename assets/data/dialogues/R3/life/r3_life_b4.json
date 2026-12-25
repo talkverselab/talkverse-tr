@@ -152,7 +152,7 @@
    "tl": "Ben hiçbir şey söylemedim. Ekmek burada.",
    "rd": "벤 히치비르 셰이 쇠일레메딤. 엑멕 부라다.",
    "ko": "전 아무 말도 안 했어요. 빵 여기요.",
-   "note": "bir şey demedim = 아무 말 안 했다",
+   "note": "bir şey söylemedim = 아무 말 안 했다",
    "tags": [
     "expr:buyurun",
     "expr:şey"
@@ -190,7 +190,7 @@
    "tl": "Teyze, lütfen. Neden? Beni pek tanımıyorsunuz ki.",
    "rd": "테이제, 뤼트펜. 네덴? 베니 펙 타느므요르수누즈 키.",
    "ko": "아주머니, 제발요. 왜요? 절 잘 알지도 못하시잖아요.",
-   "note": "bile = ~조차",
+   "note": "",
    "tags": [
     "expr:lütfen"
    ],
@@ -203,7 +203,7 @@
    "tl": "Bizim oğlan da uzun süre gurbette okudu evladım. Orada biri ona da tabak verdi.",
    "rd": "비짐 올란 다 우준 쉬레 구르베테 오쿠두 에블라듬. 오라다 비리 오나 다 타박 베르디.",
    "ko": "우리 아들도 오래 타지에서 공부했단다, 얘야. 거기서 누가 걔한테도 접시를 내줬어.",
-   "note": "yıllarca = 몇 년이나",
+   "note": "",
    "tags": [
     "expr:canım",
     "simkung"

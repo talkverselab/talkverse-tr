@@ -133,7 +133,7 @@
    "tl": "Ben de ineceğim! Uygun yerde durun lütfen.",
    "rd": "벤 데 이네제임! 우이군 예르데 두룬 뤼트펜.",
    "ko": "저도 내려요! 적당한 데서 세워 주세요.",
-   "note": "müsait bir yerde = 적당한 데서(내릴 때)",
+   "note": "uygun yerde = 적당한 데서(내릴 때)",
    "tags": [
     "expr:müsait bir yerde",
     "expr:lütfen"

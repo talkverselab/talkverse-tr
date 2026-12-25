@@ -74,7 +74,7 @@
    "tl": "Ama ofiste buradan alın diyorlar!",
    "rd": "아마 오피스테 부라단 알른 디요를라르!",
    "ko": "근데 사무실에선 여기서 받아 오래요!",
-   "note": "sizden = 여기서(당신에게서)",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "annoyed"
@@ -170,7 +170,7 @@
    "tl": "Hangi imza? O belge geçen yıl kayboldu.",
    "rd": "한기 임자? 오 벨게 게첸 이을 카이볼두.",
    "ko": "무슨 서명이요? 그 서류 작년에 없어졌어요.",
-   "note": "kalktı = 없어졌다",
+   "note": "kayboldu = 없어졌다",
    "tags": [],
    "new": [],
    "emotion": "stiff"

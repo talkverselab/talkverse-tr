@@ -37,7 +37,7 @@
    "tl": "Müdür geldi. Üç gün hasta yatmış.",
    "rd": "뮈뒤르 겔디. 위치 귄 하스타 야트므시.",
    "ko": "부장님 오셨어. 사흘 아프셨대.",
-   "note": "hastaydı = 아팠다",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -48,7 +48,7 @@
    "tl": "Ne diyeceğim? Türkçede o laf var ya.",
    "rd": "네 디예제임? 튀르크체데 오 라프 바르 야.",
    "ko": "뭐라고 해야 해? 튀르키예어로 그런 말 있잖아.",
-   "note": "ne diyeyim = 뭐라고 할까",
+   "note": "ne diyeceğim = 뭐라고 할까",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -90,7 +90,7 @@
    "tl": "Günaydın. Bugün biraz iyiyim.",
    "rd": "귀나이든. 부귄 비라즈 이이임.",
    "ko": "좋은 아침이에요. 오늘은 좀 낫네요.",
-   "note": "biraz daha = 조금 더",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "polite"

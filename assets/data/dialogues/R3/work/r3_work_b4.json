@@ -36,7 +36,7 @@
    "tl": "Bugün yine iki saat geç kaldın. Müdür hiçbir şey demiyor.",
    "rd": "부귄 이네 이키 사앗 게치 칼든. 뮈뒤르 히치비르 셰이 데미요르.",
    "ko": "오늘 또 두 시간 늦었는데. 매니저님 아무 말 안 하시네.",
-   "note": "geç gelmek = 늦게 오다",
+   "note": "geç kalmak = 늦게 오다",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -71,7 +71,7 @@
    "tl": "Yorgundum. Sabahtan pasta yemiştim.",
    "rd": "요르군둠. 사바흐탄 파스타 예미시팀.",
    "ko": "피곤했어. 아침부터 케이크 먹었거든.",
-   "note": "sabahtan beri = 아침부터",
+   "note": "sabahtan = 아침부터",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -104,7 +104,7 @@
    "tl": "Can, şaka yapma. Sende bir şey var. Söyle.",
    "rd": "잔, 샤카 얍마. 센데 비르 셰이 바르. 쇠일레.",
    "ko": "Can, 장난치지 마. 너 뭐 있어. 말해.",
-   "note": "dalga geçme = 놀리지 마",
+   "note": "şaka yapma = 놀리지 마",
    "tags": [],
    "new": [],
    "emotion": "annoyed"

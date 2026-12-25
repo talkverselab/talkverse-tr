@@ -170,7 +170,7 @@
    "tl": "Peki niye öğreniyorsun? İş için mi? Seyahat için mi?",
    "rd": "페키 니예 외레니요르순? 이시 이친 미? 세야핫 이친 미?",
    "ko": "그럼 왜 배우는 건데? 일 때문에? 여행 때문에?",
-   "note": "tatil = 휴가",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "gentle"
@@ -181,7 +181,7 @@
    "tl": "Hayır, annenle konuşmak için. Bir gün karşılaşırsak diye…",
    "rd": "하이으르, 안넨레 코누시막 이친. 비르 귄 카르실라시르삭 디예…",
    "ko": "아니, 너희 엄마랑 얘기하려고. 언젠가 만나게 되면… 해서.",
-   "note": "tanışırsak = 만나게 되면 — 끝맺지 않는다",
+   "note": "karşılaşırsak = 만나게 되면 — 끝맺지 않는다",
    "tags": [
     "simkung"
    ],

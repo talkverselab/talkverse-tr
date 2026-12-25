@@ -54,7 +54,7 @@
    "tl": "Sana özel iki bin lira.",
    "rd": "사나 외젤 이키 빈 리라.",
    "ko": "손님만 특별히 2천 리라.",
-   "note": "size özel = 손님만 특별히",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -109,7 +109,7 @@
    "tl": "Arkadaşım buradan. Her şeyi anlattı.",
    "rd": "아르카다심 부라단. 헤르 셰이 안라트.",
    "ko": "제 친구가 여기 사람이에요. 다 얘기해 줬어요.",
-   "note": "buralı = 여기 사람",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "teasing"

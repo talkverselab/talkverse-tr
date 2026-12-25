@@ -149,7 +149,7 @@
    "tl": "Bak bak! Martı kâğıdı kaptı. Simit sandı herhalde!",
    "rd": "박 박! 마르트 카으드 캅트. 시밋 산드 헤르할데!",
    "ko": "봐, 봐! 갈매기가 종이 낚아챘어. 시미트인 줄 알았나 봐!",
-   "note": "yakalamak = 잡다 — 그 갈매기",
+   "note": "kapmak = 잡다 — 그 갈매기",
    "tags": [
     "expr:bak",
     "expr:galiba",
@@ -164,7 +164,7 @@
    "tl": "Martıya oku de. Benden iyi okur.",
    "rd": "마르트야 오쿠 데. 벤덴 이이 오쿠르.",
    "ko": "갈매기한테 읽으라고 해. 나보다 잘 읽겠다.",
-   "note": "okusun = 읽으라고 해",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "amused"
@@ -200,7 +200,7 @@
    "tl": "Hiç mi hatırlamıyorsun? Bana bir kelime yeter.",
    "rd": "히치 미 하트를라므요르순? 바나 비르 켈리메 예테르.",
    "ko": "하나도 기억 안 나? 난 한 단어만 있어도 돼.",
-   "note": "bile = ~조차",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "gentle"

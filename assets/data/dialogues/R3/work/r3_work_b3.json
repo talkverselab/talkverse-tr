@@ -120,7 +120,7 @@
    "tl": "Kolay mı? Ne diyeyim o zaman?",
    "rd": "콜라이 므? 네 디예임 오 자만?",
    "ko": "쉽다니 뭔 소리야? 그럼 내가 뭐라고 해?",
-   "note": "ne söyleyeyim = 뭐라고 말할까",
+   "note": "ne diyeyim = 뭐라고 말할까",
    "tags": [],
    "new": [],
    "emotion": "flustered"
@@ -192,7 +192,7 @@
    "tl": "Emre… kal deseydim? Yani…",
    "rd": "엠레… 칼 데세이딤? 야니…",
    "ko": "Emre… 내가 남으라고 하면? 그러니까…",
-   "note": "istersem = 내가 원하면",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "shy"

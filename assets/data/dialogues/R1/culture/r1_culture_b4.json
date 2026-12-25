@@ -127,7 +127,7 @@
    "tl": "Kestirme, stadyum önünden. Büyük maç var.",
    "rd": "케스티르메, 스타드윰 외뉜덴. 뷔윅 마치 바르.",
    "ko": "지름길이에요, 경기장 앞으로요. 큰 경기 있거든요.",
-   "note": "kısa yol = 지름길",
+   "note": "kestirme = 지름길",
    "tags": [],
    "new": [
     "maç"

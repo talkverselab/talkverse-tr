@@ -64,7 +64,7 @@
    "tl": "Karım yok! Karnım ağrıyor!",
    "rd": "카름 욕! 카르늠 아르요르!",
    "ko": "아내 없어요! 여기가 아파요!",
-   "note": "pardon = 죄송해요",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "flustered"
@@ -75,7 +75,7 @@
    "tl": "Aa, karnınız! Karım değil.",
    "rd": "아아, 카르느느즈! 카름 데일.",
    "ko": "아, 배요! 'karım' 말고 'karnım'이에요.",
-   "note": "aman = 아이고",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "amused"
@@ -130,7 +130,7 @@
    "tl": "Yüz lira. Karınıza da selam.",
    "rd": "위즈 리라. 카르느자 다 셀람.",
    "ko": "100리라요. 아내분께도 안부 전해 주세요.",
-   "note": "selam söyleyin = 안부 전해 주세요",
+   "note": "",
    "tags": [
     "expr:selam"
    ],

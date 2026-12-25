@@ -81,7 +81,7 @@
    "tl": "Söylemem. Güleceksin.",
    "rd": "쇠일레멤. 귈레젝신.",
    "ko": "말 안 해. 너 웃을 거야.",
-   "note": "gülersin = 넌 웃을 거야",
+   "note": "güleceksin = 넌 웃을 거야",
    "tags": [],
    "new": [],
    "segs": [
@@ -139,7 +139,7 @@
    "tl": "Güzel ama bana mesaj atmıyor.",
    "rd": "귀젤 아마 바나 메사즈 아트므요르.",
    "ko": "예쁜데, 나한테 연락을 안 해.",
-   "note": "hadi = 어서",
+   "note": "",
    "tags": [
     "simkung"
    ],

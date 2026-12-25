@@ -61,7 +61,7 @@
    "tl": "Asansör bozuk, kapı da bozuk, ben de bıktım artık.",
    "rd": "아산쇠르 보죽, 카프 다 보죽, 벤 데 븍틈 아르특.",
    "ko": "엘리베이터 고장, 문도 고장, 저도 지쳤어요.",
-   "note": "yorgun = 피곤한",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -119,7 +119,7 @@
    "tl": "Ben mi yaptım? Balkonu sildim sadece, abartma!",
    "rd": "벤 미 얍틈? 발코누 실딤 사데제, 아바르트마!",
    "ko": "내가? 발코니 닦은 거지, 너무하네!",
-   "note": "ayıp = 부끄러운 일, 너무함",
+   "note": "",
    "tags": [],
    "new": [],
    "segs": [
@@ -150,7 +150,7 @@
    "tl": "Kimse başkan olmak istemiyor mu gerçekten?",
    "rd": "킴세 바시칸 올막 이스테미요르 무 게르첵텐?",
    "ko": "아무도 관리 대표 안 하실 거예요?",
-   "note": "yönetici = 관리 대표",
+   "note": "başkan = 관리 대표",
    "tags": [],
    "new": [],
    "emotion": "sad"
@@ -161,7 +161,7 @@
    "tl": "Ben... ne yapıyorum...",
    "rd": "벤... 네 야프요룸...",
    "ko": "저, 제가 뭘…",
-   "note": "şey = 저, 그게",
+   "note": "",
    "tags": [
     "expr:şey"
    ],
@@ -174,7 +174,7 @@
    "tl": "Bakın, {name} konuşuyor! O yapsın o zaman.",
    "rd": "바큰, {name} 코누슈요르! 오 얍슨 오 자만.",
    "ko": "봐라, {name} 말한다! 쟤가 하면 되겠다.",
-   "note": "o olsun = 저 사람으로 하자",
+   "note": "",
    "tags": [
     "expr:olsun"
    ],

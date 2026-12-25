@@ -49,7 +49,7 @@
    "tl": "Saat üçte mi? Ne sesi bu?",
    "rd": "사앗 위치테 미? 네 세시 부?",
    "ko": "새벽 세 시에? 무슨 소리?",
-   "note": "gece üçte = 새벽 세 시에",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised"
@@ -152,7 +152,7 @@
    "tl": "Bir dakika çocuklar, takım bekliyor. Torunum öğretti!",
    "rd": "비르 다키카 초주클라르, 타큼 베클리요르. 토루눔 외레티!",
    "ko": "잠깐만 얘들아, 팀이 기다려. 손주가 가르쳐 줬어!",
-   "note": "kanka = 친구야(teyze 입에서 나와서 웃김)",
+   "note": "",
    "tags": [
     "expr:kanka"
    ],
