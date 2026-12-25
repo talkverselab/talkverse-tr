@@ -29,4 +29,13 @@ void main() {
   test('둘이면 가장 최근 것', () {
     expect(Purchase.subToReplace('lang_tr_1y', [_p('lang_tr_1m', time: 1), _p('lang_tr_3m', time: 2)])?.productID, 'lang_tr_3m');
   });
+
+  test('갱신된 안드로이드 구독 — 처음 산 지 1년이 지났어도 Play 가 돌려주면 열려 있다', () {
+    final now = DateTime.now().millisecondsSinceEpoch, old = DateTime.now().subtract(const Duration(days: 400)).millisecondsSinceEpoch;
+    final exp = Purchase.expiryOf('lang_tr_1m', _p('lang_tr_1m', time: old));
+    expect(exp, greaterThan(now + const Duration(days: 2).inMilliseconds));
+    expect(exp, lessThan(now + const Duration(days: 4).inMilliseconds));
+    expect(Purchase.expiryOf('lang_tr_1y', _p('lang_tr_1y', time: now)), greaterThan(now + const Duration(days: 360).inMilliseconds)); // 새로 산 연 구독은 그대로 1년
+    expect(Purchase.expiryOf('lang_tr_life', _p('lang_tr_life', time: old)), 0);
+  });
 }

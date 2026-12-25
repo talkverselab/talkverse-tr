@@ -210,16 +210,23 @@ class Purchase {
     }
   }
 
-  static int _expiry(String id, PurchaseDetails pd) {
+  @visibleForTesting
+  static int expiryOf(String id, PurchaseDetails pd) {
     final months = plan(id)?.months ?? (id.endsWith('_1m') ? 1 : id.endsWith('_3m') ? 3 : id.endsWith('_1y') ? 12 : 0);
     if (months == 0) return 0;
     final t = DateTime.fromMillisecondsSinceEpoch(int.tryParse(pd.transactionDate ?? '') ?? DateTime.now().millisecondsSinceEpoch);
-    return DateTime(t.year, t.month + months, t.day + 3, t.hour, t.minute).millisecondsSinceEpoch;
+    final byTxn = DateTime(t.year, t.month + months, t.day + 3, t.hour, t.minute).millisecondsSinceEpoch;
+    // 안드로이드: Play 가 돌려준 구독 = 지금 살아 있는 구독(끝난 것은 안 돌려줌). 구매 시각은 갱신돼도 처음 산 때라 그것만 보면 갱신한 사람이 잠긴다 → 지금부터 3일은 연다.
+    if (pd is GooglePlayPurchaseDetails) {
+      final live = DateTime.now().add(const Duration(days: 3)).millisecondsSinceEpoch;
+      return live > byTxn ? live : byTxn;
+    }
+    return byTxn;
   }
 
   /// 이용권을 기록하고 그 기한(ms, 평생 0)을 돌려준다.
   static Future<int> _grant(String id, PurchaseDetails pd) async {
-    final exp = _expiry(id, pd);
+    final exp = expiryOf(id, pd);
     final cur = owned.value[id];
     final keep = cur != null && (cur == 0 || (exp != 0 && cur > exp)); // 더 긴 기한이 있으면 유지
     if (!keep) owned.value = {...owned.value, id: exp};
