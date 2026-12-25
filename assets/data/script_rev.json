@@ -92,7 +92,7 @@
 "dialogues/R1/life/r1_life_s10.json": "ca228bfc7110",
 "dialogues/R1/life/r1_life_s11.json": "356e2e475088",
 "dialogues/R1/life/r1_life_s12.json": "1f35421f0ea5",
-"dialogues/R1/life/tv_01.json": "627236956457",
+"dialogues/R1/life/tv_01.json": "a63a446fd8cc",
 "dialogues/R1/life/tv_04.json": "d605be1d9f43",
 "dialogues/R1/life/tv_05.json": "a4d8eb7ff176",
 "dialogues/R1/love/r1_love_a2.json": "d61d1aac97f7",
@@ -333,5 +333,5 @@
 "vocab/travel_expressions.json": "ab2bad2ba1eb",
 "vocab/travel_words.json": "880785c2b53a"
 },
-"rev": 39
+"rev": 40
 }

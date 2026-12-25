@@ -135,10 +135,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi.",
-   "rd": "타맘. 베시 위즈 독산 도쿠즈, 위즈 이르미 위치, 크르크 베시, 알트므시 예디.",
-   "ko": "알겠어요. 오백구십구, 백이십삼, 사십오, 육십칠.",
-   "note": "599 123 45 67 — 세 자리, 세 자리, 두 자리, 두 자리. yirmi = 20, kırk = 40, altmış = 60. 100 은 그냥 yüz (bir yüz 아님).",
+   "tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş...",
+   "rd": "타맘. 베시 위즈 독산 도쿠즈, 위즈 이르미 위치, 크르크 베시...",
+   "ko": "알겠어요. 오백구십구, 백이십삼, 사십오…",
+   "note": "599 123 45 ·· — 세 자리, 세 자리, 두 자리, 두 자리로 끊어 읽는다. yirmi = 20, kırk = 40. 100 은 그냥 yüz (bir yüz 아님).",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -146,13 +146,13 @@
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Aferin! Hemen kaydettim.",
-   "rd": "아페린! 헤멘 카이데팀.",
-   "ko": "잘했어! 바로 저장했어.",
-   "note": "Aferin = 잘했어 · kaydetmek = 저장하다",
+   "tl": "Aferin! Ama dur, çok hızlı! Gerisini mesaj at.",
+   "rd": "아페린! 아마 두르, 촉 흐즐르! 게리시니 메사즈 앗.",
+   "ko": "잘했어! 근데 잠깐, 너무 빨라! 나머지는 문자로 보내.",
+   "note": "Aferin = 잘했어 · dur = 잠깐, 멈춰 · hızlı = 빠른 · gerisi = 나머지 · mesaj atmak = 문자 보내다",
    "tags": [],
    "new": [],
-   "emotion": "amused"
+   "emotion": "tsukkomi"
   },
   {
    "num": 12,

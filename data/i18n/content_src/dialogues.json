@@ -6611,20 +6611,20 @@
 "tl": "Öyle tek tek değil! Beş yüz doksan dokuz de."
 },
 {
-"ko": "알겠어요. 오백구십구, 백이십삼, 사십오, 육십칠.",
-"tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi."
+"ko": "알겠어요. 오백구십구, 백이십삼, 사십오…",
+"tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş..."
 },
 {
-"ko": "599 123 45 67 — 세 자리, 세 자리, 두 자리, 두 자리. yirmi = 20, kırk = 40, altmış = 60. 100 은 그냥 yüz (bir yüz 아님).",
-"tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi."
+"ko": "599 123 45 ·· — 세 자리, 세 자리, 두 자리, 두 자리로 끊어 읽는다. yirmi = 20, kırk = 40. 100 은 그냥 yüz (bir yüz 아님).",
+"tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş..."
 },
 {
-"ko": "잘했어! 바로 저장했어.",
-"tl": "Aferin! Hemen kaydettim."
+"ko": "잘했어! 근데 잠깐, 너무 빨라! 나머지는 문자로 보내.",
+"tl": "Aferin! Ama dur, çok hızlı! Gerisini mesaj at."
 },
 {
-"ko": "Aferin = 잘했어 · kaydetmek = 저장하다",
-"tl": "Aferin! Hemen kaydettim."
+"ko": "Aferin = 잘했어 · dur = 잠깐, 멈춰 · hızlı = 빠른 · gerisi = 나머지 · mesaj atmak = 문자 보내다",
+"tl": "Aferin! Ama dur, çok hızlı! Gerisini mesaj at."
 },
 {
 "ko": "아주머니 번호는요?",
