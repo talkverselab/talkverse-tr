@@ -12,7 +12,16 @@
   "kadeh": "술(12세 등급)",
   "şerefe": "술(12세 등급)",
   "intihar": "자살·고문(12세 등급)",
-  "işkence": "자살·고문(12세 등급)"
+  "işkence": "자살·고문(12세 등급)",
+  "salak": "사람을 깎아내리는 말(12세 등급)",
+  "manyak": "사람을 깎아내리는 말(12세 등급)",
+  "herif": "사람을 깎아내리는 말(12세 등급)",
+  "defolmak": "거친 말(12세 등급)",
+  "gidi": "분석 찌꺼기(낱말 아님)",
+  "nerd": "다른 언어 낱말",
+  "daniel": "사람 이름",
+  "charles": "사람 이름",
+  "tabi": "tabii(물론)의 틀린 표기 — 329위에서 가르침"
  },
  "고침": {
   "allah": [
@@ -69,27 +78,11 @@
   ],
   "lanet": [
    null,
-   "저주/빌어먹을(거친 말)"
-  ],
-  "herif": [
-   null,
-   "녀석/놈(거친 말)"
+   "저주"
   ],
   "pislik": [
    null,
-   "더러움/나쁜 놈(거친 말)"
-  ],
-  "defolmak": [
-   null,
-   "꺼지다(거친 말)"
-  ],
-  "salak": [
-   null,
-   "바보 같은(거친 말)"
-  ],
-  "manyak": [
-   null,
-   "미친/미치광이(거친 말)"
+   "더러움/오물"
   ],
   "ellemek": [
    null,
@@ -122,6 +115,159 @@
   "hoşçakal": [
    "hoşça kal",
    "안녕히 계세요"
+  ],
+  "hala": [
+   "hâlâ",
+   null
+  ],
+  "pekala": [
+   "pekâlâ",
+   null
+  ],
+  "birşey": [
+   "bir şey",
+   null
+  ],
+  "herşey": [
+   "her şey",
+   null
+  ],
+  "farketmek": [
+   "fark etmek",
+   null
+  ],
+  "terketmek": [
+   "terk etmek",
+   null
+  ],
+  "boşvermek": [
+   "boş vermek",
+   null
+  ],
+  "sağolmak": [
+   "sağ ol",
+   "고마워"
+  ],
+  "aşık": [
+   "âşık",
+   null
+  ],
+  "ala": [
+   "âlâ",
+   "훌륭한"
+  ],
+  "çin": [
+   "Çin",
+   null
+  ],
+  "amerika": [
+   "Amerika",
+   null
+  ],
+  "amerikan": [
+   "Amerikan",
+   null
+  ],
+  "fbi": [
+   "FBI",
+   null
+  ],
+  "dna": [
+   "DNA",
+   null
+  ],
+  "cia": [
+   "CIA",
+   null
+  ],
+  "londra": [
+   "Londra",
+   null
+  ],
+  "adana": [
+   "Adana",
+   "아다나(튀르키예 도시)"
+  ],
+  "fransız": [
+   "Fransız",
+   null
+  ],
+  "avrupa": [
+   "Avrupa",
+   null
+  ],
+  "meksika": [
+   "Meksika",
+   null
+  ],
+  "japon": [
+   "Japon",
+   null
+  ],
+  "hindistan": [
+   "Hindistan",
+   null
+  ],
+  "fransa": [
+   "Fransa",
+   null
+  ],
+  "afrika": [
+   "Afrika",
+   null
+  ],
+  "tv": [
+   "TV",
+   null
+  ],
+  "noel": [
+   "Noel",
+   null
+  ],
+  "kar": [
+   null,
+   "눈(雪)"
+  ],
+  "şura": [
+   null,
+   "저기"
+  ],
+  "teğmen": [
+   null,
+   "소위"
+  ],
+  "odaklamak": [
+   null,
+   "초점을 맞추다/집중시키다"
+  ],
+  "anlaşılmak": [
+   null,
+   "이해되다/드러나다"
+  ],
+  "yarışmak": [
+   null,
+   "경쟁하다/겨루다"
+  ],
+  "kaçmak": [
+   null,
+   "도망치다/달아나다"
+  ],
+  "fark": [
+   null,
+   "차이"
   ]
+ },
+ "품사": {
+  "hikaye": "noun",
+  "evlat": "noun",
+  "aşık": "adj",
+  "imkan": "noun",
+  "felaket": "noun",
+  "tıp": "noun",
+  "belirtmek": "verb",
+  "uydurmak": "verb",
+  "hassas": "adj",
+  "gök": "noun",
+  "sağolmak": "interj"
  }
 }

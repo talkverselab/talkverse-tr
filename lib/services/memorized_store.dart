@@ -9,7 +9,36 @@ class MemorizedStore {
   MemorizedStore._();
   static const _key = 'memorized_words';
   /// 표기를 고친 낱말(옛 글자 → 새 글자) — 글자가 열쇠라, 고치면 외운 표시가 떨어지지 않게 여기에 적는다.
-  static const _renamed = {'hoşçakal': 'hoşça kal'};
+  static const _renamed = {
+    'hoşçakal': 'hoşça kal',
+    'hala': 'hâlâ',
+    'pekala': 'pekâlâ',
+    'birşey': 'bir şey',
+    'herşey': 'her şey',
+    'farketmek': 'fark etmek',
+    'terketmek': 'terk etmek',
+    'boşvermek': 'boş vermek',
+    'sağolmak': 'sağ ol',
+    'aşık': 'âşık',
+    'ala': 'âlâ',
+    'çin': 'Çin',
+    'amerika': 'Amerika',
+    'amerikan': 'Amerikan',
+    'fbi': 'FBI',
+    'dna': 'DNA',
+    'cia': 'CIA',
+    'londra': 'Londra',
+    'adana': 'Adana',
+    'fransız': 'Fransız',
+    'avrupa': 'Avrupa',
+    'meksika': 'Meksika',
+    'japon': 'Japon',
+    'hindistan': 'Hindistan',
+    'fransa': 'Fransa',
+    'afrika': 'Afrika',
+    'tv': 'TV',
+    'noel': 'Noel',
+  };
   static final Set<String> _set = {};
   static final ValueNotifier<int> version = ValueNotifier(0);
   static bool _loaded = false;

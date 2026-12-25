@@ -60,9 +60,11 @@ void main() {
   });
 
   test('표기를 고친 낱말도 외운 표시가 남는다', () async {
-    SharedPreferences.setMockInitialValues({'tr_memorized_words': <String>['hoşçakal', 'su']});
+    SharedPreferences.setMockInitialValues({'tr_memorized_words': <String>['hoşçakal', 'hala', 'herşey', 'su']});
     await MemorizedStore.load();
     expect(MemorizedStore.contains('hoşça kal'), isTrue);
+    expect(MemorizedStore.contains('hâlâ'), isTrue);
+    expect(MemorizedStore.contains('her şey'), isTrue);
     expect(MemorizedStore.contains('su'), isTrue);
   });
 }

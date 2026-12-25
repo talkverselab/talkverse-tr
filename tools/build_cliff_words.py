@@ -53,6 +53,7 @@ for r in rows:
     nw, ko = fix['고침'].get(w, (None, None))
     if nw: r['word'] = nw
     if ko: r['ko'] = ko
+    if w in fix.get('품사', {}): r['pos'] = fix['품사'][w]
 out = {'ends': {name: end for _, name, end in ENDS}, 'keys': {k: name for k, name, _ in ENDS}, 'words': rows}
 (ROOT / 'assets/data/cliff').mkdir(exist_ok=True)
 (ROOT / 'assets/data/cliff/words_tr.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
