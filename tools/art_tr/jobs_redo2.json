@@ -1,0 +1,123 @@
+[
+ {
+  "id": "qe0145",
+  "n": 4000,
+  "of": "e0145",
+  "words": [
+   "eğer"
+  ],
+  "prompt": "TVCLAY8 style, a boy with short curly brown hair standing by a window holding a folded umbrella and thinking, a round thought bubble above his head showing a small rain cloud. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0295",
+  "n": 4001,
+  "of": "e0295",
+  "words": [
+   "yüz"
+  ],
+  "prompt": "TVCLAY8 style, a close-up portrait of a smiling boy with short messy brown hair and visible ears pointing at his own cheek with one finger, his face large in the centre. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0447",
+  "n": 4002,
+  "of": "e0447",
+  "words": [
+   "ruh"
+  ],
+  "prompt": "TVCLAY8 style, a peaceful young man with short wavy brown hair, eyes closed and one hand on his chest, a soft warm glowing light shining from his heart. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0663",
+  "n": 4003,
+  "of": "e0663",
+  "words": [
+   "ziyaret"
+  ],
+  "prompt": "TVCLAY8 style, a bearded man with a box of pastries standing at an open apartment door, a smiling woman with long loose curly red hair and jeans welcoming him in. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0884",
+  "n": 4004,
+  "of": "e0884",
+  "words": [
+   "iptal"
+  ],
+  "prompt": "TVCLAY8 style, a disappointed man with short brown hair and a suitcase looking at a large board with one airplane picture crossed out by a big red cross. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe1296",
+  "n": 4005,
+  "of": "e1296",
+  "words": [
+   "moda"
+  ],
+  "prompt": "TVCLAY8 style, a stylish woman with a long blonde ponytail and sunglasses in a colourful short jacket and jeans walking past a shop window with dressed mannequins. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0691",
+  "n": 4006,
+  "of": "e0691",
+  "words": [
+   "kaynak"
+  ],
+  "prompt": "TVCLAY8 style, a clear water spring flowing out from between rocks into a small stream with green grass and flowers, no people. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0830",
+  "n": 4007,
+  "of": "e0830",
+  "words": [
+   "his"
+  ],
+  "prompt": "TVCLAY8 style, a boy with short curly brown hair holding both hands over his heart with a moved gentle smile, small pink hearts floating around him. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qs0213_dilek",
+  "n": 4008,
+  "of": "s0213_dilek",
+  "words": [],
+  "prompt": "TVCLAY8 style, a little boy with short curly brown hair, eyes closed, about to blow out one candle on a small birthday cake, making a wish. Plain soft pastel background. No text, no letters, no writing anywhere; labels and signs are blank."
+ },
+ {
+  "id": "qe0820",
+  "n": 4100,
+  "of": "e0820",
+  "words": [
+   "şeref",
+   "onur"
+  ],
+  "src": "D:\\models\\art_local\\tr_1225\\out_s7\\e0820",
+  "prompt": "Remove the flag and the flag pole completely, leave plain soft background there. Keep everything else the same."
+ },
+ {
+  "id": "qe0542",
+  "n": 4101,
+  "of": "e0542",
+  "words": [
+   "millet"
+  ],
+  "src": "D:\\models\\art_local\\tr_1225\\out_s7\\e0542",
+  "prompt": "Remove the flag and the flag pole completely, leave plain soft background there. Keep everyone else the same."
+ },
+ {
+  "id": "qe1347",
+  "n": 4102,
+  "of": "e1347",
+  "words": [
+   "vatandaş"
+  ],
+  "src": "D:\\models\\art_local\\tr_1225\\out_s7\\e1347",
+  "prompt": "Replace the building in the background with a modern white city hall with columns and a flat roof. Keep all the people the same."
+ },
+ {
+  "id": "qe0417",
+  "n": 4103,
+  "of": "e0417",
+  "words": [
+   "etraf",
+   "ortalık"
+  ],
+  "src": "D:\\models\\art_local\\tr_1225\\out_s7\\e0417",
+  "prompt": "Remove the red hood from the girl in red: she now has long loose brown hair with nothing on her head. Keep everything else the same."
+ }
+]
