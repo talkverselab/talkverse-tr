@@ -228,7 +228,7 @@ class DialogueService {
   /// 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽고 [revision] 을 올린다(일본어앱 빌드 113·114, 2026-11-18).
   Future<void> ensureLoaded() => _loading ??= _load().then((_) {
         ScriptSync.instance.refresh().then((changed) async {
-          if (!changed) return;
+          if (!changed && ScriptSync.instance.rev == _readRev) return; // 읽는 사이에 받기가 끝났을 수도 있다
           await _readAll();
           revision.value++;
         });
@@ -236,6 +236,8 @@ class DialogueService {
 
   /// 원고가 서버 판으로 바뀌어 다시 읽힐 때마다 오른다.
   final ValueNotifier<int> revision = ValueNotifier(0);
+
+  int _readRev = 0; // 지금 읽어 둔 회화의 서버 판
 
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
@@ -246,6 +248,7 @@ class DialogueService {
   Future<void> _readAll() async {
     final sync = ScriptSync.instance;
     await sync.init();
+    _readRev = sync.rev;
     final next = <String, Dialogue>{};
     final regions = <String>[], old = <String>[];
     for (final e in _files.entries) {

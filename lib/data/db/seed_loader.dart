@@ -96,8 +96,11 @@ class SeedLoader {
     }
     if (batch.isEmpty) return false;
     // 목록 길이가 바뀌어도 옛 줄이 남지 않게 비우고 넣는다
-    await db.delete(db.words).go();
-    await db.batch((b) => b.insertAllOnConflictUpdate(db.words, batch));
+    // 앱을 연 뒤에 뒤에서 돌 수도 있어, 빈 표가 보이지 않게 한 묶음으로 바꾼다
+    await db.transaction(() async {
+      await db.delete(db.words).go();
+      await db.batch((b) => b.insertAllOnConflictUpdate(db.words, batch));
+    });
     return true;
   }
 

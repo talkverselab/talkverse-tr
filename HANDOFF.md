@@ -1,9 +1,10 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **12-25 켤 때 첫 화면을 바로 그림(다음 빌드에 들어감, 빌드는 사용자 지시 뒤)** — `StartingScreen` 을 먼저 그리고 자료 넣기·서버 원고(3초까지)·그림 목록(6초까지)은 뒤에서 함께(`embed.dart` `_startupWork`). 통합 앱 방식 시험 `test/startup_test.dart`. 기기에서 시간을 재 보지 않았으니 빌드 뒤 새로 설치해 확인할 것.
 - **12-25 18:02 아이폰 TestFlight 2612251759 올림** — 안드로이드 74 와 같은 앱 코드(`c450227`), 심사 제출 없음. IPA 사본 `READY/tr_resume_1225/tr-ios.ipa`, PC 백업은 아직(PC 재개 뒤). `IOS_PC=none bash tools/ios_release.sh` 면 PC 백업을 건너뜀.
 - **12-25 필수 회화 1편 전화번호**: 끝 두 자리를 말하지 않게 10·11번 줄 고침(`c0c28c5`, 서버 rev 40). 이 편은 녹음 없음.
 - **12-25 17:10 빌드 74 끝** — 커밋 `c450227`, 안드로이드 APK, Zealot 설치 `apps.talkverse.uk/7cKdr/1539`. 다음 빌드 번호는 75 부터. PC 백업(scp)은 아직 — 사본 `READY/tr_resume_1225/tr-74.apk`. 아이폰은 uk 가 알리면.
-- **그림은 다시 멈춤(17:12)** — 문법 세션의 이탈리아어 회화 그림 시험(render_conv 40장, 사용자가 고른 것이라 먼저)과 3090 이 겹쳐 메모리가 넘쳐서 내 것만 세움. 121/381장. 그 작업이 끝나면 아래 2번대로 이어감. 121장 눈 확인 기록 `READY/tr_resume_1225/art/review.md`. 시작 전 `pgrep render_conv` 도 볼 것. 올린 뒤 uk 에 tamam·zavallı·açlık·içmek·içecek 가림 풀기 부탁(içki·şerefe 는 그림 없이 둠).
+- **그림은 18:13 부터 다시 도는 중(20:51 에 321/381)** — 아래는 17:12 에 멈췄던 까닭 — 문법 세션의 이탈리아어 회화 그림 시험(render_conv 40장, 사용자가 고른 것이라 먼저)과 3090 이 겹쳐 메모리가 넘쳐서 내 것만 세움. 121/381장. 그 작업이 끝나면 아래 2번대로 이어감. 121장 눈 확인 기록 `READY/tr_resume_1225/art/review.md`. 시작 전 `pgrep render_conv` 도 볼 것. 올린 뒤 uk 에 tamam·zavallı·açlık·içmek·içecek 가림 풀기 부탁(içki·şerefe 는 그림 없이 둠).
 - **12-25 16:45 멈춤(사용자 지시: debug → world 계정 이전). 「재개」를 받으면 이 차례로:** 자료 `~/talkverse/READY/tr_resume_1225/`
   1. (끝남) **빌드 74** — 코드 `c450227`(푸시됨, 시험 106개 통과, 서버 rev 39). 줄에서 뺐고 아직 빌드 안 함. 백그라운드로 `~/talkverse/READY/build_turn.sh tr bash ~/talkverse/READY/tr_resume_1225/build74.sh`(빌드 → 서명 확인 → Zealot → clean). 끝나면 uk 에 번호·커밋·설치 주소 한 줄.
   2. **그림** — PC 에서 381장 중 약 120장까지 그리고 `STOP` 파일로 세움(만든 것은 `D:\models\art_local\tr_1225\out_s7`). 3090 이 비었는지 보고(`nvidia-smi`, `wsl pgrep moss_batch`) → `STOP` 지움 → `powershell -File D:\models\art_local\tr_1225\start.ps1`(있는 그림은 건너뜀, 한 장 47초, 남은 약 3시간 반). 사용자 허락 = 「PC로 지금 시작」(이 그림 작업만).
