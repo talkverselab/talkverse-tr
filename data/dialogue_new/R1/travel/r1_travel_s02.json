@@ -15,7 +15,7 @@
  "scene": "택시에서 목적지 말하고 요금 묻기",
  "speakers": {
   "A": "{name}",
-  "B": "Taksici"
+  "B": "Metin"
  },
  "register": "polite",
  "twist": 7,

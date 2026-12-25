@@ -15,7 +15,7 @@
  "scene": "지갑을 잃어버려 경찰서에 신고하기",
  "speakers": {
   "A": "{name}",
-  "B": "Polis"
+  "B": "Gökhan"
  },
  "register": "polite",
  "twist": 9,

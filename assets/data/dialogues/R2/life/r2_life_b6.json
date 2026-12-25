@@ -16,9 +16,9 @@
  "scene": "아파트 주민 회의. 한마디 하려고 손을 들었을 뿐인데 일이 커졌다",
  "speakers": {
   "A": "{name}",
-  "B": "Komşu",
-  "C": "Kapıcı",
-  "D": "Teyze"
+  "B": "Tamer",
+  "C": "Hüseyin",
+  "D": "Ayşe Teyze"
  },
  "register": "mixed",
  "twist": 10,

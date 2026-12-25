@@ -16,7 +16,7 @@
  "scene": "식당에서 주문이 잘못 나왔을 때",
  "speakers": {
   "A": "{name}",
-  "B": "Garson"
+  "B": "Volkan"
  },
  "register": "polite",
  "twist": 5,

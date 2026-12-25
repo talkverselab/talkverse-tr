@@ -15,7 +15,7 @@
  "scene": "호텔 길을 물었더니 택시 기사가 「아주 멀다」며 태운다",
  "speakers": {
   "A": "{name}",
-  "B": "Taksici"
+  "B": "Metin"
  },
  "register": "polite",
  "twist": 7,

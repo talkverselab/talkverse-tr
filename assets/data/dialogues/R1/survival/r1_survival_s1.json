@@ -15,7 +15,7 @@
  "scene": "시미트 수레에서 시미트 하나만 사려는데, 뭘 물어도 evet 만 나온다",
  "speakers": {
   "A": "{name}",
-  "B": "Simitçi"
+  "B": "Osman"
  },
  "register": "polite",
  "twist": 5,

@@ -16,7 +16,7 @@
  "scene": "집주인이 보증금을 안 돌려주려 할 때",
  "speakers": {
   "A": "{name}",
-  "B": "Ev sahibi"
+  "B": "Orhan Bey"
  },
  "register": "polite",
  "twist": 9,

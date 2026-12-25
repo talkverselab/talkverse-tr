@@ -16,8 +16,8 @@
  "scene": "보일러를 고치러 온 기사가 부품이 없다며 사촌을 부르고, 사촌은 삼촌을 부르자고 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Usta",
-  "C": "Kuzen"
+  "B": "Nuri Usta",
+  "C": "Serdar"
  },
  "register": "polite",
  "twist": 7,

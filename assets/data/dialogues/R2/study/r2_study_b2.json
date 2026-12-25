@@ -15,8 +15,8 @@
  "scene": "기숙사 방에서 몰래 메네멘을 만들었더니, 양파 논쟁이 온 층을 덮친다",
  "speakers": {
   "A": "{name}",
-  "B": "Oda arkadaşı",
-  "C": "Yurt görevlisi"
+  "B": "Merve",
+  "C": "Adnan"
  },
  "register": "mixed",
  "twist": 7,

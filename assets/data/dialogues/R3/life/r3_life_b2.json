@@ -16,10 +16,10 @@
  "scene": "집주인이 집을 판다. 나와 Can 은 안 팔리게 하려고 단점을 늘어놓는다",
  "speakers": {
   "A": "{name}",
-  "B": "Ev sahibi",
+  "B": "Orhan Bey",
   "C": "Can",
-  "D": "Alıcı",
-  "E": "Teyze"
+  "D": "Berna Hanım",
+  "E": "Ayşe Teyze"
  },
  "register": "mixed",
  "twist": 13,

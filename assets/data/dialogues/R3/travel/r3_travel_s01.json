@@ -15,7 +15,7 @@
  "scene": "비행기를 놓쳤다, 다음 편 구하기",
  "speakers": {
   "A": "{name}",
-  "B": "Görevli"
+  "B": "Derya"
  },
  "register": "polite",
  "twist": 9,

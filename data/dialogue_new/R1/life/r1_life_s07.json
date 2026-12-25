@@ -16,7 +16,7 @@
  "scene": "택배 받으며 이름 확인하기",
  "speakers": {
   "A": "{name}",
-  "B": "Kurye"
+  "B": "Onur"
  },
  "register": "polite",
  "twist": 6,

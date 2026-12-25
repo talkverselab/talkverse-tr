@@ -15,8 +15,8 @@
  "scene": "공항 가는 택시 안에서 여권을 호텔에 두고 온 걸 알고, 다리 위 교통 체증 속 작전이 시작된다",
  "speakers": {
   "A": "{name}",
-  "B": "Taksici",
-  "C": "Resepsiyon",
+  "B": "Selim",
+  "C": "Melis",
   "D": "Elif"
  },
  "register": "mixed",

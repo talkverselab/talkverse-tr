@@ -16,7 +16,7 @@
  "scene": "잘못 청구된 요금 따지기",
  "speakers": {
   "A": "{name}",
-  "B": "Müşteri temsilcisi"
+  "B": "Gizem"
  },
  "register": "polite",
  "twist": 9,

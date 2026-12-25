@@ -16,9 +16,9 @@
  "scene": "아파트 단톡방. 발코니에 식히던 Teyze 의 쾨프테가 사라졌다",
  "speakers": {
   "A": "{name}",
-  "B": "Teyze",
-  "C": "Komşu",
-  "D": "Kapıcı"
+  "B": "Ayşe Teyze",
+  "C": "Aysun",
+  "D": "Hüseyin"
  },
  "register": "mixed",
  "twist": 7,

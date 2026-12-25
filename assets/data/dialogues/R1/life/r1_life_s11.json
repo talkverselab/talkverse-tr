@@ -16,7 +16,7 @@
  "scene": "시장에서 과일 값 묻고 깎기",
  "speakers": {
   "A": "{name}",
-  "B": "Pazarcı"
+  "B": "Hasan Abi"
  },
  "register": "polite",
  "twist": 6,

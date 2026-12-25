@@ -16,7 +16,7 @@
  "scene": "응급실에서 증상 설명하기",
  "speakers": {
   "A": "{name}",
-  "B": "Doktor"
+  "B": "Dr. Aslı"
  },
  "register": "polite",
  "twist": 9,

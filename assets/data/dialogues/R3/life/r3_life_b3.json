@@ -16,9 +16,9 @@
  "scene": "Kapıcı 가 시골에 가며 하루만 건물을 맡겼다. 쉬워 보였다",
  "speakers": {
   "A": "{name}",
-  "B": "Kapıcı",
-  "C": "Komşu",
-  "D": "Teyze"
+  "B": "Hüseyin",
+  "C": "Aysun",
+  "D": "Ayşe Teyze"
  },
  "register": "mixed",
  "twist": 11,

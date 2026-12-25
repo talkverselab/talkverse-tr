@@ -15,10 +15,10 @@
  "scene": "동부 시골 버스가 양 떼에 막히고, 아픈 새끼 양이 내 무릎에 앉는다",
  "speakers": {
   "A": "{name}",
-  "B": "Otobüs şoförü",
-  "C": "Çoban",
+  "B": "Metin",
+  "C": "Dursun Amca",
   "D": "Elif",
-  "E": "Kontrolör"
+  "E": "Sinan"
  },
  "register": "mixed",
  "twist": 12,

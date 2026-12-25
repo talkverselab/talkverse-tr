@@ -15,7 +15,7 @@
  "scene": "길 잃었을 때 방향 묻기",
  "speakers": {
   "A": "{name}",
-  "B": "Yoldan geçen"
+  "B": "Bülent"
  },
  "register": "polite",
  "twist": 6,

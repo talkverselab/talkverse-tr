@@ -15,9 +15,9 @@
  "scene": "갈라타 다리에서 낚시꾼이 낚싯대를 맡기고 간 사이, 줄이 뭔가 크게 당긴다",
  "speakers": {
   "A": "{name}",
-  "B": "Balıkçı",
+  "B": "Temel Amca",
   "C": "Elif",
-  "D": "Çaycı"
+  "D": "Ramazan"
  },
  "register": "mixed",
  "twist": 8,

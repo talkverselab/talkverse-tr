@@ -16,7 +16,7 @@
  "scene": "병원 접수, 어디가 아픈지 말하기",
  "speakers": {
   "A": "{name}",
-  "B": "Sekreter"
+  "B": "Pınar"
  },
  "register": "polite",
  "twist": 8,
