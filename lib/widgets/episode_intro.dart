@@ -223,8 +223,11 @@ class EpisodeGrammarIntro extends StatefulWidget {
   static List<GrammarPoint>? _points;
   static String note = '';
 
+  static int _rev = 0; // 읽어 둔 원고의 번호
+
   static Future<List<GrammarPoint>> points() async {
-    if (_points != null) return _points!;
+    if (_points != null && _rev == ScriptSync.instance.rev) return _points!;
+    _rev = ScriptSync.instance.rev;
     final j = json.decode(await ScriptSync.instance.load('grammar/points_tr.json')) as Map<String, dynamic>;
     note = '${j['note'] ?? ''}';
     Set<String> set(Object? v) => {for (final e in (v as List? ?? const [])) '$e'};

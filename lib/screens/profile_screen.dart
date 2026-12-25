@@ -6,10 +6,12 @@ import '../core/pane.dart';
 import '../services/ko_reading.dart';
 import 'about_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 
 import '../core/theme.dart';
 import '../core/l10n.dart';
 import '../data/account.dart';
+import '../services/content_sync.dart';
 import '../embed.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
@@ -40,9 +42,9 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 18),
           _SectionTitle(tr('설정')),
           const SizedBox(height: 8),
-          ValueListenableBuilder<bool>(
-            valueListenable: KoReadingPrefs.show,
-            builder: (context, on, _) => _SettingsGroup(
+          ListenableBuilder(
+            listenable: Listenable.merge([KoReadingPrefs.show, ContentSync.instance.progress]),
+            builder: (context, _) => _SettingsGroup(
               items: [
                 if (switchLanguage != null)
                   _SettingItem(icon: Icons.swap_horiz, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 의 다른 언어로 이동'), onTap: switchLanguage!),
@@ -55,9 +57,10 @@ class ProfileScreen extends StatelessWidget {
                 _SettingItem(
                   icon: Icons.text_fields,
                   title: tr('한글독음'),
-                  subtitle: on ? tr('표시 — 탭하면 숨김') : tr('미표시(기본) — 힘들어도 보지 않고 익혀보세요'),
+                  subtitle: KoReadingPrefs.show.value ? tr('표시 — 탭하면 숨김') : tr('미표시(기본) — 힘들어도 보지 않고 익혀보세요'),
                   onTap: () => KoReadingPrefs.toggleWithHint(context),
                 ),
+                _SettingItem(icon: Icons.download_outlined, title: tr('그림 내려받기'), subtitle: _artLeft(), onTap: () => openPane(context, (_) => const SyncScreen())),
               ],
             ),
           ),
@@ -76,6 +79,14 @@ class ProfileScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 「그림 내려받기」 줄의 설명 — 남은 개수·크기. 목록을 아직 못 읽었으면 개수 없이.
+String _artLeft() {
+  final phase = ContentSync.instance.progress.value.phase;
+  if (phase == 'done') return tr('그림을 모두 받았어요.');
+  final r = ContentSync.instance.remaining;
+  return phase != 'download' || r.pics == 0 ? tr('아직 받지 않은 그림을 이어 받아요.') : trf('남은 그림 {0}장 · 약 {1}MB', [r.pics, r.mb]);
 }
 
 class _SectionTitle extends StatelessWidget {

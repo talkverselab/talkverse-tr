@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
-import 'core/prefs.dart';
 import 'core/theme.dart';
 import 'data/account.dart';
 import 'data/db/app_database.dart';
@@ -92,6 +91,8 @@ Future<bool> _startupWork() async {
       if (!await ScriptSync.instance.refresh()) return;
       await seeding;
       if (_seedError == null) await SeedLoader(appDb).seedWordsIfChanged(); // 서버에서 절벽 단어표가 바뀌었으면 단어 표를 다시 채운다
+      await UiLang.reload(); // 새 원고의 번역도 이번 실행부터
+      ScriptSync.arrived.value++; // 열려 있는 목록도 새 원고로(uk 12-25 ⑤)
     } catch (e) {
       debugPrint('embedInit: word table refresh failed $e'); // 앱에 든 단어 표로 연다
     }
@@ -103,9 +104,8 @@ Future<bool> _startupWork() async {
       final v = WidgetsBinding.instance.platformDispatcher.views.first;
       final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
       // 그림 목록 확인은 6초까지만 기다린다 — 못 받으면 이번에는 묻지 않고 앱을 연다(그림은 볼 때 받아 옴)
-      final need = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 6), onTimeout: () => false);
-      // 이 그림 버전에서 이미 「나중에」를 골랐으면 다시 묻지 않는다
-      return need && (await Prefs.getInstance()).getString(SyncScreen.kLater) != ContentSync.instance.wantedVersion;
+      // 이 그림 버전에서 이미 「나중에」를 골랐으면 false — 다시 묻지 않는다
+      return await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 6), onTimeout: () => false);
     } catch (e) {
       debugPrint('embedInit: art list failed $e');
       return false;

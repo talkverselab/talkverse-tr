@@ -7,6 +7,7 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
@@ -57,7 +58,14 @@ class L0Data {
   }
 
   /// 문장을 묶음 차례로 늘어놓아 돌려준다. 묶음 표를 못 읽으면 파일 차례대로 [perBundle] 개씩.
-  static Future<List<L0Item>> load() => _f ??= () async {
+  static int _rev = 0; // 읽어 둔 원고의 번호 — 서버 원고가 새로 들어오면 다시 읽는다
+  static Future<List<L0Item>> load() {
+    if (_rev != ScriptSync.instance.rev) clear();
+    _rev = ScriptSync.instance.rev;
+    return _f ??= _read();
+  }
+
+  static Future<List<L0Item>> _read() async {
         final all = parse(await ScriptSync.instance.load(_rel));
         var table = const <L0Bundle>[];
         try {
@@ -70,7 +78,7 @@ class L0Data {
           } catch (_) {}
         }
         return out;
-      }();
+      }
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)
@@ -174,7 +182,10 @@ class L0CourseScreen extends StatefulWidget {
   State<L0CourseScreen> createState() => _L0CourseScreenState();
 }
 
-class _L0CourseScreenState extends State<L0CourseScreen> {
+class _L0CourseScreenState extends State<L0CourseScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<L0Item>? _all;
   List<L0Place> _places = const [];
   Set<String> _done = {};

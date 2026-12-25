@@ -97,18 +97,30 @@ class UiLang {
 
   static Future<void> _load() => _load0();
 
+  /// 새 서버 원고를 받은 뒤 번역 묶음을 다시 읽는다.
+  static Future<void> reload() => _load0(fetch: false);
+
+  static int _seq = 0;
+
+  /// 다 읽은 다음 한꺼번에 바꾼다 — 읽는 동안 비워 두면 화면이 잠깐 한국어로 비친다(uk 12-25 ④, mn 1cafd88).
+  /// 그사이 언어가 바뀌었거나 더 나중에 시작한 읽기가 있으면 읽은 것을 버린다.
   static Future<void> _load0({bool fetch = true}) async {
-    _memo.clear();
-    _c = const {};
-    _s = const {};
-    _t = const [];
-    _dict = switch (code) {
+    final seq = ++_seq;
+    final code = UiLang.code;
+    final dict = switch (code) {
       'en' => kDictEn,
       'ja' => kDictJa,
       'zh' => kDictZh,
-      _ => const {},
+      _ => const <String, String>{},
     };
-    if (code == 'ko') return;
+    if (code == 'ko') {
+      _memo.clear();
+      _c = const {};
+      _s = const {};
+      _t = const [];
+      _dict = dict;
+      return;
+    }
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
@@ -133,7 +145,6 @@ class UiLang {
       } catch (_) {}
     }
     s.addAll(content);
-    _c = cw;
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -162,6 +173,10 @@ class UiLang {
         /* 묶음이 없으면 한국어 그대로 */
       }
     }
+    if (seq != _seq) return;
+    _memo.clear();
+    _dict = dict;
+    _c = cw;
     _s = s;
     _t = t;
     if (fetch) {

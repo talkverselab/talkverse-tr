@@ -5,6 +5,7 @@ import '../core/tr_text.dart';
 import '../core/l10n.dart';
 import '../core/level_labels.dart';
 import '../core/platform.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../data/tr_affixes.dart' show trLower;
 import '../data/db/app_database.dart';
@@ -31,7 +32,10 @@ class _Region {
   const _Region(this.label, this.color);
 }
 
-class _WordFreqScreenState extends State<WordFreqScreen> {
+class _WordFreqScreenState extends State<WordFreqScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<WordRow> _words = const [];
   List<WordRow> _conv = const [];
   bool _loading = true;

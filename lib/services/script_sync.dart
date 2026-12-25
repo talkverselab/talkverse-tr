@@ -34,6 +34,9 @@ class ScriptSync {
         _fetch = fetch,
         _testBaseline = baseline;
 
+  /// 켠 뒤 새 원고를 받아 번역·단어 표까지 다시 읽을 때마다 1씩 오른다 — 열려 있는 목록 화면이 듣는다(`ScriptReload`).
+  static final ValueNotifier<int> arrived = ValueNotifier(0);
+
   static const root = 'https://auth.talkverse.uk/art/script/tr';
   static const _kBaseline = 'assets/data/script_rev.json';
   static const startupWait = Duration(seconds: 3); // 못 끝내면 뒤에서 마저 받는다(전 언어 공통 2026-12-25, 그 전 6초)

@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/memorized_store.dart';
@@ -45,7 +46,11 @@ class VocabCatalog {
 
   List<VocabTheme> themesFor(String asset) => _byAsset[asset] ?? const [];
 
+  int _rev = 0; // 읽어 둔 원고의 번호 — 서버 원고가 새로 들어오면 다시 읽는다
+
   Future<void> ensureLoaded(String asset) async {
+    if (_rev != ScriptSync.instance.rev) _byAsset.clear();
+    _rev = ScriptSync.instance.rev;
     if (_byAsset.containsKey(asset)) return;
     final raw = await loadData(asset);
     final data = json.decode(raw) as Map<String, dynamic>;
@@ -90,7 +95,10 @@ class TopicVocabScreen extends StatefulWidget {
   State<TopicVocabScreen> createState() => _TopicVocabScreenState();
 }
 
-class _TopicVocabScreenState extends State<TopicVocabScreen> {
+class _TopicVocabScreenState extends State<TopicVocabScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   bool _loading = true;
   List<VocabTheme> _themes = [];
 

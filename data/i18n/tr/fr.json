@@ -1023,7 +1023,14 @@
 "이 기기에 튀르키예어 음성이 없어 소리가 나지 않아요. 휴대폰 설정 → 텍스트 음성 변환(TTS)에서 튀르키예어 음성을 내려받아 주세요.": "Cet appareil n'a pas de voix turque, donc aucun son. Téléchargez une voix turque dans Paramètres → Synthèse vocale (TTS).",
 "구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소": "Résilier l'abonnement : Réglages → votre nom (identifiant Apple) → Abonnements → {0} → Annuler l'abonnement",
 "구매 · {0}": "Acheter · {0}",
-"받기 (약 {0}MB)": "Télécharger (environ {0} Mo)"
+"받기 (약 {0}MB)": "Télécharger (environ {0} Mo)",
+"그림을 모두 받았어요.": "Toutes les images sont téléchargées.",
+"아직 받지 않은 그림을 이어 받아요.": "Reprendre le téléchargement des images restantes.",
+"남은 그림 {0}장 · 약 {1}MB": "Encore {0} images · environ {1} Mo",
+"그림 목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "Impossible de charger la liste des images. Vérifiez votre connexion internet.",
+"프로필의 설정에서 언제든 받을 수 있어요.": "Vous pouvez les télécharger à tout moment dans les réglages de votre profil.",
+"멈추기": "Arrêter",
+"그림 {0}장을 받지 못했어요. 인터넷 연결을 확인해 주세요.": "{0} images n'ont pas pu être téléchargées. Vérifiez votre connexion internet."
 },
 "t": {
 "Achievement: load 실패 {0}": "",
