@@ -7,7 +7,7 @@
 #   레코드가 없으면 업로드가 missingApp 으로 실패한다(export 까지는 된다 — 번들 ID 는 그때 포털에 자동 등록).
 # 원본: ~/interval-camera/tools/ios_release.sh (언어앱 공통, 2026-11-01)
 set -euo pipefail
-PC="pc"  # ~/.ssh/config 별칭
+PC="${IOS_PC:-pc}"  # IOS_PC=none 이면 백업 건너뜀(실패로 적힘); ~/.ssh/config 별칭
 TEAM="QP8QRMA9CC"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
