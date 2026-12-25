@@ -2,7 +2,7 @@
 
   python3 tools/build_tv_tr.py write     # data/newdlg/TV/tv_XX.json 전부, 공개 편(PUBLISHED)은 assets 에도
   python3 tools/build_tv_tr.py prompt    # 검수용 본문 출력
-tv_06~10 은 사용자가 말할 때까지 앱·서버에 넣지 않는다(assets 에 쓰지 않음).
+tv_01~10 모두 공개(12-25 사용자 승인).
 """
 import json, sys
 from pathlib import Path
@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import rd_tr
 
 SER = '토크버스 필수 회화'
-PUBLISHED = {'tv_01', 'tv_02', 'tv_03', 'tv_04', 'tv_05'}
+PUBLISHED = {f'tv_{i:02d}' for i in range(1, 11)}
 SRC = ROOT / 'data/newdlg/TV/src_tv.json'
 PURPOSE = {'life': 'survival', 'travel': 'survival', 'work': 'survival'}
 

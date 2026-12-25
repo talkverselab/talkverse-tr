@@ -40,6 +40,13 @@
 
 - **음성 시간창 없음(사용자 12-02 「이 원칙 없애」, uk 전달)**: 음성(TTS)은 시각에 묶이지 않는다. 남는 규칙 = 3090 순서 짐프리 → 문법 영상 → 음성(앞 순서가 쓰는 중이면 기다림).
 
+## 12-25 남은 번역 끝(Opus 5.6) · 필수 회화 10편 서버 올림은 사용자 허용 대기
+- **번역**: 21개 언어 × 350건(tv_01~10 과 앱 자료에서 빠져 있던 뜻풀이) + vi 뱃지 두 문구. `claude -p --model claude-opus-5-6` 로 돌리고 빠짐·한글 남음·자리표 검사 통과. `extract_content.py` 기준 남은 번역 0.
+- **앱 자료**: tv_06~10 을 assets 와 `_release.json`(185편)에 넣음. 테스트 99개 통과.
+- **서버는 아직 rev 35**(12-14 Opus 판 tv_01~05). 올림 명령이 자동 검사에서 막힘 — 허용되면 차례대로: `python3 tools/i18n/pack_content.py --upload` → `python3 tools/script_publish.py --publish` → 서버에서 다시 읽어 확인 → `assets/data/script_rev.json` 커밋 → uk 에 rev 보고. (12-25 uk 전달: 사용자가 01~05 교체와 06~10 추가를 승인)
+- **되돌릴 사본**: `~/talkverse/READY/tr_server_rev35_20261225/`(원고·목록·vi 화면 문구·i18n_content 21개).
+- 서버에 필수 회화 그림·음성은 없음(기기 음성으로 읽음).
+
 ## 12-21 밤 필수 회화 10편(Fable 작성) · 그림 계획 250편
 - **필수 회화**: tv_01~10 전부 Fable 하위 에이전트가 씀(01~05 는 Opus 판을 다시 씀, 06~10 새로: 호칭 · 모음조화와 mı/mi/mu/mü · 격 -e/-de/-den · 시제 -di/-iyor/-ecek · -miş). 제미나이 검수 2회(Fable 하위 에이전트), 11줄 반영. 밑글 `data/newdlg/TV/src_tv.json` → `python3 tools/build_tv_tr.py write`(01~05 만 assets 에도 씀, 06~10 은 data/newdlg/TV 에만).
 - **아직 안 한 것(사용자가 말할 때까지)**: 서버 원고 올림(서버에는 12-14 Opus 판 01~05 가 그대로, rev 35) · `_release.json` 에 06~10 넣기 · 빌드 · 20개 언어 번역 · 음성 · 그림 요청. `~/talkverse/READY/tr_tv_scene_request_20261214.md` 는 옛 Opus 판 기준이라 새 원고로 다시 써야 함.

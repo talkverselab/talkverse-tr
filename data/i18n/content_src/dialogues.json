@@ -6,9 +6,6 @@
 "ko": "터키어 회화 초안 — 5편 × 8턴. 한글 독음 포함."
 },
 {
-"ko": "첫 인사"
-},
-{
 "ko": "언어교환 앱에서 처음 말을 건다"
 },
 {
@@ -3011,6 +3008,281 @@
 "tl": "Elif? Elif!!"
 },
 {
+"ko": "토크버스 필수 회화"
+},
+{
+"ko": "호칭 필수 다이얼로그 · 다 가족이야?"
+},
+{
+"ko": "호칭"
+},
+{
+"ko": "동네 골목. 엘리프가 시미트 장수를 「아비」라고 부르자 '나'는 둘이 남매인 줄 안다. 지나가던 이웃에게 배운 호칭을 써 보다가 실수한다."
+},
+{
+"ko": "호칭 abi(형·오빠뻘 남자)·abla(누나·언니뻘 여자)·teyze(아주머니)·amca(아저씨)·canım, 어른에게는 siz"
+},
+{
+"ko": "수고하세요, 아저씨! 시미트 두 개 주세요.",
+"tl": "Kolay gelsin abi! İki simit lütfen."
+},
+{
+"ko": "abi = 형·오빠(원래 꼴 ağabey). 손위 남자를 부르는 말 · simit = 깨 묻힌 고리 빵",
+"tl": "Kolay gelsin abi! İki simit lütfen."
+},
+{
+"ko": "여기요, 따끈따끈해요!",
+"tl": "Buyur abla, sıcak sıcak!"
+},
+{
+"ko": "abla = 누나·언니. 가게에서는 손님을 abla·abi 라고 부르기도 한다 · sıcak = 뜨거운",
+"tl": "Buyur abla, sıcak sıcak!"
+},
+{
+"ko": "엘리프, 저분이 네 오빠야?",
+"tl": "Elif, o senin abin mi?"
+},
+{
+"ko": "abin = 네 오빠(abi + n)",
+"tl": "Elif, o senin abin mi?"
+},
+{
+"ko": "아니, 모르는 사람이야! 우리보다 나이 많은 남자한테는 「아비」라고 해.",
+"tl": "Hayır, tanımıyorum! Bizden büyük erkeklere “abi” deriz."
+},
+{
+"ko": "tanımak = (사람을) 알다 · bizden büyük = 우리보다 나이 많은 · deriz = (보통) ~라고 한다",
+"tl": "Hayır, tanımıyorum! Bizden büyük erkeklere “abi” deriz."
+},
+{
+"ko": "그런데 저분은 너한테 「아블라」라고 했잖아. 네가 더 나이 많아?",
+"tl": "Ama o sana “abla” dedi. Sen ondan büyük müsün?"
+},
+{
+"ko": "dedi = 말했다 · ondan büyük = 그보다 나이 많은",
+"tl": "Ama o sana “abla” dedi. Sen ondan büyük müsün?"
+},
+{
+"ko": "아니! 예의로 그렇게 부르는 거야. 여자한테는 「아블라」, 남자한테는 「아비」.",
+"tl": "Hayır! Kibarlıktan öyle diyor. Kadınlara “abla”, erkeklere “abi”."
+},
+{
+"ko": "kibarlık = 예의, 공손함 · kibarlıktan = 예의로(-tan = ~에서, ~때문에) · öyle diyor = 그렇게 말한다 · kadın = 여자 · erkek = 남자",
+"tl": "Hayır! Kibarlıktan öyle diyor. Kadınlara “abla”, erkeklere “abi”."
+},
+{
+"ko": "그럼 어르신들한테는 뭐라고 해?",
+"tl": "Peki yaşlılara ne deriz?"
+},
+{
+"ko": "yaşlı = 나이 든 (사람)",
+"tl": "Peki yaşlılara ne deriz?"
+},
+{
+"ko": "나이 든 여자한테는 「테이제」, 나이 든 남자한테는 「암자」. 그분들한테는 「센」 말고 「시즈」라고 해.",
+"tl": "Yaşlı kadınlara “teyze”, yaşlı erkeklere “amca”. Onlara “sen” değil, “siz” deriz."
+},
+{
+"ko": "teyze = 이모 → 아주머니 · amca = 삼촌 → 아저씨. 할머니·할아버지만이 아니라 부모뻘 어른에게 두루 쓴다 · sen = 너 / siz = 당신(높임). 선생님은 hocam.",
+"tl": "Yaşlı kadınlara “teyze”, yaşlı erkeklere “amca”. Onlara “sen” değil, “siz” deriz."
+},
+{
+"ko": "아비, 아블라, 테이제, 암자… 다들 가족 같네!",
+"tl": "Abi, abla, teyze, amca... Herkes aile gibi!"
+},
+{
+"ko": "herkes = 모두 · aile = 가족 · gibi = ~같은",
+"tl": "Abi, abla, teyze, amca... Herkes aile gibi!"
+},
+{
+"ko": "안녕, 엘리프! 친구는 누구야?",
+"tl": "Merhaba Elif! Arkadaşın kim?"
+},
+{
+"ko": "arkadaşın = 네 친구",
+"tl": "Merhaba Elif! Arkadaşın kim?"
+},
+{
+"ko": "안녕하세요, 아주머니! 잘 지내세요?",
+"tl": "Merhaba teyze! Nasılsınız?"
+},
+{
+"ko": "Nasılsınız? = (siz 에게) 어떻게 지내세요?",
+"tl": "Merhaba teyze! Nasılsınız?"
+},
+{
+"ko": "아주머니라고? 나 이제 서른이야!",
+"tl": "Teyze mi? Ben daha otuz yaşındayım!"
+},
+{
+"ko": "daha = 아직, 겨우 · otuz yaşındayım = 서른 살이다",
+"tl": "Teyze mi? Ben daha otuz yaşındayım!"
+},
+{
+"ko": "정말 죄송합니다… 아블라!",
+"tl": "Çok özür dilerim... abla!"
+},
+{
+"ko": "özür dilerim = 죄송합니다",
+"tl": "Çok özür dilerim... abla!"
+},
+{
+"ko": "조심해! 「테이제」는 위험한 낱말이야.",
+"tl": "Dikkat et! “Teyze” tehlikeli bir kelime."
+},
+{
+"ko": "dikkat et = 조심해 · tehlikeli = 위험한 · kelime = 낱말. 젊어 보이면 abla 가 안전하다.",
+"tl": "Dikkat et! “Teyze” tehlikeli bir kelime."
+},
+{
+"ko": "그럼 너는 뭐라고 불러? 엘리프 아블라?",
+"tl": "Peki sana ne diyeyim? Elif abla mı?"
+},
+{
+"ko": "ne diyeyim? = 뭐라고 할까?",
+"tl": "Peki sana ne diyeyim? Elif abla mı?"
+},
+{
+"ko": "아니! 나는 그냥 「엘리프」라고 해. …아니면 「자늠」.",
+"tl": "Hayır! Bana sadece “Elif” de. ...Ya da “canım”."
+},
+{
+"ko": "sadece = 그냥, 오직 · ya da = 아니면 · canım = 「내 영혼」, 친구·가족처럼 가까운 사이에 두루 쓰는 애칭(연인만 쓰는 말이 아니다)",
+"tl": "Hayır! Bana sadece “Elif” de. ...Ya da “canım”."
+},
+{
+"ko": "시제 필수 다이얼로그 · 먹었어요, 마셨어요"
+},
+{
+"ko": "시제 -di / -iyor / -ecek"
+},
+{
+"ko": "아이셰 아주머니 집에 잠깐 인사하러 들른 '나'. 아주머니는 먹이고, 차를 따르고, 또 먹인다. '나'는 좀처럼 집을 나서지 못한다."
+},
+{
+"ko": "세 시제: yedim·içtim(했다) / yiyorum·içiyorum·gidiyorum(하고 있다) / yiyeceksin·içeceğim·gideceğim(할 것이다), 묻기 yedin mi, 부정 yemedin"
+},
+{
+"ko": "어서 와! 밥 먹었어?",
+"tl": "Hoş geldin! Yemek yedin mi?"
+},
+{
+"ko": "ye + di + n = (네가) 먹었다. 「Yemek yedin mi?」는 튀르키예 어른의 인사.",
+"tl": "Hoş geldin! Yemek yedin mi?"
+},
+{
+"ko": "먹었어요, 아주머니. 집에서 먹었어요.",
+"tl": "Yedim teyze, evde yedim."
+},
+{
+"ko": "ye + di + m = (내가) 먹었다",
+"tl": "Yedim teyze, evde yedim."
+},
+{
+"ko": "안 돼! 여기서도 먹어야지. 봐, 뵤렉 만들었어.",
+"tl": "Olmaz! Burada da yiyeceksin. Bak, börek yaptım."
+},
+{
+"ko": "yiyeceksin = (너는) 먹을 것이다. ye- 는 -ecek·-iyor 앞에서 yi- 로 바뀐다 · yaptım = 만들었다",
+"tl": "Olmaz! Burada da yiyeceksin. Bak, börek yaptım."
+},
+{
+"ko": "정말 맛있어요! 그런데 먹어도 먹어도 줄지를 않아요!",
+"tl": "Çok güzel! Ama yiyorum, yiyorum, bitmiyor!"
+},
+{
+"ko": "yiyorum = 먹고 있다 · bitmiyor = 끝나지 않는다",
+"tl": "Çok güzel! Ama yiyorum, yiyorum, bitmiyor!"
+},
+{
+"ko": "차 한 잔 더 마실 거지?",
+"tl": "Bir çay daha içeceksin, değil mi?"
+},
+{
+"ko": "iç + ecek + sin = (너는) 마실 것이다 · bir … daha = 하나 더",
+"tl": "Bir çay daha içeceksin, değil mi?"
+},
+{
+"ko": "마셨어요, 아주머니. 석 잔 마셨어요!",
+"tl": "İçtim teyze. Üç bardak içtim!"
+},
+{
+"ko": "iç + ti + m = 마셨다 (ç 뒤에서 -di 가 -ti 로) · bardak = 잔",
+"tl": "İçtim teyze. Üç bardak içtim!"
+},
+{
+"ko": "석 잔은 적어. 봐, 난 아직도 마시고 있어.",
+"tl": "Üç bardak az. Bak, ben hâlâ içiyorum."
+},
+{
+"ko": "az = 적은 · hâlâ = 아직도 · içiyorum = 마시고 있다. 튀르키예에서는 하루에 차를 여러 잔 마신다.",
+"tl": "Üç bardak az. Bak, ben hâlâ içiyorum."
+},
+{
+"ko": "알겠어요, 마실게요… 그런데 이것만 마시고 갈 거예요.",
+"tl": "Tamam, içeyim... Ama sonra gideceğim."
+},
+{
+"ko": "iç + eyim = 마실게요(-eyim/-ayım: 내가 ~할게) · git + ecek + im → gideceğim = 갈 것이다 (t → d, k → ğ) · sonra = 그다음에",
+"tl": "Tamam, içeyim... Ama sonra gideceğim."
+},
+{
+"ko": "어딜 가? 아직 단것도 안 먹었잖아!",
+"tl": "Nereye gidiyorsun? Daha tatlı yemedin!"
+},
+{
+"ko": "gidiyorsun = 가고 있다 · ye + me + din = 안 먹었다 · tatlı = 단것, 후식",
+"tl": "Nereye gidiyorsun? Daha tatlı yemedin!"
+},
+{
+"ko": "단것도 있어요? …알겠어요, 먹을게요.",
+"tl": "Tatlı da mı var? ...Tamam, yiyeceğim."
+},
+{
+"ko": "yiyeceğim = (나는) 먹을 것이다",
+"tl": "Tatlı da mı var? ...Tamam, yiyeceğim."
+},
+{
+"ko": "잘한다! 바클라바도 내가 만들었어.",
+"tl": "Aferin! Baklavayı da ben yaptım."
+},
+{
+"ko": "baklava = 얇은 반죽을 겹겹이 쌓은 단 과자",
+"tl": "Aferin! Baklavayı da ben yaptım."
+},
+{
+"ko": "먹었고, 마셨어요. 이제 정말 가요, 아주머니!",
+"tl": "Yedim, içtim. Artık gidiyorum teyze!"
+},
+{
+"ko": "artık = 이제는 · gidiyorum = 가요(지금 간다)",
+"tl": "Yedim, içtim. Artık gidiyorum teyze!"
+},
+{
+"ko": "잠깐! 저녁밥 하는 중이야. 저녁도 여기서 먹을 거야.",
+"tl": "Dur! Akşam yemeği yapıyorum. Akşam da burada yiyeceksin."
+},
+{
+"ko": "dur = 멈춰 · akşam yemeği = 저녁밥 · yapıyorum = 만들고 있다",
+"tl": "Dur! Akşam yemeği yapıyorum. Akşam da burada yiyeceksin."
+},
+{
+"ko": "아주머니, 저는 이 집에서 언제 나가게 돼요?",
+"tl": "Teyze, ben bu evden ne zaman çıkacağım?"
+},
+{
+"ko": "çık + acak + ım → çıkacağım = 나갈 것이다. a·ı·o·u 뒤에서는 -ecek 이 -acak 으로 · ne zaman = 언제",
+"tl": "Teyze, ben bu evden ne zaman çıkacağım?"
+},
+{
+"ko": "내일. 아침에 아침밥도 같이 먹을 거야!",
+"tl": "Yarın. Sabah kahvaltı da yapacağız!"
+},
+{
+"ko": "yapacağız = (우리는) 할 것이다 · kahvaltı yapmak = 아침을 먹다",
+"tl": "Yarın. Sabah kahvaltı da yapacağız!"
+},
+{
 "ko": "사진 먼저"
 },
 {
@@ -4062,6 +4334,523 @@
 {
 "ko": "helal olsun = 대단하다",
 "tl": "Demek öğretmenin benim. Helal olsun bana!"
+},
+{
+"ko": "시간 필수 다이얼로그 · 오 분이면 가"
+},
+{
+"ko": "이스탄불 선착장. 6시 반 배를 타려고 '나'가 늦는 친구 잔과 메시지를 주고받는다."
+},
+{
+"ko": "시간 읽기: saat kaç / saat kaçta, 정각(tam), buçuk(반), çeyrek(15분), -i … geçiyor(지남), -e … var(전), yarım saat(30분 동안)"
+},
+{
+"ko": "잔, 우리 몇 시에 만나?",
+"tl": "Can, saat kaçta buluşuyoruz?"
+},
+{
+"ko": "saat kaç? = 몇 시야? · saat kaçta? = 몇 시에? · buluşmak = 만나다",
+"tl": "Can, saat kaçta buluşuyoruz?"
+},
+{
+"ko": "6시에, 선착장에서. 배는 6시 반에 떠나.",
+"tl": "Saat altıda, iskelede. Vapur altı buçukta kalkıyor."
+},
+{
+"ko": "altıda = 6시에 · buçuk = 반, altı buçukta = 6시 반에 · iskele = 선착장 · vapur = (이스탄불의) 여객선",
+"tl": "Saat altıda, iskelede. Vapur altı buçukta kalkıyor."
+},
+{
+"ko": "나 왔어. 지금 6시 15분 전이야. 넌 어디야?",
+"tl": "Ben geldim. Saat altıya çeyrek var. Sen neredesin?"
+},
+{
+"ko": "çeyrek = 15분(4분의 1) · altıya çeyrek var = 6시까지 15분 남았다 = 5시 45분",
+"tl": "Ben geldim. Saat altıya çeyrek var. Sen neredesin?"
+},
+{
+"ko": "가는 중이야. 5분이면 거기 가.",
+"tl": "Yoldayım. Beş dakikaya oradayım."
+},
+{
+"ko": "yoldayım = 길 위야, 가는 중이야 · dakika = 분 · beş dakikaya = 5분 뒤에, 5분이면",
+"tl": "Yoldayım. Beş dakikaya oradayım."
+},
+{
+"ko": "잔, 지금 정각 6시야.",
+"tl": "Can, saat tam altı."
+},
+{
+"ko": "tam = 정확히, 정각",
+"tl": "Can, saat tam altı."
+},
+{
+"ko": "알았어, 알았어. 5분만!",
+"tl": "Tamam, tamam. Beş dakika!"
+},
+{
+"ko": "「Beş dakika!」는 늦는 사람의 단골 말.",
+"tl": "Tamam, tamam. Beş dakika!"
+},
+{
+"ko": "6시 10분이야!",
+"tl": "Saat altıyı on geçiyor!"
+},
+{
+"ko": "altıyı on geçiyor = 6시를 10분 지나고 있다 = 6시 10분. 지난 시각에는 -(y)ı/-i 를 붙인다.",
+"tl": "Saat altıyı on geçiyor!"
+},
+{
+"ko": "가고 있어, 뛰고 있어!",
+"tl": "Geliyorum, koşuyorum!"
+},
+{
+"ko": "koşmak = 뛰다",
+"tl": "Geliyorum, koşuyorum!"
+},
+{
+"ko": "6시 15분이야. 30분째 기다리고 있어!",
+"tl": "Altıyı çeyrek geçiyor. Yarım saattir bekliyorum!"
+},
+{
+"ko": "yarım saat = 30분(시간의 길이). saat altı = 6시, altı saat = 여섯 시간 — 순서가 바뀌면 뜻이 바뀐다. -tir = ~째",
+"tl": "Altıyı çeyrek geçiyor. Yarım saattir bekliyorum!"
+},
+{
+"ko": "5분, 약속!",
+"tl": "Beş dakika, söz!"
+},
+{
+"ko": "söz = 약속(할게)",
+"tl": "Beş dakika, söz!"
+},
+{
+"ko": "6시 반 5분 전이야! 배 떠난다!",
+"tl": "Altı buçuğa beş var! Vapur kalkıyor!"
+},
+{
+"ko": "altı buçuğa beş var = 6시 반까지 5분 남았다 = 6시 25분. buçuk + a → buçuğa (k → ğ).",
+"tl": "Altı buçuğa beş var! Vapur kalkıyor!"
+},
+{
+"ko": "어디야? 네가 안 보여.",
+"tl": "Neredesin? Seni göremiyorum."
+},
+{
+"ko": "göremiyorum = 볼 수 없어",
+"tl": "Neredesin? Seni göremiyorum."
+},
+{
+"ko": "당연히 배 안이지! 지금 딱 6시 반이야. 넌 어딘데?",
+"tl": "Tabii ki vapurdayım! Saat tam altı buçuk. Sen neredesin?"
+},
+{
+"ko": "tabii ki = 당연히 · vapurdayım = 배에 있어",
+"tl": "Tabii ki vapurdayım! Saat tam altı buçuk. Sen neredesin?"
+},
+{
+"ko": "나도 배 안이야! 맞은편에서 오는 배 봐. 손 흔드는 사람이 나야!",
+"tl": "Ben de vapurdayım! Karşıdan gelen vapura bak. El sallayan benim!"
+},
+{
+"ko": "karşıdan gelen = 맞은편에서 오는 · el sallamak = 손을 흔들다. 잔은 반대쪽 선착장에서 탔다.",
+"tl": "Ben de vapurdayım! Karşıdan gelen vapura bak. El sallayan benim!"
+},
+{
+"ko": "요일 필수 다이얼로그 · 다이어트는 월요일부터"
+},
+{
+"ko": "요일"
+},
+{
+"ko": "동네 찻집. 바클라바를 세 개째 먹는 '나'에게 친구 엘리프가 다이어트는 언제 하냐고 묻는다."
+},
+{
+"ko": "요일 일곱 개(pazartesi·salı·çarşamba·perşembe·cuma·cumartesi·pazar), Bugün günlerden ne?, bugün·yarın·hafta sonu"
+},
+{
+"ko": "이게 뭐야? 바클라바 세 개째잖아!",
+"tl": "Bu ne? Üçüncü baklava bu!"
+},
+{
+"ko": "üçüncü = 세 번째",
+"tl": "Bu ne? Üçüncü baklava bu!"
+},
+{
+"ko": "걱정 마. 다이어트는 월요일에 시작해.",
+"tl": "Merak etme, diyete pazartesi başlıyorum."
+},
+{
+"ko": "pazartesi = 월요일. 「다이어트는 월요일부터」는 튀르키예에서도 유명한 농담.",
+"tl": "Merak etme, diyete pazartesi başlıyorum."
+},
+{
+"ko": "오늘 무슨 요일인지 알아?",
+"tl": "Bugün günlerden ne, biliyor musun?"
+},
+{
+"ko": "Bugün günlerden ne? = 오늘 무슨 요일이야? (글자 그대로 「오늘은 날들 중 무엇?」)",
+"tl": "Bugün günlerden ne, biliyor musun?"
+},
+{
+"ko": "몰라. 일요일인가?",
+"tl": "Bilmiyorum. Pazar mı?"
+},
+{
+"ko": "pazar = 일요일(「장터」라는 뜻도 있다)",
+"tl": "Bilmiyorum. Pazar mı?"
+},
+{
+"ko": "월요일! 오늘이 월요일이야!",
+"tl": "Pazartesi! Bugün pazartesi!"
+},
+{
+"ko": "pazartesi = pazar + ertesi(다음 날) = 일요일 다음 날",
+"tl": "Pazartesi! Bugün pazartesi!"
+},
+{
+"ko": "그럼 내일 시작할게. 화요일이 더 좋아.",
+"tl": "O zaman yarın başlıyorum. Salı daha iyi."
+},
+{
+"ko": "yarın = 내일 · salı = 화요일 · o zaman = 그럼",
+"tl": "O zaman yarın başlıyorum. Salı daha iyi."
+},
+{
+"ko": "내일은 내 생일이야. 케이크 있어.",
+"tl": "Yarın benim doğum günüm. Pasta var."
+},
+{
+"ko": "doğum günü = 생일 · pasta = 케이크",
+"tl": "Yarın benim doğum günüm. Pasta var."
+},
+{
+"ko": "좋아, 수요일.",
+"tl": "Tamam, çarşamba."
+},
+{
+"ko": "çarşamba = 수요일",
+"tl": "Tamam, çarşamba."
+},
+{
+"ko": "수요일엔 우리 엄마가 만트를 만들 거야. 너도 오는 거야.",
+"tl": "Çarşamba annem mantı yapacak, sen de geliyorsun."
+},
+{
+"ko": "mantı = 튀르키예식 작은 만두 · yapacak = 만들 것이다",
+"tl": "Çarşamba annem mantı yapacak, sen de geliyorsun."
+},
+{
+"ko": "목요일은?",
+"tl": "Perşembe?"
+},
+{
+"ko": "perşembe = 목요일",
+"tl": "Perşembe?"
+},
+{
+"ko": "목요일 저녁엔 사촌 결혼식이 있어.",
+"tl": "Perşembe akşamı kuzenimin düğünü var."
+},
+{
+"ko": "düğün = 결혼식 · perşembe akşamı = 목요일 저녁",
+"tl": "Perşembe akşamı kuzenimin düğünü var."
+},
+{
+"ko": "금요일은?",
+"tl": "Cuma?"
+},
+{
+"ko": "cuma = 금요일",
+"tl": "Cuma?"
+},
+{
+"ko": "금요일은 잔 생일이야. 또 케이크 있어.",
+"tl": "Cuma Can'ın doğum günü. Yine pasta var."
+},
+{
+"ko": "yine = 또",
+"tl": "Cuma Can'ın doğum günü. Yine pasta var."
+},
+{
+"ko": "토요일? 일요일?",
+"tl": "Cumartesi? Pazar?"
+},
+{
+"ko": "cumartesi = 토요일 (cuma + ertesi = 금요일 다음 날)",
+"tl": "Cumartesi? Pazar?"
+},
+{
+"ko": "주말엔 아침 모임이 있지! 일요일 아침상은 빠질 수 없어.",
+"tl": "Hafta sonu kahvaltı var, pazar kahvaltısı olmadan olmaz!"
+},
+{
+"ko": "hafta sonu = 주말. 튀르키예의 주말 아침 식사(kahvaltı)는 몇 시간씩 이어지는 큰 모임. olmadan olmaz = 없으면 안 된다",
+"tl": "Hafta sonu kahvaltı var, pazar kahvaltısı olmadan olmaz!"
+},
+{
+"ko": "좋아, 나도 월요일부터 시작할래. 저기요, 바클라바 두 개 더요!",
+"tl": "Tamam, ben de pazartesi başlıyorum. Garson, iki baklava daha lütfen!"
+},
+{
+"ko": "garson = 웨이터(부를 때도 쓴다) · daha = 더",
+"tl": "Tamam, ben de pazartesi başlıyorum. Garson, iki baklava daha lütfen!"
+},
+{
+"ko": "모음조화 필수 다이얼로그 · 누구게?"
+},
+{
+"ko": "모음조화 · 질문 mı/mi/mu/mü"
+},
+{
+"ko": "잔이 일하는 카페 테라스. 잔이 「내 마음속에 누가 있다」며 맞혀 보라고 하고, '나'는 예·아니요 질문으로 좁혀 간다."
+},
+{
+"ko": "질문 mı/mi/mu/mü 를 마지막 모음에 맞춰 고르기: a·ı → mı, e·i → mi, o·u → mu, ö·ü → mü. 따로 띄어 쓴다. Ben miyim?"
+},
+{
+"ko": "내 마음속에 누가 있어. 누군지 맞혀 봐!",
+"tl": "Aklımda biri var. Bil bakalım kim!"
+},
+{
+"ko": "aklımda = 내 머릿속에 · biri = 누군가 · bil bakalım = 맞혀 봐",
+"tl": "Aklımda biri var. Bil bakalım kim!"
+},
+{
+"ko": "좋아, 물을게. 커, 작아?",
+"tl": "Tamam, soruyorum. Büyük mü, küçük mü?"
+},
+{
+"ko": "büyük·küçük 의 마지막 모음이 ü → mü",
+"tl": "Tamam, soruyorum. Büyük mü, küçük mü?"
+},
+{
+"ko": "작아.",
+"tl": "Küçük."
+},
+{
+"ko": "küçük = 작은",
+"tl": "Küçük."
+},
+{
+"ko": "예뻐?",
+"tl": "Güzel mi?"
+},
+{
+"ko": "güzel 의 마지막 모음이 e → mi",
+"tl": "Güzel mi?"
+},
+{
+"ko": "아주 예뻐.",
+"tl": "Çok güzel."
+},
+{
+"ko": "귀여워?",
+"tl": "Tatlı mı?"
+},
+{
+"ko": "tatlı 의 마지막 모음이 ı → mı. tatlı = 단, 귀여운, 사랑스러운",
+"tl": "Tatlı mı?"
+},
+{
+"ko": "엄청 귀여워!",
+"tl": "Çok tatlı!"
+},
+{
+"ko": "지금 여기 있어?",
+"tl": "Şu an burada mı?"
+},
+{
+"ko": "burada 의 마지막 모음이 a → mı · şu an = 지금",
+"tl": "Şu an burada mı?"
+},
+{
+"ko": "응, 여기 있어. 바로 내 앞에.",
+"tl": "Evet, burada. Tam karşımda."
+},
+{
+"ko": "karşımda = 내 맞은편에 · tam = 바로",
+"tl": "Evet, burada. Tam karşımda."
+},
+{
+"ko": "네 앞에? …행복해 보여?",
+"tl": "Karşında mı? ...Mutlu mu?"
+},
+{
+"ko": "mutlu 의 마지막 모음이 u → mu · mutlu = 행복한",
+"tl": "Karşında mı? ...Mutlu mu?"
+},
+{
+"ko": "응, 아주 행복해. 나를 보고 있어.",
+"tl": "Evet, çok mutlu. Bana bakıyor."
+},
+{
+"ko": "bana = 나에게 · bakıyor = 보고 있다",
+"tl": "Evet, çok mutlu. Bana bakıyor."
+},
+{
+"ko": "튀르키예어 할 줄 알아?",
+"tl": "Türkçe biliyor mu?"
+},
+{
+"ko": "biliyor 의 마지막 모음이 o → mu. 동사 뒤에서도 같은 규칙.",
+"tl": "Türkçe biliyor mu?"
+},
+{
+"ko": "음… 조금 알아들어.",
+"tl": "Hmm... Biraz anlıyor."
+},
+{
+"ko": "biraz = 조금 · anlamak = 이해하다",
+"tl": "Hmm... Biraz anlıyor."
+},
+{
+"ko": "혹시… 나야?",
+"tl": "Yoksa... ben miyim?"
+},
+{
+"ko": "ben 의 마지막 모음이 e → mi + yim(나) = miyim · yoksa = 혹시",
+"tl": "Yoksa... ben miyim?"
+},
+{
+"ko": "아니, 네 뒤에 있는 고양이! 그래도 서운해하지 마, 너도 귀여워.",
+"tl": "Hayır, arkandaki kedi! Ama üzülme, sen de tatlısın."
+},
+{
+"ko": "arkandaki = 네 뒤에 있는 · kedi = 고양이 · üzülme = 속상해하지 마. 이스탄불은 길고양이의 도시.",
+"tl": "Hayır, arkandaki kedi! Ama üzülme, sen de tatlısın."
+},
+{
+"ko": "시제 필수 다이얼로그 2 · 그랬대"
+},
+{
+"ko": "-miş (전해 들은 말 · 이제 안 일)"
+},
+{
+"ko": "동네 찻집. 엘리프가 아이셰 아주머니에게 들은 소문을 '나'에게 전한다. 동네에 대단한 사람이 새로 이사 왔다는데."
+},
+{
+"ko": "전해 들은 말 -miş/-mış/-muş/-müş: gelmiş, oynamış, demiş / 명사·형용사 뒤 -(y)miş: zenginmiş, ünlüymüş, varmış / -iyormuş: oturuyormuş. 직접 본 일 -di 와 견주기(görmedim, söyledi)"
+},
+{
+"ko": "들었어? 동네에 새로 누가 왔대!",
+"tl": "Duydun mu? Mahalleye yeni biri gelmiş!"
+},
+{
+"ko": "gel + miş = 왔대(전해 들은 말) · duymak = 듣다 · mahalle = 동네",
+"tl": "Duydun mu? Mahalleye yeni biri gelmiş!"
+},
+{
+"ko": "그래? 누구래?",
+"tl": "Öyle mi? Kimmiş?"
+},
+{
+"ko": "kim + miş = 누구래? 명사·의문사 뒤에도 -miş 를 붙인다.",
+"tl": "Öyle mi? Kimmiş?"
+},
+{
+"ko": "몰라, 나는 못 봤어. 아이셰 아주머니가 말했어.",
+"tl": "Bilmiyorum, ben görmedim. Ayşe Teyze söyledi."
+},
+{
+"ko": "직접 겪은 일은 -di: görmedim(못 봤다), söyledi(말했다 — 엘리프가 직접 들었다).",
+"tl": "Bilmiyorum, ben görmedim. Ayşe Teyze söyledi."
+},
+{
+"ko": "어떤 사람이래?",
+"tl": "Nasıl biriymiş?"
+},
+{
+"ko": "biri + ymiş: 모음 뒤에서는 y 를 끼운다 · nasıl = 어떤",
+"tl": "Nasıl biriymiş?"
+},
+{
+"ko": "엄청 부자래. 차가 세 대 있대.",
+"tl": "Çok zenginmiş. Üç arabası varmış."
+},
+{
+"ko": "zengin + miş = 부자래 · var + mış = 있대 (a 뒤에서 -mış)",
+"tl": "Çok zenginmiş. Üç arabası varmış."
+},
+{
+"ko": "우아! 또?",
+"tl": "Vay! Başka?"
+},
+{
+"ko": "başka = 다른 것, 또",
+"tl": "Vay! Başka?"
+},
+{
+"ko": "엄청 유명하대. 영화에도 나왔대.",
+"tl": "Çok ünlüymüş. Filmlerde oynamış."
+},
+{
+"ko": "ünlü + ymüş (ü 뒤에서 -müş) · oyna + mış = 연기했대 · ünlü = 유명한",
+"tl": "Çok ünlüymüş. Filmlerde oynamış."
+},
+{
+"ko": "정말? 어디서 왔대?",
+"tl": "Gerçekten mi? Nereden gelmiş?"
+},
+{
+"ko": "nereden = 어디에서",
+"tl": "Gerçekten mi? Nereden gelmiş?"
+},
+{
+"ko": "먼 데서 왔대. 튀르키예어를 배우고 있대.",
+"tl": "Uzaklardan gelmiş. Türkçe öğreniyormuş."
+},
+{
+"ko": "öğreniyor + muş = 배우고 있대 (o 뒤에서 -muş) · uzak = 먼",
+"tl": "Uzaklardan gelmiş. Türkçe öğreniyormuş."
+},
+{
+"ko": "나도 튀르키예어 배우는데! 어디 산대?",
+"tl": "Ben de Türkçe öğreniyorum! Nerede oturuyormuş?"
+},
+{
+"ko": "oturuyormuş = 산대. 「나」 이야기는 -miş 없이 öğreniyorum.",
+"tl": "Ben de Türkçe öğreniyorum! Nerede oturuyormuş?"
+},
+{
+"ko": "아이셰 아주머니네 건물 8호에 산대.",
+"tl": "Ayşe Teyze'nin apartmanında, sekiz numarada oturuyormuş."
+},
+{
+"ko": "apartman = 아파트 건물 · sekiz numara = 8호",
+"tl": "Ayşe Teyze'nin apartmanında, sekiz numarada oturuyormuş."
+},
+{
+"ko": "8호라고? 엘리프… 거기 내가 사는데!",
+"tl": "Sekiz numara mı? Elif... orada ben oturuyorum!"
+},
+{
+"ko": "orada = 거기에",
+"tl": "Sekiz numara mı? Elif... orada ben oturuyorum!"
+},
+{
+"ko": "뭐? 그게 너야? 근데 너 차 없잖아!",
+"tl": "Ne? O sen misin? Ama senin araban yok ki!"
+},
+{
+"ko": "araban = 네 차 · yok ki = 없잖아",
+"tl": "Ne? O sen misin? Ama senin araban yok ki!"
+},
+{
+"ko": "없지. 유명하지도 않아. 아이셰 아주머니가 부풀렸네!",
+"tl": "Yok. Ünlü de değilim. Ayşe Teyze abartmış!"
+},
+{
+"ko": "abart + mış = 부풀렸네. -miş 는 「이제 알고 보니」에도 쓴다 · abartmak = 과장하다",
+"tl": "Yok. Ünlü de değilim. Ayşe Teyze abartmış!"
+},
+{
+"ko": "하나 더 말했어. 엄청 귀엽대. …그건 맞는 말이었네.",
+"tl": "Bir şey daha dedi: çok tatlıymış. ...O doğruymuş."
+},
+{
+"ko": "de + di = 말했다(엘리프가 직접 들었으니 -di) · tatlı + ymış = 귀엽대 · doğru + ymuş = 맞았네(지금 보고 알았다)",
+"tl": "Bir şey daha dedi: çok tatlıymış. ...O doğruymuş."
 },
 {
 "ko": "바칼은 다 안다"
@@ -5732,6 +6521,391 @@
 {
 "ko": "bir dostu daha = 친구가 하나 더",
 "tl": "Maşallah. Artık bir dostu daha var."
+},
+{
+"ko": "숫자 필수 다이얼로그 · 전화번호 좀 줘요"
+},
+{
+"ko": "숫자"
+},
+{
+"ko": "새로 이사 온 '나'의 집 문 앞. 옆집 아이셰 아주머니가 뵤렉 한 접시를 들고 와서 전화번호를 묻는다."
+},
+{
+"ko": "숫자 0~10 세기, kaç tane / kaç numara, 전화번호를 세 자리·세 자리·두 자리·두 자리로 묶어 읽기, 112"
+},
+{
+"ko": "어서 와요, 이웃! 뵤렉 가져왔어.",
+"tl": "Hoş geldin komşu! Sana börek getirdim."
+},
+{
+"ko": "komşu = 이웃 · börek = 튀르키예식 파이. 새 이웃에게 음식을 가져가는 일이 흔하다.",
+"tl": "Hoş geldin komşu! Sana börek getirdim."
+},
+{
+"ko": "정말 고맙습니다! 몇 개예요?",
+"tl": "Çok teşekkür ederim! Kaç tane var?"
+},
+{
+"ko": "kaç = 몇 · tane = 개 · var = 있다",
+"tl": "Çok teşekkür ederim! Kaç tane var?"
+},
+{
+"ko": "세어 보자. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열. 열 개!",
+"tl": "Sayalım: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on. On tane!"
+},
+{
+"ko": "1~10: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on. 수 뒤의 명사는 복수꼴을 쓰지 않는다: on tane.",
+"tl": "Sayalım: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on. On tane!"
+},
+{
+"ko": "열 개요? 저 혼자 사는데요!",
+"tl": "On tane mi? Ama ben yalnız yaşıyorum!"
+},
+{
+"ko": "yalnız = 혼자 · yaşıyorum = 살아요",
+"tl": "On tane mi? Ama ben yalnız yaşıyorum!"
+},
+{
+"ko": "괜찮아, 먹어! 난 7호에 살아. 너는 8호지?",
+"tl": "Olsun, ye! Ben yedi numarada oturuyorum. Sen sekiz numaradasın, değil mi?"
+},
+{
+"ko": "numara = 번호, 호수 · yedi numarada = 7호에 · değil mi? = 그렇지?",
+"tl": "Olsun, ye! Ben yedi numarada oturuyorum. Sen sekiz numaradasın, değil mi?"
+},
+{
+"ko": "네, 8호예요.",
+"tl": "Evet, sekiz numaradayım."
+},
+{
+"ko": "-dayım = (나는) ~에 있어요",
+"tl": "Evet, sekiz numaradayım."
+},
+{
+"ko": "전화번호가 몇 번이야? 무슨 일 있으면 전화할게.",
+"tl": "Telefon numaran kaç? Bir şey olursa ararım."
+},
+{
+"ko": "numaran = 네 번호 · aramak = 전화하다",
+"tl": "Telefon numaran kaç? Bir şey olursa ararım."
+},
+{
+"ko": "영, 오, 구, 구…",
+"tl": "Sıfır, beş, dokuz, dokuz..."
+},
+{
+"ko": "그렇게 한 자리씩 말고! 「오백구십구」라고 해.",
+"tl": "Öyle tek tek değil! Beş yüz doksan dokuz de."
+},
+{
+"ko": "tek tek = 하나씩. 튀르키예에서는 전화번호를 묶어 읽는다: 599 = beş yüz doksan dokuz. yüz = 100, doksan = 90.",
+"tl": "Öyle tek tek değil! Beş yüz doksan dokuz de."
+},
+{
+"ko": "알겠어요. 오백구십구, 백이십삼, 사십오, 육십칠.",
+"tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi."
+},
+{
+"ko": "599 123 45 67 — 세 자리, 세 자리, 두 자리, 두 자리. yirmi = 20, kırk = 40, altmış = 60. 100 은 그냥 yüz (bir yüz 아님).",
+"tl": "Tamam. Beş yüz doksan dokuz, yüz yirmi üç, kırk beş, altmış yedi."
+},
+{
+"ko": "잘했어! 바로 저장했어.",
+"tl": "Aferin! Hemen kaydettim."
+},
+{
+"ko": "Aferin = 잘했어 · kaydetmek = 저장하다",
+"tl": "Aferin! Hemen kaydettim."
+},
+{
+"ko": "아주머니 번호는요?",
+"tl": "Sizin numaranız kaç?"
+},
+{
+"ko": "어른에게는 siz: numaranız = 당신 번호",
+"tl": "Sizin numaranız kaç?"
+},
+{
+"ko": "내 번호는 아주 쉬워. 백십이.",
+"tl": "Benim numaram çok kolay, yüz on iki."
+},
+{
+"ko": "kolay = 쉬운 · yüz on iki = 112",
+"tl": "Benim numaram çok kolay, yüz on iki."
+},
+{
+"ko": "112요? 그건 구급차 번호잖아요!",
+"tl": "Yüz on iki mi? O ambulans numarası!"
+},
+{
+"ko": "112 = 튀르키예의 긴급 전화(구급·경찰·소방 공통).",
+"tl": "Yüz on iki mi? O ambulans numarası!"
+},
+{
+"ko": "농담이야, 농담! 그런데 네 번호는 꼭 필요해. 우리 아들도 미혼, 딸도 미혼이거든. 누가 전화하면 좋겠어?",
+"tl": "Şaka yaptım, şaka! Ama numaran bana lazım. Oğlum da bekâr, kızım da bekâr. Hangisi arasın?"
+},
+{
+"ko": "şaka = 농담 · lazım = 필요하다 · bekâr = 미혼. 동네 아주머니의 중매는 튀르키예 드라마 단골 장면.",
+"tl": "Şaka yaptım, şaka! Ama numaran bana lazım. Oğlum da bekâr, kızım da bekâr. Hangisi arasın?"
+},
+{
+"ko": "돈 필수 다이얼로그 · 흥정은 쉬워요"
+},
+{
+"ko": "동네 장터(pazar). 흥정을 「값을 바꾸는 것」으로만 아는 '나'가 채소 장수 하산 아저씨와 흥정한다."
+},
+{
+"ko": "돈: lira, ne kadar / kaç lira, pahalı, pazarlık(흥정), toplam(합계), para üstü(거스름돈), 십 단위 수 30·50·60·70·100·200"
+},
+{
+"ko": "어서 오세요, 어서 와요! 토마토, 고추, 사과, 다 싱싱해요!",
+"tl": "Buyurun, buyurun! Domates, biber, elma, hepsi taze!"
+},
+{
+"ko": "Buyurun = 어서 오세요 / 여기 있어요 · taze = 싱싱한",
+"tl": "Buyurun, buyurun! Domates, biber, elma, hepsi taze!"
+},
+{
+"ko": "수고하세요, 아저씨. 토마토 1킬로에 얼마예요?",
+"tl": "Kolay gelsin abi. Domatesin kilosu ne kadar?"
+},
+{
+"ko": "Kolay gelsin = 수고하세요(일하는 사람에게 하는 인사) · ne kadar? = 얼마예요?",
+"tl": "Kolay gelsin abi. Domatesin kilosu ne kadar?"
+},
+{
+"ko": "60리라요.",
+"tl": "Altmış lira."
+},
+{
+"ko": "altmış = 60 · lira = 튀르키예 돈",
+"tl": "Altmış lira."
+},
+{
+"ko": "60리라요? 너무 비싸요!",
+"tl": "Altmış lira mı? Çok pahalı!"
+},
+{
+"ko": "pahalı = 비싼 ↔ ucuz = 싼",
+"tl": "Altmış lira mı? Çok pahalı!"
+},
+{
+"ko": "비싸다고요? 이거 진짜 시골 토마토예요!",
+"tl": "Pahalı mı? Bu gerçek köy domatesi!"
+},
+{
+"ko": "köy = 시골, 마을 · gerçek = 진짜",
+"tl": "Pahalı mı? Bu gerçek köy domatesi!"
+},
+{
+"ko": "흥정해요. 70리라 어때요?",
+"tl": "Pazarlık yapalım. Yetmiş lira olur mu?"
+},
+{
+"ko": "pazarlık = 흥정 · yetmiş = 70 · olur mu? = 돼요?",
+"tl": "Pazarlık yapalım. Yetmiş lira olur mu?"
+},
+{
+"ko": "70이요? …되죠, 되죠! 물론 되죠!",
+"tl": "Yetmiş mi? ...Olur, olur! Tabii olur!"
+},
+{
+"ko": "olur = 돼요",
+"tl": "Yetmiş mi? ...Olur, olur! Tabii olur!"
+},
+{
+"ko": "1킬로 주세요. 사과는 몇 리라예요?",
+"tl": "Bir kilo verin lütfen. Elma kaç lira?"
+},
+{
+"ko": "kaç lira? = 몇 리라예요? (ne kadar 와 같은 뜻)",
+"tl": "Bir kilo verin lütfen. Elma kaç lira?"
+},
+{
+"ko": "사과는 1킬로에 50리라예요.",
+"tl": "Elmanın kilosu elli lira."
+},
+{
+"ko": "50이요? 그럼 60으로 해요! 반 킬로 주세요.",
+"tl": "Elli mi? O zaman altmış olsun! Yarım kilo lütfen."
+},
+{
+"ko": "yarım kilo = 반 킬로 · olsun = ~로 합시다",
+"tl": "Elli mi? O zaman altmış olsun! Yarım kilo lütfen."
+},
+{
+"ko": "60이요? 물론 되죠! 토마토 70, 사과 30. 합계 100리라.",
+"tl": "Altmış mı? Olur tabii! Domates yetmiş, elma otuz. Toplam yüz lira."
+},
+{
+"ko": "otuz = 30 · yüz = 100 · toplam = 합계. 60리라의 반 킬로 = 30리라.",
+"tl": "Altmış mı? Olur tabii! Domates yetmiş, elma otuz. Toplam yüz lira."
+},
+{
+"ko": "여기 200리라요.",
+"tl": "Buyurun, iki yüz lira."
+},
+{
+"ko": "거스름돈 100리라요.",
+"tl": "Yüz lira para üstünüz."
+},
+{
+"ko": "para üstü = 거스름돈",
+"tl": "Yüz lira para üstünüz."
+},
+{
+"ko": "최고의 손님이세요! 내일 또 오세요!",
+"tl": "En iyi müşterimsiniz! Yarın yine gelin!"
+},
+{
+"ko": "müşteri = 손님 · en iyi = 가장 좋은 · müşterimsiniz = (당신은) 내 손님이에요",
+"tl": "En iyi müşterimsiniz! Yarın yine gelin!"
+},
+{
+"ko": "흥정 정말 쉽네요! 60리라짜리 토마토를 70리라에 샀어요!",
+"tl": "Pazarlık çok kolaymış! Altmış liralık domatesi yetmiş liraya aldım!"
+},
+{
+"ko": "altmış liralık = 60리라짜리 · yetmiş liraya = 70리라에 · kolaymış = 쉽네(해 보고 알았다)",
+"tl": "Pazarlık çok kolaymış! Altmış liralık domatesi yetmiş liraya aldım!"
+},
+{
+"ko": "큰 숫자 필수 다이얼로그 · 바다가 보이는 집"
+},
+{
+"ko": "큰 숫자"
+},
+{
+"ko": "이스탄불 부동산. 방을 구하러 온 '나'와 중개인 무라트 씨."
+},
+{
+"ko": "큰 숫자: bin(천)·on bin·yüz bin·milyon, kırk beş bin·doksan bin·yüz otuz beş bin·on iki milyon, 월세(kira)·보증금(depozito)·수수료(komisyon)"
+},
+{
+"ko": "어서 오세요! 이 집 정말 좋아요. 게다가 바다 전망이에요!",
+"tl": "Hoş geldiniz! Bu daire çok güzel, hem de deniz manzaralı!"
+},
+{
+"ko": "daire = 아파트 한 채 · deniz manzaralı = 바다가 보이는",
+"tl": "Hoş geldiniz! Bu daire çok güzel, hem de deniz manzaralı!"
+},
+{
+"ko": "월세가 얼마예요?",
+"tl": "Kirası ne kadar?"
+},
+{
+"ko": "kira = 월세",
+"tl": "Kirası ne kadar?"
+},
+{
+"ko": "한 달에 4만 5천 리라예요.",
+"tl": "Aylığı kırk beş bin lira."
+},
+{
+"ko": "bin = 천. kırk beş bin = 45 × 1,000 = 45,000. aylığı = 한 달치",
+"tl": "Aylığı kırk beş bin lira."
+},
+{
+"ko": "4만 5천이요? 너무 비싸요!",
+"tl": "Kırk beş bin mi? Çok pahalı!"
+},
+{
+"ko": "1,000 은 그냥 bin (bir bin 아님).",
+"tl": "Kırk beş bin mi? Çok pahalı!"
+},
+{
+"ko": "이스탄불에선 보통이에요. 보증금은 월세 두 달치, 그러니까 9만 리라.",
+"tl": "İstanbul'da normal. Depozito iki kira, yani doksan bin lira."
+},
+{
+"ko": "depozito = 보증금 · doksan bin = 90,000 · yani = 그러니까",
+"tl": "İstanbul'da normal. Depozito iki kira, yani doksan bin lira."
+},
+{
+"ko": "9만…",
+"tl": "Doksan bin..."
+},
+{
+"ko": "중개 수수료도 있어요, 월세 한 달치. 합계 13만 5천 리라.",
+"tl": "Bir de komisyon var, bir kira. Toplam yüz otuz beş bin lira."
+},
+{
+"ko": "komisyon = 중개 수수료 · yüz otuz beş bin = 135,000 · toplam = 합계",
+"tl": "Bir de komisyon var, bir kira. Toplam yüz otuz beş bin lira."
+},
+{
+"ko": "13만 5천! 그럼 매매가는 얼마예요?",
+"tl": "Yüz otuz beş bin! Peki satış fiyatı ne kadar?"
+},
+{
+"ko": "satış = 판매 · satış fiyatı = 매매가 (satılık = 파는, 매물) · fiyat = 값",
+"tl": "Yüz otuz beş bin! Peki satış fiyatı ne kadar?"
+},
+{
+"ko": "1,200만 리라예요.",
+"tl": "On iki milyon lira."
+},
+{
+"ko": "milyon = 백만 · on iki milyon = 12,000,000",
+"tl": "On iki milyon lira."
+},
+{
+"ko": "1,200만이요? 천, 만, 십만, 백만… 0 이 몇 개예요?",
+"tl": "On iki milyon mu? Bin, on bin, yüz bin, milyon... Kaç sıfır var?"
+},
+{
+"ko": "bin(1,000) → on bin(10,000) → yüz bin(100,000) → milyon(1,000,000). 한국어의 「만」 같은 단위가 없어서 천으로 센다.",
+"tl": "On iki milyon mu? Bin, on bin, yüz bin, milyon... Kaç sıfır var?"
+},
+{
+"ko": "0 이 여섯 개요. 잘 세시네요!",
+"tl": "Altı sıfır. Güzel sayıyorsunuz!"
+},
+{
+"ko": "sıfır = 0 · saymak = 세다",
+"tl": "Altı sıfır. Güzel sayıyorsunuz!"
+},
+{
+"ko": "제 예산은 한 달에 1만 리라예요.",
+"tl": "Benim bütçem ayda on bin lira."
+},
+{
+"ko": "bütçe = 예산 · ayda = 한 달에 · on bin = 10,000",
+"tl": "Benim bütçem ayda on bin lira."
+},
+{
+"ko": "1만이요? 좋아요, 그것도 있어요! 거기도 바다 전망이에요.",
+"tl": "On bin mi? Tamam, o da var! O da deniz manzaralı."
+},
+{
+"ko": "o da = 그것도",
+"tl": "On bin mi? Tamam, o da var! O da deniz manzaralı."
+},
+{
+"ko": "정말요? 당장 봐요!",
+"tl": "Gerçekten mi? Hemen bakalım!"
+},
+{
+"ko": "hemen = 당장 · bakalım = 봅시다",
+"tl": "Gerçekten mi? Hemen bakalım!"
+},
+{
+"ko": "자, 여기요. 지하층이지만 바다는 보여요.",
+"tl": "Buyurun. Bodrum kat ama deniz manzarası var."
+},
+{
+"ko": "bodrum kat = 지하층",
+"tl": "Buyurun. Bodrum kat ama deniz manzarası var."
+},
+{
+"ko": "이건 바다 전망이 아니라 벽에 붙은 바다 사진이잖아요!",
+"tl": "Bu deniz manzarası değil, duvardaki deniz fotoğrafı!"
+},
+{
+"ko": "duvar = 벽 · duvardaki = 벽에 있는 · fotoğraf = 사진",
+"tl": "Bu deniz manzarası değil, duvardaki deniz fotoğrafı!"
 },
 {
 "ko": "반쪽 시미트"
@@ -8101,6 +9275,146 @@
 "tl": "Tamam, tamam. Bir tane alıyorum!"
 },
 {
+"ko": "격 필수 다이얼로그 · 어디로? 어디서?"
+},
+{
+"ko": "격 -e / -de / -den"
+},
+{
+"ko": "'나'는 버스를 타고 탁심으로 제이넵을 만나러 가는 길. 제이넵이 전화로 어디냐고 묻는데, 창밖에 다리가 보인다."
+},
+{
+"ko": "nerede(어디에)·nereye(어디로)·nereden(어디서부터)와 -de/-da/-te, -e/-a, -den/-dan/-tan: otobüste, Taksim'e, Taksim'den, evden, Kadıköy'de, sana·bana"
+},
+{
+"ko": "여보세요, 어디야?",
+"tl": "Alo, neredesin?"
+},
+{
+"ko": "nerede = 어디에 + sin(너) · Alo = 여보세요",
+"tl": "Alo, neredesin?"
+},
+{
+"ko": "버스 안이야.",
+"tl": "Otobüsteyim."
+},
+{
+"ko": "otobüs + te(~에) + yim(나). s·t·k·p·ç·ş·f·h 뒤에서는 -de 가 -te 로.",
+"tl": "Otobüsteyim."
+},
+{
+"ko": "어디로 가는데?",
+"tl": "Nereye gidiyorsun?"
+},
+{
+"ko": "nereye = 어디로",
+"tl": "Nereye gidiyorsun?"
+},
+{
+"ko": "탁심으로 가. 너한테 가는 중이야!",
+"tl": "Taksim'e gidiyorum. Sana geliyorum!"
+},
+{
+"ko": "-e/-a = ~로, ~에게: Taksim'e. sen + e → sana(너에게), ben + e → bana(나에게).",
+"tl": "Taksim'e gidiyorum. Sana geliyorum!"
+},
+{
+"ko": "좋아. 어디서 탔어?",
+"tl": "Güzel. Nereden bindin?"
+},
+{
+"ko": "nereden = 어디서(부터) · binmek = 타다",
+"tl": "Güzel. Nereden bindin?"
+},
+{
+"ko": "집에서 나와서 정류장에서 탔어.",
+"tl": "Evden çıktım, duraktan bindim."
+},
+{
+"ko": "-den/-dan = ~에서(부터): ev → evden. durak → duraktan (k 뒤에서 -tan) · durak = 정류장",
+"tl": "Evden çıktım, duraktan bindim."
+},
+{
+"ko": "지금은 어디야? 창밖을 봐.",
+"tl": "Şimdi neredesin? Pencereden bak."
+},
+{
+"ko": "pencereden bak = 창으로 (밖을) 봐",
+"tl": "Şimdi neredesin? Pencereden bak."
+},
+{
+"ko": "바다가 있어… 나 다리 위야!",
+"tl": "Deniz var... Köprüdeyim!"
+},
+{
+"ko": "köprü = 다리 · köprüdeyim = 다리에 있어",
+"tl": "Deniz var... Köprüdeyim!"
+},
+{
+"ko": "다리 위라고? 그런데 너희 집에서 탁심까지는 다리가 없는데!",
+"tl": "Köprüde misin? Ama evinden Taksim'e köprü yok ki!"
+},
+{
+"ko": "evinden = 네 집에서 · yok ki = 없잖아. 이스탄불의 다리는 유럽 쪽과 아시아 쪽을 잇는다.",
+"tl": "Köprüde misin? Ama evinden Taksim'e köprü yok ki!"
+},
+{
+"ko": "뭐? 그런데 버스 앞에 「탁심」이라고 쓰여 있어!",
+"tl": "Ne? Ama otobüsün önünde “Taksim” yazıyor!"
+},
+{
+"ko": "ön = 앞 · otobüsün önünde = 버스 앞에 · yazıyor = 쓰여 있다. 버스 앞 표지판에는 양쪽 종점이 함께 적힌다(Kadıköy–Taksim).",
+"tl": "Ne? Ama otobüsün önünde “Taksim” yazıyor!"
+},
+{
+"ko": "맞아. 그 버스는 탁심으로 가는 게 아니라 탁심에서 오는 거야!",
+"tl": "Evet. O otobüs Taksim'e gitmiyor, Taksim'den geliyor!"
+},
+{
+"ko": "Taksim'e(탁심으로) ↔ Taksim'den(탁심에서). 접미사 하나로 방향이 반대가 된다.",
+"tl": "Evet. O otobüs Taksim'e gitmiyor, Taksim'den geliyor!"
+},
+{
+"ko": "큰일 났다! 그럼 나는 어디로 가고 있어?",
+"tl": "Eyvah! Peki ben nereye gidiyorum?"
+},
+{
+"ko": "Eyvah! = 아이고, 큰일 났다!",
+"tl": "Eyvah! Peki ben nereye gidiyorum?"
+},
+{
+"ko": "카드쾨이로. 괜찮아, 카드쾨이에서 내려.",
+"tl": "Kadıköy'e. Sorun değil, Kadıköy'de in."
+},
+{
+"ko": "Kadıköy'e(~로) · Kadıköy'de(~에서) · inmek = 내리다 · sorun değil = 문제없어",
+"tl": "Kadıköy'e. Sorun değil, Kadıköy'de in."
+},
+{
+"ko": "그다음엔 어떻게 해?",
+"tl": "Sonra ne yapayım?"
+},
+{
+"ko": "ne yapayım? = 뭘 할까?",
+"tl": "Sonra ne yapayım?"
+},
+{
+"ko": "거기서 기다려. 내가 너한테 갈게.",
+"tl": "Orada bekle. Ben sana geliyorum."
+},
+{
+"ko": "orada = 거기에서 · beklemek = 기다리다. 4번 줄의 「Sana geliyorum」이 뒤집혔다.",
+"tl": "Orada bekle. Ben sana geliyorum."
+},
+{
+"ko": "네가 나한테 온다고? 잘못 탄 버스 만세!",
+"tl": "Sen bana mı geliyorsun? Yaşasın yanlış otobüs!"
+},
+{
+"ko": "bana = 나에게 · yaşasın = 만세 · yanlış = 틀린, 잘못된",
+"tl": "Sen bana mı geliyorsun? Yaşasın yanlış otobüs!"
+},
+{
 "ko": "출근 첫날 동료와 인사"
 },
 {
@@ -8182,10 +9496,6 @@
 },
 {
 "ko": "좋아요! 어디로 가요?",
-"tl": "Olur! Nereye gidiyoruz?"
-},
-{
-"ko": "nereye = 어디로",
 "tl": "Olur! Nereye gidiyoruz?"
 },
 {
@@ -11177,10 +12487,6 @@
 "tl": "Güzelmiş, evet. Kira ne kadar?"
 },
 {
-"ko": "kira = 월세",
-"tl": "Güzelmiş, evet. Kira ne kadar?"
-},
-{
 "ko": "2만 리라요. 관리비 포함이고, 동네가 아주 안전해요.",
 "tl": "Yirmi bin lira. Aidat dahil, bölge çok güvenli."
 },
@@ -12069,10 +13375,6 @@
 "tl": "Yarın yine? O zaman üçüncü tencere..."
 },
 {
-"ko": "üçüncü = 세 번째",
-"tl": "Yarın yine? O zaman üçüncü tencere..."
-},
-{
 "ko": "다음은 너희 차례"
 },
 {
@@ -12835,10 +14137,6 @@
 },
 {
 "ko": "그게 뭐야? 교실 좋던데, 또 남을 거야.",
-"tl": "Ne telafisi? Sınıf güzeldi, yine kalırım."
-},
-{
-"ko": "yine = 또",
 "tl": "Ne telafisi? Sınıf güzeldi, yine kalırım."
 },
 {
@@ -14486,10 +15784,6 @@
 },
 {
 "ko": "네. 작은 차요, 큰 차요?",
-"tl": "Tamam. Küçük araba mı, büyük mü?"
-},
-{
-"ko": "küçük = 작은",
 "tl": "Tamam. Küçük araba mı, büyük mü?"
 },
 {
@@ -22612,10 +23906,6 @@
 },
 {
 "ko": "얘야, 왜 뛰어? 앉아, 차 좀 마셔.",
-"tl": "Yavrum, niye koşuyorsun? Otur, çay iç."
-},
-{
-"ko": "koşmak = 뛰다",
 "tl": "Yavrum, niye koşuyorsun? Otur, çay iç."
 },
 {
