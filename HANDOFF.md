@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-tr (터키어 앱) · 2026-11-09
 
+- **12-25 17:10 빌드 74 끝** — 커밋 `c450227`, 안드로이드 APK, Zealot 설치 `apps.talkverse.uk/7cKdr/1539`. 다음 빌드 번호는 75 부터. PC 백업(scp)은 아직 — 사본 `READY/tr_resume_1225/tr-74.apk`. 아이폰은 uk 가 알리면.
+- **그림은 다시 멈춤(17:12)** — 이탈리아어 회화 녹음(render_conv)과 3090 이 겹쳐 메모리가 넘쳐서 내 것만 세움. 121/381장. 그 작업이 끝나면 아래 2번대로 이어감. 121장 눈 확인 기록 `READY/tr_resume_1225/art/review.md`. 시작 전 `pgrep render_conv` 도 볼 것.
+- **12-25 16:45 멈춤(사용자 지시: debug → world 계정 이전). 「재개」를 받으면 이 차례로:** 자료 `~/talkverse/READY/tr_resume_1225/`
+  1. (끝남) **빌드 74** — 코드 `c450227`(푸시됨, 시험 106개 통과, 서버 rev 39). 줄에서 뺐고 아직 빌드 안 함. 백그라운드로 `~/talkverse/READY/build_turn.sh tr bash ~/talkverse/READY/tr_resume_1225/build74.sh`(빌드 → 서명 확인 → Zealot → clean). 끝나면 uk 에 번호·커밋·설치 주소 한 줄.
+  2. **그림** — PC 에서 381장 중 약 120장까지 그리고 `STOP` 파일로 세움(만든 것은 `D:\models\art_local\tr_1225\out_s7`). 3090 이 비었는지 보고(`nvidia-smi`, `wsl pgrep moss_batch`) → `STOP` 지움 → `powershell -File D:\models\art_local\tr_1225\start.ps1`(있는 그림은 건너뜀, 한 장 47초, 남은 약 3시간 반). 사용자 허락 = 「PC로 지금 시작」(이 그림 작업만).
+  3. 그림 확인 — `sheet7.py`(words 가 None 인 줄에서 멈추는 오류 있음: `get('words') or []`). 종교 상징·국기·술·OK 손짓·글자·일본 배경을 눈으로 봄. 쓰지 않음 = `s0135_allah`(기도 손)·`s0302_icki`(술병). 다시 그림 = `e0145`(일본 집·벚꽃 배경). 나머지 시트는 아직 안 봄.
+  4. 올리기 — `art_images` 에 lang='tr'·jp=1 줄로만(공용 me·hi 파일은 그대로, 바꾸기 전 줄 기록), R2 `tr/1024`·`tr/512`. 끝나면 en·uk 에 「3090 사용 끝」.
+  5. 다시 녹음할 19줄 `READY/rerecord/tr.tsv` — PC 녹음은 사용자에게 물은 뒤.
 - **12-25 문화 점검 반영(사용자 「참고까지 전부」)** — 목록 `~/talkverse/READY/culture/tr.md`.
   - 문장(서버 rev 38, 21개 언어 번역 포함): 회화 약 57줄(대사·독음·뜻·풀이)·낱말 25개 뜻·표기·13개 제외(비속어·술·자살 등, `data/cliff_culture_fix.json` — `build_cliff_words.py` 가 마지막에 덮음)·낱말 카드 bira→ayran·이름 3개(Temel·Dursun → Selami·Hikmet). 「터키」→「튀르키예」(언어 이름도 「튀르키예어」). 앱 이름 「터키어유니버스」는 상표라 그대로. 밑글(`data/dialogue_new`)은 안 고침 — 거기서 다시 만들면 되돌아감.
   - 화면 문구 14개도 「튀르키예어」로 바꿈(코드) → 다음 빌드부터 보임. 번역 원고에는 옛 열쇠도 남겨 지금 깔린 앱도 그대로 번역됨.
