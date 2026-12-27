@@ -28,6 +28,17 @@ class LemmaText extends StatefulWidget {
     return int.parse(wr.group(1)!) - 1 >= (n < 1 ? 1 : n); // R0·R1 편 = L1
   }
 
+  /// [surface] 가 낱말 첫머리로 나오는 자리([at] 부터). 다른 낱말 속 글자(kal 의 al)에는 걸리지 않게 한다. 없으면 -1.
+  static int wordAt(String text, String surface, int at) {
+    if (surface.isEmpty) return -1;
+    final letter = RegExp(r'\p{L}', unicode: true);
+    for (var i = text.indexOf(surface, at); i >= 0; i = text.indexOf(surface, i + 1)) {
+      final e = i + surface.length;
+      if ((i == 0 || !letter.hasMatch(text[i - 1])) && (e == text.length || !letter.hasMatch(text[e]))) return i;
+    }
+    return -1;
+  }
+
   @override
   State<LemmaText> createState() => _LemmaTextState();
 }
@@ -82,7 +93,7 @@ class _LemmaTextState extends State<LemmaText> {
     var at = 0;
     for (final l in widget.lemmas) {
       final w = _found[l.base];
-      final i = text.indexOf(l.surface, at);
+      final i = LemmaText.wordAt(text, l.surface, at);
       if (i < 0) continue;
       if (w == null) continue; // 단어장에 없는 말은 앞뒤 글자와 함께 그대로 둔다
       if (!CumWords.show.value && !LemmaText.isNew(w.region, widget.level)) continue; // 앞 단계 낱말은 「누적 단어 포함」일 때만

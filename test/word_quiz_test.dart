@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:turkish_universe/screens/word_quiz_screen.dart';
+import 'package:turkish_universe/widgets/lemma_text.dart';
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -23,6 +24,12 @@ void main() {
     expect(meaningsOverlap('배(과일)', '배'), isTrue);
     expect(meaningsOverlap('찾다', '찾아가다'), isFalse);
     expect(meaningsOverlap('물', '불'), isFalse);
+  });
+
+  test('문장 속 낱말은 낱말째로만 찾는다', () {
+    expect(LemmaText.wordAt('Az kaldı, al bunu', 'al', 0), 10);
+    expect(LemmaText.wordAt('Sağ ol!', 'Sağ ol', 0), 0);
+    expect(LemmaText.wordAt('kalan', 'al', 0), -1);
   });
 
   testWidgets('퀴즈 복습 — 보기 4개, 10문제 뒤 결과, 폭 320 넘침 없음', (t) async {
