@@ -61,6 +61,7 @@ void main() {
     s.todayNew = 1;
     s.touchStreak('2026-11-23');
     expect(s.streakCount, 2);
+    expect((s.streakShown('2026-11-23'), s.streakShown('2026-11-24'), s.streakShown('2026-11-25')), (2, 2, 0)); // 끊기면 홈에서 숨김
     s.rollDay('2026-11-25');
     s.todayNew = 1;
     s.touchStreak('2026-11-25');

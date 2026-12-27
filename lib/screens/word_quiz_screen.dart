@@ -49,6 +49,16 @@ List<String> turkishMisspellings(String tx, Set<String> real) {
   return {...first, ...rest}.where((s) => s != tx && s.isNotEmpty && !real.contains(s)).toList();
 }
 
+/// 뜻이 하나라도 겹치는가 — 「찾다 · 구하다」와 「찾다」처럼. 겹치면 한 문제의 보기에 함께 두지 않는다(답이 둘이 된다, 사용자 12-27).
+/// 괄호 속 풀이는 빼고 견준다.
+bool meaningsOverlap(String a, String b) {
+  Set<String> parts(String s) => {
+        for (final p in s.toLowerCase().replaceAll(RegExp(r'[(（\[][^)）\]]*[)）\]]'), ' ').split(RegExp(r'[·,，、،/;；|]')))
+          if (p.trim().isNotEmpty) p.trim().replaceAll(RegExp(r'\s+'), ' '),
+      };
+  return a == b || parts(a).intersection(parts(b)).isNotEmpty;
+}
+
 class _Q {
   final WQWord w;
   final bool spelling; // true = 철자, false = 뜻
@@ -93,7 +103,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
       if (k.isEven && miss.length == 3) {
         qs.add(_Q(w, true, [w.tx, ...miss]..shuffle(_rnd)));
       } else {
-        final others = ({for (final o in uniq) if (o.ko != w.ko) o.ko}.toList()..shuffle(_rnd)).take(3);
+        final others = ({for (final o in uniq) if (!meaningsOverlap(o.ko, w.ko)) o.ko}.toList()..shuffle(_rnd)).take(3);
         qs.add(_Q(w, false, [w.ko, ...others]..shuffle(_rnd)));
       }
     }

@@ -26,6 +26,7 @@ import 'topic_vocab_screen.dart';
 import 'word_flashcard_screen.dart';
 import 'word_freq_screen.dart';
 import '../core/l10n.dart';
+import '../services/curriculum.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
@@ -210,8 +211,14 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
-                    const SizedBox(width: 8),
+                    // 연속 학습 일수는 커리큘럼 기록에서(늘 1 이던 것). 0 이면 숨긴다
+                    FutureBuilder<CurriculumState>(
+                      future: Curriculum.load(),
+                      builder: (_, s) {
+                        final n = s.data?.streakShown(dayKey(DateTime.now())) ?? 0;
+                        return n > 0 ? Padding(padding: const EdgeInsets.only(right: 8), child: StreakChip(days: n)) : const SizedBox.shrink();
+                      },
+                    ),
                     Container(
                       width: 36,
                       height: 36,

@@ -16,6 +16,15 @@ void main() {
     expect(turkishMisspellings('su', {'su'}).length, greaterThanOrEqualTo(3));
   });
 
+  test('뜻이 일부라도 겹치면 같은 문제의 보기로 쓰지 않는다', () {
+    expect(meaningsOverlap('찾다 · 구하다', '찾다'), isTrue);
+    expect(meaningsOverlap('to look for, to search', 'to search'), isTrue);
+    expect(meaningsOverlap('探す、求める', '探す'), isTrue);
+    expect(meaningsOverlap('배(과일)', '배'), isTrue);
+    expect(meaningsOverlap('찾다', '찾아가다'), isFalse);
+    expect(meaningsOverlap('물', '불'), isFalse);
+  });
+
   testWidgets('퀴즈 복습 — 보기 4개, 10문제 뒤 결과, 폭 320 넘침 없음', (t) async {
     t.view.physicalSize = const Size(320, 700);
     t.view.devicePixelRatio = 1;

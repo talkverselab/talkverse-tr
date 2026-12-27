@@ -151,6 +151,9 @@ class CurriculumState {
     streakLastDay = today;
   }
 
+  /// 홈에 보일 연속 일수 — 오늘이나 어제까지 이어졌을 때만, 끊겼으면 0(카자흐어앱과 같음).
+  int streakShown(String today) => streakLastDay == today || streakLastDay == addDays(today, -1) ? streakCount : 0;
+
   /// 연습한 편: 줄을 모두 복습 대기열에(이미 있으면 그대로), 틀린 줄은 1일로.
   void addPractice(Dialogue d, Set<int> wrongTurns, String today) {
     for (final t in d.turns) {

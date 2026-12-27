@@ -30,16 +30,19 @@ class SpeechService {
   String get localeId => _localeId;
 
   /// 이미 초기화를 시도했는가(첫 권한 창 전에 설명을 보일지 정할 때).
-  bool get tried => _available != null;
+  bool get tried => _tried;
+  bool _tried = false;
 
-  /// 실패를 잊고 다음 [init] 에서 다시 묻는다(권한을 거절한 뒤 「다시 시도」, 외부 리뷰 12-13).
+  /// 다음 [init] 앞에 설명을 다시 보인다(권한을 거절한 뒤 「다시 시도」, 외부 리뷰 12-13).
   void reset() {
-    if (_available == false) _available = null;
+    if (_available != true) _tried = false;
   }
 
-  /// 1회 초기화 (마이크 권한 요청 포함). 실패 시 false.
+  /// 초기화 (마이크 권한 요청 포함). 실패 시 false.
+  /// 성공만 기억한다 — 실패를 기억하면 설정에서 권한을 켜고 돌아와도 앱을 껐다 켜기 전까지 계속 실패한다(카자흐어앱과 같음).
   Future<bool> init() async {
-    if (_available != null) return _available!;
+    if (_available == true) return true;
+    _tried = true;
     try {
       final ok = await _stt.initialize(
         onError: (SpeechRecognitionError e) => _lastError = e.errorMsg,
