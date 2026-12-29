@@ -4,14 +4,17 @@ import '../embed.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
 import 'curriculum.dart' show CurriculumContent;
+import 'learner_prefs.dart';
 import 'speak_match.dart';
+import 'turn_lines.dart';
 import '../core/l10n.dart';
 
 /// 검색 대상 문장 — 회화 턴 + 문법 예문.
 class IndexedSentence {
   final String tl; // 대상어
   final String rd; // 한글 독음
-  final String ko; // 뜻
+  final String ko; // 뜻 — 번역을 찾는 열쇠라 `{name}` 자리가 그대로 있다. 보일 때는 [koShown]
+  String get koShown => LearnerPrefs.fill(ko, 'ko');
   final String source; // '회화 · 제목' | '문법 · 강의'
   final String gender; // TTS 음성
   final TurnRow? row; // 회화 줄이면 DB 의 그 줄(문법 예문은 null)
@@ -33,13 +36,14 @@ class ChunkIndexService {
   final List<IndexedSentence> _all = [];
   final Map<String, Set<int>> _index = {}; // 정규화 청크 → 문장 번호
   final Map<String, Map<String, int>> _surface = {}; // 정규화 청크 → 원형 빈도
-  bool? _loadedFor; // 모을 때의 이용권 — 사거나 끝나면 다시 모은다(2026-12-29)
+  Object? _loadedFor; // 모을 때의 이용권·학습자 이름·성별 — 바뀌면 다시 모은다(2026-12-29)
 
   List<IndexedSentence> get all => _all;
 
   Future<void> ensureLoaded() async {
     final premium = Entitlement.premium;
-    if (_loadedFor == premium) return;
+    final at = (premium, LearnerPrefs.name.value, LearnerPrefs.isFemale);
+    if (_loadedFor == at) return;
     await EpisodeCatalog.instance.ensureLoaded();
     // 옛 원고 + 새 회화(R0~R4) 중 열 수 있는 편(외부 리뷰 12-13 — 옛 5편만 찾히던 것)
     final titles = {
@@ -55,8 +59,8 @@ class ChunkIndexService {
     for (final t in turns) {
       if (!titles.containsKey('${t.level}/${t.episodeId}')) continue;
       _add(IndexedSentence(
-        t.es,
-        t.rd ?? '',
+        t.tlShown,
+        t.rdShown,
         t.ko ?? '',
         trf('회화 · {0}', [tr(titles['${t.level}/${t.episodeId}'] ?? t.level)]),
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
@@ -74,7 +78,7 @@ class ChunkIndexService {
         }
       }
     }
-    _loadedFor = premium;
+    _loadedFor = at;
   }
 
   static final _wordRe = RegExp(r"[\p{L}\p{M}\p{N}'’-]+", unicode: true);

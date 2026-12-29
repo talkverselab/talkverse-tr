@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../services/dialogue_service.dart';
+import '../services/learner_prefs.dart';
+import 'entitlement.dart';
 
 /// 터키어 접사(격어미·복수·소유·동사 어미) 표 + 자동 분석 — 2026-11-03 사용자 지시
 /// ("몽골어에 접사 관련 UX 아이디어를 받아서 빌드해") — 몽골어앱 lib/data/mn_affixes.dart 를 터키어로 옮김.
@@ -235,7 +237,18 @@ List<String> splitWords(String s) =>
 class AffixExample {
   final String tl, ko, source;
   final AffixHit hit;
-  const AffixExample(this.tl, this.ko, this.source, this.hit);
+  final Dialogue? dialogue; // 회화에서 온 문장이면 그 편(여행 표현은 null)
+  const AffixExample(this.tl, this.ko, this.source, this.hit, [this.dialogue]);
+
+  /// 화면에 보일 글 — `{name}` 자리를 채운다.
+  String get tlShown => LearnerPrefs.fill(tl);
+  String get koShown => LearnerPrefs.fill(ko, 'ko');
+
+  /// 잠긴 회화의 문장은 예문으로 쓰지 않는다 — 회화 목록과 같은 판정(2026-12-29).
+  bool get open {
+    final d = dialogue;
+    return d == null || Entitlement.premium || Entitlement.freeEpisode(d);
+  }
 }
 
 /// 회화(dialogue_service) + 여행 표현(assets/data/vocab/travel_expressions.json)에서 접사가 든 문장을 모은다.
@@ -248,11 +261,11 @@ class AffixCorpus {
   Future<void> ensureLoaded() => _loading ??= _load();
 
   Future<void> _load() async {
-    final lines = <(String, String, String)>[];
+    final lines = <(String, String, String, Dialogue?)>[];
     await DialogueService.instance.ensureLoaded();
     for (final d in DialogueService.instance.all) {
       for (final t in d.turns) {
-        lines.add((t.tl, t.ko, d.title));
+        lines.add((t.tl, t.ko, d.title, d));
       }
     }
     try {
@@ -261,19 +274,19 @@ class AffixCorpus {
         for (final sec in ((th as Map)['sections'] as List? ?? const [])) {
           for (final w in ((sec as Map)['words'] as List? ?? const [])) {
             final m = w as Map;
-            lines.add(('${m['tx'] ?? ''}', '${m['ko'] ?? ''}', '${th['title'] ?? ''}'));
+            lines.add(('${m['tx'] ?? ''}', '${m['ko'] ?? ''}', '${th['title'] ?? ''}', null));
           }
         }
       }
     } catch (_) {}
     final seen = <String>{};
-    for (final (tl, ko, src) in lines) {
-      for (final w in splitWords(tl)) {
+    for (final (tl, ko, src, d) in lines) {
+      for (final w in splitWords(tl.replaceAll(RegExp(r'\{[a-z_]+\}\S*'), ' '))) {
         final h = analyzeWord(w);
         if (h == null) continue;
         for (final (_, a) in h.chain) {
           if (!seen.add('${a.id}|${trLower(w)}|$tl')) continue;
-          _all.add(AffixExample(tl, ko, src, h));
+          _all.add(AffixExample(tl, ko, src, h, d));
         }
       }
     }
@@ -282,8 +295,8 @@ class AffixCorpus {
   /// 이 접사가 든 예문(같은 문장은 한 번만).
   List<AffixExample> examplesOf(String affixId) {
     final seen = <String>{};
-    return [for (final e in _all) if (e.hit.chain.any((c) => c.$2.id == affixId) && seen.add(e.tl)) e];
+    return [for (final e in _all) if (e.hit.chain.any((c) => c.$2.id == affixId) && e.open && seen.add(e.tl)) e];
   }
-  List<AffixExample> get all => List.unmodifiable(_all);
+  List<AffixExample> get all => [for (final e in _all) if (e.open) e];
   int count(String affixId) => examplesOf(affixId).length;
 }

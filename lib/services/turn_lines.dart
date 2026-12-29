@@ -12,11 +12,19 @@ Dialogue? dialogueOfRow(TurnRow t) {
   return id == null ? null : DialogueService.instance.byId(id) ?? DialogueService.instance.byId('${t.level}_$id');
 }
 
+/// 화면에 보일 글 — 표에는 `{name}` 같은 자리가 그대로 들어 있어, 회화 화면과 같은 방식으로 채운다(2026-12-29).
+extension TurnShown on TurnRow {
+  String get tlShown => LearnerPrefs.fill(es);
+  String get rdShown => LearnerPrefs.fill(rd ?? '', 'rd');
+  String get koShown => LearnerPrefs.fill(ko ?? '', 'ko');
+  String get noteShown => LearnerPrefs.fill(note ?? '', 'ko');
+}
+
 Future<void> speakRow(TurnRow t) async {
   final d = dialogueOfRow(t);
   final now = d?.turns.where((x) => x.num == t.num).firstOrNull;
   if (d != null && now != null) return speakTurn(d, now);
-  await TtsService.instance.speakAs(LearnerPrefs.fill(t.es), gender: EpisodeCatalog.instance.speaker(t.level, t.speaker).gender);
+  await TtsService.instance.speakAs(t.tlShown, gender: EpisodeCatalog.instance.speaker(t.level, t.speaker).gender);
 }
 
 Future<void> stopRow() => DialogueAudio.instance.stop();
